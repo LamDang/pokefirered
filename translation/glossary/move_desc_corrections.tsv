@@ -1,0 +1,77 @@
+gMoveDescription_Scratch	Những móng cứng,\nhon hoắt và sắc\ncào lên kẻ địch.	Những móng cứng,\nnhọn hoắt và sắc\ncào lên kẻ địch.
+gMoveDescription_KarateChop	Kẻ địch bị tấn công\nbằng một cú đâm\nhạch. Nó có tỉ lệ\ntrúng yếu điểm cao.	Kẻ địch bị tấn công\nbằng một cú chặt\nsắc bén. Tỉ lệ\ntrúng yếu điểm cao.
+gMoveDescription_DoubleSlap	Kẻ địch bị tát\nliên tiếp, lặp lại\nhai đến năm lần\ntrở lại.	Kẻ địch bị tát\nliên tiếp qua lại\nhai đến năm lần.
+gMoveDescription_AuroraBeam	Một tia tấn công\nco vồng. Nó có\nthể giảm chỉ số\nATTACK của kẻ.	Một tia tấn công\ncầu vồng. Nó có\nthể giảm chỉ số\nATTACK của kẻ.
+gMoveDescription_SwordsDance	Một điệu nhảy cuồng\nnộ chiến đấu. Nó\ntăng chỉ số ATTACK\ncó đáng kể.	Một điệu nhảy chiến\nđấu cuồng nộ. Nó\ntăng mạnh chỉ số\nATTACK.
+gMoveDescription_Bind	Cơ thể dài hay lông\nràng được dùng để\nbuộc kẻ địch 2-5\nlượt.	Cơ thể dài hay xúc\ntu được dùng để\nbuộc kẻ địch 2-5\nlượt.
+gMoveDescription_Stomp	Kẻ địch bị dạp bằng\nchân to. Nó có thể\nlàm kẻ địch giật\nmình.	Kẻ địch bị dậm\nbằng chân to. Có\nthể làm kẻ địch\ngiật mình.
+gMoveDescription_TakeDown	Một cuộc tấn công\nxông pha toàn thân\nè sèo cũng gây\nđau cho người dùng.	Một cuộc tấn công\nxông pha liều lĩnh\ncũng gây đau cho\nngười dùng.
+gMoveDescription_Submission	Một cuộc ném toàn\nthân è sèo cũng\ngây đau cho người\ndùng một chút.	Một cú ném toàn\nthân liều lĩnh cũng\ngây đau cho người\ndùng một chút.
+gMoveDescription_Bite	Người dùng cắn bằng\nrang nanh tàn nhẫn.\nNó có thể làm kẻ\nđịch giật mình.	Người dùng cắn\nbằng răng nanh dữ.\nNó có thể làm kẻ\nđịch giật mình.
+gMoveDescription_SonicBoom	Kẻ địch bị trúng\nđột sóng gây sát\nthương 20 HP luôn\nluôn.	Kẻ địch bị trúng\nsóng xung kích gây\nđúng 20 HP sát\nthương mỗi lần.
+gMoveDescription_DragonRage	Kẻ địch bị trúng\nđột sóng gây sát\nthương 40 HP luôn\nluôn.	Kẻ địch bị trúng\nsóng xung kích gây\nđúng 40 HP sát\nthương mỗi lần.
+gMoveDescription_HyperBeam	Một cuộc tấn công\nsiêu nguy hiểm làm\nnguời dùng nghỉ\nở lượt tới.	Một cuộc tấn công\nsiêu nguy hiểm làm\nngười dùng nghỉ\nở lượt tới.
+gMoveDescription_JumpKick	Người dùng nhảy\ncao, sau đó đá.\nNếu bỏ lỡ, chính\nnguời dùng bị đau.	Người dùng nhảy\ncao, sau đó đá.\nNếu trượt, chính\nngười dùng bị đau.
+gMoveDescription_LeechSeed	Một hạt giống được\ntrồng trên kẻ để\nst HP cho người\ndùng mỗi lượt.	Một hạt giống được\ntrồng trên kẻ để\nhút HP cho người\ndùng mỗi lượt.
+gMoveDescription_ThunderShock	Một cuộc tấn công\nđiện shock có thể\nđể lại kẻ địch bị\ntê liệt.	Một cuộc tấn công\nđiện giật có thể\nđể lại kẻ địch bị\ntê liệt.
+gMoveDescription_ThunderWave	Một điện shock yếu\nchắc chắn gây tê\nliệt nếu trúng.	Một dòng điện yếu\nchắc chắn gây tê\nliệt nếu trúng.
+gMoveDescription_Thunder	Một cuộc tấn công\nthunder tàn bạo\ncó thể để lại\nkẻ bị tê liệt.	Một cuộc tấn công\nsét tàn bạo có\nthể để lại kẻ\nbị tê liệt.
+gMoveDescription_Fissure	Địch bị rơi xuống\nmột khe sâu.\nDịch sẽ bại trận nếu\ntrúng đòn.	Địch bị rơi xuống\nmột khe nứt sâu.\nĐịch sẽ bại trận\nnếu trúng đòn.
+gMoveDescription_Toxic	Một chiêu độc nhất\nchí độc địch.\nSát thương độc tăng\nmỗi lượt.	Một chiêu đầu độc\nnặng kẻ địch. Sát\nthương độc nặng\nthêm mỗi lượt.
+gMoveDescription_Hypnosis	Gợi ý gây mê cuỗn\nkhiến địch rơi vào\ngiấc ngủ sâu thăm\nthẳm.	Ám thị thôi miên\nkhiến địch rơi vào\ngiấc ngủ sâu thăm\nthẳm.
+gMoveDescription_ConfuseRay	Địch bị tia sáng tối\nhủy diệu chiếu vào\nkhiến bị rối loạn\ntrí tuệ.	Địch bị tia sáng\nhiểm ác chiếu vào\nkhiến bị rối loạn\ntrí tuệ.
+gMoveDescription_SelfDestruct	Người dùng tự nổ tung\ngây sát thương nặng\nthậm chí còn gây\nđặc bại.	Người dùng tự nổ\ngây sát thương\nnặng, thậm chí\nkhiến chính nó ngất.
+gMoveDescription_DizzyPunch	Địch bị đánh bằng\nquấn tay nhịp điệu\nó có thể khiến bị\nrối loạn.	Địch bị đánh bằng\ncú đấm nhịp điệu.\nCó thể khiến bị\nrối loạn.
+gMoveDescription_FurySwipes	Địch bị cào bằng\nthái nước hay liềm\nhai đến năm lần.\n	Địch bị cào bằng\nmóng sắc hay lưỡi\nhái hai đến năm lần.
+gMoveDescription_Slash	Địch bị chém bằng\nthái nước v.v. Nó có\ntỷ lệ chí mạng\ncao.	Địch bị chém bằng\nmóng vuốt v.v. Nó\ncó tỷ lệ chí mạng\ncao.
+gMoveDescription_HyperFang	Địch bị tấn công bằng\nlong tuyến cắn.\nNó có thể làm địch\nrun sợ.	Địch bị tấn công\nbằng răng nanh sắc.\nNó có thể làm địch\nrun sợ.
+gMoveDescription_SuperFang	Người dùng tấn công\nbằng long sắc và\ngiảm một nửa HP\ncủa địch.	Người dùng tấn công\nbằng răng sắc và\ngiảm một nửa HP\ncủa địch.
+gMoveDescription_CrossChop	Địch bị tấn công\nbằng hai cú chop.\nNó có tỷ lệ chí\nmạng cao.	Địch bị tấn công\nbằng hai cú chặt.\nNó có tỷ lệ chí\nmạng cao.
+gMoveDescription_Outrage	Người dùng vật\nmatrangling 2 đến\n3 lượt, rồi bị\nnhầm lẫn.	Người dùng nổi\nđiên 2 đến 3 lượt,\nrồi bị nhầm lẫn.
+gMoveDescription_Charm	Địch bị mê hoặc\nbởi lời kêu gọi\ndễ thương của\nnười dùng, giảm\nmạnh ATTACK.	Địch bị mê hoặc\nbởi vẻ đáng yêu\ncủa người dùng,\ngiảm mạnh\nATTACK.
+gMoveDescription_SteelWing	Địch bị tấn công\nbằng cánh thép.\nNó cũng có thể\ntăng DEFENSE của\nnười dùng.	Địch bị tấn công\nbằng cánh thép.\nNó cũng có thể\ntăng DEFENSE của\nngười dùng.
+gMoveDescription_SleepTalk	Khi đang ngủ,\nnười dùng ngẫu\nnhiên sử dụng một\nchiêu nó biết.	Khi đang ngủ,\nngười dùng ngẫu\nnhiên sử dụng một\nchiêu nó biết.
+gMoveDescription_Safeguard	Nó bảo vệ đội của\nnười dùng khỏi\ntất cả vấn đề\ntình trạng trong 5\nlượt.	Nó bảo vệ đội của\nngười dùng khỏi\ntất cả vấn đề\ntình trạng trong 5\nlượt.
+gMoveDescription_DragonBreath	Địch bị tấn công\nbởi một tia thở\nwsiêu việt có thể\ncũng làm liệt.	Địch bị tấn công\nbởi luồng hơi thở\nkinh hồn có thể\ncũng làm liệt.
+gMoveDescription_Pursuit	Một chiêu tấn công\nhất động đặc biệt\ntốt với địch đang\nchuyển đổi.	Một chiêu tấn công\nhiệu quả đặc biệt\nvới địch đang\nchuyển đổi.
+gMoveDescription_MorningSun	Phục hồi HP của\nnười dùng. Lượng\nHP được lấy lại\nthay đổi theo\nthời tiết.	Phục hồi HP của\nngười dùng. Lượng\nHP được lấy lại\nthay đổi theo\nthời tiết.
+gMoveDescription_Synthesis	Phục hồi HP của\nnười dùng. Lượng\nHP được lấy lại\nthay đổi theo\nthời tiết.	Phục hồi HP của\nngười dùng. Lượng\nHP được lấy lại\nthay đổi theo\nthời tiết.
+gMoveDescription_Moonlight	Phục hồi HP của\nnười dùng. Lượng\nHP được lấy lại\nthay đổi theo\nthời tiết.	Phục hồi HP của\nngười dùng. Lượng\nHP được lấy lại\nthay đổi theo\nthời tiết.
+gMoveDescription_Twister	Một lốc xoáy ác\nchwng tấn công địch.\nNó có thể làm\nđịch giật mình.	Một lốc xoáy hung\ndữ tấn công địch.\nNó có thể làm\nđịch giật mình.
+gMoveDescription_RainDance	Một cơn mưa nặng\npadx trong 5 lượt,\ntăng sức mạnh các\nchiêu WATER-type.	Một cơn mưa lớn\nđổ trong 5 lượt,\ntăng sức mạnh các\nchiêu WATER-type.
+gMoveDescription_PsychUp	Người dùng thôi\nmiên chính nó vào\nkiếp sao chép bất\nkỳ thay đổi chỉ số\ncủa địch.	Người dùng tự thôi\nmiên để sao chép\nmọi thay đổi chỉ\nsố của địch.
+gMoveDescription_ExtremeSpeed	Một cuộc tấn công\nchuyên loạn tốc độ\nluôn đi trước bất\nkỳ cái nào khác.	Một cuộc tấn công\nlao cực nhanh luôn\nđi trước bất kỳ\ncái nào khác.
+gMoveDescription_ShadowBall	Một cục bùn tối\nđược ném vào địch.\nCó thể cũng giảm\nSP. DEF của địch.	Một quả cầu bóng\ntối ném vào địch.\nCó thể cũng giảm\nSP. DEF của địch.
+gMoveDescription_BeatUp	Tất cả POKéMON\nđội tham gia tấn\ncông. Càng nhiều\nđồng minh, càng\nkhông sát thương.	Tất cả POKéMON\nđội tham gia tấn\ncông. Càng nhiều\nđồng minh, càng\nnhiều sát thương.
+gMoveDescription_Charge	Người dùng tích lũy\nthế lực để tăng\nchiêu ELECTRIC tiếp\ntheophần sau đây.	Người dùng tích\nnăng lượng để tăng\nchiêu ELECTRIC\ndùng kế tiếp.
+gMoveDescription_Taunt	Đối thủ bị kỳ vọng\ntrở nên giận dữ và\nchỉ có thể dùng\nchiêu tấn công.	Đối thủ bị khiêu\nkhích nổi giận và\nchỉ có thể dùng\nchiêu tấn công.
+gMoveDescription_SacredFire	Một cuộc tấn công\nlửa bí ẩn và mạnh\nmẽ có thể gây bỏng\nphỏng.	Một cuộc tấn công\nlửa bí ẩn và mạnh\nmẽ có thể gây\nbỏng.
+gMoveDescription_WillOWisp	Một ngọn lửa trắng\nxanh xảo được bắn\nvào địch để gây\nbỏng phỏng.	Một ngọn lửa trắng\nxanh hiểm độc bắn\nvào địch để gây\nbỏng.
+gMoveDescription_Facade	Một cuộc tấn công\nđược tăng nếu\nnười dùng bị bỏng,\nđộc hoặc liệt.	Một cuộc tấn công\nmạnh thêm nếu\nngười dùng bị bỏng,\nđộc hoặc liệt.
+gMoveDescription_DestinyBond	Nếu người dùng\nbị hạ, điểm địch\ndưa ra đòn tấn\ncông cuối cùng\ncũng bị hạ.	Nếu người dùng\nbị hạ, kẻ địch\nra đòn cuối cùng\ncũng bị hạ theo.
+gMoveDescription_Yawn	Một cái ngáp lớn\ngiành đối thủ ngủ\ntrên lượt tiếp\ntheo.	Một cái ngáp lớn\nru đối thủ ngủ\nvào lượt tiếp\ntheo.
+gMoveDescription_Grudge	Nếu người dùng\nquan tâm, chiêu này\nxóa PP của chiêu\nđã kết thúc nó.	Nếu người dùng\nbị hạ, chiêu này\nxóa PP của chiêu\nđã kết thúc nó.
+gMoveDescription_Dive	Người dùng lặn\nngười nước trên\nlượt thứ nhất và\ntấn công lượt sau.	Người dùng lặn\nxuống nước ở\nlượt thứ nhất và\ntấn công lượt sau.
+gMoveDescription_TailGlow	Người dùng phát sáng\nmột ánh sáng làm\ntăng đột ngột SP. ATK\nchiều cao.	Người dùng phát ra\nánh sáng làm tăng\nmạnh chỉ số\nSP. ATK.
+gMoveDescription_FeatherDance	Đối thủ bị phủ lông\nkhiến giảm đột ngột\nchiều cao ATTACK\nstats.	Đối thủ bị phủ lông\nkhiến giảm mạnh\nchỉ số ATTACK.
+gMoveDescription_VoltTackle	Người dùng ném một\npha hạ gục điện. Nó\nlàm tổn thương người\ndùng một chút.	Người dùng tung cú\nhúc đầy điện. Nó\nlàm tổn thương\nngười dùng một chút.
+gMoveDescription_SkyUppercut	Người dùng tấn công\nvới một cú upcut\nném lên trời với\nsức mạnh.	Người dùng tấn công\nbằng cú móc tung\nlên trời mạnh\nmẽ.
+gMoveDescription_IcicleSpear	Những cái nhọn chì\nsắc được bắn vào\nđối thủ. Nó đánh\nhit hai đến năm lần.	Những cây băng nhọn\nsắc bắn vào đối\nthủ. Nó trúng\nhai đến năm lần.
+gMoveDescription_SpitUp	Sức mạnh được xây\ndựng bằng STOCKPILE\nđược phát hành cùng\none lần để tấn công.	Sức mạnh tích lũy\nbằng STOCKPILE\nđược giải phóng\ncùng lúc để đánh.
+gMoveDescription_HiJumpKick	Một đòn đá đầu gối\nca khác mạnh. Nếu\ntrượt người dùng bị\nthương.	Một cú đá gối bay\nmạnh mẽ. Nếu\ntrượt người dùng\nbị thương.
+gMoveDescription_DreamEater	Hấp thụ nửa sát\nthương nó gây ra\ntrên đối thủ ngủ để\nkhôi phục HP.	Hấp thụ nửa sát\nthương gây ra cho\nđịch đang ngủ để\nkhôi phục HP.
+gMoveDescription_Bubble	Một phun nước bọt\ntrúng địch. Nó có thể\ngiảm SPEED\nstat.	Một loạt bong bóng\ntrúng địch. Có thể\ngiảm SPEED của\nđịch.
+gMoveDescription_Psywave	Địch bị tấn công bằng\ntia năng lượng lạ\nthay đổi cường độ.\n	Địch bị tấn công\nbằng tia năng lượng\nlạ với cường độ\nthay đổi.
+gMoveDescription_Splash	Người dùng chỉ nhảy\nvà bơi lờ thơ mà\nkhông có tác dụng gì.\n	Người dùng chỉ\nnhảy và vùng vẫy\nmà chẳng có\ntác dụng gì.
+gMoveDescription_Hail	Một cơn mưa đá\nkéo dài 5 lượt gây\nsát thương cho tất\ncả POKéMON trừ\nICE-type.	Một cơn mưa đá\nkéo dài 5 lượt gây\nsát thương cho mọi\nPOKéMON trừ\nICE-type.
+gMoveDescription_Whirlpool	Địch bị mắc kẹt\ntrong một xoáy\ntiến nhanh và ác\ntừ 2 đến 5 lượt.	Địch bị mắc kẹt\ntrong một xoáy\nnước hung dữ từ\n2 đến 5 lượt.
+gMoveDescription_FaintAttack	Người dùng tiến\ngần địch một cách\nmềm mại, rồi tấn\ncông chắc chắn.	Người dùng tiến\nlại gần địch dò\nxét, rồi tấn công\nchắc chắn trúng.
+gMoveDescription_Glare	Người dùng đe dọa\nđịch bằng hình vẽ trên\nbụng để gây tê\nliệt.	Người dùng đe dọa\nđịch bằng hình vẽ\ntrên bụng để gây\ntê liệt.
+gMoveDescription_Kinesis	Người dùng làm mất\ntập trung địch bằng\ncách uốn muỗng. Nó có\nthể giảm chính xác.	Người dùng làm địch\nmất tập trung bằng\ncách uốn thìa. Có\nthể giảm chính xác.
+gMoveDescription_RollingKick	Một cú đá nhanh từ\nphép quay. Nó có\nthể làm kẻ địch\ngiật mình.	Một cú đá nhanh từ\ncú xoay người. Nó\ncó thể làm kẻ địch\ngiật mình.
+gMoveDescription_Twineedle	Kẻ địch bị chích\nhai lần bằng gai\nchân trước. Nó có\nthể làm kẻ bị độc.	Kẻ địch bị chích\nhai lần bằng gai\nchân trước. Có thể\nlàm kẻ bị độc.
+gMoveDescription_Mist	Đội tinh anh được\nbảo vệ bởi sương\nngăn giảm chỉ\nsố.	Cả đội được bảo\nvệ bởi màn sương\nngăn việc giảm\nchỉ số.
+gMoveDescription_Acid	Kẻ địch bị phun\naxít khắc nghiệt\nlàm tan da có thể\ngiảm DEFENSE.	Kẻ địch bị phun\naxít gắt làm tan\nda, có thể giảm\nDEFENSE.
+gMoveDescription_AcidArmor	Người dùng thay đổi\ncell làm lỏng thân thể\nvà nâng mạnh\nDEFENSE.	Người dùng biến\nđổi tế bào làm\nlỏng thân và nâng\nmạnh DEFENSE.
+gMoveDescription_Minimize	Người dùng nén tất cả\ncell trong cơ thể để\ntăng khả năng tránh\nđược.	Người dùng nén mọi\ntế bào trong cơ\nthể để tăng khả\nnăng né tránh.
+gMoveDescription_Substitute	Người dùng tạo một\ngiả người bằng một\nphần tư HP\nđầy.	Người dùng tạo một\nphân thân giả bằng\nmột phần tư HP\ntối đa.
