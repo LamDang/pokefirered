@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FuchsiaCity_WardensHouse/text.vi.inc"
+#else
 FuchsiaCity_WardensHouse_Text_HifFuffHefifoo::
     .string "WARDEN: Hif fuff hefifoo!\p"
     .string "Ha lof ha feef ee hafahi ho.\n"
@@ -62,4 +65,4 @@ FuchsiaCity_WardensHouse_Text_MonPhotosFossilsOnDisplay::
 FuchsiaCity_WardensHouse_Text_OldMonMerchandiseOnDisplay::
     .string "Old POKéMON merchandise is on\n"
     .string "display.$"
-
+#endif

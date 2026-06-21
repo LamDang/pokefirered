@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PokemonLeague_HallOfFame/text.vi.inc"
+#else
 PokemonLeague_HallOfFame_Text_OakCongratulations::
     .string "OAK: Er-hem!\n"
     .string "Congratulations, {PLAYER}!\p"
@@ -12,4 +15,4 @@ PokemonLeague_HallOfFame_Text_OakCongratulations::
     .string "the new LEAGUE CHAMPION.\p"
     .string "Congratulations, {PLAYER}, you and\n"
     .string "your POKéMON are HALL OF FAMERS!$"
-
+#endif

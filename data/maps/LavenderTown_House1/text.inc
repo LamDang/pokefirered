@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/LavenderTown_House1/text.vi.inc"
+#else
 LavenderTown_House1_Text_Cubone::
     .string "CUBONE: Kyarugoo!$"
 
@@ -13,4 +16,4 @@ LavenderTown_House1_Text_GhostOfPokemonTowerIsGone::
     .string "gone!\p"
     .string "Someone must have soothed its\n"
     .string "restless spirit!$"
-
+#endif

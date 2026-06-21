@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/IndigoPlateau_PokemonCenter_1F/text.vi.inc"
+#else
 IndigoPlateau_PokemonCenter_1F_Text_GymGuyAdvice::
     .string "Yo!\n"
     .string "Champ in the making!\p"
@@ -40,4 +43,4 @@ IndigoPlateau_PokemonCenter_1F_Text_LancesCousinGymLeaderFarAway::
     .string "From what I've heard, LANCE has\n"
     .string "a cousin who's a GYM LEADER\l"
     .string "somewhere far away.$"
-
+#endif

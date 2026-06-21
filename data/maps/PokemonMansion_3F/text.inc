@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PokemonMansion_3F/text.vi.inc"
+#else
 PokemonMansion_Text_PressSecretSwitchJP::
     .string "ひみつの　スイッチが　ある！\p"
     .string "おして　みますか？$"
@@ -32,4 +35,4 @@ PokemonMansion_1F_Text_MewGaveBirthToMewtwo::
     .string "Diary: Feb. 6\n"
     .string "MEW gave birth.\p"
     .string "We named the newborn MEWTWO.$"
-
+#endif

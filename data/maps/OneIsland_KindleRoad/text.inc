@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/OneIsland_KindleRoad/text.vi.inc"
+#else
 OneIsland_KindleRoad_Text_MariaIntro::
     .string "The weather's gorgeous!\n"
     .string "Perfect for a battle!$"
@@ -161,4 +164,4 @@ OneIsland_KindleRoad_Text_RouteSign::
 OneIsland_KindleRoad_Text_EmberSpaSign::
     .string "Light the Fire in Your Heart!\n"
     .string "EMBER SPA$"
-
+#endif

@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route10/text.vi.inc"
+#else
 Route10_Text_MarkIntro::
     .string "Wow, you came all the way here?\n"
     .string "Maybe you're a POKéMANIAC, too?\l"
@@ -83,4 +86,4 @@ Route10_Text_RockTunnel::
 
 Route10_Text_PowerPlant::
     .string "POWER PLANT$"
-
+#endif

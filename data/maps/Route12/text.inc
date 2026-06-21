@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route12/text.vi.inc"
+#else
 Route12_Text_MonSprawledOutInSlumber::
     .string "A POKéMON is sprawled out in\n"
     .string "a deep and comfortable slumber.$"
@@ -142,3 +145,4 @@ Route12_Text_GiaNotEnoughMons::
     .string "GIA: I can't bear to battle\n"
     .string "without my JES!\p"
     .string "Don't you have one more POKéMON?$"
+#endif

@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/LavenderTown_House2/text.vi.inc"
+#else
 LavenderTown_House2_Text_WantMeToRateNicknames::
     .string "Hello, hello!\n"
     .string "I am the official NAME RATER!\p"
@@ -44,4 +47,4 @@ LavenderTown_House2_Text_TrulyImpeccableName::
 LavenderTown_House2_Text_ThatIsMerelyAnEgg::
     .string "Now, now.\n"
     .string "That is merely an EGG!$"
-
+#endif

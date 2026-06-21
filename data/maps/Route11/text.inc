@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route11/text.vi.inc"
+#else
 Route11_Text_HugoIntro::
     .string "Win, lose, or draw!$"
 
@@ -110,4 +113,4 @@ Route11_Text_DavePostBattle::
 
 Route11_Text_DiglettsCave::
     .string "DIGLETT'S CAVE$"
-
+#endif

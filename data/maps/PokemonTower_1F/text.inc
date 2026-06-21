@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PokemonTower_1F/text.vi.inc"
+#else
 PokemonTower_1F_Text_ErectedInMemoryOfDeadMons::
     .string "POKéMON TOWER was erected in the\n"
     .string "memory of POKéMON that died.$"
@@ -26,4 +29,4 @@ PokemonTower_1F_Text_SenseSpiritsUpToMischief::
     .string "I am a CHANNELER.\p"
     .string "There are spirits up to mischief.\n"
     .string "I sense them high in the TOWER.$"
-
+#endif

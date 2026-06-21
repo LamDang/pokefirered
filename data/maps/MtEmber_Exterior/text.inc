@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/MtEmber_Exterior/text.vi.inc"
+#else
 Text_ExplosionTeach::
     .string "Can you imagine?\n"
     .string "If this volcano were to erupt?\p"
@@ -141,4 +144,4 @@ MtEmber_Exterior_Text_JocelynDefeat::
 MtEmber_Exterior_Text_JocelynPostBattle::
     .string "The way you battle, it reminds me\n"
     .string "of the guy who dumped me…$"
-
+#endif

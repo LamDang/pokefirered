@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/LavenderTown_PokemonCenter_1F/text.vi.inc"
+#else
 LavenderTown_PokemonCenter_1F_Text_RocketsDoAnythingForMoney::
     .string "TEAM ROCKET will do anything for\n"
     .string "the sake of money!\p"
@@ -13,4 +16,4 @@ LavenderTown_PokemonCenter_1F_Text_PeoplePayForCuboneSkulls::
     .string "You know how the CUBONE species\n"
     .string "wears skulls, right?\p"
     .string "People will pay a lot for one.$"
-
+#endif

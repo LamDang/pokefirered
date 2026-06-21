@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route11_EastEntrance_2F/text.vi.inc"
+#else
 Route11_EastEntrance_2F_Text_GiveItemfinderIfCaught30::
     .string "Hi! Remember me?\n"
     .string "I'm one of PROF. OAK's AIDES.\p"
@@ -49,4 +52,4 @@ Route11_EastEntrance_2F_Text_RockTunnelGoodRouteToLavender::
     .string "CERULEAN CITY…\p"
     .string "ROCK TUNNEL appears to be a good\n"
     .string "route to take.$"
-
+#endif

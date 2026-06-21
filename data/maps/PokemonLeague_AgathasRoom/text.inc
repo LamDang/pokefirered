@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PokemonLeague_AgathasRoom/text.vi.inc"
+#else
 PokemonLeague_AgathasRoom_Text_Intro::
     .string "I am AGATHA of the ELITE FOUR.\p"
     .string "I hear OAK's taken a lot of\n"
@@ -38,4 +41,4 @@ PokemonLeague_AgathasRoom_Text_PostBattle::
     .string "you now.\p"
     .string "I have nothing else to say.\n"
     .string "Run along now, child!$"
-
+#endif

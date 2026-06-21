@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/OneIsland_PokemonCenter_1F/text.vi.inc"
+#else
 OneIsland_PokemonCenter_1F_Text_BillHeyThereCelio::
     .string "BILL: Hey, there!\n"
     .string "CELIO!$"
@@ -354,4 +357,4 @@ OneIsland_PokemonCenter_1F_Text_MachineLinkedWithKantoAndHoenn::
 
 OneIsland_PokemonCenter_1F_Text_ObtainedTriPass::
     .string "Obtained the TRI-PASS!$"
-
+#endif

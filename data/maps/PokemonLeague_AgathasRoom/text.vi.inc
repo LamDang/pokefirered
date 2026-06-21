@@ -1,0 +1,40 @@
+PokemonLeague_AgathasRoom_Text_Intro::
+    .string "Ta là AGATHA của TỨ THIÊN VƯƠNG.\p"
+    .string "Nghe nói CHEN rất để mắt\n"
+    .string "tới con đấy, nhóc à.\p"
+    .string "Lão già đó từng mạnh mẽ và\n"
+    .string "bảnh trai lắm.\p"
+    .string "Nhưng đó là chuyện mấy chục năm trước.\n"
+    .string "Giờ chỉ còn cái bóng của xưa.\p"
+    .string "Nay lão chỉ thích mày mò\n"
+    .string "cái POKéDEX của mình.\p"
+    .string "Lão sai rồi.\n"
+    .string "POKéMON là để chiến đấu!\p"
+    .string "{PLAYER}! Để ta cho con thấy một\n"
+    .string "HUẤN LUYỆN VIÊN thật sự đánh ra sao!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+
+PokemonLeague_AgathasRoom_Text_RematchIntro::
+    .string "Ta là AGATHA của TỨ THIÊN VƯƠNG.\p"
+    .string "Con là nhóc được CHEN nhận\n"
+    .string "dìu dắt, đúng không?\p"
+    .string "Lão già đó từng mạnh mẽ và\n"
+    .string "bảnh trai lắm.\p"
+    .string "Nhưng đó là chuyện mấy chục năm trước.\n"
+    .string "Giờ chỉ còn cái bóng của xưa.\p"
+    .string "Nay lão chỉ thích mày mò\n"
+    .string "cái POKéDEX của mình.\p"
+    .string "Lão sai rồi.\n"
+    .string "POKéMON là để chiến đấu!\p"
+    .string "{PLAYER}! Để ta cho con thấy một\n"
+    .string "HUẤN LUYỆN VIÊN thật sự đánh ra sao!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+
+PokemonLeague_AgathasRoom_Text_Defeat::
+    .string "Ôi trời ơi!\n"
+    .string "Con đúng là đặc biệt đấy, nhóc à!$"
+
+PokemonLeague_AgathasRoom_Text_PostBattle::
+    .string "Con thắng rồi!\p"
+    .string "Giờ ta đã hiểu lão già đó\n"
+    .string "nhìn thấy gì ở con.\p"
+    .string "Ta chẳng còn gì để nói nữa.\n"
+    .string "Đi đi nào, nhóc con!$"

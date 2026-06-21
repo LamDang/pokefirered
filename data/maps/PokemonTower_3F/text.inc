@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PokemonTower_3F/text.vi.inc"
+#else
 PokemonTower_3F_Text_HopeIntro::
     .string "Urrg… Awaa…\n"
     .string "Huhu… Graa…$"
@@ -33,4 +36,4 @@ PokemonTower_3F_Text_PatriciaDefeat::
 PokemonTower_3F_Text_PatriciaPostBattle::
     .string "The others above…\n"
     .string "They must have been possessed.$"
-
+#endif

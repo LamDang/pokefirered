@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route12_FishingHouse/text.vi.inc"
+#else
 Route12_FishingHouse_Text_DoYouLikeToFish::
     .string "I'm the FISHING GURU's younger\n"
     .string "brother.\p"
@@ -86,4 +89,4 @@ Route12_FishingHouse_Text_BlankChartOfSomeSort::
     .string "It's a blank chart of some sort.\p"
     .string "It has spaces for writing in\n"
     .string "records of some kind.$"
-
+#endif

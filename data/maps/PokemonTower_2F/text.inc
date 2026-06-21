@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PokemonTower_2F/text.vi.inc"
+#else
 PokemonTower_2F_Text_RivalIntro::
     .string "{RIVAL}: Hey, {PLAYER}!\n"
     .string "What brings you here?\l"
@@ -35,4 +38,4 @@ PokemonTower_2F_Text_SilphScopeCouldUnmaskGhosts::
     .string "wayward ghosts.\p"
     .string "A SILPH SCOPE might be able to\n"
     .string "unmask them.$"
-
+#endif

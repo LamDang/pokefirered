@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route10_PokemonCenter_1F/text.vi.inc"
+#else
 Route10_PokemonCenter_1F_Text_EveryTypeStrongerThanOthers::
     .string "The types of POKéMON match up\n"
     .string "differently with each other.\p"
@@ -45,4 +48,4 @@ Route10_PokemonCenter_1F_Text_ExplainEverstone::
     .string "to that POKéMON.\p"
     .string "It will prevent evolution according\n"
     .string "to the PROFESSOR.$"
-
+#endif
