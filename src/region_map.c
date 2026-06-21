@@ -388,7 +388,12 @@ static void InitFlyMap(void);
 static void FreeFlyMap(u8);
 static void SetFlyWarpDestination(u16);
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+// Place names are shown in French in the Vietnamese build (same symbols, French text).
+#include "data/region_map/region_map_entry_strings_fr.h"
+#else
 #include "data/region_map/region_map_entry_strings.h"
+#endif
 
 static const u16 sTopBar_Pal[] = INCBIN_U16("graphics/region_map/top_bar.gbapal"); // Palette for the top bar and dynamic text color
 static const u16 sMapCursor_Pal[] = INCBIN_U16("graphics/region_map/cursor.gbapal");
