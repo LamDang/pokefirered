@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/ThreeIsland_Mart/text.vi.inc"
+#else
 ThreeIsland_Mart_Text_TrueThatCeldadonDeptStoreBigger::
     .string "Is it true?\p"
     .string "CELADON DEPT. STORE is several\n"
@@ -14,4 +17,4 @@ ThreeIsland_Mart_Text_BikersWereAboutToTrashMart::
     .string "Those BIKERS were about to trash\n"
     .string "this POKéMON MART.\p"
     .string "Am I glad they decided to leave!$"
-
+#endif

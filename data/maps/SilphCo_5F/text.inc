@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SilphCo_5F/text.vi.inc"
+#else
 SilphCo_5F_Text_RocketsInUproarAboutIntruder::
     .string "TEAM ROCKET is in an uproar over\n"
     .string "some intruder.\p"
@@ -79,3 +82,4 @@ SilphCo_5F_Text_RocketBossLookingForStrongMons::
     .string "strong POKéMON.\p"
     .string "I hope our PRESIDENT managed to\n"
     .string "avoid trouble…$"
+#endif

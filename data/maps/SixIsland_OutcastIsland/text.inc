@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SixIsland_OutcastIsland/text.vi.inc"
+#else
 SixIsland_OutcastIsland_Text_RocketIntro::
     .string "There're no rare POKéMON around\n"
     .string "these parts! Not a one!\p"
@@ -83,3 +86,4 @@ SixIsland_OutcastIsland_Text_GebNotEnoughMons::
     .string "GEB: Please battle against me and\n"
     .string "my sister!\p"
     .string "…Oh, you don't have two POKéMON?$"
+#endif

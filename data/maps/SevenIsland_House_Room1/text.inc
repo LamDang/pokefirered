@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SevenIsland_House_Room1/text.vi.inc"
+#else
 SevenIsland_House_Room1_Text_OnlyEnjoymentWatchingBattles::
     .string "I may not look like much now,\n"
     .string "but when I was younger…\p"
@@ -92,4 +95,4 @@ SevenIsland_House_Room1_Text_FeelYourDisappointment::
     .string "motivate you to seek greatness.\p"
     .string "Forget not this disappointment\n"
     .string "and redouble your training!$"
-
+#endif

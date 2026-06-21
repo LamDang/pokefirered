@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/ThreeIsland_House1/text.vi.inc"
+#else
 ThreeIsland_House1_Text_YoureAlwaysSoCool::
     .string "LOSTELLE: Hi, {PLAYER}!\n"
     .string "You're always so cool!\p"
@@ -6,4 +9,4 @@ ThreeIsland_House1_Text_YoureAlwaysSoCool::
 
 ThreeIsland_House1_Text_RareRocksGemsDisplayed::
     .string "Rare rocks and gems are displayed.$"
-
+#endif

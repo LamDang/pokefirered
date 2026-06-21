@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SafariZone_West/text.vi.inc"
+#else
 SafariZone_West_Text_RestHouse::
     .string "REST HOUSE$"
 
@@ -17,4 +20,4 @@ SafariZone_West_Text_SearchForSecretHouse::
 SafariZone_West_Text_AreaSign::
     .string "AREA 3\n"
     .string "EAST: CENTER AREA$"
-
+#endif

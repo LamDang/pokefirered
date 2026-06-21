@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SixIsland_RuinValley/text.vi.inc"
+#else
 SixIsland_RuinValley_Text_CantFigureOutHowToGetInside::
     .string "I can't figure out how I'm supposed\n"
     .string "to get inside.$"
@@ -85,3 +88,4 @@ SixIsland_RuinValley_Text_HectorPostBattle::
     .string "engraved on the outside.\p"
     .string "I don't know what they mean,\n"
     .string "though.$"
+#endif

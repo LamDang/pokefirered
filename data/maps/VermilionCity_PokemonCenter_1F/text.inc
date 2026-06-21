@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/VermilionCity_PokemonCenter_1F/text.vi.inc"
+#else
 VermilionCity_PokemonCenter_1F_Text_TrainerMonsStrongerThanWild::
     .string "Even if they are the same level,\n"
     .string "POKéMON can have very different\l"
@@ -42,3 +45,4 @@ VermilionCity_PokemonCenter_1F_Text_ExplainVSSeeker::
     .string "it will let you know immediately.\p"
     .string "Charge its battery and use it\n"
     .string "while you're on a road.$"
+#endif

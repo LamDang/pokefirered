@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SafariZone_SecretHouse/text.vi.inc"
+#else
 SafariZone_SecretHouse_Text_CongratsYouveWon::
     .string "Ah! Finally!\p"
     .string "You're the first person to reach\n"
@@ -25,4 +28,4 @@ SafariZone_SecretHouse_Text_ExplainSurf::
 SafariZone_SecretHouse_Text_DontHaveRoomForPrize::
     .string "You don't have room for this\n"
     .string "fabulous prize!$"
-
+#endif

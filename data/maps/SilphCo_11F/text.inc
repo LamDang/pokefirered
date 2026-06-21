@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SilphCo_11F/text.vi.inc"
+#else
 SilphCo_11F_Text_ThanksForSavingMeDearBoy::
     .string "PRESIDENT: Oh, dear boy!\n"
     .string "Thank you for saving SILPH.\p"
@@ -91,4 +94,4 @@ SilphCo_11F_Text_MonitorHasMonsOnIt::
 SilphCo_11F_Text_FloorSign::
     .string "SILPH CO. HEAD OFFICE\n"
     .string "11F$"
-
+#endif

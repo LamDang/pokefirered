@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/ThreeIsland_House2/text.vi.inc"
+#else
 ThreeIsland_House2_Text_CantMakeThisSpoonBend::
     .string "Urrrrrrrrgggghhhh…\n"
     .string "Kwaaaaah!\p"
@@ -14,4 +17,4 @@ ThreeIsland_House2_Text_IAdmireSabrina::
     .string "I admire her, I really do.\p"
     .string "I've heard that she's one cool\n"
     .string "customer and beautiful, too.$"
-
+#endif

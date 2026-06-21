@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/ViridianCity_House/text.vi.inc"
+#else
 ViridianCity_House_Text_NicknamingIsFun::
     .string "Coming up with nicknames is fun,\n"
     .string "but it's not so easy to do.\p"
@@ -13,4 +16,4 @@ ViridianCity_House_Text_Speary::
 ViridianCity_House_Text_SpearowNameSpeary::
     .string "SPEAROW\n"
     .string "Name: SPEARY$"
-
+#endif

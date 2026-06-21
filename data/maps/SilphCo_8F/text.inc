@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SilphCo_8F/text.vi.inc"
+#else
 SilphCo_8F_Text_WonderIfSilphIsFinished::
     .string "I wonder if SILPH is finished…$"
 
@@ -47,3 +50,4 @@ SilphCo_8F_Text_ToRocketBossMonsAreTools::
     .string "be used.\p"
     .string "What will happen if that tyrant\n"
     .string "takes over our company…$"
+#endif

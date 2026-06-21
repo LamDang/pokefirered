@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/ViridianCity_Gym/text.vi.inc"
+#else
 ViridianCity_Gym_Text_GiovanniIntro::
     .string "Fwahahaha!\n"
     .string "Welcome to my hideout!\p"
@@ -168,4 +171,4 @@ ViridianCity_Gym_Text_GymStatuePlayerWon::
     .string "LEADER: GIOVANNI\p"
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}, {PLAYER}$"
-
+#endif

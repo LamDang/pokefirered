@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SilphCo_2F/text.vi.inc"
+#else
 SilphCo_2F_Text_ConnorIntro::
     .string "Help!\n"
     .string "I'm a SILPH employee.$"
@@ -71,4 +74,4 @@ Text_ThunderWaveTaught::
 SilphCo_2F_Text_FloorSign::
     .string "SILPH CO. HEAD OFFICE\n"
     .string "2F$"
-
+#endif

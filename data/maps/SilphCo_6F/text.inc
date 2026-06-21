@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SilphCo_6F/text.vi.inc"
+#else
 SilphCo_6F_Text_RocketsTookOverBuilding::
     .string "The ROCKETS came and took over\n"
     .string "the building!$"
@@ -75,4 +78,4 @@ SilphCo_6F_Text_Grunt2PostBattle::
 SilphCo_6F_Text_FloorSign::
     .string "SILPH CO. HEAD OFFICE\n"
     .string "6F$"
-
+#endif

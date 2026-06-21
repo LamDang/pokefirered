@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SevenIsland_TrainerTower/text.vi.inc"
+#else
 SevenIsland_TrainerTower_Text_DarioIntro::
     .string "I sensed your approach.$"
 
@@ -38,4 +41,4 @@ SevenIsland_TrainerTower_Text_LooksLikeTrainerTowerIsClosed::
 SevenIsland_TrainerTower_Text_TrainerTowerIsOpenLetsGoIn::
     .string "トレーナータワーが　あいてる！\n"
     .string "さっそく　はいってみよう！$"
-
+#endif

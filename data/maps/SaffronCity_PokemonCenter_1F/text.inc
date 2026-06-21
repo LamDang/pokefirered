@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SaffronCity_PokemonCenter_1F/text.vi.inc"
+#else
 SaffronCity_PokemonCenter_1F_Text_GrowthRatesDifferBySpecies::
     .string "POKéMON growth rates differ from\n"
     .string "species to species.$"
@@ -17,4 +20,4 @@ SaffronCity_PokemonCenter_1F_Text_TeamRocketTookOff::
     .string "TEAM ROCKET took off!\n"
     .string "We can go out safely again!\l"
     .string "That's great!$"
-
+#endif

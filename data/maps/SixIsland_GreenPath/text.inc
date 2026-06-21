@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SixIsland_GreenPath/text.vi.inc"
+#else
 SixIsland_GreenPath_Text_JaclynIntro::
     .string "…Huh?\p"
     .string "I was envisioning my house, but\n"
@@ -18,4 +21,4 @@ SixIsland_GreenPath_Text_LeftRouteSign::
 SixIsland_GreenPath_Text_RightRouteSign::
     .string "GREEN PATH\n"
     .string "Think Green, Keep Nature Clean!$"
-
+#endif

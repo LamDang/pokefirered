@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SixIsland_DottedHole_SapphireRoom/text.vi.inc"
+#else
 SixIsland_DottedHole_SapphireRoom_Text_FoundSapphire::
     .string "{PLAYER} found a SAPPHIRE!$"
 
@@ -21,4 +24,4 @@ SixIsland_DottedHole_SapphireRoom_Text_SellToTeamRocketTellPassword::
     .string "“Yes, nah, CHANSEY.”\p"
     .string "I'm done.\n"
     .string "Don't think badly of me!$"
-
+#endif

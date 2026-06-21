@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SaffronCity_House/text.vi.inc"
+#else
 SaffronCity_House_Text_DontLookAtMyLetter::
     .string "…Thank you for writing.\n"
     .string "I hope to see you soon!\p"
@@ -17,4 +20,4 @@ SaffronCity_House_Text_ExplainPPUp::
     .string "a POKéMON's move.\p"
     .string "I should use it on a powerful move\n"
     .string "with only a few PP.$"
-
+#endif

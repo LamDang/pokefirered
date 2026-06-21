@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/ThreeIsland/text.vi.inc"
+#else
 ThreeIsland_Text_IslandSign::
     .string "THREE ISLAND\n"
     .string "Kin Island of Family Bonding$"
@@ -164,4 +167,4 @@ ThreeIsland_Text_WhenDodouEvolvesGoingToPlayGame::
 
 ThreeIsland_Text_Doduo::
     .string "DODUO: Gigiih!$"
-
+#endif

@@ -1,0 +1,20 @@
+VermilionCity_House2_Text_DoYouHaveMonWantToTradeForMyMon::
+	.string "Chào!\n"
+	.string "Bạn có {STR_VAR_1} không?\p"
+	.string "Muốn đổi nó lấy\n"
+	.string "{STR_VAR_2} của tớ chứ?$"
+
+VermilionCity_House2_Text_ThatsTooBad::
+	.string "Tiếc thật.$"
+
+VermilionCity_House2_Text_ThisIsNoMon::
+	.string "…Đây không phải {STR_VAR_1}.\p"
+	.string "Nếu có một con, hãy đổi\n"
+	.string "cho tớ nhé!$"
+
+VermilionCity_House2_Text_ThankYou::
+	.string "Cảm ơn bạn!$"
+
+VermilionCity_House2_Text_HowIsMyOldMon::
+	.string "{STR_VAR_2} cũ của tớ sao rồi?\p"
+	.string "{STR_VAR_1} của tớ khỏe lắm!$"

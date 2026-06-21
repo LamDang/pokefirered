@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/ThreeIsland_BondBridge/text.vi.inc"
+#else
 ThreeIsland_BondBridge_Text_NikkiIntro::
     .string "The salty tang of the sea…\n"
     .string "It tickles my heart.$"
@@ -98,4 +101,4 @@ ThreeIsland_BondBridge_Text_BondBridgeSign::
     .string "BOND BRIDGE\n"
     .string "Please be quiet when crossing.\p"
     .string "BERRY FOREST AHEAD$"
-
+#endif

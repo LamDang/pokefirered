@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/TwoIsland_PokemonCenter_1F/text.vi.inc"
+#else
 TwoIsland_PokemonCenter_1F_Text_HaveYouVisitedGameCorner::
     .string "Have you visited the GAME CORNER\n"
     .string "already?\p"
@@ -11,4 +14,4 @@ TwoIsland_PokemonCenter_1F_Text_OldLadyLivesOutOnCape::
     .string "out on the cape.\p"
     .string "She's been there since I don't know\n"
     .string "when.$"
-
+#endif

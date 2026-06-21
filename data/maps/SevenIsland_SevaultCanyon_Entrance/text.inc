@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SevenIsland_SevaultCanyon_Entrance/text.vi.inc"
+#else
 SevenIsland_SevaultCanyon_Entrance_Text_MiahIntro::
     .string "Kyahaha!\n"
     .string "I'll flick you away effortlessly!$"
@@ -90,4 +93,4 @@ SevenIsland_SevaultCanyon_Entrance_Text_RouteSign::
     .string "SEVAULT CANYON ENTRANCE\p"
     .string "TRAINERS are asked to refrain from\n"
     .string "damaging plants in the CANYON.$"
-
+#endif

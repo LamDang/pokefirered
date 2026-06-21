@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SilphCo_7F/text.vi.inc"
+#else
 SilphCo_7F_Text_HaveMonForSavingUs::
     .string "Oh! Hi! You're not a ROCKET!\n"
     .string "You came to save us?\l"
@@ -143,4 +146,4 @@ SilphCo_7F_Text_RivalPostBattle::
 SilphCo_7F_Text_FloorSign::
     .string "SILPH CO. HEAD OFFICE\n"
     .string "7F$"
-
+#endif

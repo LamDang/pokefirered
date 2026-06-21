@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/TwoIsland_House/text.vi.inc"
+#else
 TwoIsland_House_Text_TeachMonMoveForMushroom::
     .string "I'm the POKéMON MOVE MANIAC.\p"
     .string "I know every single move that\n"
@@ -44,4 +47,4 @@ TwoIsland_House_Text_NeedMushroomOrTwoToLearnMove::
 TwoIsland_House_Text_CantTeachAnEgg::
     .string "Hunh? There isn't a single move\n"
     .string "that I can teach an EGG.$"
-
+#endif

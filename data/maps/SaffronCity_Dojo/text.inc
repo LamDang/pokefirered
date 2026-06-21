@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SaffronCity_Dojo/text.vi.inc"
+#else
 SaffronCity_Dojo_Text_MasterKoichiIntro::
     .string "Grunt!\p"
     .string "I am the KARATE MASTER!\n"
@@ -99,4 +102,4 @@ SaffronCity_Dojo_Text_GoesAroundComesAround::
 
 SaffronCity_Dojo_Text_FightingDojo::
     .string "FIGHTING DOJO$"
-
+#endif

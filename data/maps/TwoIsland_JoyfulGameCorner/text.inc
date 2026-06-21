@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/TwoIsland_JoyfulGameCorner/text.vi.inc"
+#else
 TwoIsland_JoyfulGameCorner_Text_WhereHasLostelleGottenTo::
     .string "Now, where's LOSTELLE gotten to\n"
     .string "today?\p"
@@ -110,4 +113,4 @@ TwoIsland_JoyfulGameCorner_Text_PleaseShowMeYouBeingCool::
     .string "Listen, listen!\p"
     .string "Please show me you being cool\n"
     .string "again!$"
-
+#endif

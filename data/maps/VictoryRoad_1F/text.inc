@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/VictoryRoad_1F/text.vi.inc"
+#else
 VictoryRoad_1F_Text_NaomiIntro::
     .string "I wonder if you are good enough\n"
     .string "for me?$"
@@ -19,4 +22,4 @@ VictoryRoad_1F_Text_RolandoDefeat::
 VictoryRoad_1F_Text_RolandoPostBattle::
     .string "Tch!\n"
     .string "I concede, you are better than I!$"
-
+#endif

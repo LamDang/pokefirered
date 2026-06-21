@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SixIsland_WaterPath_House1/text.vi.inc"
+#else
 SixIsland_WaterPath_House1_Text_LoveItNeedItHeracross::
     .string "Hera, hera, HERACROSS!\n"
     .string "Big and shiny, it's the bug boss!\l"
@@ -48,4 +51,4 @@ SixIsland_WaterPath_House1_Text_BlankChartOfSomeSort::
     .string "It's a blank chart of some sort.\p"
     .string "It has spaces for writing in\n"
     .string "records of some kind.$"
-
+#endif

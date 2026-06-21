@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SilphCo_3F/text.vi.inc"
+#else
 SilphCo_3F_Text_WhatAmIToDo::
     .string "I work for SILPH CO.\n"
     .string "What am I to do?$"
@@ -31,4 +34,4 @@ SilphCo_3F_Text_JosePostBattle::
 SilphCo_3F_Text_FloorSign::
     .string "SILPH CO. HEAD OFFICE\n"
     .string "3F$"
-
+#endif

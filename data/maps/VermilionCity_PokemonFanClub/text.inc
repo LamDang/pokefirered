@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/VermilionCity_PokemonFanClub/text.vi.inc"
+#else
 VermilionCity_PokemonFanClub_Text_AdmirePikachusTail::
     .string "Won't you admire my PIKACHU's\n"
     .string "adorable tail?$"
@@ -94,3 +97,4 @@ VermilionCity_PokemonFanClub_Text_ChairmanReallyAdoresHisMons::
     .string "POKéMON.\p"
     .string "But the person who is most liked by\n"
     .string "POKéMON is DAISY, I think.$"
+#endif

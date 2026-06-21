@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SevenIsland/text.vi.inc"
+#else
 Text_SwordsDanceTeach::
     .string "Not many people come out here.\p"
     .string "If I train here, I'm convinced that\n"
@@ -35,4 +38,4 @@ SevenIsland_Text_IslandVirtuallyUntouched::
     .string "untouched in its natural state.\p"
     .string "It could be a little difficult to\n"
     .string "hike around because of that.$"
-
+#endif

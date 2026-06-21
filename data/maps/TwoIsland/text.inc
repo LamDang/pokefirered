@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/TwoIsland/text.vi.inc"
+#else
 TwoIsland_Text_IslandSign::
     .string "TWO ISLAND\n"
     .string "Boon Island for Two$"
@@ -83,4 +86,4 @@ TwoIsland_Text_HaveYouTriedJumpingGame::
     .string "And some go boooooooing!\p"
     .string "Did you know that?\n"
     .string "Boing!$"
-
+#endif

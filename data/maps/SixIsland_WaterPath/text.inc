@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SixIsland_WaterPath/text.vi.inc"
+#else
 SixIsland_WaterPath_Text_RoseIntro::
     .string "I let a pleasant breeze lead me\n"
     .string "all the way here.$"
@@ -99,4 +102,4 @@ SixIsland_WaterPath_Text_WantedUltimateHorn::
 SixIsland_WaterPath_Text_RouteSign::
     .string "WATER PATH\n"
     .string "Leads to RUIN VALLEY$"
-
+#endif

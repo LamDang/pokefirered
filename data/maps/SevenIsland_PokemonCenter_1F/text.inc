@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SevenIsland_PokemonCenter_1F/text.vi.inc"
+#else
 SevenIsland_PokemonCenter_1F_Text_EventsDependingOnConnections::
     .string "On this island, different events\n"
     .string "occur depending on connections.\p"
@@ -16,4 +19,4 @@ SevenIsland_PokemonCenter_1F_Text_DidYouRideSeagallopHere::
 SevenIsland_PokemonCenter_1F_Text_CheckOutTrainerTower::
     .string "If you're confident, you should\n"
     .string "check out TRAINER TOWER.$"
-
+#endif

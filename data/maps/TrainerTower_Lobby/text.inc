@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/TrainerTower_Lobby/text.vi.inc"
+#else
 @ All Trainer Tower text (Lobby and Roof) is interleaved here
 
 TrainerTower_Lobby_Text_WelcomeToTrainerTower::
@@ -117,4 +120,4 @@ TrainerTower_Lobby_Text_StairsTougherThanAnyBattle::
     .string "Gasp…\p"
     .string "Never mind battling! These stairs…\n"
     .string "They're tougher than any battle…$"
-
+#endif
