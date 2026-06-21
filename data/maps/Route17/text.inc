@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route17/text.vi.inc"
+#else
 Route17_Text_RaulIntro::
     .string "There's no getting rich quick in\n"
     .string "battling kids.$"
@@ -128,4 +131,4 @@ Route17_Text_DontThrowGameThrowBalls::
 Route17_Text_CyclingRoadSign::
     .string "CYCLING ROAD\n"
     .string "Slope ends here!$"
-
+#endif

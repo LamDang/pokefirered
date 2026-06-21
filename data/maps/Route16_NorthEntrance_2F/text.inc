@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route16_NorthEntrance_2F/text.vi.inc"
+#else
 Route16_NorthEntrance_2F_Text_OnBikeRideWithGirlfriend::
     .string "I'm on a relaxing ride on my new\n"
     .string "bike with my girlfriend.$"
@@ -44,4 +47,4 @@ Route16_NorthEntrance_2F_Text_ExplainAmuletCoin::
     .string "held by a POKéMON.\p"
     .string "If the POKéMON appears in a winning\n"
     .string "battle, you will earn more money.$"
-
+#endif

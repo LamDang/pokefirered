@@ -1,0 +1,50 @@
+Route21_North_Text_RonaldIntro::
+	.string "Cậu muốn biết cá có cắn câu\n"
+	.string "không à?$"
+
+Route21_North_Text_RonaldDefeat::
+	.string "Trời ạ!$"
+
+Route21_North_Text_RonaldPostBattle::
+	.string "Tôi chẳng câu được gì ngon cả.\n"
+	.string "Không một POKéMON nào ra hồn!$"
+
+Route21_North_Text_WadeIntro::
+	.string "Tôi vừa câu được mẻ lớn!\n"
+	.string "Muốn thử sức không?$"
+
+Route21_North_Text_WadeDefeat::
+	.string "Hề hề, MAGIKARP đâu có ăn ai\n"
+	.string "đâu, đúng không?$"
+
+Route21_North_Text_WadePostBattle::
+	.string "Tôi chỉ câu được MAGIKARP thôi!$"
+
+Route21_North_Text_SpencerIntro::
+	.string "Biển cả thanh lọc thân và tâm tôi!$"
+
+Route21_North_Text_SpencerDefeat::
+	.string "Á á!$"
+
+Route21_North_Text_SpencerPostBattle::
+	.string "Biển thì tuyệt thật, nhưng tôi\n"
+	.string "cũng thích núi non nữa.$"
+
+@ Below is the battle text for the Cue Ball that was on Route 21 in Gen 1.
+@ This trainer wasnt used in Gen 3 so their text goes unused/untranslated
+@ Interestingly they did add a rematch intro text for this trainer
+@ English translations from RB are listed
+
+@ "What's wrong with me swimming?"
+Route21_North_Text_CueBallIntro::
+	.string "おれだって　たまには\n"
+	.string "およぎに　くるぜ！$"
+
+@ "Cheap shot!"
+Route21_North_Text_CueBallDefeat::
+	.string "ぐわわ！$"
+
+@ "I look like what? A studded inner tube? Get lost!"
+Route21_North_Text_CueBallPostBattle::
+	.string "うきやすそう　だと？\n"
+	.string "うるせー　おおきな　おせわだッ！$"

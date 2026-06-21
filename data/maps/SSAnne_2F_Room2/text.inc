@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SSAnne_2F_Room2/text.vi.inc"
+#else
 SSAnne_2F_Room2_Text_BrooksIntro::
     .string "Competing against the young keeps\n"
     .string "me youthful.$"
@@ -20,4 +23,4 @@ SSAnne_2F_Room2_Text_DalePostBattle::
     .string "Party?\p"
     .string "The cruise ship's party should be\n"
     .string "over by now.$"
-
+#endif

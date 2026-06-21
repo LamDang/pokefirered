@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route20/text.vi.inc"
+#else
 Route20_Text_BarryIntro::
     .string "The water is shallow here.\n"
     .string "There are many people swimming.$"
@@ -118,3 +121,4 @@ Route20_Text_MistyTrainsHere::
     .string "are common sights in these parts.\p"
     .string "They say that MISTY of the\n"
     .string "CERULEAN GYM trains here.$"
+#endif

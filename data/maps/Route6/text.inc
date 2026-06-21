@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route6/text.vi.inc"
+#else
 Route6_Text_RickyIntro::
     .string "Who's there?\n"
     .string "Quit listening in on us!$"
@@ -70,4 +73,4 @@ Route6_Text_ElijahPostBattle::
 Route6_Text_UndergroundPathSign::
     .string "UNDERGROUND PATH\n"
     .string "CERULEAN CITY - VERMILION CITY$"
-
+#endif

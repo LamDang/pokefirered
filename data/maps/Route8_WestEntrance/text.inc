@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route8_WestEntrance/text.vi.inc"
+#else
 Route8_WestEntrance_Text_ThirstyOnGuardDuty::
     .string "I'm on guard duty.\n"
     .string "Gee, I'm thirsty, though!\p"
@@ -23,4 +26,4 @@ Route8_WestEntrance_Text_ThanksIllShareTeaWithGuards::
 
 Route8_WestEntrance_Text_HiHowsItGoing::
     .string "Hi, how's it going?$"
-
+#endif

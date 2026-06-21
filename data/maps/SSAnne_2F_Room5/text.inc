@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SSAnne_2F_Room5/text.vi.inc"
+#else
 SSAnne_2F_Room5_Text_HaveYouGoneToSafariZone::
     .string "Have you gone to the SAFARI ZONE\n"
     .string "in FUCHSIA CITY?\p"
@@ -8,4 +11,4 @@ SSAnne_2F_Room5_Text_WeThinkSafariZoneIsAwesome::
     .string "Me and my daddy think the SAFARI\n"
     .string "ZONE is awesome!\l"
     .string "I wish we could go there again.$"
-
+#endif

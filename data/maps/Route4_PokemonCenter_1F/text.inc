@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route4_PokemonCenter_1F/text.vi.inc"
+#else
 Route4_PokemonCenter_1F_Text_CanHaveSixMonsWithYou::
     .string "Okay, set six POKé BALLS in my\n"
     .string "belt…\p"
@@ -51,4 +54,4 @@ Route4_PokemonCenter_1F_Text_ShouldStoreMonsUsingPC::
 
 Route4_PokemonCenter_1F_Text_ItsANewspaper::
     .string "It's a newspaper.$"
-
+#endif

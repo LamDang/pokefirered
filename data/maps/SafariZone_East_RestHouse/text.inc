@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SafariZone_East_RestHouse/text.vi.inc"
+#else
 SafariZone_East_Text_HowManyDidYouCatch::
     .string "How many did you catch?\n"
     .string "I'm bushed from the effort!$"
@@ -9,4 +12,4 @@ SafariZone_East_Text_CaughtChanseyAllWorthwhile::
 SafariZone_East_Text_TiredFromAllTheFun::
     .string "Whew!\n"
     .string "I'm tired from all the fun!$"
-
+#endif

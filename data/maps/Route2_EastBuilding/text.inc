@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route2_EastBuilding/text.vi.inc"
+#else
 Route2_EastBuilding_Text_GiveHM05IfSeen10Mons::
     .string "Hi! Remember me?\n"
     .string "I'm one of PROF. OAK's AIDES.\p"
@@ -29,4 +32,4 @@ Route2_EastBuilding_Text_ExplainHM05::
 Route2_EastBuilding_Text_CanGetThroughRockTunnel::
     .string "Once a POKéMON learns FLASH, you\n"
     .string "can get through ROCK TUNNEL.$"
-
+#endif

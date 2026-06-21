@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SSAnne_CaptainsOffice/text.vi.inc"
+#else
 SSAnne_CaptainsOffice_Text_CaptainIFeelSeasick::
     .string "CAPTAIN: Ooargh…\n"
     .string "I feel hideous…\l"
@@ -50,4 +53,4 @@ SSAnne_CaptainsOffice_Text_YuckShouldntHaveLooked::
 SSAnne_CaptainsOffice_Text_HowToConquerSeasickness::
     .string "How to Conquer Seasickness…\n"
     .string "The CAPTAIN's reading this!$"
-
+#endif

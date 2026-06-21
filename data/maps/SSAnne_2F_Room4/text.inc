@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SSAnne_2F_Room4/text.vi.inc"
+#else
 SSAnne_2F_Room4_Text_LamarIntro::
     .string "Which do you find more worthy,\n"
     .string "a strong or a rare POKéMON?$"
@@ -19,4 +22,4 @@ SSAnne_2F_Room4_Text_DawnDefeat::
 SSAnne_2F_Room4_Text_DawnPostBattle::
     .string "Oh, I adore your strong POKéMON!\n"
     .string "Oh, how I envy you for them!$"
-
+#endif

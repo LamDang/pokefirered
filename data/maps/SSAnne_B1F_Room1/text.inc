@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SSAnne_B1F_Room1/text.vi.inc"
+#else
 SSAnne_B1F_Room1_Text_PhillipIntro::
     .string "Matey, you're walking the plank if\n"
     .string "you lose!$"
@@ -23,4 +26,4 @@ SSAnne_B1F_Room1_Text_BarnyDefeat::
 SSAnne_B1F_Room1_Text_BarnyPostBattle::
     .string "I was going to make you my\n"
     .string "assistant, too!$"
-
+#endif

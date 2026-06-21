@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route9/text.vi.inc"
+#else
 Route9_Text_AliciaIntro::
     .string "You have POKéMON with you!\n"
     .string "You're mine!$"
@@ -103,4 +106,4 @@ Route9_Text_ConnerPostBattle::
 Route9_Text_RouteSign::
     .string "ROUTE 9\n"
     .string "CERULEAN CITY - ROCK TUNNEL$"
-
+#endif

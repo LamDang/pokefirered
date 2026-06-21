@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route2_ViridianForest_NorthEntrance/text.vi.inc"
+#else
 Route2_ViridianForest_NorthEntrance_Text_ManyMonsOnlyInForests::
     .string "Many POKéMON live only in forests \n"
     .string "and caves.\p"
@@ -17,4 +20,4 @@ Route2_ViridianForest_NorthEntrance_Text_CanCancelEvolution::
     .string "can stop the process.\p"
     .string "It's a technique for raising\n"
     .string "POKéMON the way they are.$"
-
+#endif

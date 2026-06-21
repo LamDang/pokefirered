@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SSAnne_B1F_Room2/text.vi.inc"
+#else
 SSAnne_B1F_Room2_Text_HueyIntro::
     .string "Even us sailors have POKéMON, too!$"
 
@@ -7,4 +10,4 @@ SSAnne_B1F_Room2_Text_HueyDefeat::
 SSAnne_B1F_Room2_Text_HueyPostBattle::
     .string "We caught all our POKéMON while\n"
     .string "we were out at sea.$"
-
+#endif

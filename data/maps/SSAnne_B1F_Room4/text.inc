@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SSAnne_B1F_Room4/text.vi.inc"
+#else
 SSAnne_B1F_Room4_Text_LeonardIntro::
     .string "You know what they say about\n"
     .string "sailors and battling!$"
@@ -20,4 +23,4 @@ SSAnne_B1F_Room4_Text_DuncanDefeat::
 SSAnne_B1F_Room4_Text_DuncanPostBattle::
     .string "Did you see the FISHING GURU in\n"
     .string "VERMILION CITY?$"
-
+#endif

@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SSAnne_1F_Room2/text.vi.inc"
+#else
 SSAnne_1F_Room2_Text_TylerIntro::
     .string "I love POKéMON!\n"
     .string "Do you?$"
@@ -28,4 +31,4 @@ SSAnne_1F_Room2_Text_AnnPostBattle::
 SSAnne_1F_Room2_Text_CruisingAroundWorld::
     .string "We are cruising around the world,\n"
     .string "my children and I.$"
-
+#endif

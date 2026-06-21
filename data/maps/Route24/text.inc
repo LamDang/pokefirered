@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route24/text.vi.inc"
+#else
 Route24_Text_JustEarnedFabulousPrize::
     .string "Congratulations! You beat our\n"
     .string "five contest TRAINERS!\p"
@@ -98,3 +101,4 @@ Route24_Text_CaleDefeat::
 
 Route24_Text_CalePostBattle::
     .string "I did my best. I have no regrets!$"
+#endif

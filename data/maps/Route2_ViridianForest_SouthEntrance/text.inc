@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route2_ViridianForest_SouthEntrance/text.vi.inc"
+#else
 Route2_ViridianForest_SouthEntrance_Text_ForestIsMaze::
     .string "Are you going to VIRIDIAN FOREST?\n"
     .string "It's a natural maze in there.\l"
@@ -7,4 +10,4 @@ Route2_ViridianForest_SouthEntrance_Text_RattataHasWickedBite::
     .string "RATTATA may be small, but don't\n"
     .string "underestimate its wicked bite.\p"
     .string "Have you caught one already?$"
-
+#endif

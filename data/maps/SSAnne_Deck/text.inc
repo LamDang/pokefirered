@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SSAnne_Deck/text.vi.inc"
+#else
 SSAnne_Deck_Text_ShipDepartingSoon::
     .string "The party's over.\n"
     .string "The ship will be departing soon.$"
@@ -32,4 +35,4 @@ SSAnne_Deck_Text_TrevorDefeat::
 SSAnne_Deck_Text_TrevorPostBattle::
     .string "My pa said there are 100 kinds of\n"
     .string "POKéMON. I think there are more.$"
-
+#endif

@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SSAnne_Kitchen/text.vi.inc"
+#else
 SSAnne_Kitchen_Text_BusyOutOfTheWay::
     .string "You, mon petit!\n"
     .string "We're busy here!\l"
@@ -45,4 +48,4 @@ SSAnne_Kitchen_Text_PrimeBeefsteak::
     .string "Prime Beefsteak!\p"
     .string "But, have I enough fillets du\n"
     .string "beef?$"
-
+#endif

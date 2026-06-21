@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route21_South/text.vi.inc"
+#else
 Route21_South_Text_JackIntro::
 	.string "I caught my POKéMON at sea.$"
 
@@ -85,3 +88,4 @@ Route21_North_Text_IanPostBattle::
 Route21_North_Text_IanNotEnoughMons::
 	.string "IAN: We want a two-on-two battle.\n"
 	.string "So can you bring two POKéMON?$"
+#endif

@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route16/text.vi.inc"
+#else
 Route16_Text_LaoIntro::
     .string "What do you want?$"
 
@@ -111,3 +114,4 @@ Route16_Text_LeaNotEnoughMons::
     .string "POKéMON with you?\p"
     .string "Doesn't it feel lonely for you or\n"
     .string "your POKéMON?$"
+#endif
