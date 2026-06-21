@@ -24,9 +24,10 @@ MARK = "#ifdef VIETNAMESE"
 
 def main():
     wrapped = skipped = 0
-    for vi in sorted(glob.glob("data/maps/*/text.vi.inc")):
-        d = os.path.dirname(vi)
-        en = os.path.join(d, "text.inc")
+    vi_files = sorted(glob.glob("data/maps/*/text.vi.inc")
+                      + glob.glob("data/text/*.vi.inc"))
+    for vi in vi_files:
+        en = vi[: -len(".vi.inc")] + ".inc"
         if not os.path.exists(en):
             continue
         content = open(en, encoding="utf-8").read()
