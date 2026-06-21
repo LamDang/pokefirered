@@ -13,8 +13,8 @@ const u8 gBulbasaurPokedexText[] = _(
 const u8 gBulbasaurPokedexTextUnused[] = _("");
 
 const u8 gIvysaurPokedexText[] = _(
-    "Có một cây hành trên lưng nó.\n"
-    "Khi nó hấp thụ chất dinh dưỡng, cây hành\n"
+    "Có một củ mầm cây trên lưng nó.\n"
+    "Khi nó hấp thụ chất dinh dưỡng, củ mầm\n"
     "được cho là sẽ nở thành một bông hoa lớn.");
 
 const u8 gIvysaurPokedexTextUnused[] = _("");
@@ -71,7 +71,7 @@ const u8 gBlastoisePokedexTextUnused[] = _("");
 const u8 gCaterpiePokedexText[] = _(
     "Nó được phủ một lớp da xanh. Khi nó\n"
     "lớn lên, nó thải da, phủ chính mình bằng\n"
-    "lụa, và trở thành một khocon.");
+    "lụa, và trở thành một cái kén.");
 
 const u8 gCaterpiePokedexTextUnused[] = _("");
 
@@ -274,7 +274,7 @@ const u8 gNinetalesPokedexTextUnused[] = _("");
 const u8 gJigglypuffPokedexText[] = _(
     "Nó mê hoặc kẻ thù bằng những con mắt\n"
     "to, tròn, sau đó ru ngủ chúng bằng\n"
-    "những giai điệu soothing.");
+    "một giai điệu êm dịu.");
 
 const u8 gJigglypuffPokedexTextUnused[] = _("");
 
@@ -300,9 +300,9 @@ const u8 gGolbatPokedexText[] = _(
 const u8 gGolbatPokedexTextUnused[] = _("");
 
 const u8 gOddishPokedexText[] = _(
-    “Tên khoa học của nó là “Oddium Wanderus.”\n”
-    “Vào ban đêm, người ta nói nó bước đi gần\n”
-    “1.000 feet trên hai cái rễ của nó.”);
+    "Tên khoa học của nó là “Oddium Wanderus.”\n"
+    "Vào ban đêm, người ta nói nó bước đi gần\n"
+    "1.000 feet trên hai cái rễ của nó.");
 
 const u8 gOddishPokedexTextUnused[] = _("");
 
@@ -484,7 +484,7 @@ const u8 gMachampPokedexTextUnused[] = _("");
 const u8 gBellsproutPokedexText[] = _(
     "Nụ của nó trông giống như một khuôn mặt\n"
     "con người. Vì nụ, người ta đồn rằng nó là\n"
-    "một loại cây man thủ dâm huyền thoại.");
+    "một loại cây mandrake huyền thoại.");
 
 const u8 gBellsproutPokedexTextUnused[] = _("");
 
@@ -545,9 +545,9 @@ const u8 gPonytaPokedexText[] = _(
 const u8 gPonytaPokedexTextUnused[] = _("");
 
 const u8 gRapidashPokedexText[] = _(
-    "Nó có thể cưỡi ngựa với tốc độ tối đa\n"
+    "Nó có thể phi nước đại với tốc độ tối đa\n"
     "150 dặm một giờ. Nó có thể chạy nhanh\n"
-    "như một tàu bullet đang bốc cháy.");
+    "như một tàu cao tốc đang bốc cháy.");
 
 const u8 gRapidashPokedexTextUnused[] = _("");
 
@@ -566,7 +566,7 @@ const u8 gSlowbroPokedexText[] = _(
 const u8 gSlowbroPokedexTextUnused[] = _("");
 
 const u8 gMagnemitePokedexText[] = _(
-    "Nó di chuyển trong khi liên tục di chuyển.\n"
+    "Nó di chuyển trong khi liên tục lơ lửng.\n"
     "Nó phóng điện THUNDER WAVE và các\n"
     "thứ khác từ các đơn vị ở hai bên.");
 
@@ -617,7 +617,7 @@ const u8 gDewgongPokedexTextUnused[] = _("");
 const u8 gGrimerPokedexText[] = _(
     "Chất bẩn tiếp xúc với tia X từ mặt trăng\n"
     "đã biến thành GRIMER. Nó yêu thích ăn\n"
-    "những thứ bẩn thỏa.");
+    "những thứ bẩn thỉu.");
 
 const u8 gGrimerPokedexTextUnused[] = _("");
 
@@ -644,7 +644,7 @@ const u8 gCloysterPokedexTextUnused[] = _("");
 
 const u8 gGastlyPokedexText[] = _(
     "Một sinh vật tồn tại dưới dạng khí\n"
-    "mỏng manh. Nó có thể đố một con voi\n"
+    "mỏng manh. Nó có thể hạ gục một con voi\n"
     "Ấn Độ bằng cách bao bọc con mồi trong vài giây.");
 
 const u8 gGastlyPokedexTextUnused[] = _("");
@@ -673,14 +673,14 @@ const u8 gOnixPokedexTextUnused[] = _("");
 const u8 gDrowzeePokedexText[] = _(
     "Hậu duệ của con vật huyền thoại\n"
     "baku, được cho là ăn những giấc mơ. Nó\n"
-    "giỏi thuyết phục.");
+    "giỏi thuật thôi miên.");
 
 const u8 gDrowzeePokedexTextUnused[] = _("");
 
 const u8 gHypnoPokedexText[] = _(
     "Nó mang theo một thiết bị giống con quay.\n"
-    "Xảy ra sự cố khi nó bắt cóc một đứa trẻ\n"
-    "mà nó đã làm mê muộn.");
+    "Từng xảy ra một sự cố khi nó bắt cóc một\n"
+    "đứa trẻ mà nó đã thôi miên.");
 
 const u8 gHypnoPokedexTextUnused[] = _("");
 
@@ -706,9 +706,9 @@ const u8 gVoltorbPokedexText[] = _(
 const u8 gVoltorbPokedexTextUnused[] = _("");
 
 const u8 gElectrodePokedexText[] = _(
-    “Nó nổ tung do những tác động nhỏ.\n”
-    “Nó bị sợ hãi, với biệt danh\n”
-    “”Quả bom bay.””);
+    "Nó nổ tung do những tác động nhỏ.\n"
+    "Nó bị khiếp sợ, với biệt danh\n"
+    "“Quả Bom Bay.”");
 
 const u8 gElectrodePokedexTextUnused[] = _("");
 
@@ -720,9 +720,9 @@ const u8 gExeggcutePokedexText[] = _(
 const u8 gExeggcutePokedexTextUnused[] = _("");
 
 const u8 gExeggutorPokedexText[] = _(
-    “Nó được gọi là “Rừng nhiệt đới đi bộ”.\n”
-    “Mỗi quả hạt có khuôn mặt và ý chí riêng\n”
-    “của nó.”);
+    "Nó được gọi là “Rừng Mưa Nhiệt Đới Biết\n"
+    "Đi.” Mỗi cái đầu có khuôn mặt và ý chí\n"
+    "riêng của nó.");
 
 const u8 gExeggutorPokedexTextUnused[] = _("");
 
@@ -750,7 +750,7 @@ const u8 gHitmonleePokedexTextUnused[] = _("");
 const u8 gHitmonchanPokedexText[] = _(
     "Tinh thần của một võ sỹ chuyên nghiệp đã\n"
     "thẩm thấu POKéMON này. Nó ném đấm nhanh\n"
-    "hơn một tàu viên đạn.");
+    "hơn một tàu cao tốc.");
 
 const u8 gHitmonchanPokedexTextUnused[] = _("");
 
@@ -818,9 +818,9 @@ const u8 gHorseaPokedexText[] = _(
 const u8 gHorseaPokedexTextUnused[] = _("");
 
 const u8 gSeadraPokedexText[] = _(
-    "Thân hình của nó dựng ngược những gai\n"
-    "sắc nhoạn. Cố gắng chạm vào nó không cẩn\n"
-    "thận có thể gây choáng từ gai.");
+    "Thân hình của nó tua tủa những gai\n"
+    "sắc nhọn. Cố gắng chạm vào nó không cẩn\n"
+    "thận có thể bị choáng vì gai.");
 
 const u8 gSeadraPokedexTextUnused[] = _("");
 
@@ -882,7 +882,7 @@ const u8 gElectabuzzPokedexTextUnused[] = _("");
 
 const u8 gMagmarPokedexText[] = _(
     "Được tìm thấy gần miệng núi lửa. Nhiệt\n"
-    "độ cơ thể của nhà hô mưa lửa này gần\n"
+    "độ cơ thể của loài phun lửa này gần\n"
     "2.200 độ Fahrenheit.");
 
 const u8 gMagmarPokedexTextUnused[] = _("");
@@ -1216,7 +1216,7 @@ const u8 gPichuPokedexTextUnused[] = _("");
 
 const u8 gCleffaPokedexText[] = _(
     "Khi nhiều thiên thạch chiếu sáng bầu\n"
-    "trời đêm, những sighting của CLEFFA\n"
+    "trời đêm, số lần CLEFFA được nhìn thấy\n"
     "tăng lên một cách lạ kỳ.");
 
 const u8 gCleffaPokedexTextUnused[] = _("");
@@ -1245,7 +1245,7 @@ const u8 gTogeticPokedexTextUnused[] = _("");
 const u8 gNatuPokedexText[] = _(
     "Nó thường kiếm ăn trên mặt đất nhưng\n"
     "có thể, trong những trường hợp hiếm hoi,\n"
-    "nhảy lên cành để chặt chẽn chồi.");
+    "nhảy lên cành để mổ chồi non.");
 
 const u8 gNatuPokedexTextUnused[] = _("");
 
@@ -1264,8 +1264,8 @@ const u8 gMareepPokedexText[] = _(
 const u8 gMareepPokedexTextUnused[] = _("");
 
 const u8 gFlaaffyPokedexText[] = _(
-    "Len xoàn mềm của nó dễ dàng lưu trữ\n"
-    "điện. Da cao su của nó ngăn nó bị tê\n"
+    "Len xốp mềm của nó dễ dàng tích trữ\n"
+    "điện. Da cao su của nó ngăn nó bị giật\n"
     "điện.");
 
 const u8 gFlaaffyPokedexTextUnused[] = _("");
@@ -1279,8 +1279,8 @@ const u8 gAmpharosPokedexTextUnused[] = _("");
 
 const u8 gBellossomPokedexText[] = _(
     "Phong phú ở vùng nhiệt đới. Khi nó nhảy\n"
-    "múa, những cánh hoa của nó xoa với nhau\n"
-    "và tạo ra âm thanh ringing dễ chịu.");
+    "múa, những cánh hoa của nó cọ vào nhau\n"
+    "và tạo ra tiếng ngân dễ chịu.");
 
 const u8 gBellossomPokedexTextUnused[] = _("");
 
@@ -1439,7 +1439,7 @@ const u8 gPinecoPokedexText[] = _(
 const u8 gPinecoPokedexTextUnused[] = _("");
 
 const u8 gForretressPokedexText[] = _(
-    "Nó vẫn còn chưa sâu trong cái cây của nó.\n"
+    "Nó bám rễ bất động vào cái cây của nó.\n"
     "Nó rải những mảnh vỏ cứng để đuổi\n"
     "kẻ thù của nó.");
 
@@ -1510,8 +1510,8 @@ const u8 gHeracrossPokedexTextUnused[] = _("");
 
 const u8 gSneaselPokedexText[] = _(
     "Hung dữ bẩm sinh, nó đuổi PIDGEY khỏi\n"
-    "tổ của chúng và tiệc lên trứng còn sót\n"
-    "lại.");
+    "tổ của chúng và chén sạch số trứng còn\n"
+    "sót lại.");
 
 const u8 gSneaselPokedexTextUnused[] = _("");
 
@@ -1782,7 +1782,7 @@ const u8 gTreeckoPokedexText[] = _(
 const u8 gTreeckoPokedexTextUnused[] = _("");
 
 const u8 gGrovylePokedexText[] = _(
-    "Cơ thớt được phát triển mạnh mẽ\n"
+    "Cơ đùi phát triển mạnh mẽ mang lại\n"
     "cho nó sự nhanh nhẹn tuyệt vời và khả năng\n"
     "nhảy cao.");
 
@@ -1964,9 +1964,9 @@ const u8 gWingullPokedexText[] = _(
 const u8 gWingullPokedexTextUnused[] = _("");
 
 const u8 gPelipperPokedexText[] = _(
-    "Nó là một vận chuyển bay mang\n"
-    "POKéMON nhỏ trong mỏ. Nó nhún trên sóng\n"
-    "để nghỉ cánh.");
+    "Nó là một loài vận tải bay mang\n"
+    "POKéMON nhỏ trong mỏ. Nó dập dềnh trên\n"
+    "sóng để nghỉ cánh.");
 
 const u8 gPelipperPokedexTextUnused[] = _("");
 
@@ -2064,7 +2064,7 @@ const u8 gShedinjaPokedexTextUnused[] = _("");
 const u8 gWhismurPokedexText[] = _(
     "Nó thường lẩm bẩm, nhưng sẽ kêu lên\n"
     "to nếu nó cảm nhận thấy nguy hiểm. Nó\n"
-    "dừng lại khi che tai của nó bế kín.");
+    "dừng lại khi nắp che tai của nó bịt kín.");
 
 const u8 gWhismurPokedexTextUnused[] = _("");
 
@@ -2140,8 +2140,8 @@ const u8 gMawilePokedexTextUnused[] = _("");
 
 const u8 gAronPokedexText[] = _(
     "Nó ăn sắt để xây dựng cơ thể thép. Nó\n"
-    "là một loài dịch hạ từ núi xuống để ăn\n"
-    "cầu và đường sắt.");
+    "là một loài gây hại từ núi xuống để ăn\n"
+    "cầu và đường ray.");
 
 const u8 gAronPokedexTextUnused[] = _("");
 
@@ -2302,7 +2302,7 @@ const u8 gGrumpigPokedexTextUnused[] = _("");
 const u8 gSpindaPokedexText[] = _(
     "Không có hai SPINDA nào có hoa văn giống\n"
     "nhau. Nó làm kẻ thù bối rối bằng các\n"
-    "chuyển động gập ghi.");
+    "chuyển động lảo đảo.");
 
 const u8 gSpindaPokedexTextUnused[] = _("");
 
@@ -2342,9 +2342,9 @@ const u8 gCacturnePokedexText[] = _(
 const u8 gCacturnePokedexTextUnused[] = _("");
 
 const u8 gSwabluPokedexText[] = _(
-    "Nó liên tục chải những cánh như bông\n"
-    "của nó. Nó tắm để làm sạch nếu bị bẩn\n"
-    ".");
+    "Nó liên tục chải chuốt đôi cánh như bông\n"
+    "của nó. Nó sẽ tắm để làm sạch mình\n"
+    "nếu bị bẩn.");
 
 const u8 gSwabluPokedexTextUnused[] = _("");
 
@@ -2365,7 +2365,7 @@ const u8 gZangoosePokedexTextUnused[] = _("");
 const u8 gSeviperPokedexText[] = _(
     "Nó mài đuôi giống kiếm trên đá cứng.\n"
     "Nó ẩn nấp trong cỏ cao và tấn công con\n"
-    "mồi bất cảnh bằng nanh độc.");
+    "mồi mất cảnh giác bằng nanh độc.");
 
 const u8 gSeviperPokedexTextUnused[] = _("");
 
@@ -2615,15 +2615,15 @@ const u8 gBagonPokedexText[] = _(
 const u8 gBagonPokedexTextUnused[] = _("");
 
 const u8 gShelgonPokedexText[] = _(
-    "Cơ thể lên giáp của nó làm cho tất cả các\n"
+    "Cơ thể bọc giáp của nó làm cho tất cả các\n"
     "cuộc tấn công bật ra. Tuy nhiên, giáp quá\n"
     "vững chắc, làm cho nó nặng và chậm chạp.");
 
 const u8 gShelgonPokedexTextUnused[] = _("");
 
 const u8 gSalamencePokedexText[] = _(
-    "Nó trở nên không kiểm soát nếu nó bị\n"
-    "chơi vơi. Nó phá hủy mọi thứ bằng những\n"
+    "Nó trở nên mất kiểm soát nếu nó nổi\n"
+    "giận. Nó phá hủy mọi thứ bằng những\n"
     "móng vuốt xé toạc và lửa.");
 
 const u8 gSalamencePokedexTextUnused[] = _("");
