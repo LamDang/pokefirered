@@ -299,7 +299,11 @@ const union AnimCmd *const gAnims_MonPic[] =
 #include "data/pokemon_graphics/enemy_mon_elevation.h"
 
 #include "data/trainer_parties.h"
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#include "data/text/trainer_class_names_vi.h"
+#else
 #include "data/text/trainer_class_names.h"
+#endif
 #include "data/trainers.h"
 #ifdef NAMES_FR
 // Pokémon names shown in French (PROPER_NAMES=FR), independent of game language.
@@ -307,4 +311,8 @@ const union AnimCmd *const gAnims_MonPic[] =
 #else
 #include "data/text/species_names.h"
 #endif
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#include "data/text/move_names_vi.h"
+#else
 #include "data/text/move_names.h"
+#endif

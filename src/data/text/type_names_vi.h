@@ -1,0 +1,21 @@
+const u8 gTypeNames[NUMBER_OF_MON_TYPES][TYPE_NAME_LENGTH + 1] =
+{
+    [TYPE_NORMAL] = _("THƯỜNG"),
+    [TYPE_FIGHTING] = _("ĐẤU"),
+    [TYPE_FLYING] = _("BAY"),
+    [TYPE_POISON] = _("ĐỘC"),
+    [TYPE_GROUND] = _("ĐẤT"),
+    [TYPE_ROCK] = _("ĐÁ"),
+    [TYPE_BUG] = _("SÂU"),
+    [TYPE_GHOST] = _("MA"),
+    [TYPE_STEEL] = _("THÉP"),
+    [TYPE_MYSTERY] = _("???"),
+    [TYPE_FIRE] = _("LỬA"),
+    [TYPE_WATER] = _("NƯỚC"),
+    [TYPE_GRASS] = _("CỎ"),
+    [TYPE_ELECTRIC] = _("ĐIỆN"),
+    [TYPE_PSYCHIC] = _("SIÊU"),
+    [TYPE_ICE] = _("BĂNG"),
+    [TYPE_DRAGON] = _("RỒNG"),
+    [TYPE_DARK] = _("TỐI"),
+};
