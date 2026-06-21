@@ -6,16 +6,16 @@ SilphCo_7F_Text_HaveMonForSavingUs::
     .string "vì đã cứu chúng tôi.$"
 
 SilphCo_7F_Text_ObtainedLaprasFromEmployee::
-    .string "{PLAYER} nhận được LAPRAS từ\n"
+    .string "{PLAYER} nhận được LOKHLASS từ\n"
     .string "nhân viên SILPH!$"
 
 SilphCo_7F_Text_ExplainLapras::
-    .string "Đó là một LAPRAS.\n"
+    .string "Đó là một LOKHLASS.\n"
     .string "Một POKéMON rất thông minh.\p"
     .string "Chúng tôi nuôi nó ở phòng thí\n"
     .string "nghiệm, nhưng theo cậu sẽ tốt hơn.\p"
-    .string "Tôi nghĩ cậu sẽ là TRAINER giỏi\n"
-    .string "cho LAPRAS!\p"
+    .string "Tôi nghĩ cậu sẽ là huấn luyện viên giỏi\n"
+    .string "cho LOKHLASS!\p"
     .string "Nó bơi rất giỏi.\n"
     .string "Nó sẽ chở cậu qua mặt nước!$"
 
@@ -77,7 +77,7 @@ SilphCo_7F_Text_JoshuaDefeat::
 
 SilphCo_7F_Text_JoshuaPostBattle::
     .string "Tuy còn nhỏ, mà mày là một\n"
-    .string "TRAINER cừ khôi đấy!$"
+    .string "Huấn luyện viên cừ khôi đấy!$"
 
 SilphCo_7F_Text_Grunt1Intro::
     .string "Tao là một trong bốn ANH EM\n"
@@ -111,7 +111,7 @@ SilphCo_7F_Text_RivalIntro::
     .string "tới nếu tao đợi ở đây mà!\p"
     .string "Chắc TEAM ROCKET làm mày chậm\n"
     .string "lại! Mà tao chẳng quan tâm!\p"
-    .string "Tao thấy mày ở SAFFRON, nên muốn\n"
+    .string "Tao thấy mày ở SAFRANIA, nên muốn\n"
     .string "xem mày tiến bộ chưa!$"
 
 SilphCo_7F_Text_RivalDefeat::
@@ -132,14 +132,14 @@ SilphCo_7F_Text_RivalPostBattle::
     .string "hiểu con nào mạnh và chúng\l"
     .string "tiến hóa thế nào!\p"
     .string "Tao là thiên tài hay sao ấy nhỉ?\p"
-    .string "Tao sẽ tới POKéMON LEAGUE để\n"
+    .string "Tao sẽ tới LIGUE POKéMON để\n"
     .string "hạ bệ TỨ ĐẠI THIÊN VƯƠNG.\p"
-    .string "Tao sẽ thành TRAINER mạnh nhất\n"
+    .string "Tao sẽ thành huấn luyện viên mạnh nhất\n"
     .string "thế giới!\p"
     .string "{PLAYER}, thôi, chúc mày may mắn!\n"
     .string "Đừng căng thẳng quá!\l"
     .string "Hẹn gặp lại!$"
 
 SilphCo_7F_Text_FloorSign::
-    .string "TRỤ SỞ CHÍNH SILPH CO.\n"
+    .string "TRỤ SỞ CHÍNH SILPH SARL\n"
     .string "Tầng 7$"

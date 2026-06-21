@@ -4,7 +4,7 @@ Text_SwordsDanceTeach::
     .string "mình sẽ ngày càng mạnh hơn.\p"
     .string "Phải, mạnh hơn và mạnh hơn nữa…\p"
     .string "Cậu có muốn học một chiêu\n"
-    .string "như vậy không? Đó là SWORDS DANCE.$"
+    .string "như vậy không? Đó là MÚA KIẾM.$"
 
 Text_SwordsDanceDeclined::
     .string "À, vậy cũng không sao.$"
@@ -22,8 +22,8 @@ SevenIsland_Text_IslandSign::
     .string "Đảo Phiêu Lưu Vô Tận$"
 
 SevenIsland_Text_IslandsMadeInSevenDays::
-    .string "Các đảo này gọi là SEVII\n"
-    .string "ISLANDS vì có tất cả bảy đảo.\p"
+    .string "Các đảo này gọi là QUẦN ĐẢO\n"
+    .string "SEVII vì có tất cả bảy đảo.\p"
     .string "…Hay ít ra là người trẻ\n"
     .string "vẫn tin như vậy.\p"
     .string "Sự thật là chúng có tên này\n"

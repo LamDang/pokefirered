@@ -41,13 +41,13 @@ SaffronCity_Text_PeopleComingBackToSaffron::
     .string "SAFRANIA thôi.$"
 
 SaffronCity_Text_FlewHereOnPidgeot::
-    .string "Tôi cưỡi PIDGEOT bay đến đây\n"
+    .string "Tôi cưỡi ROUCARNAGE bay đến đây\n"
     .string "khi đọc tin về SILPH.\p"
     .string "Đã xong rồi sao?\n"
     .string "Tôi lỡ mất pha lên hình rồi…$"
 
 SaffronCity_Text_Pidgeot::
-    .string "PIDGEOT: Bi bibii!$"
+    .string "ROUCARNAGE: Bi bibii!$"
 
 SaffronCity_Text_SawRocketBossEscaping::
     .string "Tôi thấy ÔNG CHỦ ROCKET chạy trốn\n"
@@ -63,16 +63,16 @@ SaffronCity_Text_HesTakingASnooze::
     .string "Hà! Anh ta đang ngủ gật!$"
 
 SaffronCity_Text_CitySign::
-    .string "THÀNH PHỐ SAFRANIA\n"
+    .string "SAFRANIA\n"
     .string "Vùng Đất Thương Mại Vàng Son$"
 
 SaffronCity_Text_FightingDojo::
-    .string "VÕ ĐƯỜNG FIGHTING$"
+    .string "VÕ ĐƯỜNG ĐẤU$"
 
 SaffronCity_Text_GymSign::
-    .string "GYM POKéMON SAFRANIA\n"
+    .string "PHÒNG GYM SAFRANIA\n"
     .string "THỦ LĨNH: MORGANE\l"
-    .string "Bậc thầy POKéMON hệ PSYCHIC!$"
+    .string "Bậc thầy POKéMON hệ TÂM LINH!$"
 
 SaffronCity_Text_FullHealCuresStatus::
     .string "MẸO CHO HUẤN LUYỆN VIÊN\p"
@@ -90,10 +90,10 @@ SaffronCity_Text_GreatBallImprovedCatchRate::
     .string "khó bắt.$"
 
 SaffronCity_Text_SilphCoSign::
-    .string "TÒA NHÀ VĂN PHÒNG SILPH CO.$"
+    .string "TÒA NHÀ VĂN PHÒNG SILPH SARL$"
 
 SaffronCity_Text_MrPsychicsHouse::
-    .string "NHÀ CỦA MR. PSYCHIC$"
+    .string "NHÀ CỦA MR. TÂM LINH$"
 
 SaffronCity_Text_SilphsLatestProduct::
     .string "Sản phẩm mới nhất của SILPH!\n"

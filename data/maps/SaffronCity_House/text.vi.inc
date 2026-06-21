@@ -5,7 +5,7 @@ SaffronCity_House_Text_DontLookAtMyLetter::
     .string "Đừng nhìn thư của tớ!$"
 
 SaffronCity_House_Text_Pidgey::
-    .string "PIDGEY: Kurukkoo!$"
+    .string "ROUCOOL: Kurukkoo!$"
 
 SaffronCity_House_Text_GettingCopycatPokeDoll::
     .string "COPYCAT dễ thương quá!\n"

@@ -1,7 +1,7 @@
 SafariZone_West_Text_KogaPatrolsSafariEverySoOften::
-    .string "SAFARI ZONE rộng thật đấy,\n"
+    .string "PARC SAFARI rộng thật đấy,\n"
     .string "bạn thấy không?\p"
-    .string "KOGA, GYM LEADER của FUCHSIA,\n"
+    .string "KOGA, THỦ LĨNH GYM của PARMANIE,\n"
     .string "thỉnh thoảng đi tuần khu này.\p"
     .string "Nhờ anh ấy, ta chơi ở đây\n"
     .string "mà biết là mình an toàn.$"

@@ -1,11 +1,11 @@
 CeladonCity_GameCorner_Text_CanExchangeCoinsNextDoor::
     .string "Chào mừng!\p"
-    .string "Bạn có thể đổi COINS lấy phần\n"
+    .string "Bạn có thể đổi XU lấy phần\n"
     .string "thưởng tuyệt vời ở phòng bên.$"
 
 CeladonCity_GameCorner_Text_WelcomeBuySomeCoins::
-    .string "Chào mừng đến ROCKET GAME CORNER!\p"
-    .string "Bạn cần COINS để chơi không?\n"
+    .string "Chào mừng đến ROCKET CASINO!\p"
+    .string "Bạn cần XU để chơi không?\n"
     .string "Muốn mua một ít chứ?$"
 
 CeladonCity_GameCorner_Text_ComePlaySometime::
@@ -14,18 +14,18 @@ CeladonCity_GameCorner_Text_ComePlaySometime::
 
 CeladonCity_GameCorner_Text_SorryDontHaveCoinCase::
     .string "Ồ, xin lỗi.\n"
-    .string "Bạn chưa có COIN CASE.$"
+    .string "Bạn chưa có HỘP XU.$"
 
 CeladonCity_GameCorner_Text_CoinCaseIsFull::
     .string "Ối chà!\n"
-    .string "COIN CASE của bạn đã đầy rồi.$"
+    .string "HỘP XU của bạn đã đầy rồi.$"
 
 CeladonCity_GameCorner_Text_CantAffordCoins::
-    .string "Bạn không đủ tiền mua COINS.$"
+    .string "Bạn không đủ tiền mua XU.$"
 
 CeladonCity_GameCorner_Text_HereAreYourCoins::
     .string "Cảm ơn.\n"
-    .string "COINS của bạn đây!$"
+    .string "XU của bạn đây!$"
 
 CeladonCity_GameCorner_Text_RumoredTeamRocketRunsThisPlace::
     .string "Giữ kín chuyện này nhé.\p"
@@ -40,11 +40,11 @@ CeladonCity_GameCorner_Text_DoYouWantToPlay::
     .string "Nhóc, muốn chơi không?$"
 
 CeladonCity_GameCorner_Text_Received10CoinsFromMan::
-    .string "{PLAYER} nhận được 10 COINS\n"
+    .string "{PLAYER} nhận được 10 XU\n"
     .string "từ người đàn ông.$"
 
 CeladonCity_GameCorner_Text_DontNeedMyCoins::
-    .string "Bạn không cần COINS của tôi đâu!$"
+    .string "Bạn không cần XU của tôi đâu!$"
 
 CeladonCity_GameCorner_Text_WinsComeAndGo::
     .string "Thắng thua đến rồi đi.\n"
@@ -58,7 +58,7 @@ CeladonCity_GameCorner_Text_GymGuyAdvice::
     .string "Này!\p"
     .string "Cậu còn việc hay ho hơn để làm,\n"
     .string "nhà vô địch tương lai!\p"
-    .string "LEADER của CELADON GYM là ERIKA.\p"
+    .string "THỦ LĨNH của PHÒNG GYM CÉLADOPOLE là ERIKA.\p"
     .string "Cô ấy dùng POKéMON hệ CỎ,\n"
     .string "và hòa hợp với thiên nhiên.\p"
     .string "Cô ấy trông hiền lành vì thú vui\n"
@@ -68,7 +68,7 @@ CeladonCity_GameCorner_Text_GymGuyAdvice::
 
 CeladonCity_GameCorner_Text_RareMonsForCoins::
     .string "Họ có những POKéMON hiếm có thể\n"
-    .string "đổi bằng COINS của bạn.\p"
+    .string "đổi bằng XU của bạn.\p"
     .string "Nhưng tôi cứ thua hoài thôi!$"
 
 CeladonCity_GameCorner_Text_SoEasyToGetHooked::
@@ -77,29 +77,29 @@ CeladonCity_GameCorner_Text_SoEasyToGetHooked::
 
 CeladonCity_GameCorner_Text_WantSomeCoins::
     .string "Có chuyện gì thế?\n"
-    .string "Muốn ít COINS không?$"
+    .string "Muốn ít XU không?$"
 
 CeladonCity_GameCorner_Text_Received20CoinsFromNiceGuy::
-    .string "{PLAYER} nhận được 20 COINS\n"
+    .string "{PLAYER} nhận được 20 XU\n"
     .string "từ người tốt bụng.$"
 
 CeladonCity_GameCorner_Text_YouHaveLotsOfCoins::
-    .string "Bạn có nhiều COINS quá!$"
+    .string "Bạn có nhiều XU quá!$"
 
 CeladonCity_GameCorner_Text_NeedMoreCoinsForMonIWant::
-    .string "Trời! Tôi cần thêm COINS cho\n"
+    .string "Trời! Tôi cần thêm XU cho\n"
     .string "con POKéMON tôi muốn!$"
 
 CeladonCity_GameCorner_Text_HereAreSomeCoinsShoo::
     .string "Này, gì vậy? Làm tôi mất tập trung!\n"
-    .string "COINS đây, đi chỗ khác chơi đi!$"
+    .string "XU đây, đi chỗ khác chơi đi!$"
 
 CeladonCity_GameCorner_Text_Received20CoinsFromMan::
-    .string "{PLAYER} nhận được 20 COINS\n"
+    .string "{PLAYER} nhận được 20 XU\n"
     .string "từ người đàn ông.$"
 
 CeladonCity_GameCorner_Text_YouveGotPlentyCoins::
-    .string "Bạn có cả đống COINS của riêng\n"
+    .string "Bạn có cả đống XU của riêng\n"
     .string "mình rồi mà!$"
 
 CeladonCity_GameCorner_Text_WatchReelsClosely::
@@ -124,11 +124,11 @@ CeladonCity_GameCorner_Text_SwitchBehindPosterPushIt::
     .string "Bấm thử xem!$"
 
 CeladonCity_GameCorner_Text_CoinCaseIsRequired::
-    .string "Cần phải có COIN CASE…$"
+    .string "Cần phải có HỘP XU…$"
 
 CeladonCity_GameCorner_Text_DontHaveCoinCase::
     .string "Ối!\n"
-    .string "Không có COIN CASE!$"
+    .string "Không có HỘP XU!$"
 
 CeladonCity_GameCorner_Text_SlotMachineWantToPlay::
     .string "Một máy quay xèng!\n"

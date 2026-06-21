@@ -2,11 +2,11 @@
 Text_BodySlamTeach::
     .string "Sẵn sàng chưa?\n"
     .string "Bụp!\p"
-    .string "Bọn tôi đang thi đấu BODY SLAM\n"
+    .string "Bọn tôi đang thi đấu VỔ THÂN\n"
     .string "xem ai chịu thua trước.\p"
     .string "Nếu cậu tham gia, chắc cậu sẽ bị\n"
     .string "đè bẹp như con bọ mất thôi…\p"
-    .string "Hay là để tôi dạy BODY SLAM cho\n"
+    .string "Hay là để tôi dạy VỔ THÂN cho\n"
     .string "một POKéMON của cậu nhé?$"
 
 Text_BodySlamDeclined::
@@ -15,7 +15,7 @@ Text_BodySlamDeclined::
 
 Text_BodySlamWhichMon::
     .string "POKéMON nào muốn học cách\n"
-    .string "dùng BODY SLAM đây?$"
+    .string "dùng VỔ THÂN đây?$"
 
 Text_BodySlamTaught::
     .string "Bụp bùm!$"

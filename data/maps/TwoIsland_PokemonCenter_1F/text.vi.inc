@@ -1,5 +1,5 @@
 TwoIsland_PokemonCenter_1F_Text_HaveYouVisitedGameCorner::
-    .string "Bạn đã ghé GAME CORNER\n"
+    .string "Bạn đã ghé CASINO\n"
     .string "chưa?\p"
     .string "Đi một mình thì chán lắm.\n"
     .string "Phải rủ thêm bạn đi cùng chứ.$"

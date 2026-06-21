@@ -9,7 +9,7 @@ SevenIsland_Mart_Text_PreparationsCompleteForRuins::
     .string "đi khám phá KHU PHẾ TÍCH.$"
 
 SevenIsland_Mart_Text_NeedToFishOnSevenIsland::
-    .string "Tôi cần câu cá ở SEVEN ISLAND.\p"
+    .string "Tôi cần câu cá ở đảo số 7.\p"
     .string "Vậy là hoàn tất chuyến câu cá\n"
     .string "vòng quanh QUẦN ĐẢO SEVII.\p"
     .string "Nhưng tốt hơn nên tích trữ vài\n"

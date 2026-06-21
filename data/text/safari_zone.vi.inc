@@ -72,7 +72,7 @@ SafariZone_Text_PleaseEnjoyYourself::
 
 SafariZone_Text_ExcuseMeYourPCBoxIsFull::
 	.string "Xin lỗi!\n"
-	.string "PC BOX của bạn đã đầy.$"
+	.string "PC HỘP của bạn đã đầy.$"
 
 SafariZone_Text_YouNeedPokeblockCase::
 	.string "あ！　おきゃくさん\n"

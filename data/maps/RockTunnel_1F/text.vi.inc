@@ -21,7 +21,7 @@ RockTunnel_1F_Text_OliverDefeat::
     .string "Lối ra đâu nhỉ?$"
 
 RockTunnel_1F_Text_OliverPostBattle::
-    .string "Con POKéMON ngủ ở ROUTE 12\n"
+    .string "Con POKéMON ngủ ở đường 12\n"
     .string "khiến tôi phải đi vòng đường này.$"
 
 RockTunnel_1F_Text_LucasIntro::
@@ -42,7 +42,7 @@ RockTunnel_1F_Text_AshtonDefeat::
     .string "Thua rồi!$"
 
 RockTunnel_1F_Text_AshtonPostBattle::
-    .string "Thôi kệ, tôi đi bắt con ZUBAT vậy!$"
+    .string "Thôi kệ, tôi đi bắt con NOSFERAPTI vậy!$"
 
 RockTunnel_1F_Text_LeahIntro::
     .string "Á!\p"
@@ -53,7 +53,7 @@ RockTunnel_1F_Text_LeahDefeat::
     .string "Tối quá nên không thấy gì…$"
 
 RockTunnel_1F_Text_LeahPostBattle::
-    .string "Tôi thấy một con MACHOP trong hầm.$"
+    .string "Tôi thấy một con MACHOC trong hầm.$"
 
 RockTunnel_1F_Text_DanaIntro::
     .string "Tôi đi xa thế này để tìm POKéMON\n"
@@ -78,5 +78,5 @@ RockTunnel_1F_Text_ArianaPostBattle::
     .string "Giờ tôi mồ hôi nhễ nhại rồi.$"
 
 RockTunnel_1F_Text_RouteSign::
-    .string "ROCK TUNNEL\n"
-    .string "CERULEAN CITY - LAVENDER TOWN$"
+    .string "TUNNEL ROCHEUX\n"
+    .string "AZURIA - LAVANVILLE$"

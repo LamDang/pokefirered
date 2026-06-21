@@ -4,18 +4,18 @@ VSSeeker_Text_BatteryNotChargedNeedXSteps::
 	.string "pin: {STR_VAR_1}{PAUSE_UNTIL_PRESS}$"
 
 VSSeeker_Text_NoTrainersWithinRange::
-	.string "Không có TRAINER nào trong tầm\n"
+	.string "Không có huấn luyện viên nào trong tầm\n"
 	.string "có thể đấu được…\p"
 	.string "VS SEEKER đã được tắt.{PAUSE_UNTIL_PRESS}$"
 
 VSSeeker_Text_TrainersNotReady::
-	.string "Các TRAINER khác có vẻ chưa\n"
+	.string "Các huấn luyện viên khác có vẻ chưa\n"
 	.string "sẵn sàng để đấu.\p"
 	.string "Hãy đợi đến lúc khác nhé.{PAUSE_UNTIL_PRESS}$"
 
 Route3_Text_ColtonRematchIntro::
 	.string "Này!\n"
-	.string "Tôi thấy cậu ở RỪNG VIRIDIAN!$"
+	.string "Tôi thấy cậu ở FORÊT DE JADE!$"
 
 Route3_Text_BenRematchIntro::
 	.string "Chào! Tôi thích quần đùi!\n"
@@ -27,7 +27,7 @@ Route3_Text_JaniceRematchIntro::
 	.string "Cậu cứ nhìn tôi mãi, phải không?$"
 
 Route3_Text_GregRematchIntro::
-	.string "Cậu là TRAINER, đúng không?\n"
+	.string "Cậu là huấn luyện viên, đúng không?\n"
 	.string "Mình vào việc ngay thôi!$"
 
 Route3_Text_SallyRematchIntro::
@@ -98,7 +98,7 @@ Route8_Text_LeslieRematchIntro::
 	.string "POKéMON cũng vui lắm.$"
 
 Route8_Text_AndreaRematchIntro::
-	.string "MEOWTH và PERSIAN đáng yêu quá,\n"
+	.string "MIAOUSS và PERSIAN đáng yêu quá,\n"
 	.string "meo, meo, meo!$"
 
 Route8_Text_MeganRematchIntro::
@@ -137,8 +137,8 @@ Route9_Text_ChrisRematchIntro::
 	.string "POKéMON ngầu đâu.$"
 
 Route9_Text_DrewRematchIntro::
-	.string "Tôi đi đường HẦM ROCK để tới\n"
-	.string "LAVENDER…\p"
+	.string "Tôi đi đường HẦM ĐÁ để tới\n"
+	.string "LAVANVILLE…\p"
 	.string "Nhưng cứ bị mọi người chặn lại\n"
 	.string "dọc đường…$"
 
@@ -209,7 +209,7 @@ Route11_Text_BraxtonRematchIntro::
 	.string "Tôi vẫn đang đi dây cáp đấy!$"
 
 Route11_Text_DillonRematchIntro::
-	.string "Tôi mới làm TRAINER được ít lâu.\n"
+	.string "Tôi mới làm huấn luyện viên được ít lâu.\n"
 	.string "Nhưng tôi nghĩ tôi thắng được.$"
 
 Route11_Text_DirkRematchIntro::
@@ -245,7 +245,7 @@ Route12_Text_ChipRematchIntro::
 	.string "Câu cá là trò của sự kiên nhẫn.$"
 
 Route12_Text_JustinRematchIntro::
-	.string "Vẫn chưa tìm được MOON STONE…\n"
+	.string "Vẫn chưa tìm được ĐÁ MẶT TRĂNG…\n"
 	.string "Cậu tìm được chưa?$"
 
 Route12_Text_LucaRematchIntro::
@@ -281,7 +281,7 @@ Route13_Text_SebastianRematchIntro::
 	.string "POKéMON chim của tôi nhớ cậu đấy!$"
 
 Route13_Text_SusieRematchIntro::
-	.string "Tôi muốn làm TRAINER giỏi nhất \n"
+	.string "Tôi muốn làm huấn luyện viên giỏi nhất \n"
 	.string "khi còn nhỏ!$"
 
 Route13_Text_ValerieRematchIntro::
@@ -330,7 +330,7 @@ Route14_Text_BeckRematchIntro::
 
 Route14_Text_MarlonRematchIntro::
 	.string "Cậu đã dạy POKéMON chim của\n"
-	.string "mình chiêu FLY chưa?\p"
+	.string "mình chiêu BAY chưa?\p"
 	.string "Cậu sẽ có thể bay vút lên\n"
 	.string "trời! Thử đi.$"
 
@@ -383,7 +383,7 @@ Route15_Text_EdwinRematchIntro::
 
 Route15_Text_ChesterRematchIntro::
 	.string "Hửm? Chim của tôi đang run rẩy!\n"
-	.string "Khoan, cậu là TRAINER đó…$"
+	.string "Khoan, cậu là huấn luyện viên đó…$"
 
 Route15_Text_GraceRematchIntro::
 	.string "Ồ, cậu dễ thương quá!\n"
@@ -468,7 +468,7 @@ Route17_Text_BillyRematchIntro::
 	.string "Bọn tôi làm chủ con đường, anh bạn!$"
 
 Route17_Text_NikolasRematchIntro::
-	.string "Hôm nay VOLTORB sẽ giật điện\n"
+	.string "Hôm nay VOLTORBE sẽ giật điện\n"
 	.string "cậu cho coi!$"
 
 Route17_Text_ZeekRematchIntro::
@@ -550,7 +550,7 @@ Route19_Text_ConnieRematchIntro::
 
 Route19_Text_LiaRematchIntro::
 	.string "LIA: Cậu biết em trai tôi vừa\n"
-	.string "làm TRAINER, đúng không?\p"
+	.string "làm huấn luyện viên, đúng không?\p"
 	.string "Tôi muốn nó giỏi hơn, nên\n"
 	.string "tôi cần cậu giúp lần nữa.$"
 
@@ -591,11 +591,11 @@ Route20_Text_NoraRematchIntro::
 	.string "Và chúng còn lớn hơn nữa!$"
 
 Route20_Text_MissyRematchIntro::
-	.string "Tôi bơi từ ĐẢO CINNABAR tới đây.\n"
+	.string "Tôi bơi từ CRAMOIS'ÎLE tới đây.\n"
 	.string "Không dễ đâu, tôi nói rồi mà.$"
 
 Route20_Text_MelissaRematchIntro::
-	.string "CINNABAR, ở phía tây, có một\n"
+	.string "CRAMOIS'ÎLE, ở phía tây, có một\n"
 	.string "LAB cho POKéMON.\p"
 	.string "Ba tôi làm việc ở đó.$"
 
@@ -647,7 +647,7 @@ Route25_Text_JoeyRematchIntro::
 
 Route25_Text_DanRematchIntro::
 	.string "Ba dẫn tôi đến bữa tiệc tuyệt vời\n"
-	.string "trên S.S. ANNE ở VERMILION CITY.$"
+	.string "trên OCÉANE ở CARMIN SUR MER.$"
 
 Route25_Text_FlintRematchIntro::
 	.string "Tôi là chàng trai ngầu.\n"
@@ -868,7 +868,7 @@ SixIsland_OutcastIsland_Text_GebRematchIntro::
 
 SixIsland_GreenPath_Text_JaclynRematchIntro::
 	.string "…Hả?\p"
-	.string "Tôi hình dung nhà tôi, mà TELEPORT\n"
+	.string "Tôi hình dung nhà tôi, mà DỊCH CHUYỂN\n"
 	.string "luôn đưa tôi tới đây!$"
 
 SixIsland_WaterPath_Text_RoseRematchIntro::

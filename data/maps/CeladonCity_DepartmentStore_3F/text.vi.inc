@@ -2,19 +2,19 @@ CeladonCity_DepartmentStore_3F_Text_OTStandsForOriginalTrainer::
     .string "POKéMON bắt được sẽ được đăng ký\n"
     .string "với một số ID và OT.\p"
     .string "OT nghĩa là “HUẤN LUYỆN VIÊN gốc” -\n"
-    .string "HLV đầu tiên đã bắt được nó.$"
+    .string "Huấn luyện viên đầu tiên đã bắt được nó.$"
 
 CeladonCity_DepartmentStore_3F_Text_BuddyTradingKangaskhanForHaunter::
     .string "Tuyệt!\p"
     .string "Bạn tớ sắp đổi cho tớ con\n"
-    .string "KANGASKHAN lấy con HAUNTER của tớ!$"
+    .string "KANGOUREX lấy con SPECTRUM của tớ!$"
 
 CeladonCity_DepartmentStore_3F_Text_HaunterEvolvedOnTrade::
-    .string "Cố lên nào, HAUNTER!\p"
-    .string "Tớ mê HAUNTER lắm!\n"
+    .string "Cố lên nào, SPECTRUM!\p"
+    .string "Tớ mê SPECTRUM lắm!\n"
     .string "Tớ sưu tầm chúng đó!\p"
     .string "Hả?\p"
-    .string "HAUNTER đã biến thành một POKéMON\n"
+    .string "SPECTRUM đã biến thành một POKéMON\n"
     .string "khác trong lúc trao đổi!$"
 
 CeladonCity_DepartmentStore_3F_Text_CanIdentifyTradeMonsByID::
@@ -53,7 +53,7 @@ Text_CounterTeach::
     .string "Cậu chưa xong à? Hay là để tớ\n"
     .string "dạy cậu một chiêu hay nhé?\p"
     .string "Chiêu tớ định dạy là\n"
-    .string "COUNTER.\p"
+    .string "PHẢN ĐỬA.\p"
     .string "Không phải cái quầy tớ đang tựa\n"
     .string "đâu nhé!$"
 
@@ -62,9 +62,9 @@ Text_CounterDeclined::
     .string "cứ đến gặp tớ nhé.$"
 
 Text_CounterWhichMon::
-    .string "Tớ nên dạy COUNTER cho POKéMON\n"
+    .string "Tớ nên dạy PHẢN ĐỬA cho POKéMON\n"
     .string "nào đây?$"
 
 Text_CounterTaught::
-    .string "Cậu có dùng chiêu COUNTER tớ dạy\n"
+    .string "Cậu có dùng chiêu PHẢN ĐỬA tớ dạy\n"
     .string "cho POKéMON của cậu không?$"

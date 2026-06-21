@@ -2,7 +2,7 @@
 
 TrainerTower_Lobby_Text_WelcomeToTrainerTower::
     .string "Xin chào!\p"
-    .string "Chào mừng đến TRAINER TOWER, nơi\n"
+    .string "Chào mừng đến TOUR DRESSEUR, nơi\n"
     .string "HUẤN LUYỆN VIÊN khắp nơi tụ họp!$"
 
 TrainerTower_Lobby_Text_TrainersUpToFloorNum::
@@ -91,7 +91,7 @@ TrainerTower_Lobby_Text_NeedTwoMonsForDouble::
     .string "ít nhất hai POKéMON.$"
 
 TrainerTower_Lobby_Text_ExplainTrainerTower::
-    .string "Tại TRAINER TOWER, có một sự kiện\n"
+    .string "Tại TOUR DRESSEUR, có một sự kiện\n"
     .string "tên là TIME ATTACK.\p"
     .string "Bạn sẽ được tính giờ xem lên\n"
     .string "nhanh thế nào từ quầy tiếp\l"

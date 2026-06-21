@@ -28,7 +28,7 @@ Route8_Text_GlennDefeat::
     .string "Thật vô lý!$"
 
 Route8_Text_GlennPostBattle::
-    .string "Dùng GRIMER trước…rồi…\n"
+    .string "Dùng TADMORV trước…rồi…\n"
     .string "…rồi…sau đó…$"
 
 Route8_Text_PaigeIntro::
@@ -56,14 +56,14 @@ Route8_Text_LesliePostBattle::
     .string "ở SAFRANIA.$"
 
 Route8_Text_AndreaIntro::
-    .string "MEOWTH dễ thương quá, meo, meo,\n"
+    .string "MIAOUSS dễ thương quá, meo, meo,\n"
     .string "meo!$"
 
 Route8_Text_AndreaDefeat::
     .string "Meeeeo!$"
 
 Route8_Text_AndreaPostBattle::
-    .string "Mình thấy PIDGEY và RATTATA cũng\n"
+    .string "Mình thấy ROUCOOL và RATTATA cũng\n"
     .string "dễ thương lắm!$"
 
 Route8_Text_MeganIntro::
@@ -96,11 +96,11 @@ Route8_Text_JuliaIntro::
 
 Route8_Text_JuliaDefeat::
     .string "Dừng lại!\p"
-    .string "Đừng ác với CLEFAIRY của mình!$"
+    .string "Đừng ác với MÉLOFÉE của mình!$"
 
 Route8_Text_JuliaPostBattle::
-    .string "Mình đọc được CLEFAIRY tiến hóa khi\n"
-    .string "tiếp xúc với MOON STONE.\p"
+    .string "Mình đọc được MÉLOFÉE tiến hóa khi\n"
+    .string "tiếp xúc với ĐÁ MẶT TRĂNG.\p"
     .string "Mình đọc trong POKéMON JOURNAL đó.\n"
     .string "Không biết có thật không nhỉ?$"
 

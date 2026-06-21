@@ -9,7 +9,7 @@ ViridianCity_Mart_Text_TakeThisToProfOak::
 
 ViridianCity_Mart_Text_ReceivedOaksParcelFromClerk::
     .string "{PLAYER} nhận GÓI ĐỒ CHEN\n"
-    .string "từ nhân viên POKéMON MART.$"
+    .string "từ nhân viên CỬA HÀNG POKéMON.$"
 
 ViridianCity_Mart_Text_SayHiToOakForMe::
     .string "Được, cảm ơn nhé! Cho tôi gửi\n"

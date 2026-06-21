@@ -70,7 +70,7 @@ Route20_Text_RogerDefeat::
 
 Route20_Text_RogerPostBattle::
     .string "Lũ chim của tôi kiệt sức rồi.\n"
-    .string "Chúng không FLY tôi về được!$"
+    .string "Chúng không BAY tôi về được!$"
 
 Route20_Text_NoraIntro::
     .string "Bạn trai tặng tôi ngọc trai to.$"
@@ -81,10 +81,10 @@ Route20_Text_NoraDefeat::
 
 Route20_Text_NoraPostBattle::
     .string "Ngọc trai có lớn thêm khi nằm\n"
-    .string "trong CLOYSTER không nhỉ?$"
+    .string "trong CRUSTABRI không nhỉ?$"
 
 Route20_Text_MissyIntro::
-    .string "Tôi bơi từ CINNABAR ISLAND đến.\n"
+    .string "Tôi bơi từ CRAMOIS'ÎLE đến.\n"
     .string "Nói thật, chẳng dễ chút nào.$"
 
 Route20_Text_MissyDefeat::
@@ -92,12 +92,12 @@ Route20_Text_MissyDefeat::
 
 Route20_Text_MissyPostBattle::
     .string "POKéMON đã chiếm một biệt thự\n"
-    .string "bỏ hoang ở CINNABAR.\p"
+    .string "bỏ hoang ở CRAMOIS'ÎLE.\p"
     .string "Giờ người ta gọi nó là\n"
-    .string "POKéMON MANSION.$"
+    .string "MANOIR POKéMON.$"
 
 Route20_Text_MelissaIntro::
-    .string "CINNABAR ở phía tây có một LAB\n"
+    .string "CRAMOIS'ÎLE ở phía tây có một LAB\n"
     .string "dành cho POKéMON.\p"
     .string "Bố tôi làm việc ở đó.$"
 
@@ -106,15 +106,15 @@ Route20_Text_MelissaDefeat::
     .string "Cậu phải chờ chứ!$"
 
 Route20_Text_MelissaPostBattle::
-    .string "CINNABAR là hòn đảo núi lửa.\p"
+    .string "CRAMOIS'ÎLE là hòn đảo núi lửa.\p"
     .string "Nghe nói nó trồi lên từ biển\n"
     .string "khi một núi lửa phun trào.$"
 
 Route20_Text_SeafoamIslands::
-    .string "SEAFOAM ISLANDS$"
+    .string "ÎLES ÉCUME$"
 
 Route20_Text_MistyTrainsHere::
-    .string "HLV mạnh và POKéMON HỆ NƯỚC\n"
+    .string "Huấn luyện viên mạnh và POKéMON HỆ NƯỚC\n"
     .string "là cảnh thường thấy ở vùng này.\p"
     .string "Nghe nói ONDINE của\n"
-    .string "CERULEAN GYM luyện tập ở đây.$"
+    .string "PHÒNG GYM AZURIA luyện tập ở đây.$"

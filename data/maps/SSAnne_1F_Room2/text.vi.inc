@@ -23,7 +23,7 @@ SSAnne_1F_Room2_Text_AnnDefeat::
 SSAnne_1F_Room2_Text_AnnPostBattle::
     .string "Cậu làm POKéMON của tôi đau rồi!\p"
     .string "Tôi yêu cầu cậu chữa cho chúng ở\n"
-    .string "POKéMON CENTER!$"
+    .string "TRUNG TÂM POKéMON!$"
 
 SSAnne_1F_Room2_Text_CruisingAroundWorld::
     .string "Chúng tôi đang du ngoạn vòng quanh\n"

@@ -9,5 +9,5 @@ SilphCo_1F_Text_DestroyedWontBeFixedForWhile::
     .string "chắc lâu lắm mới sửa được‥$"
 
 SilphCo_1F_Text_FloorSign::
-    .string "TRỤ SỞ CHÍNH SILPH CO.\n"
+    .string "TRỤ SỞ CHÍNH SILPH SARL\n"
     .string "1F$"

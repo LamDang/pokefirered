@@ -18,7 +18,7 @@ ThreeIsland_BerryForest_Text_ThankYouHaveThis::
     .string "Ốiii! Vừa rồi sợ quá!\n"
     .string "Cảm ơn anh!\p"
     .string "LOSTELLE đến đây hái mấy\n"
-    .string "trái BERRY.\p"
+    .string "trái QUẢ.\p"
     .string "Anh cầm cái này nhé!$"
 
 ThreeIsland_BerryForest_Text_LetsGoHome::
@@ -29,14 +29,14 @@ ThreeIsland_BerryForest_Text_LetsGoHome::
     .string "Mình về nhà thôi!$"
 
 ThreeIsland_BerryForest_Text_BerryPouchIsFull::
-    .string "TÚI BERRY của bạn đã đầy.\n"
+    .string "TÚI QUẢ của bạn đã đầy.\n"
     .string "Chắc bạn không muốn lấy cái này.$"
 
 ThreeIsland_BerryForest_Text_WelcomeToBerryForest::
-    .string "Chào mừng đến RỪNG BERRY\p"
-    .string "Hãy thân thiện và chia sẻ BERRY với\n"
+    .string "Chào mừng đến RỪNG QUẢ\p"
+    .string "Hãy thân thiện và chia sẻ QUẢ với\n"
     .string "mọi người và POKéMON nhé.$"
 
 ThreeIsland_BerryForest_Text_BewareWildBerryLovingMons::
     .string "Coi chừng POKéMON hoang dã\n"
-    .string "mê ăn BERRY nhé!$"
+    .string "mê ăn QUẢ nhé!$"

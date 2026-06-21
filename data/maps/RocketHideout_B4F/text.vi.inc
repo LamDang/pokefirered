@@ -23,7 +23,7 @@ RocketHideout_B4F_Text_GiovanniPostBattle::
 
 RocketHideout_B4F_Text_Grunt2Intro::
     .string "Ta biết ngươi!\n"
-    .string "Ngươi phá kế hoạch ở MT. MOON!$"
+    .string "Ngươi phá kế hoạch ở MONT SÉLÉNITE!$"
 
 RocketHideout_B4F_Text_Grunt2Defeat::
     .string "Lại thua nữa rồi!$"

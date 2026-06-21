@@ -11,7 +11,7 @@ PokemonLeague_LancesRoom_Text_Intro::
     .string "Hầu như bất khả chiến bại.\n"
     .string "Không có mẹo nào với chúng.\p"
     .string "Nào, sẵn sàng thua chưa?\p"
-    .string "Thử thách LEAGUE của ngươi\n"
+    .string "Thử thách LIGUE của ngươi\n"
     .string "kết thúc tại ta, {PLAYER}!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_LancesRoom_Text_RematchIntro::
@@ -27,7 +27,7 @@ PokemonLeague_LancesRoom_Text_RematchIntro::
     .string "Hầu như bất khả chiến bại.\n"
     .string "Không có mẹo nào với chúng.\p"
     .string "Nào, sẵn sàng thua chưa?\p"
-    .string "Thử thách LEAGUE của ngươi\n"
+    .string "Thử thách LIGUE của ngươi\n"
     .string "kết thúc tại ta, {PLAYER}!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_LancesRoom_Text_Defeat::
@@ -39,7 +39,7 @@ PokemonLeague_LancesRoom_Text_PostBattle::
     .string "Ta vẫn không tin nổi đàn rồng\n"
     .string "đã thua ngươi, {PLAYER}.\p"
     .string "Giờ ngươi là NHÀ VÔ ĐỊCH\n"
-    .string "POKéMON LEAGUE!\p"
+    .string "LIGUE POKéMON!\p"
     .string "…Hay đúng ra là vậy, nhưng\n"
     .string "ngươi còn một thử thách nữa.\p"
     .string "Còn một HUẤN LUYỆN VIÊN nữa!\n"
@@ -48,4 +48,4 @@ PokemonLeague_LancesRoom_Text_PostBattle::
     .string "Hắn đã hạ TỨ THIÊN VƯƠNG\n"
     .string "trước ngươi.\p"
     .string "Hắn mới là NHÀ VÔ ĐỊCH\n"
-    .string "POKéMON LEAGUE thực sự.$"
+    .string "LIGUE POKéMON thực sự.$"

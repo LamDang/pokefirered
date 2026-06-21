@@ -45,7 +45,7 @@ Route15_Text_ChesterDefeat::
 Route15_Text_ChesterPostBattle::
     .string "Cái này hiển nhiên lắm, cậu nên\n"
     .string "biết, nhưng…\p"
-    .string "Đòn như EARTHQUAKE và FISSURE\n"
+    .string "Đòn như ĐẤT RUNG và NỨT ĐẤT\n"
     .string "không tác dụng với POKéMON chim.$"
 
 Route15_Text_GraceIntro::
@@ -117,7 +117,7 @@ Route15_Text_YazminPostBattle::
     .string "Tớ sẽ đi luyện với người yếu hơn.$"
 
 Route15_Text_RouteSign::
-    .string "ROUTE 15\n"
+    .string "Đường 15\n"
     .string "Phía tây đến PARMANIE$"
 
 Route15_Text_MyaIntro::

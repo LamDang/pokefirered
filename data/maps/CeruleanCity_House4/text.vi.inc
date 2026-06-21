@@ -24,7 +24,7 @@ CeruleanCity_House4_Text_IncredibleNewsHaveBerries::
     .string "Đã lâu rồi tôi mới thấy một bản tin\n"
     .string "đáng kinh ngạc đến thế!\p"
     .string "Cảm ơn đã chia sẻ tin tuyệt vời này.\n"
-    .string "Nhận lấy một mớ BERRY nhé!$"
+    .string "Nhận lấy một mớ QUẢ nhé!$"
 
 CeruleanCity_House4_Text_WishCouldShareNewsWithOthers::
     .string "Thật tiếc nếu không chia sẻ tin\n"
@@ -47,7 +47,7 @@ CeruleanCity_House4_Text_MagnificentNewsSpreadHaveBerries::
     .string "Đúng, quả thật vậy!\p"
     .string "Hãy coi đây là lời cảm kích\n"
     .string "từ tôi và bản tin nhé.\p"
-    .string "Tôi sẽ tặng cháu nhiều BERRY hơn\n"
+    .string "Tôi sẽ tặng cháu nhiều QUẢ hơn\n"
     .string "thường lệ.$"
 
 CeruleanCity_House4_Text_EnjoyingMyselfWithAllSortsOfNews::
@@ -57,5 +57,5 @@ CeruleanCity_House4_Text_EnjoyingMyselfWithAllSortsOfNews::
     .string "Tôi sẽ không buồn chán một thời gian.$"
 
 CeruleanCity_House4_Text_YourBerryPouchIsFull::
-    .string "Hử? TÚI BERRY của cháu đầy rồi.\n"
+    .string "Hử? TÚI QUẢ của cháu đầy rồi.\n"
     .string "Vậy thì quà của tôi vẫn chưa tặng được.$"

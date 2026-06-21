@@ -1,5 +1,5 @@
 Route25_Text_JoeyIntro::
-    .string "TRAINER địa phương đến đây để\n"
+    .string "Huấn luyện viên địa phương đến đây để\n"
     .string "luyện tập.$"
 
 Route25_Text_JoeyDefeat::
@@ -13,14 +13,14 @@ Route25_Text_JoeyPostBattle::
 
 Route25_Text_DanIntro::
     .string "Bố dẫn tôi đi dự tiệc trên tàu\n"
-    .string "S.S. ANNE ở CARMIN SUR MER.$"
+    .string "OCÉANE ở CARMIN SUR MER.$"
 
 Route25_Text_DanDefeat::
     .string "Tôi không giận đâu!$"
 
 Route25_Text_DanPostBattle::
-    .string "Trên tàu S.S. ANNE, tôi thấy\n"
-    .string "TRAINER khắp thế giới.$"
+    .string "Trên tàu OCÉANE, tôi thấy\n"
+    .string "Huấn luyện viên khắp thế giới.$"
 
 Route25_Text_FlintIntro::
     .string "Tôi là dân ngầu đấy.\n"
@@ -109,7 +109,7 @@ Route25_Text_SeaCottageSign::
 
 Route25_Text_MistyHighHopesAboutThisPlace::
     .string "Mũi đất này là điểm hẹn hò nổi tiếng.\p"
-    .string "ONDINE, GYM LEADER, đặt nhiều\n"
+    .string "ONDINE, THỦ LĨNH GYM, đặt nhiều\n"
     .string "kỳ vọng vào nơi này.$"
 
 Route25_Text_AreYouHereAlone::

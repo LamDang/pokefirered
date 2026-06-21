@@ -73,5 +73,5 @@ SilphCo_6F_Text_Grunt2PostBattle::
     .string "mày phản bội bọn xấu chúng tao!$"
 
 SilphCo_6F_Text_FloorSign::
-    .string "TRỤ SỞ CHÍNH SILPH CO.\n"
+    .string "TRỤ SỞ CHÍNH SILPH SARL\n"
     .string "Tầng 6$"

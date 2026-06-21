@@ -11,4 +11,4 @@ PewterCity_House1_Text_TradeMonsAreFinicky::
     .string "có được qua trao đổi.\p"
     .string "Nó lớn nhanh, nhưng có thể phớt lờ\n"
     .string "HUẤN LUYỆN VIÊN non tay khi đấu.\p"
-    .string "Giá mà chúng tôi có vài BADGE…$"
+    .string "Giá mà chúng tôi có vài huy hiệu…$"

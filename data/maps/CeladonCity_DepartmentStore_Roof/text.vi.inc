@@ -1,7 +1,7 @@
 CeladonCity_DepartmentStore_Roof_Text_ImThirstyGiveHerDrink::
     .string "Con khát quá!\n"
     .string "Con muốn uống gì đó!\p"
-    .string "{FONT_NORMAL}Cho bé một ly nước?$"
+    .string "{FONT_THƯỜNG}Cho bé một ly nước?$"
 
 CeladonCity_DepartmentStore_Roof_Text_GiveWhichDrink::
     .string "Cho bé uống ly nào?$"
@@ -17,7 +17,7 @@ Text_ReceivedItemFromLittleGirl::
     .string "từ cô bé.$"
 
 CeladonCity_DepartmentStore_Roof_Text_ExplainTM16::
-    .string "TM16 chứa LIGHT SCREEN.\p"
+    .string "TM16 chứa MÀN SÁNG.\p"
     .string "Đó là chiêu làm giảm sức mạnh\n"
     .string "đòn đặc biệt của đối thủ.$"
 
@@ -28,7 +28,7 @@ CeladonCity_DepartmentStore_Roof_Text_YaySodaPopHaveThis::
     .string "Cái này tặng anh nè!$"
 
 CeladonCity_DepartmentStore_Roof_Text_ExplainTM20::
-    .string "TM20 chứa SAFEGUARD.\p"
+    .string "TM20 chứa BẢO VỆ.\p"
     .string "Đó là chiêu ngăn các vấn đề\n"
     .string "trạng thái cho POKéMON của bạn.$"
 
@@ -39,7 +39,7 @@ CeladonCity_DepartmentStore_Roof_Text_YayLemonadeHaveThis::
     .string "Cái này tặng anh nè!$"
 
 CeladonCity_DepartmentStore_Roof_Text_ExplainTM33::
-    .string "TM33 chứa REFLECT.\p"
+    .string "TM33 chứa PHẢN XẠ.\p"
     .string "Đó là chiêu làm giảm sức mạnh\n"
     .string "đòn vật lý của đối thủ.$"
 
@@ -51,7 +51,7 @@ CeladonCity_DepartmentStore_Roof_Text_ImNotThirstyAfterAll::
     .string "Con hết khát rồi!$"
 
 CeladonCity_DepartmentStore_Roof_Text_MySisterIsImmature::
-    .string "Em gái tôi là TRAINER đấy, tin\n"
+    .string "Em gái tôi là huấn luyện viên đấy, tin\n"
     .string "hay không tùy bạn.\p"
     .string "Nhưng con bé trẻ con lắm, làm\n"
     .string "tôi phát điên!$"

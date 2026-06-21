@@ -49,7 +49,7 @@ FiveIsland_ResortGorgeous_House_Text_ButlerPleaseAcceptThisAsHerThanks::
     .string "Xin nhận lấy đây làm lời cảm ơn…$"
 
 FiveIsland_ResortGorgeous_House_Text_ButlerBagAppearsToBeFull::
-    .string "Quản gia: Tiếc thay, túi BAG của cậu\n"
+    .string "Quản gia: Tiếc thay, túi TÚI của cậu\n"
     .string "có vẻ đã đầy rồi.$"
 
 FiveIsland_ResortGorgeous_House_Text_OhHowDisappointing::

@@ -26,7 +26,7 @@ Route111_Text_WateredPlantsEveryDayTakeBerry::
 	.string "Cho cháu này$"
 
 Route111_Text_TryToMakeRedPokeblock::
-	.string "Cố làm POKéBLOCK màu đỏ nhé!\n"
+	.string "Cố làm POKéCHẮN màu đỏ nhé!\n"
 	.string "{STR_VAR_1} cũng cố lên nha!$"
 
 Route111_Text_WhatColorBerriesToLookForToday::
@@ -43,11 +43,11 @@ Route114_Text_GoodLuckToYouToo::
 
 Route114_Text_WhatBerriesShouldIPlantToday::
 	.string "Hôm nay nên trồng quả mọng nào...\n"
-	.string "rồi làm POKéBLOCK màu gì đây...\p"
+	.string "rồi làm POKéCHẮN màu gì đây...\p"
 	.string "Băn khoăn cũng là một niềm vui$"
 
 Route120_Text_PokeblocksExpressionOfLove::
-	.string "POKéBLOCK rơi ra khi lắc hộp...\p"
+	.string "POKéCHẮN rơi ra khi lắc hộp...\p"
 	.string "Rồi POKéMON đớp lấy và\n"
 	.string "ăn ngon lành...\p"
 	.string "Đó chính là tình yêu nhỉ?$"
@@ -83,7 +83,7 @@ LilycoveCity_Text_BecauseYoureTrainer::
 LilycoveCity_Text_PokeblocksSuitPokemon::
 	.string "Quả nhiên là\p"
 	.string "như sự giản dị hợp với tôi,\n"
-	.string "POKéBLOCK hợp với POKéMON vậy$"
+	.string "POKéCHẮN hợp với POKéMON vậy$"
 
 Route123_BerryMastersHouse_Text_YoureDeservingOfBerry::
 	.string "Người ta gọi ta là Bậc Thầy Quả Mọng\p"

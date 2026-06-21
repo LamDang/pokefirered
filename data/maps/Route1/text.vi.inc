@@ -1,6 +1,6 @@
 Route1_Text_WorkAtPokeMartTakeSample::
     .string "Chào bạn!\n"
-    .string "Tôi làm ở POKéMON MART.\p"
+    .string "Tôi làm ở CỬA HÀNG POKéMON.\p"
     .string "Đây là chuỗi cửa hàng tiện lợi\n"
     .string "bán đủ loại vật phẩm.\p"
     .string "Hãy ghé thăm chúng tôi ở JADIELLE.\p"
@@ -23,6 +23,6 @@ Route1_Text_CanJumpFromLedges::
     .string "nhanh hơn đấy.$"
 
 Route1_Text_RouteSign::
-    .string "ROUTE 1\n"
+    .string "Đường 1\n"
     .string "BOURG PALETTE - JADIELLE$"
 

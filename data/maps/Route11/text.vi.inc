@@ -109,4 +109,4 @@ Route11_Text_DavePostBattle::
     .string "Tớ phải đi tìm con mạnh hơn!$"
 
 Route11_Text_DiglettsCave::
-    .string "HANG DIGLETT$"
+    .string "HANG TAUPIQUEUR$"

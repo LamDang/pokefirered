@@ -9,7 +9,7 @@ FiveIsland_MemorialPillar_Text_MiloDefeat::
 
 FiveIsland_MemorialPillar_Text_MiloPostBattle::
     .string "Từ đây cậu có thể bay tới\n"
-    .string "FOUR ISLAND.$"
+    .string "Đảo số 4.$"
 
 FiveIsland_MemorialPillar_Text_ChazIntro::
     .string "Tớ là con giữa của ANH EM\n"

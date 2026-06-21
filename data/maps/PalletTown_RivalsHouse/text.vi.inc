@@ -15,7 +15,7 @@ PalletTown_RivalsHouse_Text_ErrandForGrandpaThisWillHelp::
     .string "Đây, cái này sẽ giúp bạn.$"
 
 PalletTown_RivalsHouse_Text_ReceivedTownMapFromDaisy::
-    .string "{PLAYER} nhận TOWN MAP\n"
+    .string "{PLAYER} nhận BẢN ĐỒ THÀNH PHỐ\n"
     .string "từ DAISY.$"
 
 PalletTown_RivalsHouse_Text_DontHaveSpaceForThis::
@@ -23,7 +23,7 @@ PalletTown_RivalsHouse_Text_DontHaveSpaceForThis::
     .string "TÚI cho cái này.$"
 
 PalletTown_RivalsHouse_Text_ExplainTownMap::
-    .string "Bạn dùng TOWN MAP để biết\n"
+    .string "Bạn dùng BẢN ĐỒ THÀNH PHỐ để biết\n"
     .string "mình đang ở đâu, hoặc xem\l"
     .string "tên các địa điểm.$"
 
@@ -63,10 +63,10 @@ PalletTown_RivalsHouse_Text_LookingNiceInNoTime::
 
 PalletTown_RivalsHouse_Text_ThereYouGoAllDone::
 #ifdef BUGFIX @ The localizers missed what should be a textcolor change in the localizations.
-    .string "{COLOR DARK_GRAY}{STR_VAR_1} trông mãn nguyện mơ màng…\p"
+    .string "{COLOR TỐI_GRAY}{STR_VAR_1} trông mãn nguyện mơ màng…\p"
     .string "{COLOR RED}DAISY: Đó! Xong rồi nhé.\n"
 #else @ In the JP games, gender-based text used a different font instead of different colors.
-    .string "{FONT_NORMAL}{STR_VAR_1} trông mãn nguyện mơ màng…\p"
+    .string "{FONT_THƯỜNG}{STR_VAR_1} trông mãn nguyện mơ màng…\p"
     .string "{FONT_FEMALE}DAISY: Đó! Xong rồi nhé.\n"
 #endif
     .string "Thấy chưa? Đẹp ghê đúng không?\p"

@@ -9,7 +9,7 @@ LavenderTown_VolunteerPokemonHouse_Text_WhereDidMrFujiGo::
 
 LavenderTown_VolunteerPokemonHouse_Text_MrFujiWasPrayingForCubonesMother::
     .string "MR. FUJI đã cầu nguyện một mình\n"
-    .string "cho mẹ của CUBONE.$"
+    .string "cho mẹ của OSSELAIT.$"
 
 LavenderTown_VolunteerPokemonHouse_Text_MrFujiLooksAfterOrphanedMons::
     .string "Đây đúng là nhà của MR. FUJI.\p"
@@ -25,7 +25,7 @@ LavenderTown_VolunteerPokemonHouse_Text_Nidorino::
     .string "NIDORINO: Gaoo!$"
 
 LavenderTown_VolunteerPokemonHouse_Text_Psyduck::
-    .string "PSYDUCK: Gwappa!$"
+    .string "PSYKOKWAK: Gwappa!$"
 
 LavenderTown_VolunteerPokemonHouse_Text_IdLikeYouToHaveThis::
     .string "MR. FUJI: {PLAYER}…\p"

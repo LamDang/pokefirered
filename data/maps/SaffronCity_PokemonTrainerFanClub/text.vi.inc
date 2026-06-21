@@ -9,7 +9,7 @@ SaffronCity_PokemonTrainerFanClub_Text_YourePlayerWereYourFansNow::
     .string "Cậu là {PLAYER}!\p"
     .string "Bọn tớ vừa nói về cậu đó!\p"
     .string "Bọn tớ đang bàn rằng có một\n"
-    .string "TRAINER cực giỏi vừa xuất hiện.\p"
+    .string "Huấn luyện viên cực giỏi vừa xuất hiện.\p"
     .string "Và người đó chính là cậu!\n"
     .string "Cậu ngầu quá đi!\p"
     .string "Nên bọn tớ quyết định lập\n"
@@ -49,7 +49,7 @@ SaffronCity_PokemonTrainerFanClub_Text_EveryonesYourFanButICantBe::
     .string "tớ không thể ngừng làm fan được.$"
 
 SaffronCity_PokemonTrainerFanClub_Text_TrainersCoolWhenBattling::
-    .string "Tớ thấy TRAINER ngầu cực kỳ\n"
+    .string "Tớ thấy huấn luyện viên ngầu cực kỳ\n"
     .string "khi họ đang chiến đấu.\p"
     .string "Cậu cũng nghĩ vậy chứ?$"
 
@@ -105,7 +105,7 @@ SaffronCity_PokemonTrainerFanClub_Text_HadPleasureOfWatchingYouBattle::
 SaffronCity_PokemonTrainerFanClub_Text_NeverSeenTrainerOfYourMagnificence::
     .string "Ta đã đi khắp mọi miền\n"
     .string "đất nước này.\p"
-    .string "Nhưng chưa từng thấy một TRAINER\n"
+    .string "Nhưng chưa từng thấy một huấn luyện viên\n"
     .string "tuyệt vời như cháu.\p"
     .string "Hãy tự tin vào tài năng của mình\n"
     .string "và tiếp tục chiến đấu!\p"
@@ -130,7 +130,7 @@ SaffronCity_PokemonTrainerFanClub_Text_YouveStillAWaysToGo::
 
 SaffronCity_PokemonTrainerFanClub_Text_YoullBeTalkedAboutIfYouKeepWinning::
     .string "Tất cả bọn ta tụ họp ở đây là\n"
-    .string "fan của các POKéMON TRAINER.\p"
+    .string "fan của các POKéMON huấn luyện viên.\p"
     .string "Dáng vẻ họ khi chiến đấu…\n"
     .string "Chính là hình ảnh của sự ngầu.\p"
     .string "Có lẽ cháu cũng sẽ được nhắc đến\n"
@@ -165,7 +165,7 @@ SaffronCity_PokemonTrainerFanClub_Text_WontStopBeingSabrinasFan::
 
 SaffronCity_PokemonTrainerFanClub_Text_CanIBecomeCoolTrainerOneDay::
     .string "Không biết một ngày nào đó tớ có\n"
-    .string "thành TRAINER ngầu được không?$"
+    .string "thành huấn luyện viên ngầu được không?$"
 
 SaffronCity_PokemonTrainerFanClub_Text_TheWayYouBattleIsCool::
     .string "Ôi trời, ôi trời!\n"
@@ -232,7 +232,7 @@ SaffronCity_PokemonTrainerFanClub_Text_YouReallyAreAmazing::
     .string "Tuyệt vời!\n"
     .string "{PLAYER}, cậu thật sự tuyệt vời!\p"
     .string "Thay vì chỉ đứng xem, có lẽ\n"
-    .string "tớ cũng nên trở thành TRAINER.$"
+    .string "tớ cũng nên trở thành huấn luyện viên.$"
 
 SaffronCity_PokemonTrainerFanClub_Text_ImYourOnlyFan::
     .string "Tớ là fan duy nhất của cậu…\n"
@@ -272,7 +272,7 @@ SaffronCity_PokemonTrainerFanClub_Text_WontStopBeingYourFan::
     .string "Tớ không thể ngừng làm fan cậu!$"
 
 SaffronCity_PokemonTrainerFanClub_Text_OnlyMasterHasMyRespect::
-    .string "Hiyah! Chỉ có một TRAINER duy nhất\n"
+    .string "Hiyah! Chỉ có một huấn luyện viên duy nhất\n"
     .string "khiến tớ kính trọng.\p"
     .string "Và đó không ai khác chính là\n"
     .string "SƯ PHỤ của tớ ở VÕ ĐƯỜNG.\p"

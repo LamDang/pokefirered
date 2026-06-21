@@ -30,7 +30,7 @@ PalletTown_Text_RivalsHouse::
     .string "Nhà của {RIVAL}$"
 
 PalletTown_Text_TownSign::
-    .string "THỊ TRẤN PALLET\n"
+    .string "BOURG PALETTE\n"
     .string "Sắc màu hành trình đang chờ bạn!$"
 
 PalletTown_Text_OakLetMeSeePokedex::

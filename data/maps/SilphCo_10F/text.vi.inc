@@ -28,5 +28,5 @@ SilphCo_10F_Text_KeepMeCryingASecret::
     .string "Làm ơn giữ bí mật giùm.$"
 
 SilphCo_10F_Text_FloorSign::
-    .string "TRỤ SỞ SILPH CO.\n"
+    .string "TRỤ SỞ SILPH SARL\n"
     .string "TẦNG 10$"

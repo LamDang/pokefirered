@@ -9,4 +9,4 @@ SaffronCity_CopycatsHouse_1F_Text_DaughterLikesToMimicPeople::
     .string "danh COPYCAT ở quanh đây.$"
 
 SaffronCity_CopycatsHouse_1F_Text_Chansey::
-    .string "CHANSEY: Chaan! Sii!$"
+    .string "LEVEINARD: Chaan! Sii!$"

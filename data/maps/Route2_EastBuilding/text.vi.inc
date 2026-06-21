@@ -22,10 +22,10 @@ Route2_EastBuilding_Text_ReceivedHM05FromAide::
 
 Route2_EastBuilding_Text_ExplainHM05::
     .string "HM05 chứa chiêu thức ẩn\n"
-    .string "FLASH.\p"
-    .string "FLASH thắp sáng cả những hang\n"
+    .string "NHẢY NHẠ.\p"
+    .string "NHẢY NHẠ thắp sáng cả những hang\n"
     .string "động và ngục tối âm u nhất.$"
 
 Route2_EastBuilding_Text_CanGetThroughRockTunnel::
-    .string "Khi POKéMON học được FLASH, bạn\n"
-    .string "có thể đi qua ROCK TUNNEL.$"
+    .string "Khi POKéMON học được NHẢY NHẠ, bạn\n"
+    .string "có thể đi qua TUNNEL ROCHEUX.$"

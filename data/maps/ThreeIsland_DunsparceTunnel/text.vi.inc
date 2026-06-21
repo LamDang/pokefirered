@@ -22,6 +22,6 @@ ThreeIsland_DunsparceTunnel_Text_ThatsANugget::
     .string "vàng được, nên đành vậy thôi!$"
 
 ThreeIsland_DunsparceTunnel_Text_WhoopsBagCrammedFull::
-    .string "Ối, BAG của cậu đầy ắp rồi!\n"
+    .string "Ối, TÚI của cậu đầy ắp rồi!\n"
     .string "Để lát nữa tôi đưa cho cậu.$"
 

@@ -2,7 +2,7 @@ CinnabarIsland_Text_DoorIsLocked::
     .string "Cửa đã bị khóa…$"
 
 CinnabarIsland_Text_BlaineLivedHereSinceBeforeLab::
-    .string "AUGUSTE của GYM CINNABAR là một\n"
+    .string "AUGUSTE của PHÒNG GYM CRAMOIS'ÎLE là một\n"
     .string "người khá kỳ lạ.\p"
     .string "Ông ấy sống trên đảo từ rất lâu\n"
     .string "trước khi LAB được xây.$"
@@ -14,14 +14,14 @@ CinnabarIsland_Text_ScientistsExperimentInMansion::
     .string "BIỆT THỰ POKéMON ấy.$"
 
 CinnabarIsland_Text_IslandSign::
-    .string "ĐẢO CINNABAR\n"
+    .string "CRAMOIS'ÎLE\n"
     .string "Thị Trấn Rực Lửa Đầy Khát Vọng$"
 
 CinnabarIsland_Text_PokemonLab::
     .string "LAB POKéMON$"
 
 CinnabarIsland_Text_GymSign::
-    .string "GYM POKéMON ĐẢO CINNABAR\n"
+    .string "PHÒNG GYM CRAMOIS'ÎLE\n"
     .string "THỦ LĨNH: AUGUSTE\l"
     .string "Bậc Thầy Đố Vui Nóng Tính!$"
 
@@ -37,7 +37,7 @@ CinnabarIsland_Text_ComeWithMeToOneIsland::
     .string "Mà này, đã gặp nhau ở đây rồi,\n"
     .string "hay là đi cùng tôi chơi nhé?\p"
     .string "Có một hòn đảo nhỏ ở mãi tận\n"
-    .string "phía nam tên là ONE ISLAND.\p"
+    .string "phía nam tên là đảo số 1.\p"
     .string "Một người bạn rủ tôi, nên tôi\n"
     .string "đang trên đường ra đó.\p"
     .string "Thế nào?\n"
@@ -52,7 +52,7 @@ CinnabarIsland_Text_IllBeWaitingInPokeCenter::
     .string "Thôi cũng được.\n"
     .string "Dù sao thuyền cũng chưa tới.\p"
     .string "Tôi sẽ đợi ở POKéMON\n"
-    .string "CENTER đằng kia.\p"
+    .string "TRUNG TÂM đằng kia.\p"
     .string "Xong việc ở đây thì\n"
     .string "tới gặp tôi nhé.$"
 
@@ -60,7 +60,7 @@ CinnabarIsland_Text_MyPalsBoatArrived::
     .string "Hình như thuyền của bạn tôi\n"
     .string "cũng tới rồi.\p"
     .string "Anh ấy gửi nó đặc biệt tới\n"
-    .string "CINNABAR để đón tôi.$"
+    .string "CRAMOIS'ÎLE để đón tôi.$"
 
 CinnabarIsland_Text_IfYouHaveTriPassYouCanGoAgain::
     .string "Này, chuyến đi biển dài nhỉ?\p"
@@ -70,5 +70,5 @@ CinnabarIsland_Text_IfYouHaveTriPassYouCanGoAgain::
     .string "nếu cậu tới thăm lần nữa.\p"
     .string "Nếu có TRI-PASS, cậu luôn có thể\n"
     .string "đi phà tới đó từ\l"
-    .string "VERMILION PORT.\p"
+    .string "CẢNG CARMIN SUR MER.\p"
     .string "Rồi, cảm ơn cậu đã đồng hành!$"

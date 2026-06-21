@@ -40,22 +40,22 @@ Pokedude_Text_YayWeManagedToWin::
 	.string "Chúng ta đã thắng!$"
 
 Pokedude_Text_WaterNotVeryEffectiveAgainstGrass::
-	.string "POKé DUDE: Chiêu BUBBLE là\n"
-	.string "đòn tấn công hệ WATER.\p"
+	.string "POKé DUDE: Chiêu NHỎ NHẠ là\n"
+	.string "đòn tấn công hệ NƯỚC.\p"
 	.string "Mục tiêu MYSTHERBE là POKéMON\n"
-	.string "hệ GRASS/POISON.\p"
-	.string "Đòn hệ WATER bị POKéMON\n"
-	.string "hệ GRASS hấp thụ…\p"
+	.string "hệ CỎ/ĐỘC.\p"
+	.string "Đòn hệ NƯỚC bị POKéMON\n"
+	.string "hệ CỎ hấp thụ…\p"
 	.string "Vì vậy, chiêu này kém hiệu quả,\n"
 	.string "và chỉ gây ra một nửa\l"
 	.string "sát thương thông thường.$"
 
 Pokedude_Text_GrassEffectiveAgainstWater::
 	.string "Ôi, không ổn rồi!\p"
-	.string "Chiêu ABSORB bạn vừa thấy\n"
-	.string "là đòn hệ GRASS.\p"
-	.string "PTITARD là POKéMON hệ WATER.\p"
-	.string "Nên ABSORB trở nên cực kỳ\n"
+	.string "Chiêu HỨP bạn vừa thấy\n"
+	.string "là đòn hệ CỎ.\p"
+	.string "PTITARD là POKéMON hệ NƯỚC.\p"
+	.string "Nên HỨP trở nên cực kỳ\n"
 	.string "hiệu quả, gấp đôi sát thương.$"
 
 Pokedude_Text_LetsTryShiftingMons::
@@ -70,21 +70,21 @@ Pokedude_Text_ShiftingUsesTurn::
 
 Pokedude_Text_ButterfreeDoubleResistsGrass::
 	.string "PAPILUSION là POKéMON\n"
-	.string "hệ BUG/FLYING.\p"
+	.string "hệ SÂU/BAY.\p"
 	.string "Đối với POKéMON này, đòn\n"
-	.string "tấn công hệ GRASS…\p"
+	.string "tấn công hệ CỎ…\p"
 	.string "…chỉ gây nửa sát thương thường\n"
-	.string "lên POKéMON hệ BUG…\p"
+	.string "lên POKéMON hệ SÂU…\p"
 	.string "…Và cũng chỉ gây nửa sát thương\n"
-	.string "lên POKéMON hệ FLYING.\p"
+	.string "lên POKéMON hệ BAY.\p"
 	.string "Vì vậy, PAPILUSION là POKéMON\n"
-	.string "hệ BUG/FLYING, chỉ nhận\l"
+	.string "hệ SÂU/BAY, chỉ nhận\l"
 	.string "một phần tư sát thương thường.$"
 
 Pokedude_Text_ButterfreeGoodAgainstOddish::
 	.string "MYSTHERBE là POKéMON\n"
-	.string "hệ GRASS/POISON.\p"
-	.string "Đòn hệ FLYING hoặc PSYCHIC\n"
+	.string "hệ CỎ/ĐỘC.\p"
+	.string "Đòn hệ BAY hoặc TÂM LINH\n"
 	.string "cực kỳ hiệu quả với nó.\p"
 	.string "Một trong những đòn hệ đó sẽ\n"
 	.string "gây gấp đôi sát thương thường.\p"

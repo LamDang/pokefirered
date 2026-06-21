@@ -26,7 +26,7 @@ SixIsland_PatternBush_Text_AllisonPostBattle::
     .string "POKéMON một cách có trách nhiệm.$"
 
 SixIsland_PatternBush_Text_GarretIntro::
-    .string "Tớ bắt được một POKéMON BUG chỉ\n"
+    .string "Tớ bắt được một POKéMON SÂU chỉ\n"
     .string "sống quanh khu này thôi!$"
 
 SixIsland_PatternBush_Text_GarretDefeat::
@@ -35,11 +35,11 @@ SixIsland_PatternBush_Text_GarretDefeat::
 
 SixIsland_PatternBush_Text_GarretPostBattle::
     .string "Có một cô gái gần BỤI CÂY đo\n"
-    .string "Scarhino cho các TRAINER đấy.$"
+    .string "Scarhino cho các huấn luyện viên đấy.$"
 
 SixIsland_PatternBush_Text_JonahIntro::
     .string "Cậu biết không, cứ thấy không ổn\n"
-    .string "nếu tớ không dùng POKéMON BUG.$"
+    .string "nếu tớ không dùng POKéMON SÂU.$"
 
 SixIsland_PatternBush_Text_JonahDefeat::
     .string "Không sao, thua cũng là một phần\n"
@@ -53,7 +53,7 @@ SixIsland_PatternBush_Text_JonahPostBattle::
 
 SixIsland_PatternBush_Text_VanceIntro::
     .string "Yeah, yeah, yeah!\n"
-    .string "Nhìn đám POKéMON BUG kìa!$"
+    .string "Nhìn đám POKéMON SÂU kìa!$"
 
 SixIsland_PatternBush_Text_VanceDefeat::
     .string "Tớ bị hạ trong khi vẫn còn mải\n"
@@ -104,7 +104,7 @@ SixIsland_PatternBush_Text_DaliaPostBattle::
     .string "Sảng khoái phải không?$"
 
 SixIsland_PatternBush_Text_JoanaIntro::
-    .string "Tớ mê POKéMON BUG lắm.\n"
+    .string "Tớ mê POKéMON SÂU lắm.\n"
     .string "Nên tớ ở đây suốt ngày.\p"
     .string "Chỉ mình tớ con gái mà vậy à?$"
 
@@ -114,7 +114,7 @@ SixIsland_PatternBush_Text_JoanaDefeat::
 
 SixIsland_PatternBush_Text_JoanaPostBattle::
     .string "Tớ sẽ tiếp tục sưu tầm\n"
-    .string "POKéMON BUG.\p"
+    .string "POKéMON SÂU.\p"
     .string "Chỉ mình tớ con gái mà vậy à?$"
 
 SixIsland_PatternBush_Text_RileyIntro::

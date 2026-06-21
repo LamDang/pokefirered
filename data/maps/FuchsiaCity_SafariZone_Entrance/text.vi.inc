@@ -1,5 +1,5 @@
 FuchsiaCity_SafariZone_Entrance_Text_WelcomeToSafariZone::
-    .string "Chào mừng đến SAFARI ZONE!$"
+    .string "Chào mừng đến PARC SAFARI!$"
 
 FuchsiaCity_SafariZone_Entrance_Text_PlaySafariGameFor500::
     .string "Chỉ ¥500, bạn có thể chơi\n"
@@ -32,7 +32,7 @@ FuchsiaCity_SafariZone_Entrance_Text_OopsNotEnoughMoney::
     .string "Không đủ tiền rồi!$"
 
 FuchsiaCity_SafariZone_Entrance_Text_GoingToLeaveSafariZoneEarly::
-    .string "Bạn định rời khỏi SAFARI ZONE\n"
+    .string "Bạn định rời khỏi PARC SAFARI\n"
     .string "sớm vậy sao?$"
 
 FuchsiaCity_SafariZone_Entrance_Text_PleaseReturnSafariBalls::
@@ -48,10 +48,10 @@ FuchsiaCity_SafariZone_Entrance_Text_CatchFairShareComeAgain::
 
 FuchsiaCity_SafariZone_Entrance_Text_FirstTimeAtSafariZone::
     .string "Chào! Đây là lần đầu bạn tới\n"
-    .string "SAFARI ZONE à?$"
+    .string "PARC SAFARI à?$"
 
 FuchsiaCity_SafariZone_Entrance_Text_ExplainSafariZone::
-    .string "SAFARI ZONE thật ra có\n"
+    .string "PARC SAFARI thật ra có\n"
     .string "bốn khu bên trong.\p"
     .string "Mỗi khu có nhiều loại POKéMON\n"
     .string "khác nhau, kể cả loài hiếm.\p"

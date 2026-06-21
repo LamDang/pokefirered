@@ -9,7 +9,7 @@ Route16_House_Text_ReceivedHM02FromGirl::
     .string "từ cô gái.$"
 
 Route16_House_Text_ExplainHM02::
-    .string "HM02 là FLY.\n"
+    .string "HM02 là BAY.\n"
     .string "Một chiêu thức cực kỳ tiện lợi.\p"
     .string "Hãy dùng nó thật tốt nhé.$"
 

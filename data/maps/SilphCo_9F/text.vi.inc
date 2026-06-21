@@ -42,5 +42,5 @@ SilphCo_9F_Text_Grunt2PostBattle::
     .string "Anh em tao sẽ trả thù cho tao!$"
 
 SilphCo_9F_Text_FloorSign::
-    .string "TRỤ SỞ CHÍNH SILPH CO.\n"
+    .string "TRỤ SỞ CHÍNH SILPH SARL\n"
     .string "Tầng 9$"

@@ -64,7 +64,7 @@ FourIsland_House2_Text_WowHoFHigh::
 	.string "Ô! Bạn đã vào được ĐẠI SẢNH\n"
 	.string "DANH VỌNG nhiều đến vậy sao?\l"
 	.string "Thật sự đáng kinh ngạc, ừ!\p"
-	.string "Bạn làm chủ POKéMON LEAGUE rồi!\n"
+	.string "Bạn làm chủ LIGUE POKéMON rồi!\n"
 	.string "Tớ sẽ tặng bạn một cái này.$"
 
 FourIsland_House2_Text_WowHoFHighest::

@@ -9,7 +9,7 @@ FourIsland_Text_LoreleiHasReturned::
 
 FourIsland_Text_LoreleiMetLaprasAsChild::
     .string "OLGA đã quay đi rồi.\p"
-    .string "Con LAPRAS của cô ấy, tôi đoán nó\n"
+    .string "Con LOKHLASS của cô ấy, tôi đoán nó\n"
     .string "là con cô gặp hồi còn nhỏ.\p"
     .string "Tôi tin là cô đã bắt được nó ở\n"
     .string "trong HANG THÁC BĂNG.\p"

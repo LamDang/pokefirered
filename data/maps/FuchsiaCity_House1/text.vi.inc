@@ -1,5 +1,5 @@
 FuchsiaCity_House1_Text_WardenIsOldHasFalseTeeth::
-    .string "QUẢN LÝ của SAFARI ZONE đã già, \n"
+    .string "QUẢN LÝ của PARC SAFARI đã già, \n"
     .string "nhưng ông ấy vẫn rất năng động.\p"
     .string "Có điều răng ông ấy là răng giả.$"
 

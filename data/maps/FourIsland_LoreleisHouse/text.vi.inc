@@ -4,7 +4,7 @@ FourIsland_LoreleisHouse_Text_IfAnythingWereToHappenToIsland::
     .string "Nếu có chuyện gì xảy ra trên\n"
     .string "hòn đảo nơi tôi sinh ra…\p"
     .string "Tôi sẽ không hay biết nếu đang\n"
-    .string "ở POKéMON LEAGUE.\p"
+    .string "ở LIGUE POKéMON.\p"
     .string "Tôi tự hỏi như vậy có phải là\n"
     .string "vô trách nhiệm với quê hương…$"
 
@@ -16,7 +16,7 @@ FourIsland_LoreleisHouse_Text_IllReturnToLeagueInShortWhile::
     .string "tôi phải ở đây suốt nữa.\p"
     .string "Cảm ơn cậu…\p"
     .string "Tôi sẽ sớm trở lại POKéMON\n"
-    .string "LEAGUE thôi.$"
+    .string "LIGUE thôi.$"
 
 FourIsland_LoreleisHouse_Text_WillDoWhatICanHereAndNow::
     .string "Tôi không biết tương lai sẽ ra\n"

@@ -89,5 +89,5 @@ SilphCo_11F_Text_MonitorHasMonsOnIt::
     .string "Màn hình có hình POKéMON trên đó!$"
 
 SilphCo_11F_Text_FloorSign::
-    .string "TRỤ SỞ CHÍNH SILPH CO.\n"
+    .string "TRỤ SỞ CHÍNH SILPH SARL\n"
     .string "TẦNG 11$"

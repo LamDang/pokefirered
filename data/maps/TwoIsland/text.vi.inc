@@ -4,7 +4,7 @@ TwoIsland_Text_IslandSign::
 
 TwoIsland_Text_JoyfulGameCornerSign::
     .string "Nhảy & Đớp!\n"
-    .string "Joyful GAME CORNER$"
+    .string "Joyful CASINO$"
 
 TwoIsland_Text_DangerFastCurrent::
     .string "NGUY HIỂM! DÒNG NƯỚC XIẾT!\n"
@@ -41,7 +41,7 @@ TwoIsland_Text_BringingItemsFromDistantLands::
 
 TwoIsland_Text_FellowMovedFromCeladonCity::
     .string "Anh chàng kia, anh ấy chuyển tới\n"
-    .string "đây từ CELADON CITY.\p"
+    .string "đây từ CÉLADOPOLE.\p"
     .string "Anh ấy mở cửa hàng cùng với\n"
     .string "em trai của mình.\p"
     .string "Cũng không biết anh ấy có lường\n"
@@ -49,7 +49,7 @@ TwoIsland_Text_FellowMovedFromCeladonCity::
 
 TwoIsland_Text_ShopkeepersBrotherWorksGameCorner::
     .string "Em trai chủ tiệm đã xin\n"
-    .string "việc ở GAME CORNER.\p"
+    .string "việc ở CASINO.\p"
     .string "Cậu ấy đang gom góp tiền để\n"
     .string "họ có thể mua thêm hàng hóa.$"
 

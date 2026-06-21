@@ -14,7 +14,7 @@ Text_DreamEaterDeclined::
 
 Text_DreamEaterWhichMon::
     .string "POKéMON nào muốn học\n"
-    .string "DREAM EATER?$"
+    .string "ĂN MỘNG?$"
 
 Text_DreamEaterTaught::
     .string "…ZZZ…\n"
@@ -31,7 +31,7 @@ PewterCity_Text_BrockOnlySeriousTrainerHere::
     .string "VIÊN POKéMON nghiêm túc đâu.\p"
     .string "Họ toàn kiểu BẮT BỌ thôi,\n"
     .string "bạn biết đó, chỉ là dân nghiệp dư.\p"
-    .string "Nhưng PIERRE ở GYM PEWTER thì\n"
+    .string "Nhưng PIERRE ở PHÒNG GYM ARGENTA thì\n"
     .string "không như vậy chút nào.$"
 
 PewterCity_Text_DidYouCheckOutMuseum::
@@ -80,19 +80,19 @@ PewterCity_Text_CallPoliceIfInfoOnThieves::
     .string "THÔNG BÁO!\p"
     .string "Bọn trộm đã đánh cắp hóa thạch\n"
     .string "POKéMON từ MONT SÉLÉNITE.\p"
-    .string "Vui lòng gọi CẢNH SÁT PEWTER nếu\n"
+    .string "Vui lòng gọi CẢNH SÁT ARGENTA nếu\n"
     .string "bạn có bất kỳ thông tin nào.$"
 
 PewterCity_Text_MuseumOfScience::
-    .string "BẢO TÀNG KHOA HỌC PEWTER$"
+    .string "BẢO TÀNG ARGENTA$"
 
 PewterCity_Text_GymSign::
-    .string "GYM POKéMON THÀNH PHỐ PEWTER\n"
+    .string "PHÒNG GYM ARGENTA\n"
     .string "THỦ LĨNH: PIERRE\l"
     .string "HUẤN LUYỆN VIÊN POKéMON Rắn Như Đá!$"
 
 PewterCity_Text_CitySign::
-    .string "THÀNH PHỐ PEWTER\n"
+    .string "ARGENTA\n"
     .string "Thành Phố Xám Như Đá$"
 
 @ The below 3 JP texts are unused. Possibly a cut NPC meant to give the player the Berry Pouch

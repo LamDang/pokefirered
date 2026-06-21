@@ -1,4 +1,4 @@
 Route23_Text_VictoryRoadGateSign::
-    .string "CỔNG VICTORY ROAD -\n"
-    .string "POKéMON LEAGUE$"
+    .string "CỔNG đường VICTOIRE -\n"
+    .string "LIGUE POKéMON$"
 

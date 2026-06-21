@@ -14,11 +14,11 @@ Route21_North_Text_WadeIntro::
 	.string "Muốn thử sức không?$"
 
 Route21_North_Text_WadeDefeat::
-	.string "Hề hề, MAGIKARP đâu có ăn ai\n"
+	.string "Hề hề, MAGICARPE đâu có ăn ai\n"
 	.string "đâu, đúng không?$"
 
 Route21_North_Text_WadePostBattle::
-	.string "Tôi chỉ câu được MAGIKARP thôi!$"
+	.string "Tôi chỉ câu được MAGICARPE thôi!$"
 
 Route21_North_Text_SpencerIntro::
 	.string "Biển cả thanh lọc thân và tâm tôi!$"

@@ -1,5 +1,5 @@
 FuchsiaCity_WardensHouse_Text_HifFuffHefifoo::
-    .string "WARDEN: Hì fùf hêfìfu!\p"
+    .string "NGƯỜI GÁC: Hì fùf hêfìfu!\p"
     .string "Ha lof ha fif i hafahi ho.\n"
     .string "Hêf hi fwi!$"
 
@@ -13,13 +13,13 @@ FuchsiaCity_WardensHouse_Text_HeOhayHeHaHoo::
 
 FuchsiaCity_WardensHouse_Text_GaveGoldTeethToWarden::
     .string "{PLAYER} đã đưa RĂNG VÀNG\n"
-    .string "cho WARDEN.$"
+    .string "cho NGƯỜI GÁC.$"
 
 FuchsiaCity_WardensHouse_Text_WardenPoppedInHisTeeth::
-    .string "WARDEN đã lắp răng vào!$"
+    .string "NGƯỜI GÁC đã lắp răng vào!$"
 
 FuchsiaCity_WardensHouse_Text_ThanksSonGiveYouSomething::
-    .string "WARDEN: Cảm ơn cháu trai!\n"
+    .string "NGƯỜI GÁC: Cảm ơn cháu trai!\n"
     .string "Cháu đúng là vị cứu tinh!\p"
     .string "Không ai hiểu nổi một chữ\n"
     .string "ta nói, không một ai cả!\p"
@@ -29,7 +29,7 @@ FuchsiaCity_WardensHouse_Text_ThanksSonGiveYouSomething::
     .string "vì đã giúp ta nhé.$"
 
 FuchsiaCity_WardensHouse_Text_ThanksLassieGiveYouSomething::
-    .string "WARDEN: Cảm ơn cháu gái!\n"
+    .string "NGƯỜI GÁC: Cảm ơn cháu gái!\n"
     .string "Cháu đúng là vị cứu tinh!\p"
     .string "Không ai hiểu nổi một chữ\n"
     .string "ta nói, không một ai cả!\p"
@@ -40,15 +40,15 @@ FuchsiaCity_WardensHouse_Text_ThanksLassieGiveYouSomething::
 
 FuchsiaCity_WardensHouse_Text_ReceivedHM04FromWarden::
     .string "{PLAYER} đã nhận HM04\n"
-    .string "từ WARDEN.$"
+    .string "từ NGƯỜI GÁC.$"
 
 FuchsiaCity_WardensHouse_Text_ExplainStrength::
-    .string "WARDEN: Trong HM04 cháu sẽ thấy\n"
-    .string "chiêu STRENGTH.\p"
+    .string "NGƯỜI GÁC: Trong HM04 cháu sẽ thấy\n"
+    .string "chiêu SỨC LỰC.\p"
     .string "Nó giúp POKéMON đẩy tảng đá khi\n"
     .string "cháu đang ở ngoài trận đấu.\p"
     .string "À đúng rồi, cháu đã tìm thấy NHÀ\n"
-    .string "BÍ MẬT trong SAFARI ZONE chưa?$"
+    .string "BÍ MẬT trong PARC SAFARI chưa?$"
 
 @ Unused
 FuchsiaCity_WardensHouse_Text_YouHaveTooMuchStuff::

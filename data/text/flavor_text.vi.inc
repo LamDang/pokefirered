@@ -32,21 +32,21 @@ Text_Snacks::
 
 Text_PokemartSign::
 	.string "Đáp ứng mọi nhu cầu vật phẩm!\n"
-	.string "POKéMON MART$"
+	.string "CỬA HÀNG POKéMON$"
 
 Text_PokecenterSign::
 	.string "Chữa Lành POKéMON Của Bạn!\n"
-	.string "POKéMON CENTER$"
+	.string "TRUNG TÂM POKéMON$"
 
 Text_Indigo_UltimateGoal::
-	.string "CAO NGUYÊN INDIGO\p"
-	.string "Đích đến tối thượng của các HLV!\n"
-	.string "TRỤ SỞ POKéMON LEAGUE$"
+	.string "PLATEAU INDIGO\p"
+	.string "Đích đến tối thượng của các huấn luyện viên!\n"
+	.string "TRỤ SỞ LIGUE POKéMON$"
 
 Text_Indigo_HighestAuthority::
-	.string "CAO NGUYÊN INDIGO\p"
+	.string "PLATEAU INDIGO\p"
 	.string "Quyền uy POKéMON tối cao!\n"
-	.string "TRỤ SỞ POKéMON LEAGUE$"
+	.string "TRỤ SỞ LIGUE POKéMON$"
 
 Text_Food::
 	.string "Chắc hẳn nó chứa đầy đủ mọi\n"

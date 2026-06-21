@@ -28,7 +28,7 @@ LavenderTown_Text_TownSign::
 LavenderTown_Text_SilphScopeNotice::
     .string "SILPH SCOPE mới!\n"
     .string "Cho ta thấy điều vô hình!\p"
-    .string "SILPH CO.$"
+    .string "SILPH SARL$"
 
 LavenderTown_Text_VolunteerPokemonHouse::
     .string "NHÀ TÌNH NGUYỆN POKéMON\n"

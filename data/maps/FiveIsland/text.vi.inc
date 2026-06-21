@@ -1,5 +1,5 @@
 FiveIsland_Text_IslandSign::
-    .string "FIVE ISLAND\n"
+    .string "Đảo số 5\n"
     .string "Chrono Island: Nơi Thời Gian Trôi$"
 
 FiveIsland_Text_WeirdBuildingInMeadow::

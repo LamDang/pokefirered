@@ -36,7 +36,7 @@ SixIsland_WaterPath_House1_Text_ThisWontDo::
     .string "ngầu hơn, lại có cái sừng xinh!$"
 
 SixIsland_WaterPath_House1_Text_YourBagIsFull::
-    .string "Túi BAG của bạn đầy rồi.\n"
+    .string "Túi TÚI của bạn đầy rồi.\n"
     .string "Phần thưởng không vừa nữa.$"
 
 SixIsland_WaterPath_House1_Text_BiggestHeracrossIsXInches::

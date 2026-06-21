@@ -13,7 +13,7 @@ ViridianCity_Gym_Text_GiovanniDefeat::
     .string "Hà!\n"
     .string "Đó quả là một trận chiến gay cấn.\l"
     .string "Ngươi đã thắng!\p"
-    .string "Làm bằng chứng, đây là EARTHBADGE!\n"
+    .string "Làm bằng chứng, đây là BADGE TERRE!\n"
     .string "{PAUSE_MUSIC}{PLAY_BGM}{MUS_OBTAIN_BADGE}{PAUSE 0xFE}{PAUSE 0x56}{RESUME_MUSIC}$"
 
 ViridianCity_Gym_Text_GiovanniPostBattle::
@@ -28,22 +28,22 @@ ViridianCity_Gym_Text_GiovanniPostBattle::
     .string "Tạm biệt!$"
 
 ViridianCity_Gym_Text_ExplainEarthBadgeTakeThis::
-    .string "EARTHBADGE khiến POKéMON mọi\n"
+    .string "BADGE TERRE khiến POKéMON mọi\n"
     .string "cấp độ phục tùng vô điều kiện.\p"
     .string "Nó chứng tỏ tài năng của ngươi\n"
     .string "như một HUẤN LUYỆN VIÊN POKéMON.\p"
     .string "Với nó, ngươi có thể thách đấu\n"
-    .string "POKéMON LEAGUE.\p"
+    .string "LIGUE POKéMON.\p"
     .string "Ngoài ra, cầm lấy TM này.\p"
     .string "Coi như quà cho thử thách\n"
-    .string "POKéMON LEAGUE của ngươi.$"
+    .string "LIGUE POKéMON của ngươi.$"
 
 ViridianCity_Gym_Text_ReceivedTM26FromGiovanni::
     .string "{PLAYER} nhận được TM26\n"
     .string "từ GIOVANNI.$"
 
 ViridianCity_Gym_Text_ExplainTM26::
-    .string "TM26 chứa EARTHQUAKE.\p"
+    .string "TM26 chứa ĐẤT RUNG.\p"
     .string "Đó là đòn tấn công mạnh gây ra\n"
     .string "một cơn địa chấn dữ dội.\p"
     .string "Ta tạo ra nó khi điều hành GYM này,\n"
@@ -62,7 +62,7 @@ ViridianCity_Gym_Text_YujiDefeat::
 
 ViridianCity_Gym_Text_YujiPostBattle::
     .string "Bạn cần sức mạnh để theo kịp\n"
-    .string "GYM LEADER của chúng tôi.$"
+    .string "THỦ LĨNH GYM của chúng tôi.$"
 
 ViridianCity_Gym_Text_AtsushiIntro::
     .string "Gừừừ!\n"
@@ -83,7 +83,7 @@ ViridianCity_Gym_Text_JasonDefeat::
 
 ViridianCity_Gym_Text_JasonPostBattle::
     .string "Bạn có biết danh tính của\n"
-    .string "GYM LEADER của chúng tôi không?$"
+    .string "THỦ LĨNH GYM của chúng tôi không?$"
 
 ViridianCity_Gym_Text_KiyoIntro::
     .string "Karate là hình thức võ thuật\n"
@@ -103,7 +103,7 @@ ViridianCity_Gym_Text_WarrenDefeat::
     .string "Tôi tuột tay rồi!$"
 
 ViridianCity_Gym_Text_WarrenPostBattle::
-    .string "LEADER sẽ mắng tôi vì\n"
+    .string "THỦ LĨNH sẽ mắng tôi vì\n"
     .string "thua theo cách này…$"
 
 ViridianCity_Gym_Text_TakashiIntro::
@@ -114,7 +114,7 @@ ViridianCity_Gym_Text_TakashiDefeat::
     .string "Á á!$"
 
 ViridianCity_Gym_Text_TakashiPostBattle::
-    .string "POKéMON LEAGUE?\n"
+    .string "LIGUE POKéMON?\n"
     .string "Bạn ư? Đừng tự cao!$"
 
 ViridianCity_Gym_Text_ColeIntro::
@@ -130,41 +130,41 @@ ViridianCity_Gym_Text_ColePostBattle::
     .string "Tôi chỉ sơ ý thôi!$"
 
 ViridianCity_Gym_Text_SamuelIntro::
-    .string "GYM JADIELLE đã đóng cửa rất\n"
+    .string "PHÒNG GYM JADIELLE đã đóng cửa rất\n"
     .string "lâu rồi.\p"
-    .string "Nhưng giờ, LEADER đã trở lại!$"
+    .string "Nhưng giờ, THỦ LĨNH đã trở lại!$"
 
 ViridianCity_Gym_Text_SamuelDefeat::
     .string "Tôi bị đánh bại sao?$"
 
 ViridianCity_Gym_Text_SamuelPostBattle::
     .string "Bạn chỉ có thể tiến tới POKéMON\n"
-    .string "LEAGUE bằng cách đánh bại GYM\l"
-    .string "LEADER của chúng tôi!$"
+    .string "LIGUE bằng cách đánh bại GYM\l"
+    .string "THỦ LĨNH của chúng tôi!$"
 
 ViridianCity_Gym_Text_GymGuyAdvice::
     .string "Này!\n"
     .string "Nhà vô địch tương lai!\p"
     .string "Ngay cả tôi cũng không biết danh\n"
-    .string "tính LEADER của JADIELLE.\p"
+    .string "tính THỦ LĨNH của JADIELLE.\p"
     .string "Nhưng có một điều chắc chắn.\n"
-    .string "Đây sẽ là GYM LEADER khó nhằn\l"
+    .string "Đây sẽ là THỦ LĨNH GYM khó nhằn\l"
     .string "nhất trong tất cả.\p"
     .string "Ngoài ra, tôi nghe nói các HUẤN\n"
-    .string "LUYỆN VIÊN ở đây thích POKéMON hệ GROUND.$"
+    .string "LUYỆN VIÊN ở đây thích POKéMON hệ ĐẤT.$"
 
 ViridianCity_Gym_Text_GymGuyPostVictory::
     .string "Trời ơi! GIOVANNI là\n"
-    .string "GYM LEADER của JADIELLE sao?$"
+    .string "THỦ LĨNH GYM của JADIELLE sao?$"
 
 ViridianCity_Gym_Text_GymStatue::
-    .string "GYM POKéMON JADIELLE\n"
-    .string "LEADER: ?\p"
+    .string "PHÒNG GYM JADIELLE\n"
+    .string "THỦ LĨNH: ?\p"
     .string "HUẤN LUYỆN VIÊN THẮNG CUỘC:\n"
     .string "{RIVAL}$"
 
 ViridianCity_Gym_Text_GymStatuePlayerWon::
-    .string "GYM POKéMON JADIELLE\n"
-    .string "LEADER: GIOVANNI\p"
+    .string "PHÒNG GYM JADIELLE\n"
+    .string "THỦ LĨNH: GIOVANNI\p"
     .string "HUẤN LUYỆN VIÊN THẮNG CUỘC:\n"
     .string "{RIVAL}, {PLAYER}$"

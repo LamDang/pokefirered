@@ -20,7 +20,7 @@ OneIsland_KindleRoad_Text_AbigailPostBattle::
     .string "Có lẽ tôi cũng nên đội một cái…$"
 
 OneIsland_KindleRoad_Text_FinnIntro::
-    .string "Nhìn từ đây, MT. EMBER vươn cao\n"
+    .string "Nhìn từ đây, MT. LỬA NHỎ vươn cao\n"
     .string "tận trời xanh.$"
 
 OneIsland_KindleRoad_Text_FinnDefeat::
@@ -39,7 +39,7 @@ OneIsland_KindleRoad_Text_GarrettDefeat::
     .string "Bạn giỏi đấy, bạn ơi!$"
 
 OneIsland_KindleRoad_Text_GarrettPostBattle::
-    .string "Thay vì lúc nào cũng dùng SURF,\n"
+    .string "Thay vì lúc nào cũng dùng SÓNG,\n"
     .string "bạn nên tự bơi đôi chút.$"
 
 OneIsland_KindleRoad_Text_TommyIntro::
@@ -155,9 +155,9 @@ OneIsland_KindleRoad_Text_MikNotEnoughMons::
     .string "trở lên nhé.$"
 
 OneIsland_KindleRoad_Text_RouteSign::
-    .string "Đây là KINDLE ROAD.\p"
-    .string "Đi thẳng để tới MT. EMBER.$"
+    .string "Đây là đường FLAMME.\p"
+    .string "Đi thẳng để tới MT. LỬA NHỎ.$"
 
 OneIsland_KindleRoad_Text_EmberSpaSign::
     .string "Thắp Lửa Trong Tim Bạn!\n"
-    .string "EMBER SPA$"
+    .string "LỬA NHỎ SPA$"

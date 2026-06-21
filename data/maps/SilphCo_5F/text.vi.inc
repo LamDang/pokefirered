@@ -51,7 +51,7 @@ SilphCo_5F_Text_Grunt2Defeat::
 
 SilphCo_5F_Text_Grunt2PostBattle::
     .string "Nhắc mới nhớ.\p"
-    .string "KOFFING tiến hóa thành WEEZING!$"
+    .string "SMOGO tiến hóa thành SMOGOGO!$"
 
 SilphCo_5F_Text_PorygonFirstVRMon::
     .string "Một BÁO CÁO POKéMON!\p"
@@ -69,7 +69,7 @@ SilphCo_5F_Text_SomeMonsEvolveWhenTraded::
     .string "tiến hóa khi đem trao đổi.$"
 
 SilphCo_5F_Text_FloorSign::
-    .string "TRỤ SỞ CHÍNH SILPH CO.\n"
+    .string "TRỤ SỞ CHÍNH SILPH SARL\n"
     .string "Tầng 5$"
 
 SilphCo_5F_Text_RocketBossLookingForStrongMons::

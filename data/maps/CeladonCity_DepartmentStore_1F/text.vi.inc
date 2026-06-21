@@ -1,6 +1,6 @@
 CeladonCity_DepartmentStore_1F_Text_WelcomeToDeptStore::
     .string "Xin chào!\n"
-    .string "Chào mừng đến CELADON DEPT. STORE.\p"
+    .string "Chào mừng đến GALERIE CÉLADOPOLE.\p"
     .string "Bảng bên phải mô tả\n"
     .string "cách bố trí cửa hàng.$"
 

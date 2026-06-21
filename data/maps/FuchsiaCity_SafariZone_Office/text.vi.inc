@@ -19,6 +19,6 @@ FuchsiaCity_SafariZone_Office_Text_PrizeInSafariZone::
     .string "GARDIEN RAMOLOSS đang tổ chức một\n"
     .string "chương trình khuyến mãi đấy.\p"
     .string "Hãy thử đi đến góc xa nhất\n"
-    .string "của SAFARI ZONE.\p"
+    .string "của PARC SAFARI.\p"
     .string "Nếu làm được, bạn sẽ thắng một\n"
     .string "phần thưởng rất tiện lợi.$"

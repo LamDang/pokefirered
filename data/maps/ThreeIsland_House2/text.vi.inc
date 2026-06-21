@@ -7,9 +7,9 @@ ThreeIsland_House2_Text_CantMakeThisSpoonBend::
     .string "năng lực ngoại cảm nào cả.$"
 
 ThreeIsland_House2_Text_IAdmireSabrina::
-    .string "Cậu biết về một cô GYM LEADER\n"
-    .string "ở SAFFRON CITY à?\p"
-    .string "Cô ấy dùng POKéMON hệ PSYCHIC,\n"
+    .string "Cậu biết về một cô THỦ LĨNH GYM\n"
+    .string "ở SAFRANIA à?\p"
+    .string "Cô ấy dùng POKéMON hệ TÂM LINH,\n"
     .string "đúng không?\p"
     .string "Tôi ngưỡng mộ cô ấy lắm đấy.\p"
     .string "Nghe nói cô ấy vừa ngầu lại\n"

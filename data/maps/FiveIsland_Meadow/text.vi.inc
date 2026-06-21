@@ -5,15 +5,15 @@ FiveIsland_Meadow_Text_DoorNeedsTwoPasswords::
 
 FiveIsland_Meadow_Text_EnteredPasswordAnotherNeeded::
     .string "{PLAYER} đã nhập một mật khẩu.\p"
-    .string "“GOLDEEN cần khúc gỗ.”\p"
+    .string "“POISSIRÈNE cần khúc gỗ.”\p"
     .string "… …  … …  … …\p"
     .string "Cần thêm một mật khẩu nữa để\n"
     .string "mở cánh cửa…$"
 
 FiveIsland_Meadow_Text_EnteredPasswordDoorOpened::
     .string "{PLAYER} đã nhập hai mật khẩu.\p"
-    .string "“GOLDEEN cần khúc gỗ.”\n"
-    .string "“Phải, ờ, CHANSEY.”\p"
+    .string "“POISSIRÈNE cần khúc gỗ.”\n"
+    .string "“Phải, ờ, LEVEINARD.”\p"
     .string "… …  … …  … …\p"
     .string "Cửa NHÀ KHO đã mở ra!$"
 

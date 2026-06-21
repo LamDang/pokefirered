@@ -41,7 +41,7 @@ ViridianCity_School_Text_NotebookFourthPage::
     .string "POKéMON hàng đầu.\p"
     .string "Làm vậy để giành quyền đối mặt…\p"
     .string "TỨ ĐẠI THIÊN VƯƠNG của\n"
-    .string "POKéMON LEAGUE!$"
+    .string "LIGUE POKéMON!$"
 
 ViridianCity_School_Text_TurnThePage::
     .string "Lật sang trang?$"
@@ -82,7 +82,7 @@ ViridianCity_School_Text_ExplainFreeze::
     .string "bất động vô vọng.\p"
     .string "Nó vẫn đông cứng ngay cả\n"
     .string "sau khi trận đấu kết thúc.\p"
-    .string "Dùng ICE HEAL để rã đông cho\n"
+    .string "Dùng BĂNG HEAL để rã đông cho\n"
     .string "POKéMON đang khổ sở.$"
 
 ViridianCity_School_Text_ExplainParalysis::

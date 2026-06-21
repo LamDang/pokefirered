@@ -6,7 +6,7 @@ CeladonCity_Hotel_Text_ThisHotelIsForPeople::
 CeladonCity_Hotel_Text_OnVacationWithBrotherAndBoyfriend::
     .string "Tôi đi nghỉ với em trai và\n"
     .string "bạn trai.\p"
-    .string "CELADON là một thành phố thật đẹp!$"
+    .string "CÉLADOPOLE là một thành phố thật đẹp!$"
 
 CeladonCity_Hotel_Text_WhyDidSheBringBrother::
     .string "Tại sao?\n"

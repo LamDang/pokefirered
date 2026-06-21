@@ -103,7 +103,7 @@ Route12_Text_AndrewPostBattle::
     .string "Nhưng trời ơi, chúng yếu xìu.$"
 
 Route12_Text_RouteSign::
-    .string "ROUTE 12 \n"
+    .string "Đường 12 \n"
     .string "Hướng Bắc đến LAVANVILLE$"
 
 Route12_Text_SportfishingArea::

@@ -8,7 +8,7 @@ CeruleanCity_Gym_Text_MistyIntro::
     .string "với POKéMON hệ NƯỚC!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
 CeruleanCity_Gym_Text_ExplainTM03::
-    .string "TM03 dạy chiêu WATER PULSE.\p"
+    .string "TM03 dạy chiêu XUNG NƯỚC.\p"
     .string "Hãy dùng cho POKéMON dưới nước!$"
 
 CeruleanCity_Gym_Text_ExplainCascadeBadge::
@@ -16,9 +16,9 @@ CeruleanCity_Gym_Text_ExplainCascadeBadge::
     .string "POKéMON tới Lv. 30 nghe lời.\p"
     .string "Kể cả những con bên ngoài mà\n"
     .string "cậu có nhờ trao đổi.\p"
-    .string "Còn nữa. Giờ cậu dùng được CUT\n"
+    .string "Còn nữa. Giờ cậu dùng được CẮT\n"
     .string "mọi lúc, kể cả ngoài trận đấu.\p"
-    .string "Cậu có thể CUT cây nhỏ để\n"
+    .string "Cậu có thể CẮT cây nhỏ để\n"
     .string "mở ra lối đi mới.\p"
     .string "Cậu cũng có thể nhận TM tôi thích.$"
 
@@ -79,14 +79,14 @@ CeruleanCity_Gym_Text_WeMakePrettyGoodTeam::
     .string "một đội ăn ý cực kỳ!$"
 
 CeruleanCity_Gym_Text_GymStatue::
-    .string "PHÒNG GYM POKéMON CERULEAN\n"
+    .string "PHÒNG GYM AZURIA\n"
     .string "CHỦ PHÒNG: ONDINE\p"
-    .string "HLV CHIẾN THẮNG:\n"
+    .string "Huấn luyện viên CHIẾN THẮNG:\n"
     .string "{RIVAL}$"
 
 CeruleanCity_Gym_Text_GymStatuePlayerWon::
-    .string "PHÒNG GYM POKéMON CERULEAN\n"
+    .string "PHÒNG GYM AZURIA\n"
     .string "CHỦ PHÒNG: ONDINE\p"
-    .string "HLV CHIẾN THẮNG:\n"
+    .string "Huấn luyện viên CHIẾN THẮNG:\n"
     .string "{RIVAL}, {PLAYER}$"
 

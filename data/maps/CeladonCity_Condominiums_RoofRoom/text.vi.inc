@@ -7,11 +7,11 @@ CeladonCity_Condominiums_RoofRoom_Text_TheresNothingIDontKnow::
     .string "tận hưởng việc trao đổi POKéMON!$"
 
 CeladonCity_Condominiums_RoofRoom_Text_ObtainedAnEevee::
-    .string "{PLAYER} đã nhận được một EEVEE!$"
+    .string "{PLAYER} đã nhận được một ÉVOLI!$"
 
 CeladonCity_Condominiums_RoofRoom_Text_BoxIsFull::
     .string "POKéMON đã đầy rồi\n"
-    .string "Hãy đi đổi BOX đi$"
+    .string "Hãy đi đổi HỘP đi$"
 
 CeladonCity_Condominiums_RoofRoom_Text_WirelessAdapterLecture::
     .string "Bài giảng POKéMON\p"
@@ -22,7 +22,7 @@ CeladonCity_Condominiums_RoofRoom_Text_ReadWhichHeading::
 
 CeladonCity_Condominiums_RoofRoom_Text_ExplainWirelessClub::
     .string "POKéMON WIRELESS CLUB nằm ở\n"
-    .string "tầng trên mọi POKéMON CENTER.\p"
+    .string "tầng trên mọi TRUNG TÂM POKéMON.\p"
     .string "Ghé thăm để kết nối với bạn bè\n"
     .string "bằng Wireless Adapter của bạn.$"
 
@@ -40,7 +40,7 @@ CeladonCity_Condominiums_RoofRoom_Text_ExplainUnionRoom::
     .string "Đó là quầy bên trái tại\n"
     .string "POKéMON WIRELESS CLUB.\p"
     .string "Hãy đến UNION ROOM và tận hưởng\n"
-    .string "việc gặp gỡ các TRAINER khác.$"
+    .string "việc gặp gỡ các huấn luyện viên khác.$"
 
 CeladonCity_Condominiums_RoofRoom_Text_PamphletOnTMs::
     .string "Đây là tờ rơi về TM.\p"
@@ -48,4 +48,4 @@ CeladonCity_Condominiums_RoofRoom_Text_PamphletOnTMs::
     .string "Có tổng cộng năm mươi TM.\p"
     .string "Cũng có bảy HM có thể\n"
     .string "dùng đi dùng lại nhiều lần.\p"
-    .string "SILPH CO.$"
+    .string "SILPH SARL$"

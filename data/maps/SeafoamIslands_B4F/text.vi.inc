@@ -6,14 +6,14 @@ Text_RockSlideTeach::
     .string "Sẽ kiểu như, aaaaaaaaaaaah!\n"
     .string "Kinh hoàng tột độ!\p"
     .string "Bạn có vẻ không sợ nhỉ.\n"
-    .string "Muốn thử dùng ROCK SLIDE chứ?$"
+    .string "Muốn thử dùng ĐỢI ĐÁ chứ?$"
 
 Text_RockSlideDeclined::
     .string "Ồ, hóa ra bạn cũng sợ đấy.$"
 
 Text_RockSlideWhichMon::
     .string "Tôi nên dạy POKéMON nào\n"
-    .string "ROCK SLIDE đây?$"
+    .string "ĐỢI ĐÁ đây?$"
 
 Text_RockSlideTaught::
     .string "Dùng nó trong đường hầm này\n"

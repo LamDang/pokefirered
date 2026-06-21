@@ -1,7 +1,7 @@
 CinnabarIsland_Gym_Text_BlaineIntro::
     .string "Hah!\p"
-    .string "Ta là AUGUSTE, LEADER nóng bỏng\n"
-    .string "của GYM CINNABAR!\p"
+    .string "Ta là AUGUSTE, THỦ LĨNH nóng bỏng\n"
+    .string "của PHÒNG GYM CRAMOIS'ÎLE!\p"
     .string "POKéMON lửa của ta đều dữ dằn\n"
     .string "và bừng bừng sức nóng!\p"
     .string "Chúng thiêu rụi mọi kẻ thách đấu!\p"
@@ -11,16 +11,16 @@ CinnabarIsland_Gym_Text_BlaineIntro::
 CinnabarIsland_Gym_Text_BlaineDefeat::
     .string "Ta đã cháy rụi thành tro!\n"
     .string "Chẳng còn cả tro tàn nữa!\p"
-    .string "Cháu đã giành được VOLCANOBADGE.$"
+    .string "Cháu đã giành được BADGE VOLCAN.$"
 
 CinnabarIsland_Gym_Text_FireBlastIsUltimateFireMove::
-    .string "FIRE BLAST là chiêu lửa tối\n"
+    .string "NỔ LỬA là chiêu lửa tối\n"
     .string "thượng.\p"
-    .string "Đừng phí nó vào POKéMON WATER.$"
+    .string "Đừng phí nó vào POKéMON NƯỚC.$"
 
 CinnabarIsland_Gym_Text_ExplainVolcanoBadge::
     .string "Hah!\p"
-    .string "VOLCANOBADGE tăng chỉ số\n"
+    .string "BADGE VOLCAN tăng chỉ số\n"
     .string "SPECIAL cho POKéMON của cháu.\p"
     .string "Đây, cầm lấy cái này nữa!$"
 
@@ -29,9 +29,9 @@ CinnabarIsland_Gym_Text_ReceivedTM38FromBlaine::
     .string "từ AUGUSTE.$"
 
 CinnabarIsland_Gym_Text_BlainePostBattle::
-    .string "TM38 chứa FIRE BLAST.\n"
-    .string "Dạy nó cho POKéMON hệ FIRE.\p"
-    .string "VULPIX hay CHARMELEON sẽ\n"
+    .string "TM38 chứa NỔ LỬA.\n"
+    .string "Dạy nó cho POKéMON hệ LỬA.\p"
+    .string "GOUPIX hay REPTINCEL sẽ\n"
     .string "hợp với chiêu đó.$"
 
 CinnabarIsland_Gym_Text_MakeSpaceForThis::
@@ -53,7 +53,7 @@ CinnabarIsland_Gym_Text_ErikPostBattle::
 
 CinnabarIsland_Gym_Text_QuinnIntro::
     .string "Tôi từng là kẻ trộm, nhưng giờ đã\n"
-    .string "hoàn lương làm TRAINER.$"
+    .string "hoàn lương làm huấn luyện viên.$"
 
 CinnabarIsland_Gym_Text_QuinnDefeat::
     .string "Tôi đầu hàng!$"
@@ -75,7 +75,7 @@ CinnabarIsland_Gym_Text_AveryPostBattle::
     .string "để cậu hiểu được.$"
 
 CinnabarIsland_Gym_Text_RamonIntro::
-    .string "Tôi thích dùng POKéMON hệ FIRE.\n"
+    .string "Tôi thích dùng POKéMON hệ LỬA.\n"
     .string "Đơn giản vậy thôi.$"
 
 CinnabarIsland_Gym_Text_RamonDefeat::
@@ -87,13 +87,13 @@ CinnabarIsland_Gym_Text_RamonPostBattle::
 
 CinnabarIsland_Gym_Text_DerekIntro::
     .string "Tôi biết vì sao AUGUSTE trở thành\n"
-    .string "TRAINER.$"
+    .string "Huấn luyện viên.$"
 
 CinnabarIsland_Gym_Text_DerekDefeat::
     .string "Ối!$"
 
 CinnabarIsland_Gym_Text_DerekPostBattle::
-    .string "LEADER AUGUSTE của chúng tôi từng\n"
+    .string "THỦ LĨNH AUGUSTE của chúng tôi từng\n"
     .string "lạc trong núi rất lâu.\p"
     .string "Đêm buông xuống thì một POKéMON\n"
     .string "chim lửa xuất hiện.\p"
@@ -109,8 +109,8 @@ CinnabarIsland_Gym_Text_DustyDefeat::
     .string "Nóng quá!$"
 
 CinnabarIsland_Gym_Text_DustyPostBattle::
-    .string "PONYTA, NINETALES…\n"
-    .string "Đó là những POKéMON FIRE nổi tiếng.$"
+    .string "PONYTA, FEUNARD…\n"
+    .string "Đó là những POKéMON LỬA nổi tiếng.$"
 
 CinnabarIsland_Gym_Text_ZacIntro::
     .string "Lửa yếu trước H2O.$"
@@ -122,13 +122,13 @@ CinnabarIsland_Gym_Text_ZacDefeat::
 CinnabarIsland_Gym_Text_ZacPostBattle::
     .string "Nước thắng lửa, dĩ nhiên rồi.\p"
     .string "Nhưng lửa làm tan băng, nên hệ\n"
-    .string "FIRE thắng POKéMON hệ ICE.$"
+    .string "LỬA thắng POKéMON hệ BĂNG.$"
 
 CinnabarIsland_Gym_Text_GymGuyAdvice::
     .string "Này!\n"
     .string "Nhà vô địch tương lai!\p"
     .string "AUGUSTE nóng tính là cao thủ\n"
-    .string "POKéMON FIRE.\p"
+    .string "POKéMON LỬA.\p"
     .string "Dội nước dập tắt khí thế ông ấy đi!\p"
     .string "Cậu nên mang theo vài\n"
     .string "BURN HEAL nữa.$"
@@ -138,40 +138,40 @@ CinnabarIsland_Gym_Text_GymGuyPostVictory::
     .string "Cậu hạ được kẻ nóng nảy đó rồi!$"
 
 CinnabarIsland_Gym_Text_GymStatue::
-    .string "GYM POKéMON CINNABAR\n"
-    .string "LEADER: AUGUSTE\p"
-    .string "TRAINER CHIẾN THẮNG:\n"
+    .string "PHÒNG GYM CRAMOIS'ÎLE\n"
+    .string "THỦ LĨNH: AUGUSTE\p"
+    .string "Huấn luyện viên CHIẾN THẮNG:\n"
     .string "{RIVAL}$"
 
 CinnabarIsland_Gym_Text_GymStatuePlayerWon::
-    .string "GYM POKéMON CINNABAR\n"
-    .string "LEADER: AUGUSTE\p"
-    .string "TRAINER CHIẾN THẮNG:\n"
+    .string "PHÒNG GYM CRAMOIS'ÎLE\n"
+    .string "THỦ LĨNH: AUGUSTE\p"
+    .string "Huấn luyện viên CHIẾN THẮNG:\n"
     .string "{RIVAL}, {PLAYER}$"
 
 CinnabarIsland_Gym_Text_PokemonQuizRules::
     .string "Đố vui POKéMON!\p"
     .string "Đáp đúng thì cửa sang phòng kế\n"
     .string "tiếp sẽ mở.\p"
-    .string "Đáp sai thì đấu với TRAINER!\p"
+    .string "Đáp sai thì đấu với huấn luyện viên!\p"
     .string "Nếu muốn dành POKéMON cho\n"
-    .string "GYM LEADER…\p"
+    .string "THỦ LĨNH GYM…\p"
     .string "Thì hãy đáp đúng!\n"
     .string "Bắt đầu nào!$"
 
 CinnabarIsland_Gym_Text_QuizQuestion1::
-    .string "CATERPIE tiến hóa thành METAPOD?$"
+    .string "CHENIPAN tiến hóa thành CHRYSACIER?$"
 
 CinnabarIsland_Gym_Text_QuizQuestion2::
-    .string "Có chín BADGE POKéMON LEAGUE\n"
+    .string "Có chín huy hiệu LIGUE POKéMON\n"
     .string "được công nhận?$"
 
 CinnabarIsland_Gym_Text_QuizQuestion3::
-    .string "POLIWAG tiến hóa ba lần?$"
+    .string "PTITARD tiến hóa ba lần?$"
 
 CinnabarIsland_Gym_Text_QuizQuestion4::
     .string "Chiêu điện có hiệu quả với\n"
-    .string "POKéMON hệ GROUND không?$"
+    .string "POKéMON hệ ĐẤT không?$"
 
 CinnabarIsland_Gym_Text_QuizQuestion5::
     .string "POKéMON cùng loài cùng cấp độ\n"

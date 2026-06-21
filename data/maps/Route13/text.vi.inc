@@ -3,7 +3,7 @@ Route13_Text_SebastianIntro::
     .string "với cậu đấy!$"
 
 Route13_Text_SebastianDefeat::
-    .string "Bộ đôi PIDGEY và PIDGEOTTO\n"
+    .string "Bộ đôi ROUCOOL và ROUCOUPS\n"
     .string "của tôi thua sao?$"
 
 Route13_Text_SebastianPostBattle::
@@ -18,18 +18,18 @@ Route13_Text_SusieDefeat::
     .string "Tôi thua rồi!$"
 
 Route13_Text_SusiePostBattle::
-    .string "Tôi muốn thành TRAINER giỏi.\n"
+    .string "Tôi muốn thành huấn luyện viên giỏi.\n"
     .string "Tôi sẽ luyện tập chăm chỉ, xem nhé.$"
 
 Route13_Text_ValerieIntro::
     .string "Ồ!\n"
-    .string "BADGES của cậu ngầu quá!$"
+    .string "Huy hiệu của cậu ngầu quá!$"
 
 Route13_Text_ValerieDefeat::
     .string "Chưa đủ đâu!$"
 
 Route13_Text_ValeriePostBattle::
-    .string "Cậu lấy BADGES đó từ các GYM\n"
+    .string "Cậu lấy huy hiệu đó từ các GYM\n"
     .string "LEADERS. Tôi biết mà!$"
 
 Route13_Text_GwenIntro::
@@ -65,7 +65,7 @@ Route13_Text_PerryDefeat::
 
 Route13_Text_PerryPostBattle::
     .string "Tôi thua rồi.\n"
-    .string "Chắc tôi sẽ FLY về nhà thôi.$"
+    .string "Chắc tôi sẽ BAY về nhà thôi.$"
 
 Route13_Text_LolaIntro::
     .string "Được thôi, tôi sẽ chơi với cậu, cưng à.$"
@@ -109,19 +109,19 @@ Route13_Text_RobertDefeat::
     .string "Hết sức rồi!$"
 
 Route13_Text_RobertPostBattle::
-    .string "Ước gì tôi bay được như PIDGEY\n"
-    .string "và PIDGEOTTO…$"
+    .string "Ước gì tôi bay được như ROUCOOL\n"
+    .string "và ROUCOUPS…$"
 
 Route13_Text_LookToLeftOfThatPost::
-    .string "MẸO CHO TRAINER\p"
+    .string "MẸO CHO huấn luyện viên\p"
     .string "Nhìn này, nhìn này!\n"
     .string "Nhìn bên trái cột đó kìa!$"
 
 Route13_Text_SelectToSwitchItems::
-    .string "MẸO CHO TRAINER\p"
+    .string "MẸO CHO huấn luyện viên\p"
     .string "Dùng SELECT để đổi vật phẩm\n"
     .string "trong cửa sổ ITEMS.$"
 
 Route13_Text_RouteSign::
-    .string "ROUTE 13\n"
+    .string "Đường 13\n"
     .string "Bắc tới SILENCE BRIDGE$"

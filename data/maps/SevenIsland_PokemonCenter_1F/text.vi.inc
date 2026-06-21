@@ -15,4 +15,4 @@ SevenIsland_PokemonCenter_1F_Text_DidYouRideSeagallopHere::
 
 SevenIsland_PokemonCenter_1F_Text_CheckOutTrainerTower::
     .string "Nếu bạn tự tin, bạn nên ghé\n"
-    .string "thử TRAINER TOWER.$"
+    .string "thử TOUR DRESSEUR.$"

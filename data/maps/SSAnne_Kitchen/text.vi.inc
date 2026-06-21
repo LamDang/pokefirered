@@ -4,7 +4,7 @@ SSAnne_Kitchen_Text_BusyOutOfTheWay::
     .string "Tránh ra nào!$"
 
 SSAnne_Kitchen_Text_SawOddBerryInTrash::
-    .string "Tôi thấy quả BERRY lạ trong thùng rác.\n"
+    .string "Tôi thấy quả QUẢ lạ trong thùng rác.\n"
     .string "Không biết đó là gì nhỉ?$"
 
 SSAnne_Kitchen_Text_SoBusyImDizzy::

@@ -1,5 +1,5 @@
 CinnabarIsland_PokemonLab_ResearchRoom_Text_EeveeCanEvolveIntroThreeMons::
-    .string "EEVEE có thể tiến hóa thành một\n"
+    .string "ÉVOLI có thể tiến hóa thành một\n"
     .string "trong ba loại POKéMON.$"
 
 CinnabarIsland_PokemonLab_ResearchRoom_Text_LegendaryBirdEmail::

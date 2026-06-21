@@ -33,7 +33,7 @@ SevenIsland_SevaultCanyon_Entrance_Text_NicolasDefeat::
     .string "Ờ-hữm…$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_NicolasPostBattle::
-    .string "Mấy TRAINER từ phố như cậu,\n"
+    .string "Mấy huấn luyện viên từ phố như cậu,\n"
     .string "đúng là rất cứng cựa.\p"
     .string "Cậu sẽ tới THÁP chứ,\n"
     .string "phải không?$"
@@ -44,7 +44,7 @@ SevenIsland_SevaultCanyon_Entrance_Text_MadelineIntro::
 
 SevenIsland_SevaultCanyon_Entrance_Text_MadelineDefeat::
     .string "Cậu có vẻ không phải một\n"
-    .string "TRAINER có vấn đề.$"
+    .string "Huấn luyện viên có vấn đề.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MadelinePostBattle::
     .string "Nếu cậu đối xử tử tế với\n"
@@ -88,5 +88,5 @@ SevenIsland_SevaultCanyon_Entrance_Text_JonNotEnoughMons::
 
 SevenIsland_SevaultCanyon_Entrance_Text_RouteSign::
     .string "LỐI VÀO HẺM NÚI SEVAULT\p"
-    .string "Đề nghị các TRAINER không làm\n"
+    .string "Đề nghị các huấn luyện viên không làm\n"
     .string "hư hại cây cối trong HẺM NÚI.$"

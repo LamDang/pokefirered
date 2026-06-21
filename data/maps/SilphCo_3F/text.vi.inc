@@ -1,5 +1,5 @@
 SilphCo_3F_Text_WhatAmIToDo::
-    .string "Tôi làm việc cho SILPH CO.\n"
+    .string "Tôi làm việc cho SILPH SARL\n"
     .string "Giờ tôi phải làm sao đây?$"
 
 SilphCo_3F_Text_YouAndYourMonsSavedUs::
@@ -18,7 +18,7 @@ SilphCo_3F_Text_GruntPostBattle::
 
 SilphCo_3F_Text_JoseIntro::
     .string "Tôi ủng hộ TEAM ROCKET hơn là\n"
-    .string "ủng hộ SILPH CO. đấy!$"
+    .string "ủng hộ SILPH SARL đấy!$"
 
 SilphCo_3F_Text_JoseDefeat::
     .string "Cậu hạ tôi thật rồi!$"
@@ -29,5 +29,5 @@ SilphCo_3F_Text_JosePostBattle::
     .string "họ sẽ cho tôi nghiên cứu POKéMON.$"
 
 SilphCo_3F_Text_FloorSign::
-    .string "TRỤ SỞ CHÍNH SILPH CO.\n"
+    .string "TRỤ SỞ CHÍNH SILPH SARL\n"
     .string "Tầng 3$"

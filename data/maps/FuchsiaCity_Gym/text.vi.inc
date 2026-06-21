@@ -15,19 +15,19 @@ FuchsiaCity_Gym_Text_KogaDefeat::
     .string "Hừm!\n"
     .string "Ngươi đã chứng tỏ bản lĩnh!\p"
     .string "Đây!\n"
-    .string "Hãy nhận lấy SOULBADGE!$"
+    .string "Hãy nhận lấy BADGE ÂME!$"
 
 FuchsiaCity_Gym_Text_KogaPostBattle::
-    .string "Khi trúng TOXIC, một POKéMON sẽ\n"
+    .string "Khi trúng ĐỘC, một POKéMON sẽ\n"
     .string "ngày càng khổ sở hơn.\p"
     .string "Nó chịu sát thương tăng dần khi\n"
     .string "trận đấu kéo dài!\p"
     .string "Chắc chắn sẽ khiến địch khiếp sợ!$"
 
 FuchsiaCity_Gym_Text_KogaExplainSoulBadge::
-    .string "Giờ có SOULBADGE rồi, PHÒNG THỦ\n"
+    .string "Giờ có BADGE ÂME rồi, PHÒNG THỦ\n"
     .string "của POKéMON ngươi sẽ tăng lên.\p"
-    .string "Nó còn cho phép dùng SURF ngoài\n"
+    .string "Nó còn cho phép dùng SÓNG ngoài\n"
     .string "trận đấu.\p"
     .string "À!\n"
     .string "Nhận luôn cái này nữa!$"
@@ -38,7 +38,7 @@ FuchsiaCity_Gym_Text_ReceivedTM06FromKoga::
 
 FuchsiaCity_Gym_Text_KogaExplainTM06::
     .string "Ẩn bên trong TM06 đó chính là\n"
-    .string "TOXIC!\p"
+    .string "ĐỘC!\p"
     .string "Đây là tuyệt kỹ bí truyền có từ\n"
     .string "khoảng bốn trăm năm trước.$"
 
@@ -89,7 +89,7 @@ FuchsiaCity_Gym_Text_NatePostBattle::
 FuchsiaCity_Gym_Text_PhilIntro::
     .string "Đứng yên đó!\p"
     .string "Mấy bức tường vô hình trứ danh của\n"
-    .string "FUCHSIA GYM làm cậu bực mình hả?$"
+    .string "PHÒNG GYM PARMANIE làm cậu bực mình hả?$"
 
 FuchsiaCity_Gym_Text_PhilDefeat::
     .string "Ối!\n"
@@ -131,7 +131,7 @@ FuchsiaCity_Gym_Text_ShawnPostBattle::
 FuchsiaCity_Gym_Text_GymGuyAdvice::
     .string "Này!\n"
     .string "Nhà vô địch tương lai!\p"
-    .string "FUCHSIA GYM là nơi đầy mưu mẹo.\n"
+    .string "PHÒNG GYM PARMANIE là nơi đầy mưu mẹo.\n"
     .string "Nó chằng chịt tường vô hình!\p"
     .string "KOGA trông có vẻ gần, nhưng bị\n"
     .string "chặn lại đấy.\p"
@@ -143,13 +143,13 @@ FuchsiaCity_Gym_Text_GymGuyPostVictory::
     .string "khiến người ta sợ, đến tận giờ!$"
 
 FuchsiaCity_Gym_Text_GymStatue::
-    .string "FUCHSIA POKéMON GYM\n"
-    .string "LEADER: KOGA\p"
+    .string "PHÒNG GYM PARMANIE\n"
+    .string "THỦ LĨNH: KOGA\p"
     .string "HUẤN LUYỆN VIÊN THẮNG CUỘC:\n"
     .string "{RIVAL}$"
 
 FuchsiaCity_Gym_Text_GymStatuePlayerWon::
-    .string "FUCHSIA POKéMON GYM\n"
-    .string "LEADER: KOGA\p"
+    .string "PHÒNG GYM PARMANIE\n"
+    .string "THỦ LĨNH: KOGA\p"
     .string "HUẤN LUYỆN VIÊN THẮNG CUỘC:\n"
     .string "{RIVAL}, {PLAYER}$"

@@ -11,7 +11,7 @@ gNameChoice_Leaf::
     .string "LEAF$"
 
 gNameChoice_Fire::
-    .string "FIRE$"
+    .string "LỬA$"
 
 gNameChoice_Gary::
     .string "GARY$"

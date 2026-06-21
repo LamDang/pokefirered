@@ -41,7 +41,7 @@ SilphCo_2F_Text_Grunt2Defeat::
     .string "Tôi sảy chân rồi!$"
 
 SilphCo_2F_Text_Grunt2PostBattle::
-    .string "SILPH CO. sẽ về tay\n"
+    .string "SILPH SARL sẽ về tay\n"
     .string "TEAM ROCKET!$"
 
 Text_ThunderWaveTeach::
@@ -50,18 +50,18 @@ Text_ThunderWaveTeach::
     .string "Ồ, cậu không thuộc TEAM ROCKET.\n"
     .string "Xin lỗi, tôi cứ tưởng…\p"
     .string "Cậu tha lỗi cho tôi nếu tôi dạy\n"
-    .string "cậu chiêu THUNDER WAVE nhé?$"
+    .string "cậu chiêu SÓNG ĐIỆN nhé?$"
 
 Text_ThunderWaveDeclined::
     .string "Ồ…\n"
-    .string "Nhưng THUNDER WAVE tiện lắm…$"
+    .string "Nhưng SÓNG ĐIỆN tiện lắm…$"
 
 Text_ThunderWaveWhichMon::
-    .string "Tôi nên dạy THUNDER WAVE cho\n"
+    .string "Tôi nên dạy SÓNG ĐIỆN cho\n"
     .string "POKéMON nào đây?$"
 
 Text_ThunderWaveTaught::
-    .string "THUNDER WAVE gây tê liệt cho\n"
+    .string "SÓNG ĐIỆN gây tê liệt cho\n"
     .string "POKéMON đối phương.\p"
     .string "POKéMON bị tê liệt có thể không\n"
     .string "cử động được khi đấu.\p"
@@ -69,5 +69,5 @@ Text_ThunderWaveTaught::
     .string "vô hiệu với vài POKéMON.$"
 
 SilphCo_2F_Text_FloorSign::
-    .string "TRỤ SỞ CHÍNH SILPH CO.\n"
+    .string "TRỤ SỞ CHÍNH SILPH SARL\n"
     .string "Tầng 2$"

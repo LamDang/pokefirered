@@ -1,5 +1,5 @@
 Text_OnlySkilledTrainersAllowedThrough::
-	.string "Chỉ những TRAINER thực sự giỏi\n"
+	.string "Chỉ những huấn luyện viên thực sự giỏi\n"
 	.string "mới được phép đi qua.\p"
 	.string "Bạn vẫn chưa có {STR_VAR_1}\n"
 	.string "đâu!$"
@@ -18,7 +18,7 @@ Text_OnlyPassWithBadgeDontHaveYet::
 	.string "Bạn vẫn chưa có {STR_VAR_1}\n"
 	.string "đâu.\p"
 	.string "Phải có nó mới đến được\n"
-	.string "POKéMON LEAGUE.$"
+	.string "LIGUE POKéMON.$"
 
 Text_OnlyPassWithBadgeOhGoAhead::
 	.string "Bạn chỉ qua được đây nếu có\n"

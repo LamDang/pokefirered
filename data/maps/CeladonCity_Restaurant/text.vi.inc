@@ -9,7 +9,7 @@ CeladonCity_Restaurant_Text_OftenGoToDrugstore::
 
 CeladonCity_Restaurant_Text_PsstBasementUnderGameCorner::
     .string "Suỵt! Nghe nói có tầng hầm dưới\n"
-    .string "GAME CORNER đấy.$"
+    .string "CASINO đấy.$"
 
 CeladonCity_Restaurant_Text_ManLostItAllAtSlots::
     .string "Nhồm nhoàm…\p"
@@ -25,7 +25,7 @@ CeladonCity_Restaurant_Text_TakeThisImBusted::
     .string "Tôi không cần cái này nữa!$"
 
 CeladonCity_Restaurant_Text_ReceivedCoinCaseFromMan::
-    .string "{PLAYER} nhận được COIN CASE\n"
+    .string "{PLAYER} nhận được HỘP XU\n"
     .string "từ người đàn ông.$"
 
 CeladonCity_Restaurant_Text_MakeRoomForThis::

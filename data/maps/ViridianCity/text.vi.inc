@@ -6,10 +6,10 @@ ViridianCity_Text_CanCarryMonsAnywhere::
 
 ViridianCity_Text_GymClosedWonderWhoLeaderIs::
     .string "POKéMON GYM này luôn đóng cửa.\p"
-    .string "Không biết ai là LEADER nhỉ?$"
+    .string "Không biết ai là THỦ LĨNH nhỉ?$"
 
 ViridianCity_Text_ViridiansGymLeaderReturned::
-    .string "LEADER của JADIELLE GYM đã về!$"
+    .string "THỦ LĨNH của PHÒNG GYM JADIELLE đã về!$"
 
 ViridianCity_Text_WantToKnowAboutCaterpillarMons::
     .string "Cậu muốn biết về hai loại\n"
@@ -22,7 +22,7 @@ ViridianCity_Text_ExplainCaterpieWeedle::
     .string "CHENIPAN không có độc,\n"
     .string "nhưng ASPICOT thì có.\p"
     .string "Coi chừng POKéMON của cậu bị\n"
-    .string "ASPICOT chích bằng POISON STING.$"
+    .string "ASPICOT chích bằng ĐỘC CHÂM.$"
 
 ViridianCity_Text_GrandpaHasntHadCoffeeYet::
     .string "Ôi, ông ơi!\n"
@@ -67,7 +67,7 @@ ViridianCity_Text_WatchThatToLearnBasics::
     .string "Nếu có gì cậu chưa hiểu,\n"
     .string "hãy xem cái đó.\p"
     .string "Nó sẽ dạy cậu những điều cơ bản\n"
-    .string "khi làm POKéMON TRAINER.$"
+    .string "khi làm POKéMON huấn luyện viên.$"
 
 ViridianCity_Text_WeakenMonsFirstToCatch::
     .string "Rồi, tôi uống cà phê xong rồi,\n"
@@ -104,22 +104,22 @@ ViridianCity_Text_CitySign::
     .string "Thiên Đường Xanh Vĩnh Cửu$"
 
 ViridianCity_Text_CatchMonsForEasierBattles::
-    .string "MẸO CHO TRAINER\p"
+    .string "MẸO CHO huấn luyện viên\p"
     .string "Bắt POKéMON và mở rộng\n"
     .string "bộ sưu tập của bạn.\p"
     .string "Càng có nhiều, càng dễ\n"
     .string "chiến đấu hơn.$"
 
 ViridianCity_Text_MovesLimitedByPP::
-    .string "MẸO CHO TRAINER\p"
+    .string "MẸO CHO huấn luyện viên\p"
     .string "Các chiêu thức của POKéMON bị\n"
     .string "giới hạn bởi POWER POINTS, PP.\p"
     .string "Để hồi PP, hãy cho POKéMON mệt\n"
-    .string "mỏi nghỉ ở POKéMON CENTER.$"
+    .string "mỏi nghỉ ở TRUNG TÂM POKéMON.$"
 
 ViridianCity_Text_GymSign::
-    .string "POKéMON GYM JADIELLE$"
+    .string "POKéMON PHÒNG GYM JADIELLE$"
 
 ViridianCity_Text_GymDoorsAreLocked::
-    .string "Cửa của JADIELLE GYM đang khóa…$"
+    .string "Cửa của PHÒNG GYM JADIELLE đang khóa…$"
 

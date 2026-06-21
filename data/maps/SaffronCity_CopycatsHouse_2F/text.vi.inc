@@ -24,13 +24,13 @@ Text_MimicTeach::
     .string "Cho tớ á?\n"
     .string "Cảm ơn nhé!\p"
     .string "Cậu biết gì không?\n"
-    .string "Tớ dạy được chiêu MIMIC đấy.$"
+    .string "Tớ dạy được chiêu BẮT CHƯỚC đấy.$"
 
 Text_MimicDeclined::
-    .string "Cậu không thích MIMIC à?$"
+    .string "Cậu không thích BẮT CHƯỚC à?$"
 
 Text_MimicWhichMon::
-    .string "Tớ rất thích MIMIC!\n"
+    .string "Tớ rất thích BẮT CHƯỚC!\n"
     .string "Ai sẽ học chiêu đó nào?$"
 
 Text_MimicTaughtMale::

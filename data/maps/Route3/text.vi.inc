@@ -26,8 +26,8 @@ Route3_Text_BenDefeat::
 
 Route3_Text_BenPostBattle::
     .string "Bạn có dùng PC ở POKéMON\n"
-    .string "CENTER để cất POKéMON không?\p"
-    .string "Mỗi BOX chứa được tối đa\n"
+    .string "TRUNG TÂM để cất POKéMON không?\p"
+    .string "Mỗi HỘP chứa được tối đa\n"
     .string "30 POKéMON.$"
 
 Route3_Text_JaniceIntro::
@@ -50,8 +50,8 @@ Route3_Text_GregDefeat::
     .string "thắng rồi!$"
 
 Route3_Text_GregPostBattle::
-    .string "Nếu BOX POKéMON trên PC đầy,\n"
-    .string "chỉ cần đổi sang BOX khác.$"
+    .string "Nếu HỘP POKéMON trên PC đầy,\n"
+    .string "chỉ cần đổi sang HỘP khác.$"
 
 Route3_Text_SallyIntro::
     .string "Ánh mắt bạn nhìn tôi…\n"
@@ -95,10 +95,10 @@ Route3_Text_RobinDefeat::
     .string "Chỉ có thế thôi à?$"
 
 Route3_Text_RobinPostBattle::
-    .string "ROUTE 4 nằm dưới chân\n"
+    .string "Đường 4 nằm dưới chân\n"
     .string "MONT SÉLÉNITE.$"
 
 Route3_Text_RouteSign::
-    .string "ROUTE 3\n"
+    .string "Đường 3\n"
     .string "MONT SÉLÉNITE PHÍA TRƯỚC$"
 

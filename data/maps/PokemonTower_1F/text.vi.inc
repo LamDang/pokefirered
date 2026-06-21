@@ -14,12 +14,12 @@ PokemonTower_1F_Text_ComeToPayRespectsGirl::
 
 PokemonTower_1F_Text_CameToPrayForDepartedClefairy::
     .string "Tôi đến cầu nguyện cho chú\n"
-    .string "CLEFAIRY thân yêu đã mất.\p"
+    .string "MÉLOFÉE thân yêu đã mất.\p"
     .string "Hức hức!\n"
     .string "Tôi đầm đìa nước mắt…$"
 
 PokemonTower_1F_Text_GrowlitheWhyDidYouDie::
-    .string "GROWLITHE của tôi…\n"
+    .string "CANINOS của tôi…\n"
     .string "Sao em lại ra đi?$"
 
 PokemonTower_1F_Text_SenseSpiritsUpToMischief::

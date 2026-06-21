@@ -21,8 +21,8 @@ PokemonTower_2F_Text_RivalVictory::
 
 PokemonTower_2F_Text_RivalPostBattle::
     .string "POKéDEX của cậu sao rồi?\n"
-    .string "Tớ vừa bắt được CUBONE!\p"
-    .string "Tớ tìm hoài chẳng thấy MAROWAK to.\n"
+    .string "Tớ vừa bắt được OSSELAIT!\p"
+    .string "Tớ tìm hoài chẳng thấy OSSATUEUR to.\n"
     .string "Chúng ở đâu nhỉ?\p"
     .string "Chắc chẳng còn con nào đâu!\p"
     .string "Thôi, tớ phải đi đây.\n"

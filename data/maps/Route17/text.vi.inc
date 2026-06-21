@@ -42,13 +42,13 @@ Route17_Text_BillyPostBattle::
     .string "Mày đi tìm phiêu lưu à?$"
 
 Route17_Text_NikolasIntro::
-    .string "Để VOLTORB giật điện mày nhé!$"
+    .string "Để VOLTORBE giật điện mày nhé!$"
 
 Route17_Text_NikolasDefeat::
     .string "Hết điện rồi!$"
 
 Route17_Text_NikolasPostBattle::
-    .string "Tao bắt VOLTORB ở NHÀ MÁY ĐIỆN\n"
+    .string "Tao bắt VOLTORBE ở NHÀ MÁY ĐIỆN\n"
     .string "bỏ hoang đấy.$"
 
 Route17_Text_ZeekIntro::

@@ -18,7 +18,7 @@ TwoIsland_JoyfulGameCorner_Text_PleaseHelpFindLostelle::
     .string "Hãy đi tìm ở ĐẢO BA giùm ta!$"
 
 TwoIsland_JoyfulGameCorner_Text_IsThisOnlyThreeIsland::
-    .string "Hả? GAME CORNER này là gì vậy?\n"
+    .string "Hả? CASINO này là gì vậy?\n"
     .string "Còn gì buồn hơn thế này nữa?\p"
     .string "Bọn hề đó…\p"
     .string "Chúng nói sẽ đợi ở đảo, vậy\n"
@@ -93,15 +93,15 @@ TwoIsland_JoyfulGameCorner_Text_OhThisIsFromBill::
     .string "Ta muốn tặng cháu cái này.$"
 
 TwoIsland_JoyfulGameCorner_Text_ReceivedMoonStoneFromLostellesDaddy::
-    .string "{PLAYER} nhận được MOON STONE\n"
+    .string "{PLAYER} nhận được ĐÁ MẶT TRĂNG\n"
     .string "từ ba của ROSALIE.$"
 
 TwoIsland_JoyfulGameCorner_Text_NotGoingToFitInBag::
-    .string "BAG của bạn không chứa thêm\n"
+    .string "TÚI của bạn không chứa thêm\n"
     .string "được gì nữa…$"
 
 TwoIsland_JoyfulGameCorner_Text_IllGetGameCornerRunning::
-    .string "Được rồi, ta sẽ cho GAME CORNER\n"
+    .string "Được rồi, ta sẽ cho CASINO\n"
     .string "hoạt động ngay.\p"
     .string "Cháu phải rủ bạn tới chơi\n"
     .string "nữa nhé.$"

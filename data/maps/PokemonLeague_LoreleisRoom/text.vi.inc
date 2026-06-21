@@ -1,5 +1,5 @@
 PokemonLeague_LoreleisRoom_Text_Intro::
-    .string "Chào mừng đến POKéMON LEAGUE.\p"
+    .string "Chào mừng đến LIGUE POKéMON.\p"
     .string "Ta là OLGA của TỨ THIÊN VƯƠNG.\p"
     .string "Không ai hơn ta khi nói về\n"
     .string "POKéMON hệ băng.\p"
@@ -10,7 +10,7 @@ PokemonLeague_LoreleisRoom_Text_Intro::
     .string "Sẵn sàng chưa?{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_LoreleisRoom_Text_RematchIntro::
-    .string "Chào mừng đến POKéMON LEAGUE.\p"
+    .string "Chào mừng đến LIGUE POKéMON.\p"
     .string "Ta, OLGA của TỨ THIÊN VƯƠNG,\n"
     .string "đã trở lại đây!\p"
     .string "Ngươi biết luật rồi đấy.\n"
@@ -29,4 +29,4 @@ PokemonLeague_LoreleisRoom_Text_PostBattle::
     .string "Ngươi giỏi hơn ta nghĩ đấy.\n"
     .string "Cứ đi tiếp đi.\p"
     .string "Ngươi mới chỉ nếm chút sức mạnh\n"
-    .string "của POKéMON LEAGUE thôi.$"
+    .string "của LIGUE POKéMON thôi.$"

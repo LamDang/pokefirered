@@ -8,7 +8,7 @@ PokedexRating_Text_SeenXOwnedY::
 	.string "hoàn thành là:\p"
 	.string "đã thấy {STR_VAR_1} POKéMON và\n"
 	.string "đã có {STR_VAR_2} POKéMON.\p"
-	.string "{FONT_NORMAL}Đánh giá của PROF. CHEN:$"
+	.string "{FONT_THƯỜNG}Đánh giá của PROF. CHEN:$"
 
 PokedexRating_Text_LessThan10::
 	.string "Cháu vẫn còn nhiều việc lắm.\p"
@@ -18,7 +18,7 @@ PokedexRating_Text_LessThan10::
 PokedexRating_Text_LessThan20::
 	.string "Có vẻ cháu đang đi\n"
 	.string "đúng hướng rồi đấy!\p"
-	.string "Ta đã đưa một trợ lý HM FLASH.\n"
+	.string "Ta đã đưa một trợ lý HM NHẢY NHẠ.\n"
 	.string "Nhớ đi lấy nó nhé!$"
 
 PokedexRating_Text_LessThan30::
@@ -37,7 +37,7 @@ PokedexRating_Text_LessThan50::
 	.string "POKéDEX của cháu đang tiến triển\n"
 	.string "khá tốt đấy!\p"
 	.string "Ta đã đưa một trợ lý chiếc\n"
-	.string "AMULET COIN. Nhớ đi lấy nhé!$"
+	.string "AMULET XU. Nhớ đi lấy nhé!$"
 
 PokedexRating_Text_LessThan60::
 	.string "À, cuối cùng cháu đã vượt mốc\n"

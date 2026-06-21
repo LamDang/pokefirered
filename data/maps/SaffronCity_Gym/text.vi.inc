@@ -13,7 +13,7 @@ SaffronCity_Gym_Text_SabrinaDefeat::
     .string "Ta thừa nhận, ta đã chưa cố gắng\n"
     .string "đủ để thắng.\p"
     .string "Chiến thắng đã giúp ngươi giành\n"
-    .string "MARSHBADGE.$"
+    .string "BADGE MARAIS.$"
 
 SaffronCity_Gym_Text_SabrinaPostBattle::
     .string "Năng lực thần giao không phải chỉ\n"
@@ -22,7 +22,7 @@ SaffronCity_Gym_Text_SabrinaPostBattle::
     .string "Chỉ là họ không nhận ra thôi.$"
 
 SaffronCity_Gym_Text_ExplainMarshBadgeTakeThis::
-    .string "MARSHBADGE khiến POKéMON tới\n"
+    .string "BADGE MARAIS khiến POKéMON tới\n"
     .string "Lv. 70 nghe lời ngươi.\p"
     .string "POKéMON mạnh hơn sẽ hóa hoang,\n"
     .string "phớt lờ lệnh ngươi khi đấu.\p"
@@ -35,12 +35,12 @@ SaffronCity_Gym_Text_ReceivedTM04FromSabrina::
     .string "MORGANE.$"
 
 SaffronCity_Gym_Text_ExplainTM04::
-    .string "TM04 là CALM MIND.\p"
+    .string "TM04 là TĨNH TÂM.\p"
     .string "Nó khiến POKéMON tập trung để\n"
     .string "tăng cả SP. ATK và SP. DEF.$"
 
 SaffronCity_Gym_Text_BagFullOfOtherItems::
-    .string "BAG của bạn đã đầy vật phẩm khác.$"
+    .string "TÚI của bạn đã đầy vật phẩm khác.$"
 
 SaffronCity_Gym_Text_AmandaIntro::
     .string "MORGANE trẻ hơn ta nhiều,\n"
@@ -62,7 +62,7 @@ SaffronCity_Gym_Text_JohanDefeat::
     .string "Ta không hề thấy trước điều này!$"
 
 SaffronCity_Gym_Text_JohanPostBattle::
-    .string "POKéMON hệ PSYCHIC chỉ sợ ma\n"
+    .string "POKéMON hệ TÂM LINH chỉ sợ ma\n"
     .string "và bọ thôi!$"
 
 SaffronCity_Gym_Text_StacyIntro::
@@ -75,7 +75,7 @@ SaffronCity_Gym_Text_StacyDefeat::
 
 SaffronCity_Gym_Text_StacyPostBattle::
     .string "Ta vẫn còn nhiều thứ phải học…\p"
-    .string "Ta phải thuần thục PSYCHIC và dạy\n"
+    .string "Ta phải thuần thục TÂM LINH và dạy\n"
     .string "nó cho POKéMON của ta…$"
 
 SaffronCity_Gym_Text_TyronIntro::
@@ -112,14 +112,14 @@ SaffronCity_Gym_Text_CameronDefeat::
 
 SaffronCity_Gym_Text_CameronPostBattle::
     .string "Từng có hai POKéMON GYM ở\n"
-    .string "SAFFRON.\p"
+    .string "SAFRANIA.\p"
     .string "Nhưng VÕ ĐƯỜNG bên cạnh đã mất\n"
     .string "tư cách GYM rồi.\p"
     .string "Bọn ta đè bẹp họ khi quyết định\n"
     .string "chỉ giữ lại một GYM.$"
 
 SaffronCity_Gym_Text_PrestonIntro::
-    .string "SAFFRON POKéMON GYM nổi tiếng về\n"
+    .string "PHÒNG GYM SAFRANIA nổi tiếng về\n"
     .string "huấn luyện nhà ngoại cảm.\p"
     .string "Ngươi muốn gặp MORGANE phải\n"
     .string "không? Ta biết mà!$"
@@ -136,8 +136,8 @@ SaffronCity_Gym_Text_GymGuyAdvice::
     .string "Nhà vô địch tương lai!\p"
     .string "POKéMON của MORGANE dùng năng lực\n"
     .string "thần giao thay vì sức mạnh.\p"
-    .string "POKéMON hệ FIGHTING đặc biệt yếu\n"
-    .string "trước POKéMON hệ PSYCHIC.\p"
+    .string "POKéMON hệ ĐẤU đặc biệt yếu\n"
+    .string "trước POKéMON hệ TÂM LINH.\p"
     .string "Chúng bị hạ trước khi kịp tung\n"
     .string "một cú đấm!$"
 
@@ -147,13 +147,13 @@ SaffronCity_Gym_Text_GymGuyPostVictory::
     .string "máy đánh bạc!$"
 
 SaffronCity_Gym_Text_GymStatue::
-    .string "SAFFRON POKéMON GYM\n"
+    .string "PHÒNG GYM SAFRANIA\n"
     .string "THỦ LĨNH: MORGANE\p"
-    .string "NHỮNG HLV CHIẾN THẮNG:\n"
+    .string "NHỮNG huấn luyện viên CHIẾN THẮNG:\n"
     .string "{RIVAL}$"
 
 SaffronCity_Gym_Text_GymStatuePlayerWon::
-    .string "SAFFRON POKéMON GYM\n"
+    .string "PHÒNG GYM SAFRANIA\n"
     .string "THỦ LĨNH: MORGANE\p"
-    .string "NHỮNG HLV CHIẾN THẮNG:\n"
+    .string "NHỮNG huấn luyện viên CHIẾN THẮNG:\n"
     .string "{RIVAL}, {PLAYER}$"

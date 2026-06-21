@@ -78,7 +78,7 @@ Route25_SeaCottage_Text_YouveGotTooMuchStuff::
     .string "Bạn mang quá nhiều đồ rồi!$"
 
 Route25_SeaCottage_Text_SSAnnePartyYouGoInstead::
-    .string "Du thuyền S.S. ANNE đang ở\n"
+    .string "Du thuyền OCÉANE đang ở\n"
     .string "CARMIN SUR MER.\p"
     .string "Nghe nói trên đó cũng có rất nhiều\n"
     .string "HUẤN LUYỆN VIÊN nữa.\p"

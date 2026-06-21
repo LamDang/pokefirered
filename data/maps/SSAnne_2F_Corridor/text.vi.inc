@@ -2,7 +2,7 @@ SSAnne_2F_Corridor_Text_ThisShipIsLuxuryLiner::
     .string "Con tàu này là du thuyền sang trọng\n"
     .string "cho các HUẤN LUYỆN VIÊN khắp nơi!\p"
     .string "Mỗi khi cập cảng, bọn tôi tổ chức\n"
-    .string "tiệc với các HLV được mời.$"
+    .string "tiệc với các huấn luyện viên được mời.$"
 
 SSAnne_2F_Corridor_Text_RivalIntro::
     .string "{RIVAL}: Chào cậu!\n"
@@ -28,9 +28,9 @@ SSAnne_2F_Corridor_Text_RivalVictory::
 
 SSAnne_2F_Corridor_Text_RivalPostBattle::
     .string "{RIVAL}: Tớ nghe nói trên tàu có\n"
-    .string "một bậc thầy về chiêu CUT.\p"
+    .string "một bậc thầy về chiêu CẮT.\p"
     .string "Hóa ra chỉ là ông già say sóng!\p"
-    .string "Bản thân CUT thì rất hữu dụng.\n"
+    .string "Bản thân CẮT thì rất hữu dụng.\n"
     .string "Ừ, nó sẽ tiện lắm đấy.\p"
     .string "Cậu cũng nên đi gặp ông ấy đi.\n"
     .string "Hẹn gặp lại!$"

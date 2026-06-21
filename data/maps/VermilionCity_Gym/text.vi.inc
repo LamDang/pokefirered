@@ -18,7 +18,7 @@ VermilionCity_Gym_Text_LtSurgePostBattle::
 VermilionCity_Gym_Text_ExplainThunderBadgeTakeThis::
     .string "Huy hiệu SÉT làm tăng TỐC ĐỘ\n"
     .string "của POKéMON mày!\p"
-    .string "Nó còn cho POKéMON mày dùng FLY\n"
+    .string "Nó còn cho POKéMON mày dùng BAY\n"
     .string "nhanh như chớp bất kỳ lúc nào!\p"
     .string "Mày đặc biệt đó, nhóc!\n"
     .string "Cầm lấy này!$"
@@ -28,11 +28,11 @@ VermilionCity_Gym_Text_ReceivedTM34FromLtSurge::
     .string "từ MAJOR BOB.$"
 
 VermilionCity_Gym_Text_ExplainTM34::
-    .string "TM34 chứa SHOCK WAVE!\p"
+    .string "TM34 chứa SÓNG ĐIỆN!\p"
     .string "Dạy nó cho một POKéMON hệ ĐIỆN!$"
 
 VermilionCity_Gym_Text_MakeRoomInYourBag::
-    .string "Ê nhóc, dọn trống chỗ trong BAG đi!$"
+    .string "Ê nhóc, dọn trống chỗ trong TÚI đi!$"
 
 VermilionCity_Gym_Text_LtSurgeDefeat::
     .string "Đúng là sốc thật!\p"
@@ -102,13 +102,13 @@ VermilionCity_Gym_Text_GymGuyPostVictory::
     .string "Trận đó nảy lửa thật!$"
 
 VermilionCity_Gym_Text_GymStatue::
-    .string "GYM POKéMON VERMILION\n"
+    .string "PHÒNG GYM CARMIN SUR MER\n"
     .string "LÃNH ĐẠO: MAJOR BOB\p"
     .string "HUẤN LUYỆN VIÊN THẮNG:\n"
     .string "{RIVAL}$"
 
 VermilionCity_Gym_Text_GymStatuePlayerWon::
-    .string "GYM POKéMON VERMILION\n"
+    .string "PHÒNG GYM CARMIN SUR MER\n"
     .string "LÃNH ĐẠO: MAJOR BOB\p"
     .string "HUẤN LUYỆN VIÊN THẮNG:\n"
     .string "{RIVAL}, {PLAYER}$"

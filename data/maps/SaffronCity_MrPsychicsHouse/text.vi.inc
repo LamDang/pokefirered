@@ -4,11 +4,11 @@ SaffronCity_MrPsychicsHouse_Text_YouWantedThis::
 
 SaffronCity_MrPsychicsHouse_Text_ReceivedTM29FromMrPsychic::
     .string "{PLAYER} đã nhận TM29\n"
-    .string "từ MR. PSYCHIC.$"
+    .string "từ MR. TÂM LINH.$"
 
 SaffronCity_MrPsychicsHouse_Text_ExplainTM29::
     .string "Cậu biết rồi đúng không?\n"
-    .string "TM29 là PSYCHIC.\p"
+    .string "TM29 là TÂM LINH.\p"
     .string "Đây là chiêu có thể làm giảm\n"
     .string "chỉ số đặc biệt của đối thủ.$"
 

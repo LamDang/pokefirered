@@ -12,7 +12,7 @@ LavenderTown_Mart_Text_DidYouBuyRevives::
     .string "Nó hồi sinh POKéMON bị ngất đấy!$"
 
 LavenderTown_Mart_Text_TrainerDuosCanChallengeYou::
-    .string "Đôi khi, một cặp đôi TRAINER sẽ\n"
+    .string "Đôi khi, một cặp đôi huấn luyện viên sẽ\n"
     .string "thách đấu bạn bằng hai POKéMON\l"
     .string "cùng một lúc.\p"
     .string "Khi đó, bạn cũng phải tung ra\n"

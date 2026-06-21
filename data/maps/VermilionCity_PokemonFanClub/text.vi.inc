@@ -8,21 +8,21 @@ VermilionCity_PokemonFanClub_Text_PikachuTwiceAsCute::
     .string "con đó cơ!$"
 
 VermilionCity_PokemonFanClub_Text_AdoreMySeel::
-    .string "Tớ mê tít con SEEL của mình!\n"
+    .string "Tớ mê tít con OTARIA của mình!\n"
     .string "Nó dễ thương lắm!\p"
     .string "Nó kêu “Kyuuuh” mỗi khi tớ\n"
     .string "ôm nó đấy!$"
 
 VermilionCity_PokemonFanClub_Text_SeelFarMoreAttractive::
     .string "Ôi trời ơi!\p"
-    .string "SEEL của tớ còn cuốn hút hơn nhiều.\n"
+    .string "OTARIA của tớ còn cuốn hút hơn nhiều.\n"
     .string "Phải gấp đôi ấy chứ.$"
 
 VermilionCity_PokemonFanClub_Text_Pikachu::
     .string "PIKACHU: Chu! Pikachu!$"
 
 VermilionCity_PokemonFanClub_Text_Seel::
-    .string "SEEL: Kyuoo!$"
+    .string "OTARIA: Kyuoo!$"
 
 VermilionCity_PokemonFanClub_Text_DidYouComeToHearAboutMyMons::
     .string "Tôi là chủ tịch CLB POKéMON đấy!\p"
@@ -37,7 +37,7 @@ VermilionCity_PokemonFanClub_Text_DidYouComeToHearAboutMyMons::
 VermilionCity_PokemonFanClub_Text_ChairmansStory::
     .string "Tốt lắm!\n"
     .string "Vậy thì nghe đây!\p"
-    .string "Con RAPIDASH yêu quý của tôi…\p"
+    .string "Con GALOPA yêu quý của tôi…\p"
     .string "Nó…dễ thương…đáng yêu…thông minh… \n"
     .string "lại…tuyệt vời…cháu thấy vậy chứ?…\l"
     .string "ồ phải…nó…lộng lẫy…\l"
@@ -59,7 +59,7 @@ VermilionCity_PokemonFanClub_Text_ExplainBikeVoucher::
     .string "CỬA HÀNG XE ĐẠP ở AZURIA.\p"
     .string "Đổi nó lấy một chiếc XE ĐẠP\n"
     .string "hoàn toàn miễn phí!\p"
-    .string "Đừng lo, con FEAROW yêu quý của tôi\n"
+    .string "Đừng lo, con RAPASDEPIC yêu quý của tôi\n"
     .string "sẽ BAY đưa tôi đến bất cứ đâu.\p"
     .string "Nên tôi chẳng cần XE ĐẠP đâu.\p"
     .string "Mong cháu thích đạp xe!$"

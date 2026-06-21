@@ -89,7 +89,7 @@ CeruleanCity_Text_YouCanCutDownSmallTrees::
     .string "vòng qua được.$"
 
 CeruleanCity_Text_IfSlowbroWasntThereCouldCutTree::
-    .string "Nếu con SLOWBRO không ở đó, cậu\n"
+    .string "Nếu con FLAGADOSS không ở đó, cậu\n"
     .string "đã CHẶT được cái cây nhỏ rồi.\p"
     .string "Như vậy cậu có thể qua\n"
     .string "phía bên kia.\p"
@@ -108,39 +108,39 @@ CeruleanCity_Text_PeopleHereWereRobbed::
     .string "khó mà đối phó với bọn ROCKET!$"
 
 CeruleanCity_Text_SlowbroUseSonicboom::
-    .string "Được! SLOWBRO!\n"
-    .string "Dùng SONICBOOM!$"
+    .string "Được! FLAGADOSS!\n"
+    .string "Dùng ÂM THANH!$"
 
 CeruleanCity_Text_SlowbroPayAttention::
-    .string "Thôi nào, SLOWBRO, tập trung vào!$"
+    .string "Thôi nào, FLAGADOSS, tập trung vào!$"
 
 CeruleanCity_Text_SlowbroPunch::
-    .string "SLOWBRO, đấm!$"
+    .string "FLAGADOSS, đấm!$"
 
 CeruleanCity_Text_NoYouBlewItAgain::
     .string "Không!\n"
     .string "Mày lại làm hỏng rồi!$"
 
 CeruleanCity_Text_SlowbroWithdraw::
-    .string "SLOWBRO, RÚT VỀ!$"
+    .string "FLAGADOSS, RÚT VỀ!$"
 
 CeruleanCity_Text_HardToControlMonsObedience::
     .string "Không! Sai rồi!\n"
     .string "Điều khiển POKéMON khó thật!\p"
     .string "Sự vâng lời của POKéMON tùy thuộc\n"
-    .string "vào khả năng của cậu khi làm HLV.$"
+    .string "vào khả năng của cậu khi làm huấn luyện viên.$"
 
 CeruleanCity_Text_SlowbroTookSnooze::
-    .string "SLOWBRO ngủ gật mất rồi…$"
+    .string "FLAGADOSS ngủ gật mất rồi…$"
 
 CeruleanCity_Text_SlowbroLoafingAround::
-    .string "SLOWBRO đang lười nhác…$"
+    .string "FLAGADOSS đang lười nhác…$"
 
 CeruleanCity_Text_SlowbroTurnedAway::
-    .string "SLOWBRO quay mặt đi…$"
+    .string "FLAGADOSS quay mặt đi…$"
 
 CeruleanCity_Text_SlowbroIgnoredOrders::
-    .string "SLOWBRO phớt lờ mệnh lệnh…$"
+    .string "FLAGADOSS phớt lờ mệnh lệnh…$"
 
 CeruleanCity_Text_WantBrightRedBicycle::
     .string "Tớ muốn một chiếc xe đạp đỏ tươi.\p"
@@ -148,24 +148,24 @@ CeruleanCity_Text_WantBrightRedBicycle::
     .string "không bị dơ.$"
 
 CeruleanCity_Text_ThisIsCeruleanCave::
-    .string "Đây là HANG CERULEAN.\p"
+    .string "Đây là GROTTE AZURÉE.\p"
     .string "POKéMON mạnh kinh khủng sống\n"
     .string "bên trong đó.\p"
-    .string "Phải là một HLV rất đặc biệt mới\n"
+    .string "Phải là một huấn luyện viên rất đặc biệt mới\n"
     .string "được phép vào bên trong đó.\p"
     .string "Trước hết cậu phải đủ mạnh để\n"
     .string "trở thành NHÀ VÔ ĐỊCH POKéMON\l"
-    .string "LEAGUE đã.\p"
+    .string "LIGUE đã.\p"
     .string "Và, cậu còn phải lập được\n"
     .string "một thành tích lớn nữa.$"
 
 CeruleanCity_Text_CitySign::
-    .string "THÀNH PHỐ CERULEAN\n"
+    .string "AZURIA\n"
     .string "Một Vầng Hào Quang Xanh Bí Ẩn\l"
     .string "Bao Quanh Nơi Này$"
 
 CeruleanCity_Text_TrainerTipsHeldItems::
-    .string "MẸO CHO HLV\p"
+    .string "MẸO CHO huấn luyện viên\p"
     .string "Có thể cho POKéMON cầm\n"
     .string "một vật phẩm.\p"
     .string "Một số vật phẩm còn có thể được\n"
@@ -176,7 +176,7 @@ CeruleanCity_Text_BikeShopSign::
     .string "TIỆM XE ĐẠP$"
 
 CeruleanCity_Text_GymSign::
-    .string "GYM POKéMON THÀNH PHỐ CERULEAN\n"
+    .string "PHÒNG GYM AZURIA\n"
     .string "ĐỘI TRƯỞNG: ONDINE\l"
     .string "Nàng Tiên Cá Cá Tính!$"
 

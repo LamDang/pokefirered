@@ -3,7 +3,7 @@ SaffronCity_PokemonCenter_1F_Text_GrowthRatesDifferBySpecies::
     .string "nhau tùy theo từng loài.$"
 
 SaffronCity_PokemonCenter_1F_Text_SilphCoVictimOfFame::
-    .string "SILPH CO. nổi tiếng khắp nơi.\p"
+    .string "SILPH SARL nổi tiếng khắp nơi.\p"
     .string "Nhưng chính danh tiếng đã hại nó -\n"
     .string "nó thu hút TEAM ROCKET.$"
 

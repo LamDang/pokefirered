@@ -35,7 +35,7 @@ SSAnne_CaptainsOffice_Text_SSAnneWillSetSailSoon::
     .string "THUYỀN TRƯỞNG: …Phù!\p"
     .string "Giờ tôi đã khỏi say sóng,\n"
     .string "chắc đã đến lúc rồi.\p"
-    .string "Tàu S.S. ANNE sắp nhổ neo!\p"
+    .string "Tàu OCÉANE sắp nhổ neo!\p"
     .string "Tạm biệt, hẹn ngày trở lại\n"
     .string "CARMIN SUR MER!$"
 

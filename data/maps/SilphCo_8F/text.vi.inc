@@ -37,7 +37,7 @@ SilphCo_8F_Text_Grunt2PostBattle::
     .string "Tôi để các anh em tôi xử cậu.$"
 
 SilphCo_8F_Text_FloorSign::
-    .string "TRỤ SỞ CHÍNH SILPH CO.\n"
+    .string "TRỤ SỞ CHÍNH SILPH SARL\n"
     .string "Tầng 8$"
 
 SilphCo_8F_Text_ToRocketBossMonsAreTools::

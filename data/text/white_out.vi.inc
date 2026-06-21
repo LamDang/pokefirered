@@ -9,7 +9,7 @@ Text_MonsHealedShouldBuyPotions::
 	.string "cạn kiệt, hãy đến gặp chúng tôi.\p"
 	.string "Nếu định đi xa ngoài đồng,\n"
 	.string "bạn nên mua vài POTION\l"
-	.string "ở POKéMON MART.\p"
+	.string "ở CỬA HÀNG POKéMON.\p"
 	.string "Chúc bạn xuất sắc nhé!$"
 
 Text_MonsHealed::
@@ -33,10 +33,10 @@ Text_MomExplainHPGetPotions::
 	.string "được đo bằng HP.\p"
 	.string "Nếu POKéMON mất hết HP,\n"
 	.string "con có thể hồi phục chúng ở\l"
-	.string "bất kỳ POKéMON CENTER nào.\p"
-	.string "Nếu định đi thật xa, TRAINER\n"
+	.string "bất kỳ TRUNG TÂM POKéMON nào.\p"
+	.string "Nếu định đi thật xa, huấn luyện viên\n"
 	.string "thông minh luôn dự trữ sẵn\l"
-	.string "POTION ở POKéMON MART.\p"
+	.string "POTION ở CỬA HÀNG POKéMON.\p"
 	.string "Hãy khiến mẹ tự hào, con yêu!\p"
 	.string "Giữ gìn sức khỏe nhé!$"
 

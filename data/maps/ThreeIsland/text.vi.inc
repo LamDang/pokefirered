@@ -158,7 +158,7 @@ ThreeIsland_Text_WouldntWantToSeeBikersHereAgain::
 
 ThreeIsland_Text_WhenDodouEvolvesGoingToPlayGame::
     .string "Tớ sẽ huấn luyện DODUO của tớ\n"
-    .string "ở RỪNG BERRY.\p"
+    .string "ở RỪNG QUẢ.\p"
     .string "Khi nó tiến hóa, tớ sẽ chơi\n"
     .string "một trò ở ĐẢO HAI.$"
 

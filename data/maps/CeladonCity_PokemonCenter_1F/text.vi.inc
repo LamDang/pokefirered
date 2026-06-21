@@ -6,9 +6,9 @@ CeladonCity_PokemonCenter_1F_Text_PokeFluteAwakensSleepingMons::
 
 CeladonCity_PokemonCenter_1F_Text_RodeHereFromFuchsia::
     .string "Tôi đạp xe từ PARMANIE đến đây.\p"
-    .string "ROUTE CYCLABLE toàn dốc lên,\n"
+    .string "Đường CYCLABLE toàn dốc lên,\n"
     .string "nên tôi mệt rã rời.$"
 
 CeladonCity_PokemonCenter_1F_Text_GoToCyclingRoadIfIHadBike::
     .string "Nếu có XE ĐẠP, tôi sẽ đến\n"
-    .string "ROUTE CYCLABLE!$"
+    .string "Đường CYCLABLE!$"

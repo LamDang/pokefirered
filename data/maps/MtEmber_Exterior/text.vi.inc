@@ -4,7 +4,7 @@ Text_ExplosionTeach::
     .string "Vụ nổ sẽ là dấu chấm hết cho\n"
     .string "tất cả chúng ta. Đáng sợ chứ?\p"
     .string "Nhân lúc đang sợ, cậu có muốn\n"
-    .string "tôi dạy chiêu EXPLOSION không?$"
+    .string "tôi dạy chiêu NỔ không?$"
 
 Text_ExplosionDeclined::
     .string "Ừ, cậu nói đúng.\n"
@@ -12,11 +12,11 @@ Text_ExplosionDeclined::
 
 Text_ExplosionWhichMon::
     .string "Cậu thật dũng cảm!\p"
-    .string "Tôi nên dạy EXPLOSION cho\n"
+    .string "Tôi nên dạy NỔ cho\n"
     .string "POKéMON nào đây?$"
 
 Text_ExplosionTaught::
-    .string "Dùng EXPLOSION trên ngọn\n"
+    .string "Dùng NỔ trên ngọn\n"
     .string "núi lửa này…\p"
     .string "Cảm giác mạnh đáng sợ ghê!$"
 

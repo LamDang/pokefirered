@@ -8,7 +8,7 @@ SilphCo_4F_Text_TeamRocketIsGone::
 
 SilphCo_4F_Text_Grunt1Intro::
     .string "TEAM ROCKET đã kiểm soát\n"
-    .string "cả SILPH CO.!$"
+    .string "cả SILPH SARL!$"
 
 SilphCo_4F_Text_Grunt1Defeat::
     .string "Á á á!$"
@@ -40,5 +40,5 @@ SilphCo_4F_Text_Grunt2PostBattle::
     .string "Phải báo SẾP ở tầng 11F mới được!$"
 
 SilphCo_4F_Text_FloorSign::
-    .string "TRỤ SỞ CHÍNH SILPH CO.\n"
+    .string "TRỤ SỞ CHÍNH SILPH SARL\n"
     .string "4F$"

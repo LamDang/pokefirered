@@ -3,7 +3,7 @@ Text_MetronomeTeach::
     .string "Tôi sẽ dạy cậu một chiêu hay.\p"
     .string "Dạy nó cho một POKéMON, rồi xem\n"
     .string "điều thú vị diễn ra nhé!\p"
-    .string "Chiêu đó tên là METRONOME.\n"
+    .string "Chiêu đó tên là NHẠC CỀ.\n"
     .string "Cậu có thích không?$"
 
 Text_MetronomeDeclined::
@@ -15,7 +15,7 @@ Text_MetronomeWhichMon::
 
 Text_MetronomeTaught::
     .string "Tách-tách-tách!\n"
-    .string "Đó là âm thanh của METRONOME.\p"
+    .string "Đó là âm thanh của NHẠC CỀ.\p"
     .string "Nó tinh chỉnh não POKéMON để dùng\n"
     .string "cả những chiêu nó chưa từng biết.$"
 
@@ -64,7 +64,7 @@ CinnabarIsland_PokemonLab_ExperimentRoom_Text_ThatFossilIsOfMonMakeItLiveAgain::
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_HandedFossilToWeirdDoctor::
     .string "Vậy đó!\n"
     .string "Cậu mau đưa cái đó cho ta!\p"
-    .string "{FONT_NORMAL}{PLAYER} đã trao\n"
+    .string "{FONT_THƯỜNG}{PLAYER} đã trao\n"
     .string "{STR_VAR_2} cho ông bác sĩ kỳ lạ.$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_TakesTimeGoForWalk::

@@ -1,6 +1,6 @@
 PewterCity_Gym_Text_BrockIntro::
     .string "Vậy, cậu tới rồi. Tôi là PIERRE.\n"
-    .string "Tôi là CHỦ PHÒNG GYM ARGENTA.\p"
+    .string "Tôi là THỦ LĨNH GYM ARGENTA.\p"
     .string "Ý chí cứng như đá của tôi thể hiện\n"
     .string "rõ ngay cả ở POKéMON của tôi.\p"
     .string "POKéMON của tôi đều cứng như đá,\n"
@@ -23,14 +23,14 @@ PewterCity_Gym_Text_BrockDefeat::
     .string "Để chứng minh chiến thắng, tôi trao\n"
     .string "cho cậu thứ này…HUY HIỆU ĐÁ\l"
     .string "chính thức của LIÊN ĐOÀN POKéMON.\p"
-    .string "{FONT_NORMAL}{PLAYER} đã nhận HUY HIỆU ĐÁ\n"
+    .string "{FONT_THƯỜNG}{PLAYER} đã nhận HUY HIỆU ĐÁ\n"
     .string "từ PIERRE!{PAUSE_MUSIC}{PLAY_BGM}{MUS_OBTAIN_BADGE}{PAUSE 0xFE}{PAUSE 0x56}{RESUME_MUSIC}\p"
     .string "{FONT_MALE}Chỉ cần có HUY HIỆU ĐÁ là POKéMON\n"
     .string "của cậu sẽ mạnh hơn.\p"
-    .string "Nó còn cho phép dùng chiêu FLASH\n"
+    .string "Nó còn cho phép dùng chiêu NHẢY NHẠ\n"
     .string "ở ngoài trận đấu.\p"
     .string "Tất nhiên, POKéMON phải biết chiêu\n"
-    .string "FLASH thì mới dùng được.$"
+    .string "NHẢY NHẠ thì mới dùng được.$"
 
 PewterCity_Gym_Text_TakeThisWithYou::
     .string "Khoan đã!\n"
@@ -49,7 +49,7 @@ PewterCity_Gym_Text_ExplainTM39::
     .string "Nên khi dùng, hãy chọn POKéMON\n"
     .string "thật cẩn thận.\p"
     .string "Dù sao thì…\n"
-    .string "TM39 chứa chiêu ROCK TOMB.\p"
+    .string "TM39 chứa chiêu MỘ ĐÁ.\p"
     .string "Nó ném đá vào đối thủ và làm\n"
     .string "giảm TỐC ĐỘ của chúng.$"
 
@@ -109,13 +109,13 @@ PewterCity_Gym_Text_YoureChampMaterial::
     .string "Cậu là chất nhà vô địch POKéMON!$"
 
 PewterCity_Gym_Text_GymStatue::
-    .string "GYM POKéMON ARGENTA\n"
+    .string "PHÒNG GYM ARGENTA\n"
     .string "CHỦ PHÒNG: PIERRE\p"
     .string "HUẤN LUYỆN VIÊN THẮNG:\n"
     .string "{RIVAL}$"
 
 PewterCity_Gym_Text_GymStatuePlayerWon::
-    .string "GYM POKéMON ARGENTA\n"
+    .string "PHÒNG GYM ARGENTA\n"
     .string "CHỦ PHÒNG: PIERRE\p"
     .string "HUẤN LUYỆN VIÊN THẮNG:\n"
     .string "{RIVAL}, {PLAYER}$"

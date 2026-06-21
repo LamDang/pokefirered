@@ -17,7 +17,7 @@ CeruleanCity_House1_Text_AttackStatFlash::
     .string "Chỉ số TẤN CÔNG của tất cả\n"
     .string "POKéMON của cháu tăng lên chút.\p"
     .string "Nó còn cho cháu dùng chiêu\n"
-    .string "FLASH ngoài trận đấu.$"
+    .string "NHẢY NHẠ ngoài trận đấu.$"
 
 CeruleanCity_House1_Text_ObeyLv30Cut::
     .string "POKéMON đến Lv. 30 sẽ nghe\n"
@@ -27,13 +27,13 @@ CeruleanCity_House1_Text_ObeyLv30Cut::
     .string "Nhưng POKéMON cấp cao hơn sẽ\n"
     .string "bất trị trong trận đấu.\p"
     .string "Nó còn cho cháu dùng chiêu\n"
-    .string "CUT ngoài trận đấu.$"
+    .string "CẮT ngoài trận đấu.$"
 
 CeruleanCity_House1_Text_SpeedStatFly::
     .string "Chỉ số TỐC ĐỘ của tất cả\n"
     .string "POKéMON của cháu tăng lên chút.\p"
     .string "Nó còn cho cháu dùng chiêu\n"
-    .string "FLY ngoài trận đấu.$"
+    .string "BAY ngoài trận đấu.$"
 
 CeruleanCity_House1_Text_ObeyLv50Strength::
     .string "POKéMON đến Lv. 50 sẽ nghe\n"
@@ -43,13 +43,13 @@ CeruleanCity_House1_Text_ObeyLv50Strength::
     .string "Nhưng POKéMON cấp cao hơn sẽ\n"
     .string "bất trị trong trận đấu.\p"
     .string "Nó còn cho cháu dùng chiêu\n"
-    .string "STRENGTH ngoài trận đấu.$"
+    .string "SỨC LỰC ngoài trận đấu.$"
 
 CeruleanCity_House1_Text_DefenseStatSurf::
     .string "Chỉ số PHÒNG THỦ của tất cả\n"
     .string "POKéMON của cháu tăng lên chút.\p"
     .string "Nó còn cho cháu dùng chiêu\n"
-    .string "SURF ngoài trận đấu.$"
+    .string "SÓNG ngoài trận đấu.$"
 
 CeruleanCity_House1_Text_ObeyLv70RockSmash::
     .string "POKéMON đến Lv. 70 sẽ nghe\n"
@@ -59,13 +59,13 @@ CeruleanCity_House1_Text_ObeyLv70RockSmash::
     .string "Nhưng POKéMON cấp cao hơn sẽ\n"
     .string "bất trị trong trận đấu.\p"
     .string "Nó còn cho cháu dùng chiêu\n"
-    .string "ROCK SMASH ngoài trận đấu.$"
+    .string "ĐÁKY ngoài trận đấu.$"
 
 CeruleanCity_House1_Text_SpStatsWaterfall::
     .string "Chỉ số SP. ATK và SP. DEF của\n"
     .string "mọi POKéMON của cháu tăng chút.\p"
     .string "Nó còn cho cháu dùng chiêu\n"
-    .string "WATERFALL ngoài trận đấu.$"
+    .string "THÁC NƯỚC ngoài trận đấu.$"
 
 CeruleanCity_House1_Text_AllMonsWillObeyYou::
     .string "Mọi POKéMON sẽ nghe lời cháu!$"

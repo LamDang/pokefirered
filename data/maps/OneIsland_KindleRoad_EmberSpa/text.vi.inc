@@ -41,7 +41,7 @@ OneIsland_KindleRoad_EmberSpa_Text_BrunoVisitsSpaOnOccasion::
 OneIsland_KindleRoad_EmberSpa_Text_UsedThisToMakeEmberSpa::
     .string "Suối nước nóng luôn đi đôi với\n"
     .string "núi lửa.\p"
-    .string "EMBER SPA ở đây, à thì,\n"
+    .string "LỬA NHỎ SPA ở đây, à thì,\n"
     .string "tôi đã làm ra nó nhiều năm trước.\p"
     .string "Tôi đã đục cái hồ này ra từ một\n"
     .string "tảng đá khổng lồ bằng tay.\p"

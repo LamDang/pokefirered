@@ -1,5 +1,5 @@
 CeladonCity_Text_GotMyKoffingInCinnabar::
-    .string "Tôi bắt KOFFING ở CRAMOIS'ÎLE.\p"
+    .string "Tôi bắt SMOGO ở CRAMOIS'ÎLE.\p"
     .string "Nó thường dễ chịu, nhưng phun\n"
     .string "độc khi tức giận.$"
 
@@ -10,22 +10,22 @@ CeladonCity_Text_GymIsGreatFullOfWomen::
 CeladonCity_Text_GameCornerIsBadForCitysImage::
     .string "CÉLADOPOLE tự hào về nỗ lực\n"
     .string "giữ thành phố thật đẹp.\p"
-    .string "Vì vậy GAME CORNER mới làm\n"
+    .string "Vì vậy CASINO mới làm\n"
     .string "xấu hình ảnh thành phố.$"
 
 CeladonCity_Text_BlewItAllAtSlots::
     .string "Hu hu…\n"
     .string "Tôi nướng hết vào máy đánh bạc!\p"
-    .string "Lẽ ra tôi nên đổi COINS\n"
+    .string "Lẽ ra tôi nên đổi XU\n"
     .string "lấy phần thưởng mới phải!$"
 
 CeladonCity_Text_MyTrustedPalPoliwrath::
-    .string "Đây là bạn thân của tôi, POLIWRATH.\p"
-    .string "Nó tiến hóa từ POLIWHIRL khi\n"
-    .string "tôi dùng WATER STONE.$"
+    .string "Đây là bạn thân của tôi, TARTARD.\p"
+    .string "Nó tiến hóa từ TÊTARTE khi\n"
+    .string "tôi dùng NƯỚC STONE.$"
 
 CeladonCity_Text_Poliwrath::
-    .string "POLIWRATH: Ộp ộp ộp!$"
+    .string "TARTARD: Ộp ộp ộp!$"
 
 CeladonCity_Text_GetLostOrIllPunchYou::
     .string "Nhìn cái gì đấy?\n"
@@ -48,7 +48,7 @@ CeladonCity_Text_CitySign::
     .string "Thành Phố Giấc Mơ Cầu Vồng$"
 
 CeladonCity_Text_GymSign::
-    .string "POKéMON GYM CÉLADOPOLE\n"
+    .string "POKéMON PHÒNG GYM CÉLADOPOLE\n"
     .string "THỦ LĨNH: ERIKA\l"
     .string "Nàng Công Chúa Yêu Thiên Nhiên!$"
 
@@ -68,11 +68,11 @@ CeladonCity_Text_GuardSpecProtectsFromStatus::
     .string "GALERIE CÉLAD.!$"
 
 CeladonCity_Text_PrizeExchangeSign::
-    .string "Đổi COINS lấy phần thưởng!\n"
+    .string "Đổi XU lấy phần thưởng!\n"
     .string "ĐỔI PHẦN THƯỞNG$"
 
 CeladonCity_Text_GameCornerSign::
-    .string "ROCKET GAME CORNER\n"
+    .string "ROCKET CASINO\n"
     .string "Sân chơi cho người lớn!$"
 
 CeladonCity_Text_ScaldedTongueOnTea::
@@ -90,7 +90,7 @@ Text_SoftboiledTeach::
     .string "Chắc là may mắn đã đưa\n"
     .string "chúng ta gặp nhau rồi.\p"
     .string "Bác muốn ăn mừng bằng cách dạy\n"
-    .string "cháu chiêu SOFTBOILED.$"
+    .string "cháu chiêu LỤC NGÁT.$"
 
 Text_SoftboiledDeclined::
     .string "Bác sẽ luôn để mắt\n"
@@ -99,7 +99,7 @@ Text_SoftboiledDeclined::
 
 Text_SoftboiledWhichMon::
     .string "Vậy, POKéMON nào sẽ được\n"
-    .string "học SOFTBOILED đây?$"
+    .string "học LỤC NGÁT đây?$"
 
 Text_SoftboiledTaught::
     .string "Chúc cháu nhiều may mắn!$"

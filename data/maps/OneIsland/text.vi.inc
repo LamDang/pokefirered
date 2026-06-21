@@ -1,6 +1,6 @@
 OneIsland_Text_BillLetsGoSeeCelio::
     .string "LÉO: Đến nơi rồi!\n"
-    .string "Đây là ONE ISLAND.\p"
+    .string "Đây là đảo số 1.\p"
     .string "Quanh đây có vài hòn đảo, và\n"
     .string "đây là một trong số đó.\p"
     .string "Bạn tôi CELIO đã gửi thuyền\n"
@@ -45,12 +45,12 @@ OneIsland_Text_HavePCLinkageWithHoenn::
     .string "cho cháu gái ta!$"
 
 OneIsland_Text_IslandSign::
-    .string "ONE ISLAND\n"
+    .string "Đảo số 1\n"
     .string "Bạn Bè Hội Ngộ ở Knot Island$"
 
 OneIsland_Text_PokemonNetCenterSign::
     .string "Mở Rộng Thế Giới POKéMON!\n"
-    .string "POKéMON NET CENTER$"
+    .string "POKéMON NET TRUNG TÂM$"
 
 @ Unused
 OneIsland_Text_ReturnToCinnabar::

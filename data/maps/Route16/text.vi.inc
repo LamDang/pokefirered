@@ -75,7 +75,7 @@ Route16_Text_CyclingRoadSign::
     .string "ĐƯỜNG ĐUA XE ĐẠP$"
 
 Route16_Text_RouteSign::
-    .string "ROUTE 16\n"
+    .string "Đường 16\n"
     .string "CÉLADOPOLE - PARMANIE$"
 
 Route16_Text_JedIntro::

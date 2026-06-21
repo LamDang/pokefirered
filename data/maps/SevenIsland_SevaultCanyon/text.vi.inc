@@ -19,11 +19,11 @@ SevenIsland_SevaultCanyon_Text_EvanDefeat::
     .string "Bạn đúng là bậc thầy.$"
 
 SevenIsland_SevaultCanyon_Text_EvanPostBattle::
-    .string "Thỉnh thoảng bạn sẽ gặp những HLV\n"
+    .string "Thỉnh thoảng bạn sẽ gặp những huấn luyện viên\n"
     .string "có POKéMON cực mạnh nhưng lại\l"
     .string "chẳng biết phải làm gì.\p"
     .string "Trước khi huấn luyện POKéMON, bản\n"
-    .string "thân HLV cần phải trưởng thành.$"
+    .string "thân huấn luyện viên cần phải trưởng thành.$"
 
 SevenIsland_SevaultCanyon_Text_JacksonIntro::
     .string "Tôi làm việc để bảo vệ môi trường.\n"

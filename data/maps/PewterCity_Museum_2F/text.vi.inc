@@ -6,7 +6,7 @@ Text_SeismicTossTeach::
     .string "Nhưng điều đó nên thôi thúc ta\n"
     .string "học chăm hơn, chứ đừng bỏ cuộc.\p"
     .string "Thứ duy nhất nên ném đi…\p"
-    .string "À, hay là chiêu SEISMIC TOSS?\n"
+    .string "À, hay là chiêu NẬN ĐẤT?\n"
     .string "Tôi dạy nó cho POKéMON nhé?$"
 
 Text_SeismicTossDeclined::
@@ -15,14 +15,14 @@ Text_SeismicTossDeclined::
 
 Text_SeismicTossWhichMon::
     .string "POKéMON nào muốn học\n"
-    .string "SEISMIC TOSS?$"
+    .string "NẬN ĐẤT?$"
 
 Text_SeismicTossTaught::
     .string "Mong cậu đừng bỏ cuộc nhé.\n"
     .string "Cố lên.$"
 
 PewterCity_Museum_1F_Text_WhatsSpecialAboutMoonStone::
-    .string "MOON STONE hả?\p"
+    .string "ĐÁ MẶT TRĂNG hả?\p"
     .string "Nó có gì đặc biệt vậy?\n"
     .string "Với tôi nó như cục đá thường.$"
 
@@ -49,5 +49,5 @@ PewterCity_Museum_1F_Text_SpaceShuttle::
     .string "Tàu Con Thoi$"
 
 PewterCity_Museum_1F_Text_MeteoriteThatFellOnMtMoon::
-    .string "Một thiên thạch rơi xuống MT. MOON.\n"
-    .string "Người ta cho rằng đó là MOON STONE.$"
+    .string "Một thiên thạch rơi xuống MONT SÉLÉNITE.\n"
+    .string "Người ta cho rằng đó là ĐÁ MẶT TRĂNG.$"

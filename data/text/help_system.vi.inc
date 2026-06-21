@@ -122,10 +122,10 @@ Help_Text_CanIBuyPokeBalls::
 	.string "Tôi mua POKé BALL được không?$"
 
 Help_Text_WhatsATrainer::
-	.string "TRAINER là gì?$"
+	.string "Huấn luyện viên là gì?$"
 
 Help_Text_HowDoIWinAgainstTrainer::
-	.string "Làm sao thắng một TRAINER?$"
+	.string "Làm sao thắng một huấn luyện viên?$"
 
 Help_Text_WhereDoMonsAppear::
 	.string "POKéMON xuất hiện ở đâu?$"
@@ -155,10 +155,10 @@ Help_Text_NothingIWantToKnow::
 	.string "Không có gì tôi muốn biết!$"
 
 Help_Text_WhatsPokemonCenter::
-	.string "POKéMON CENTER là gì?$"
+	.string "TRUNG TÂM POKéMON là gì?$"
 
 Help_Text_WhatsPokemonMart::
-	.string "POKéMON MART là gì?$"
+	.string "CỬA HÀNG POKéMON là gì?$"
 
 Help_Text_WantToEndGame::
 	.string "Tôi muốn kết thúc trò chơi.$"
@@ -255,12 +255,12 @@ Help_Text_AnswerWhatHappenedToItemIGot::
 
 Help_Text_AnswerWhatAreMyAdventureBasics::
 	.string "Nếu POKéMON bị thương trong trận đấu,\n"
-	.string "hãy đưa chúng đến POKéMON CENTER và\l"
+	.string "hãy đưa chúng đến TRUNG TÂM POKéMON và\l"
 	.string "nhờ nhân viên chữa trị.\l"
 	.string "Tập thói quen lưu trò chơi và\l"
 	.string "ghi lại tiến trình của bạn.\l"
 	.string "Trữ sẵn vật phẩm hồi phục tại\l"
-	.string "POKéMON MART trước khi đi xa.$"
+	.string "CỬA HÀNG POKéMON trước khi đi xa.$"
 
 Help_Text_AnswerHowAreRoadsForestsDifferent::
 	.string "Rừng về cơ bản giống như đường\n"
@@ -272,7 +272,7 @@ Help_Text_AnswerHowAreCavesDifferent::
 	.string "Hang động tối và nguy hiểm. POKéMON\n"
 	.string "hoang dã có thể xuất hiện khắp nơi.\l"
 	.string "Nếu khẩn cấp, hãy mau đến\l"
-	.string "POKéMON CENTER hoặc dùng vật phẩm.\l"
+	.string "TRUNG TÂM POKéMON hoặc dùng vật phẩm.\l"
 	.string "Có thị trấn mới chờ khám phá sau vài\l"
 	.string "hang động, nên đừng bỏ cuộc.$"
 
@@ -305,9 +305,9 @@ Help_Text_AnswerWhatsABattle::
 Help_Text_AnswerHowDoIPrepareForBattle::
 	.string "Trước tiên, hồi phục đầy đủ POKéMON\n"
 	.string "trong đội của bạn (POKéMON đi cùng) tại\l"
-	.string "bất kỳ POKéMON CENTER nào.\l"
+	.string "bất kỳ TRUNG TÂM POKéMON nào.\l"
 	.string "Bạn cũng nên mua vật phẩm hồi phục cho\l"
-	.string "lúc khẩn cấp tại POKéMON MART.$"
+	.string "lúc khẩn cấp tại CỬA HÀNG POKéMON.$"
 
 Help_Text_AnswerWhatIsAMonsVitality::
 	.string "Sinh lực của POKéMON thể hiện bằng HP.\n"
@@ -315,10 +315,10 @@ Help_Text_AnswerWhatIsAMonsVitality::
 	.string "trừ đi. Nếu HP về không,\l"
 	.string "POKéMON gục.\l"
 	.string "Chữa POKéMON bị thương hay gục tại\l"
-	.string "POKéMON CENTER hoặc dùng vật phẩm.$"
+	.string "TRUNG TÂM POKéMON hoặc dùng vật phẩm.$"
 
 Help_Text_AnswerMyMonsAreHurt::
-	.string "POKéMON CENTER như nhà trọ cho\n"
+	.string "TRUNG TÂM POKéMON như nhà trọ cho\n"
 	.string "POKéMON. Nó sẽ chữa lành mọi trạng thái\l"
 	.string "bất lợi và hồi phục hoàn toàn\l"
 	.string "HP của chúng bằng máy đặc biệt.\l"
@@ -331,7 +331,7 @@ Help_Text_AnswerWhatIsStatusProblem::
 	.string "của đối thủ. Bao gồm bỏng,\l"
 	.string "tê liệt, trúng độc, ngủ, và\l"
 	.string "đóng băng. Có thể chữa bằng cách\l"
-	.string "đến POKéMON CENTER hoặc dùng\l"
+	.string "đến TRUNG TÂM POKéMON hoặc dùng\l"
 	.string "vật phẩm thích hợp.$"
 
 Help_Text_AnswerWhatHappensIfAllMyMonsFaint::
@@ -339,8 +339,8 @@ Help_Text_AnswerWhatHappensIfAllMyMonsFaint::
 	.string "(mọi POKéMON đi cùng) gục, bạn\l"
 	.string "mất một ít TIỀN, và bạn được\l"
 	.string "đưa về nhà hoặc về POKéMON\l"
-	.string "CENTER. Để giảm nguy cơ đó, hãy ghé\l"
-	.string "POKéMON CENTER thường xuyên. Và tập\l"
+	.string "TRUNG TÂM. Để giảm nguy cơ đó, hãy ghé\l"
+	.string "TRUNG TÂM POKéMON thường xuyên. Và tập\l"
 	.string "thói quen lưu game thường xuyên.$"
 
 Help_Text_AnswerCantCatchMons::
@@ -354,31 +354,31 @@ Help_Text_AnswerCantCatchMons::
 
 Help_Text_AnswerRanOutOfPotions::
 	.string "Có những cửa hàng, gọi là POKéMON\n"
-	.string "MART, bán vật phẩm.\l"
-	.string "Bạn sẽ không thấy POKéMON MART trên\l"
+	.string "CỬA HÀNG, bán vật phẩm.\l"
+	.string "Bạn sẽ không thấy CỬA HÀNG POKéMON trên\l"
 	.string "đường, trong rừng hay trong hang.\l"
 	.string "Hãy trữ sẵn vật phẩm cần thiết khi\l"
-	.string "ghé thị trấn có POKéMON MART.$"
+	.string "ghé thị trấn có CỬA HÀNG POKéMON.$"
 
 Help_Text_AnswerCanIBuyPokeBalls::
 	.string "Bạn có thể mua POKé BALL tại bất kỳ\n"
-	.string "POKéMON MART nào ở mọi thị trấn.\l"
-	.string "Bạn sẽ không thấy POKéMON MART trên\l"
+	.string "CỬA HÀNG POKéMON nào ở mọi thị trấn.\l"
+	.string "Bạn sẽ không thấy CỬA HÀNG POKéMON trên\l"
 	.string "đường, trong rừng hay trong hang.\l"
 	.string "Hãy trữ sẵn POKé BALL khi\l"
-	.string "ghé thị trấn có POKéMON MART.$"
+	.string "ghé thị trấn có CỬA HÀNG POKéMON.$"
 
 Help_Text_AnswerWhatsATrainer::
-	.string "TRAINER là người nuôi dưỡng\n"
+	.string "Huấn luyện viên là người nuôi dưỡng\n"
 	.string "POKéMON thông qua chiến đấu.\l"
-	.string "TRAINER sẽ thách đấu bạn \l"
+	.string "Huấn luyện viên sẽ thách đấu bạn \l"
 	.string "bất kể họ ở đâu - có thể trên\l"
 	.string "đường, trong rừng, hang, bất cứ đâu.\l"
 	.string "Nếu chạm mắt nhau, bạn phải nhận\l"
 	.string "lời thách đấu. Nên hãy cẩn thận!$"
 
 Help_Text_AnswerHowDoIWinAgainstTrainer::
-	.string "Để thắng một TRAINER, hãy dùng\n"
+	.string "Để thắng một huấn luyện viên, hãy dùng\n"
 	.string "POKéMON có ưu thế về hệ\l"
 	.string "trước POKéMON của họ. Bạn cũng có thể\l"
 	.string "dùng POKéMON được rèn luyện kỹ với\l"
@@ -390,7 +390,7 @@ Help_Text_AnswerWhereDoMonsAppear::
 	.string "POKéMON hoang dã xuất hiện trong cỏ cao,\n"
 	.string "trên đường, và trong rừng. Chúng\l"
 	.string "xuất hiện khắp nơi trong hang tối.\l"
-	.string "Không có POKéMON hoang dã hay TRAINER\l"
+	.string "Không có POKéMON hoang dã hay huấn luyện viên\l"
 	.string "trong thị trấn, nên đó là nơi an toàn.$"
 
 Help_Text_AnswerWhatAreMoves::
@@ -442,14 +442,14 @@ Help_Text_AnswerFoeMonsTooStrong::
 	.string "lên cấp POKéMON của bạn thêm.\l"
 	.string "Quay lại lối đã đi và đấu\l"
 	.string "POKéMON hoang dã để lên cấp cho đội.\l"
-	.string "Bạn cũng có thể đấu các TRAINER chưa\l"
+	.string "Bạn cũng có thể đấu các huấn luyện viên chưa\l"
 	.string "từng đấu trước đây.$"
 
 Help_Text_AnswerWhatDoIDoInCave::
 	.string "Khác với đường và rừng, POKéMON\n"
 	.string "hoang dã có thể xuất hiện khắp hang.\l"
 	.string "Nếu POKéMON bị thương trong hang,\l"
-	.string "mau đến POKéMON CENTER hoặc dùng vật phẩm\l"
+	.string "mau đến TRUNG TÂM POKéMON hoặc dùng vật phẩm\l"
 	.string "để chữa ngay. Rất nguy hiểm\l"
 	.string "nếu liều lĩnh trong hang.$"
 
@@ -458,19 +458,19 @@ Help_Text_AnswerNothingIWantToKnow::
 	.string "của mình. Tin vào bản thân và tìm đường!$"
 
 Help_Text_AnswerWhatsPokemonCenter::
-	.string "POKéMON CENTER nhận ra nhờ\n"
+	.string "TRUNG TÂM POKéMON nhận ra nhờ\n"
 	.string "mái đỏ và biển “P.C”. Mọi\l"
-	.string "POKéMON CENTER cung cấp dịch vụ như\l"
+	.string "TRUNG TÂM POKéMON cung cấp dịch vụ như\l"
 	.string "chữa POKéMON đầy đủ và dùng PC miễn phí,\l"
 	.string "thiết yếu cho chuyến đi của bạn.\l"
 	.string "Tầng trên có khu để\l"
 	.string "kết nối với bạn bè và người khác.$"
 
 Help_Text_AnswerWhatsPokemonMart::
-	.string "POKéMON MART nhận ra nhờ\n"
-	.string "mái xanh và biển “MART”.\l"
+	.string "CỬA HÀNG POKéMON nhận ra nhờ\n"
+	.string "mái xanh và biển “CỬA HÀNG”.\l"
 	.string "Vật phẩm có thể mua bán tại mọi\l"
-	.string "POKéMON MART. Một số MART có vật phẩm\l"
+	.string "CỬA HÀNG POKéMON. Một số CỬA HÀNG có vật phẩm\l"
 	.string "chỉ bán ở thị trấn đó.$"
 
 Help_Text_AnswerWantToEndGame::
@@ -486,7 +486,7 @@ Help_Text_AnswerWhatsAMon::
 	.string "bí ẩn chưa được giải đáp. Bạn có thể\l"
 	.string "thấy chúng trong cỏ, biển, và hang.\l"
 	.string "Chúng dường như nghe lời các\l"
-	.string "TRAINER đã bắt được chúng.$"
+	.string "Huấn luyện viên đã bắt được chúng.$"
 
 Help_Text_AnswerWhatIsThatPersonLike::
 	.string "Dùng FAME CHECKER trong số các\n"
@@ -520,13 +520,13 @@ Help_Text_AnswerWantToEndSafari::
 	.string "“RÚT LUI” ở đầu danh sách.$"
 
 Help_Text_AnswerWhatIsAGym::
-	.string "POKéMON GYM do POKéMON LEAGUE\n"
+	.string "POKéMON GYM do LIGUE POKéMON\n"
 	.string "vận hành và là cơ sở\l"
-	.string "rèn luyện cho TRAINER. Chúng có\l"
+	.string "rèn luyện cho huấn luyện viên. Chúng có\l"
 	.string "khắp nơi ở các thành phố, thị trấn.\l"
-	.string "Mỗi nơi do một LEADER đứng đầu,\l"
-	.string "là TRAINER rất giỏi. Hạ\l"
-	.string "LEADER để nhận một BADGE.$"
+	.string "Mỗi nơi do một THỦ LĨNH đứng đầu,\l"
+	.string "là huấn luyện viên rất giỏi. Hạ\l"
+	.string "THỦ LĨNH để nhận một huy hiệu.$"
 
 Help_Text_UsingPokedex::
 	.string " Dùng “POKéDEX”$"
@@ -568,7 +568,7 @@ Help_Text_UsingPotion::
 	.string "    Dùng một POTION$"
 
 Help_Text_UsingTownMap::
-	.string "    Dùng TOWN MAP$"
+	.string "    Dùng BẢN ĐỒ THÀNH PHỐ$"
 
 Help_Text_UsingTM::
 	.string "    Dùng một TM$"
@@ -670,7 +670,7 @@ Help_Text_UsingRock::
 	.string " Dùng “ĐÁ”$"
 
 Help_Text_UsingHallOfFame::
-	.string " Dùng “HALL OF FAME”$"
+	.string " Dùng “ĐẠI SẢNH DANH VỌNG”$"
 
 Help_Text_HowToUsePokedex::
 	.string "{CIRCLE_1} Chọn “POKéDEX” trên MENU.\n"
@@ -748,7 +748,7 @@ Help_Text_HowToUsePokeBall::
 
 Help_Text_HowToUsePlayer::
 	.string "{CIRCLE_1} Chọn “{PLAYER}” trên MENU.\n"
-	.string "{CIRCLE_2} THẺ TRAINER hiện ra mặt trước\n"
+	.string "{CIRCLE_2} THẺ huấn luyện viên hiện ra mặt trước\n"
 	.string "   với thông tin cơ bản. Bấm nút\n"
 	.string "   A để lật THẺ qua mặt sau.\n"
 	.string "{CIRCLE_3} Có nhiều dữ liệu khác ở\n"
@@ -786,8 +786,8 @@ Help_Text_HowToUseTownMap::
 	.string "   và chọn “TÚI.”\n"
 	.string "{CIRCLE_3} Bấm trái hoặc phải để mở\n"
 	.string "   NGĂN “VẬT PHẨM CHÍNH”, rồi bấm\n"
-	.string "   lên xuống để chọn “TOWN MAP.” \n"
-	.string "{CIRCLE_4} Chọn “DÙNG” để mở TOWN MAP.$"
+	.string "   lên xuống để chọn “BẢN ĐỒ THÀNH PHỐ.” \n"
+	.string "{CIRCLE_4} Chọn “DÙNG” để mở BẢN ĐỒ THÀNH PHỐ.$"
 
 Help_Text_HowToUseTM::
 	.string "{CIRCLE_1} Mở MENU.\n"
@@ -835,7 +835,7 @@ Help_Text_HowToEnterName::
 	.string "{CIRCLE_4} Bấm nút A trên “OK.”$"
 
 Help_Text_HowToUsePC::
-	.string "{CIRCLE_1} Đến bất kỳ POKéMON CENTER, lại\n"
+	.string "{CIRCLE_1} Đến bất kỳ TRUNG TÂM POKéMON, lại\n"
 	.string "   gần PC, rồi bấm nút A.$"
 
 Help_Text_HowToUseBillsPC::
@@ -845,13 +845,13 @@ Help_Text_HowToUseBillsPC::
 	.string "   trữ POKéMON.\n"
 	.string "Nếu bạn bắt POKéMON khi đã có\n"
 	.string "sáu con trong đội, POKéMON được gửi\n"
-	.string "tự động vào một BOX trong Hệ thống!$"
+	.string "tự động vào một HỘP trong Hệ thống!$"
 
 Help_Text_HowToUseWithdraw::
-	.string "{CIRCLE_1} Chọn một POKéMON trong BOX đang mở\n"
+	.string "{CIRCLE_1} Chọn một POKéMON trong HỘP đang mở\n"
 	.string "   bằng phím {PLUS}.\n"
 	.string "{CIRCLE_2} Chọn “LẤY RA” để đưa\n"
-	.string "   POKéMON khỏi BOX và thêm vào\n"
+	.string "   POKéMON khỏi HỘP và thêm vào\n"
 	.string "   đội của bạn.\n"
 	.string "Bạn không thể lấy POKéMON ra nếu\n"
 	.string "đã có sáu POKéMON đi cùng!$"
@@ -860,19 +860,19 @@ Help_Text_HowToUseDeposit::
 	.string "{CIRCLE_1} Chọn một POKéMON trong đội bằng\n"
 	.string "   phím {PLUS}.\n"
 	.string "{CIRCLE_2} Chọn “GỬI VÀO.”\n"
-	.string "{CIRCLE_3} Chọn BOX, rồi bấm nút\n"
+	.string "{CIRCLE_3} Chọn HỘP, rồi bấm nút\n"
 	.string "   A để cất POKéMON.\n"
 	.string "Nếu bạn chỉ có một POKéMON đi cùng,\n"
 	.string "không thể cất nó!$"
 
 Help_Text_HowToUseMove::
-	.string "{CIRCLE_1} Chọn một POKéMON trong BOX đang mở.\n"
+	.string "{CIRCLE_1} Chọn một POKéMON trong HỘP đang mở.\n"
 	.string "{CIRCLE_2} Nhấc POKéMON bằng cách chọn\n"
 	.string "   “DI CHUYỂN” và đặt nó tới đâu cũng được\n"
 	.string "   bằng phím {PLUS}.\n"
-	.string "{CIRCLE_3} Di POKéMON tới tên BOX\n"
+	.string "{CIRCLE_3} Di POKéMON tới tên HỘP\n"
 	.string "   và bấm trái hoặc phải để chuyển\n"
-	.string "   nó sang BOX khác.$"
+	.string "   nó sang HỘP khác.$"
 
 Help_Text_HowToMoveItems::
 	.string "{CIRCLE_1} POKéMON hiện mờ có thể được\n"
@@ -978,11 +978,11 @@ Help_Text_HowToReadPokedex::
 	.string "{CIRCLE_2} POKéMON đã bắt sẽ cung cấp\n"
 	.string "   rất nhiều dữ liệu.\n"
 	.if REVISION < 1
-	.string "{CIRCLE_3} Chọn “KHU VỰC” để hiện TOWN\n"
-	.string "   MAP với nơi sống của POKéMON.$"
+	.string "{CIRCLE_3} Chọn “KHU VỰC” để hiện BẢN ĐỒ\n"
+	.string "   THÀNH PHỐ với nơi sống của POKéMON.$"
 	.else
 	.string "{CIRCLE_3} Chọn “DỮ LIỆU SAU” để hiện\n"
-	.string "   TOWN MAP với nơi sống của nó.$"
+	.string "   BẢN ĐỒ THÀNH PHỐ với nơi sống của nó.$"
 	.endif
 
 Help_Text_HowToUseHomePC::
@@ -1022,7 +1022,7 @@ Help_Text_HowToUseMailbox2::
 
 Help_Text_HowToUseRun::
 	.string "Bạn không thể “CHẠY” khỏi trận đấu\n"
-	.string "với TRAINER!\n"
+	.string "với huấn luyện viên!\n"
 	.string "{CIRCLE_1} Bạn có thể “CHẠY” khỏi POKéMON hoang dã.\n"
 	.string "{CIRCLE_2} Cơ hội thoát cao hơn\n"
 	.string "   nếu POKéMON đang đấu nhanh.$"
@@ -1036,13 +1036,13 @@ Help_Text_HowToRegisterKeyItem::
 
 Help_Text_HowToUseBall::
 	.string "{CIRCLE_1} Chọn để ném POKé BALL đặc biệt\n"
-	.string "   chỉ dùng trong SAFARI ZONE.\n"
+	.string "   chỉ dùng trong PARC SAFARI.\n"
 	.string "Khi POKéMON hoang dã xuất hiện, hãy ném\n"
 	.string "thật nhiều SAFARI BALL để bắt chúng!$"
 
 Help_Text_HowToUseBait::
 	.string "{CIRCLE_1} Chọn để ném thức ăn đặc biệt\n"
-	.string "   chỉ dùng trong SAFARI ZONE.\n"
+	.string "   chỉ dùng trong PARC SAFARI.\n"
 	.string "Đó là thức ăn POKéMON vo thành\n"
 	.string "viên cho dễ ăn. Khi ném MỒI,\n"
 	.string "POKéMON hoang dã có thể bị thu\n"
@@ -1050,15 +1050,16 @@ Help_Text_HowToUseBait::
 
 Help_Text_HowToUseRock::
 	.string "{CIRCLE_1} Chọn để ném một viên đá nằm\n"
-	.string "   trên đất trong SAFARI ZONE.\n"
+	.string "   trên đất trong PARC SAFARI.\n"
 	.string "Ném đá vào POKéMON có thể \n"
 	.string "khiến nó bỏ chạy, nhưng nó trở nên dễ\n"
 	.string "bắt hơn!$"
 
 Help_Text_HowToUseHallOfFame::
-	.string "{CIRCLE_1} Chọn “HALL OF FAME” trên PC.\n"
+	.string "{CIRCLE_1} Chọn “ĐẠI SẢNH DANH VỌNG”\n"
+	.string "   trên PC.\n"
 	.string "{CIRCLE_2} Có thể xem các POKéMON đã vào\n"
-	.string "   HALL OF FAME.$"
+	.string "   ĐẠI SẢNH DANH VỌNG.$"
 
 Help_Text_HP::
 	.string "HP$"
@@ -1196,7 +1197,7 @@ Help_Text_DefineHP::
 	.string "Vậy nên, mấu chốt trong trận là cố\l"
 	.string "giảm HP của đối thủ về không.\l"
 	.string "Nếu POKéMON của bạn bị thương, hồi phục\l"
-	.string "HP tại POKéMON CENTER hoặc dùng vật phẩm.$"
+	.string "HP tại TRUNG TÂM POKéMON hoặc dùng vật phẩm.$"
 
 Help_Text_DefineEXP::
 	.string "Điểm EXP. nghĩa là “Điểm Kinh\n"
@@ -1221,9 +1222,9 @@ Help_Text_DefineAttack::
 	.string "đòn công kích. Chỉ số này càng cao,\l"
 	.string "chiêu càng mạnh.\l"
 	.string "Áp dụng cho các hệ chiêu\l"
-	.string "sau: NORMAL, POISON, GROUND,\l"
-	.string "FLYING, BUG, FIGHTING, ROCK, GHOST,\l"
-	.string "và STEEL.$"
+	.string "sau: THƯỜNG, ĐỘC, ĐẤT,\l"
+	.string "BAY, SÂU, ĐẤU, ĐÁ, MA,\l"
+	.string "và THÉP.$"
 
 Help_Text_DefineDefense::
 	.string "PHÒNG THỦ cho biết sức kháng cự của\n"
@@ -1237,8 +1238,8 @@ Help_Text_DefineSpAtk::
 	.string "Chỉ số này càng cao, chiêu tấn công\l"
 	.string "đặc biệt càng mạnh.\l"
 	.string "Áp dụng cho các hệ chiêu\l"
-	.string "sau: FIRE, WATER, ELECTRIC, GRASS,\l"
-	.string "ICE, PSYCHIC, DRAGON, và DARK.$"
+	.string "sau: LỬA, NƯỚC, ĐIỆN, CỎ,\l"
+	.string "BĂNG, TÂM LINH, RỒNG, và TỐI.$"
 
 Help_Text_DefineSpDef::
 	.string "PT. ĐẶC BIỆT (Phòng thủ Đặc biệt) cho biết\n"
@@ -1267,13 +1268,13 @@ Help_Text_DefineType::
 	.string "theo hệ. Mỗi hệ có tương khắc lợi và\l"
 	.string "bất lợi với\l"
 	.string "các hệ khác. Ví dụ, như trò oẳn\l"
-	.string "tù tì, hệ WATER\l"
-	.string "mạnh trước hệ FIRE và yếu\l"
-	.string "trước hệ GRASS.$"
+	.string "tù tì, hệ NƯỚC\l"
+	.string "mạnh trước hệ LỬA và yếu\l"
+	.string "trước hệ CỎ.$"
 
 Help_Text_DefineOT::
-	.string "OT nghĩa là “TRAINER Gốc,”\n"
-	.string "TRAINER đầu tiên bắt được\l"
+	.string "OT nghĩa là “huấn luyện viên Gốc,”\n"
+	.string "Huấn luyện viên đầu tiên bắt được\l"
 	.string "POKéMON đã chọn.\l"
 	.string "Dù POKéMON bị trao đổi, tên OT\l"
 	.string "vẫn không đổi.$"
@@ -1295,10 +1296,10 @@ Help_Text_DefineAbility::
 	.string "có nhiều hơn một loại năng lực.$"
 
 Help_Text_DefineMoney::
-	.string "Mỗi khi bạn thắng một TRAINER trong\n"
+	.string "Mỗi khi bạn thắng một huấn luyện viên trong\n"
 	.string "trận, bạn được nhận tiền thưởng.\l"
 	.string "Hãy dành dụm tiền thưởng để bạn có thể\l"
-	.string "thoải mái mua sắm tại POKéMON MART!$"
+	.string "thoải mái mua sắm tại CỬA HÀNG POKéMON!$"
 
 Help_Text_DefineMoveType::
 	.string "Chiêu thức cũng được phân loại theo hệ.\n"
@@ -1317,10 +1318,10 @@ Help_Text_DefineNature::
 
 Help_Text_DefineIDNo::
 	.string "Số ID là con số đặc biệt được gán\n"
-	.string "riêng cho bạn với tư cách TRAINER.\l"
+	.string "riêng cho bạn với tư cách huấn luyện viên.\l"
 	.string "Cùng với tên OT, Số ID\l"
 	.string "được dùng để xác định chính xác\l"
-	.string "TRAINER Gốc.\l"
+	.string "Huấn luyện viên Gốc.\l"
 	.string "Số ID không đổi dù\l"
 	.string "POKéMON bị trao đổi.$"
 
@@ -1329,7 +1330,7 @@ Help_Text_DefinePP::
 	.string "Nó cho biết số lần một\l"
 	.string "chiêu nhất định dùng được trong trận.\l"
 	.string "Như HP, PP có thể hồi bằng cách ghé\l"
-	.string "POKéMON CENTER hoặc dùng vài\l"
+	.string "TRUNG TÂM POKéMON hoặc dùng vài\l"
 	.string "vật phẩm.$"
 
 Help_Text_DefinePower::
@@ -1350,11 +1351,11 @@ Help_Text_DefineFNT::
 	.string "không. Nó không thể tham gia\l"
 	.string "chiến đấu.\l"
 	.string "Hồi phục POKéMON gục tại POKéMON\l"
-	.string "CENTER, hoặc dùng vật phẩm.$"
+	.string "TRUNG TÂM, hoặc dùng vật phẩm.$"
 
 Help_Text_DefineItems::
 	.string "Vật phẩm thường mua tại mọi POKéMON\n"
-	.string "MART được đặt vào NGĂN VẬT PHẨM.\l"
+	.string "CỬA HÀNG được đặt vào NGĂN VẬT PHẨM.\l"
 	.string "Vật phẩm có thể dùng, cho POKéMON\l"
 	.string "giữ, hoặc bỏ đi như rác.$"
 
@@ -1372,7 +1373,7 @@ Help_Text_DefinePokeBalls::
 	.string "bắt POKéMON hoang dã, được đặt vào\l"
 	.string "NGĂN POKé BALL.\l"
 	.string "POKé BALL có thể mua tại POKéMON\l"
-	.string "MART. Chúng có thể dùng, cho\l"
+	.string "CỬA HÀNG. Chúng có thể dùng, cho\l"
 	.string "POKéMON giữ, hoặc bỏ đi như\l"
 	.string "rác.$"
 
@@ -1388,9 +1389,9 @@ Help_Text_DefinePlayTime::
 	.string "bạn đã chơi trò chơi này.$"
 
 Help_Text_DefineBadges::
-	.string "Các BADGE của POKéMON LEAGUE mà bạn\n"
+	.string "Các huy hiệu của LIGUE POKéMON mà bạn\n"
 	.string "đã giành được sẽ được ghi và hiện ra.\l"
-	.string "Giành BADGE bằng cách hạ các GYM LEADER\l"
+	.string "Giành huy hiệu bằng cách hạ các THỦ LĨNH GYM\l"
 	.string "ở nhiều thành phố và thị trấn.$"
 
 Help_Text_DefineTextSpeed::
@@ -1404,7 +1405,7 @@ Help_Text_DefineBattleScene::
 
 Help_Text_DefineBattleStyle::
 	.string "Bạn có thể chọn cho hay không cho\n"
-	.string "TRAINER đổi POKéMON sau khi\l"
+	.string "Huấn luyện viên đổi POKéMON sau khi\l"
 	.string "nó hạ gục đối thủ.\l"
 	.string "Đặt “THAY” nếu bạn muốn có\l"
 	.string "cơ hội đổi POKéMON sau khi nó\l"
@@ -1486,23 +1487,23 @@ Help_Text_DefinePokemon::
 
 Help_Text_DefineIDNo2::
 	.string "Số ID là con số đặc biệt được gán\n"
-	.string "riêng cho bạn với tư cách TRAINER.\l"
+	.string "riêng cho bạn với tư cách huấn luyện viên.\l"
 	.string "Cùng với tên OT, Số ID\l"
 	.string "được dùng để xác định chính xác\l"
-	.string "TRAINER Gốc.\l"
+	.string "Huấn luyện viên Gốc.\l"
 	.string "Số ID không đổi dù\l"
 	.string "POKéMON bị trao đổi.$"
 
 Help_Text_DefineMoney2::
-	.string "Mỗi khi bạn thắng một TRAINER trong\n"
+	.string "Mỗi khi bạn thắng một huấn luyện viên trong\n"
 	.string "trận, bạn được nhận tiền thưởng.\l"
 	.string "Hãy dành dụm tiền thưởng để bạn có thể\l"
-	.string "thoải mái mua sắm tại POKéMON MART!$"
+	.string "thoải mái mua sắm tại CỬA HÀNG POKéMON!$"
 
 Help_Text_DefineBadges2::
-	.string "Đây là số BADGE của POKéMON\n"
-	.string "LEAGUE mà bạn đã giành được.\l"
-	.string "Giành BADGE bằng cách hạ các GYM LEADER\l"
+	.string "Đây là số huy hiệu của POKéMON\n"
+	.string "LIGUE mà bạn đã giành được.\l"
+	.string "Giành huy hiệu bằng cách hạ các THỦ LĨNH GYM\l"
 	.string "ở nhiều thành phố và thị trấn.$"
 
 Help_Text_TheHelpSystem::
@@ -1554,7 +1555,7 @@ Help_Text_DescGameFundamentals1::
 	.string "Ghé mọi thành phố, thị trấn, đi mọi\n"
 	.string "con đường, khám phá mọi hang, và đối mặt\l"
 	.string "mọi thử thách khi bạn nỗ lực\l"
-	.string "trở thành TRAINER vĩ đại nhất\l"
+	.string "trở thành huấn luyện viên vĩ đại nhất\l"
 	.string "của POKéMON!$"
 
 Help_Text_DescGameFundamentals2::
@@ -1576,112 +1577,112 @@ Help_Text_DescWhatArePokemon::
 	.string "chúng khắp thế giới…trong cỏ\l"
 	.string "cao, hang, biển, và hơn thế.\l"
 	.string "Chúng dường như trở nên nghe lời các\l"
-	.string "TRAINER đã bắt được chúng.$"
+	.string "Huấn luyện viên đã bắt được chúng.$"
 
 Help_Text_UsingTypeMatchupList::
 	.string "Dùng Bảng tương khắc hệ$"
 
 Help_Text_OwnMoveDark::
-	.string "Hệ chiêu của mình: DARK$"
+	.string "Hệ chiêu của mình: TỐI$"
 
 Help_Text_OwnPokemonDark::
-	.string "Hệ POKéMON của mình: DARK$"
+	.string "Hệ POKéMON của mình: TỐI$"
 
 Help_Text_OwnMoveRock::
-	.string "Hệ chiêu của mình: ROCK$"
+	.string "Hệ chiêu của mình: ĐÁ$"
 
 Help_Text_OwnPokemonRock::
-	.string "Hệ POKéMON của mình: ROCK$"
+	.string "Hệ POKéMON của mình: ĐÁ$"
 
 Help_Text_OwnMovePsychic::
-	.string "Hệ chiêu của mình: PSYCHIC$"
+	.string "Hệ chiêu của mình: TÂM LINH$"
 
 Help_Text_OwnPokemonPsychic::
-	.string "Hệ POKéMON của mình: PSYCHIC$"
+	.string "Hệ POKéMON của mình: TÂM LINH$"
 
 Help_Text_OwnMoveFighting::
-	.string "Hệ chiêu của mình: FIGHTING$"
+	.string "Hệ chiêu của mình: ĐẤU$"
 
 Help_Text_OwnPokemonFighting::
-	.string "Hệ POKéMON của mình: FIGHTING$"
+	.string "Hệ POKéMON của mình: ĐẤU$"
 
 Help_Text_OwnMoveGrass::
-	.string "Hệ chiêu của mình: GRASS$"
+	.string "Hệ chiêu của mình: CỎ$"
 
 Help_Text_OwnPokemonGrass::
-	.string "Hệ POKéMON của mình: GRASS$"
+	.string "Hệ POKéMON của mình: CỎ$"
 
 Help_Text_OwnMoveGhost::
-	.string "Hệ chiêu của mình: GHOST$"
+	.string "Hệ chiêu của mình: MA$"
 
 Help_Text_OwnPokemonGhost::
-	.string "Hệ POKéMON của mình: GHOST$"
+	.string "Hệ POKéMON của mình: MA$"
 
 Help_Text_OwnMoveIce::
-	.string "Hệ chiêu của mình: ICE$"
+	.string "Hệ chiêu của mình: BĂNG$"
 
 Help_Text_OwnPokemonIce::
-	.string "Hệ POKéMON của mình: ICE$"
+	.string "Hệ POKéMON của mình: BĂNG$"
 
 Help_Text_OwnMoveGround::
-	.string "Hệ chiêu của mình: GROUND$"
+	.string "Hệ chiêu của mình: ĐẤT$"
 
 Help_Text_OwnPokemonGround::
-	.string "Hệ POKéMON của mình: GROUND$"
+	.string "Hệ POKéMON của mình: ĐẤT$"
 
 Help_Text_OwnMoveElectric::
-	.string "Hệ chiêu của mình: ELECTRIC$"
+	.string "Hệ chiêu của mình: ĐIỆN$"
 
 Help_Text_OwnPokemonElectric::
-	.string "Hệ POKéMON của mình: ELECTRIC$"
+	.string "Hệ POKéMON của mình: ĐIỆN$"
 
 Help_Text_OwnMovePoison::
-	.string "Hệ chiêu của mình: POISON$"
+	.string "Hệ chiêu của mình: ĐỘC$"
 
 Help_Text_OwnPokemonPoison::
-	.string "Hệ POKéMON của mình: POISON$"
+	.string "Hệ POKéMON của mình: ĐỘC$"
 
 Help_Text_OwnMoveDragon::
-	.string "Hệ chiêu của mình: DRAGON$"
+	.string "Hệ chiêu của mình: RỒNG$"
 
 Help_Text_OwnPokemonDragon::
-	.string "Hệ POKéMON của mình: DRAGON$"
+	.string "Hệ POKéMON của mình: RỒNG$"
 
 Help_Text_OwnMoveNormal::
-	.string "Hệ chiêu của mình: NORMAL$"
+	.string "Hệ chiêu của mình: THƯỜNG$"
 
 Help_Text_OwnPokemonNormal::
-	.string "Hệ POKéMON của mình: NORMAL$"
+	.string "Hệ POKéMON của mình: THƯỜNG$"
 
 Help_Text_OwnMoveSteel::
-	.string "Hệ chiêu của mình: STEEL$"
+	.string "Hệ chiêu của mình: THÉP$"
 
 Help_Text_OwnPokemonSteel::
-	.string "Hệ POKéMON của mình: STEEL$"
+	.string "Hệ POKéMON của mình: THÉP$"
 
 Help_Text_OwnMoveFlying::
-	.string "Hệ chiêu của mình: FLYING$"
+	.string "Hệ chiêu của mình: BAY$"
 
 Help_Text_OwnPokemonFlying::
-	.string "Hệ POKéMON của mình: FLYING$"
+	.string "Hệ POKéMON của mình: BAY$"
 
 Help_Text_OwnMoveFire::
-	.string "Hệ chiêu của mình: FIRE$"
+	.string "Hệ chiêu của mình: LỬA$"
 
 Help_Text_OwnPokemonFire::
-	.string "Hệ POKéMON của mình: FIRE$"
+	.string "Hệ POKéMON của mình: LỬA$"
 
 Help_Text_OwnMoveWater::
-	.string "Hệ chiêu của mình: WATER$"
+	.string "Hệ chiêu của mình: NƯỚC$"
 
 Help_Text_OwnPokemonWater::
-	.string "Hệ POKéMON của mình: WATER$"
+	.string "Hệ POKéMON của mình: NƯỚC$"
 
 Help_Text_OwnMoveBug::
-	.string "Hệ chiêu của mình: BUG$"
+	.string "Hệ chiêu của mình: SÂU$"
 
 Help_Text_OwnPokemonBug::
-	.string "Hệ POKéMON của mình: BUG$"
+	.string "Hệ POKéMON của mình: SÂU$"
 
 Help_Text_HowToUseTypeMatchupList::
 	.string "Tùy vào tương khắc giữa hệ\n"
@@ -1694,187 +1695,187 @@ Help_Text_HowToUseTypeMatchupList::
 
 Help_Text_TypeMatchupOwnMoveDark::
 	.string "Tác động lên POKéMON đối thủ:\p"
-	.string "   {CIRCLE_DOT}: PSYCHIC, GHOST\p"
-	.string "   {TRIANGLE}: FIGHTING, DARK, STEEL$"
+	.string "   {CIRCLE_DOT}: TÂM LINH, MA\p"
+	.string "   {TRIANGLE}: ĐẤU, TỐI, THÉP$"
 
 Help_Text_TypeMatchupOwnPokemonDark::
 	.string "Tác động của chiêu đối thủ lên POKéMON mình:\p"
-	.string "   {CIRCLE_DOT}: FIGHTING, BUG\p"
-	.string "   {TRIANGLE}: GHOST, DARK\p"
-	.string "   {BIG_MULT_X}: PSYCHIC$"
+	.string "   {CIRCLE_DOT}: ĐẤU, SÂU\p"
+	.string "   {TRIANGLE}: MA, TỐI\p"
+	.string "   {BIG_MULT_X}: TÂM LINH$"
 
 Help_Text_TypeMatchupOwnMoveRock::
 	.string "Tác động lên POKéMON đối thủ:\p"
-	.string "   {CIRCLE_DOT}: FIRE, ICE, FLYING, BUG\p"
-	.string "   {TRIANGLE}: FIGHTING, GROUND, STEEL$"
+	.string "   {CIRCLE_DOT}: LỬA, BĂNG, BAY, SÂU\p"
+	.string "   {TRIANGLE}: ĐẤU, ĐẤT, THÉP$"
 
 Help_Text_TypeMatchupOwnPokemonRock::
 	.string "Tác động của chiêu đối thủ lên POKéMON mình:\p"
-	.string "   {CIRCLE_DOT}: WATER, GRASS, FIGHTING,\n"
-	.string "       GROUND, STEEL\p"
-	.string "   {TRIANGLE}: NORMAL, FIRE, POISON, FLYING$"
+	.string "   {CIRCLE_DOT}: NƯỚC, CỎ, ĐẤU,\n"
+	.string "       ĐẤT, THÉP\p"
+	.string "   {TRIANGLE}: THƯỜNG, LỬA, ĐỘC, BAY$"
 
 Help_Text_TypeMatchupOwnMovePsychic::
 	.string "Tác động lên POKéMON đối thủ:\p"
-	.string "   {CIRCLE_DOT}: FIGHTING, POISON\p"
-	.string "   {TRIANGLE}: PSYCHIC, STEEL\p"
-	.string "   {BIG_MULT_X}: DARK$"
+	.string "   {CIRCLE_DOT}: ĐẤU, ĐỘC\p"
+	.string "   {TRIANGLE}: TÂM LINH, THÉP\p"
+	.string "   {BIG_MULT_X}: TỐI$"
 
 Help_Text_TypeMatchupOwnPokemonPsychic::
 	.string "Tác động của chiêu đối thủ lên POKéMON mình:\p"
-	.string "   {CIRCLE_DOT}: BUG, GHOST, DARK\p"
-	.string "   {TRIANGLE}: FIGHTING, PSYCHIC$"
+	.string "   {CIRCLE_DOT}: SÂU, MA, TỐI\p"
+	.string "   {TRIANGLE}: ĐẤU, TÂM LINH$"
 
 Help_Text_TypeMatchupOwnMoveFighting::
 	.string "Tác động lên POKéMON đối thủ:\p"
-	.string "   {CIRCLE_DOT}: NORMAL, ICE, ROCK, DARK, STEEL\p"
-	.string "   {TRIANGLE}: POISON, FLYING, PSYCHIC, BUG\p"
-	.string "   {BIG_MULT_X}: GHOST$"
+	.string "   {CIRCLE_DOT}: THƯỜNG, BĂNG, ĐÁ, TỐI, THÉP\p"
+	.string "   {TRIANGLE}: ĐỘC, BAY, TÂM LINH, SÂU\p"
+	.string "   {BIG_MULT_X}: MA$"
 
 Help_Text_TypeMatchupOwnPokemonFighting::
 	.string "Tác động của chiêu đối thủ lên POKéMON mình:\p"
-	.string "   {CIRCLE_DOT}: FLYING, PSYCHIC\p"
-	.string "   {TRIANGLE}: BUG, ROCK, DARK$"
+	.string "   {CIRCLE_DOT}: BAY, TÂM LINH\p"
+	.string "   {TRIANGLE}: SÂU, ĐÁ, TỐI$"
 
 Help_Text_TypeMatchupOwnMoveGrass::
 	.string "Tác động lên POKéMON đối thủ:\p"
-	.string "   {CIRCLE_DOT}: WATER, GROUND, ROCK\p"
-	.string "   {TRIANGLE}: FIRE, GRASS, POISON, FLYING,\n"
-	.string "       BUG, DRAGON, STEEL$"
+	.string "   {CIRCLE_DOT}: NƯỚC, ĐẤT, ĐÁ\p"
+	.string "   {TRIANGLE}: LỬA, CỎ, ĐỘC, BAY,\n"
+	.string "       SÂU, RỒNG, THÉP$"
 
 Help_Text_TypeMatchupOwnPokemonGrass::
 	.string "Tác động của chiêu đối thủ lên POKéMON mình:\p"
-	.string "   {CIRCLE_DOT}: FIRE, ICE, POISON, FLYING, BUG\p"
-	.string "   {TRIANGLE}: WATER, ELECTRIC, GRASS, GROUND$"
+	.string "   {CIRCLE_DOT}: LỬA, BĂNG, ĐỘC, BAY, SÂU\p"
+	.string "   {TRIANGLE}: NƯỚC, ĐIỆN, CỎ, ĐẤT$"
 
 Help_Text_TypeMatchupOwnMoveGhost::
 	.string "Tác động lên POKéMON đối thủ:\p"
-	.string "   {CIRCLE_DOT}: PSYCHIC, GHOST\p"
-	.string "   {TRIANGLE}: DARK, STEEL\p"
-	.string "   {BIG_MULT_X}: NORMAL$"
+	.string "   {CIRCLE_DOT}: TÂM LINH, MA\p"
+	.string "   {TRIANGLE}: TỐI, THÉP\p"
+	.string "   {BIG_MULT_X}: THƯỜNG$"
 
 Help_Text_TypeMatchupOwnPokemonGhost::
 	.string "Tác động của chiêu đối thủ lên POKéMON mình:\p"
-	.string "   {CIRCLE_DOT}: GHOST, DARK\p"
-	.string "   {TRIANGLE}: POISON, BUG\p"
-	.string "   {BIG_MULT_X}: NORMAL, FIGHTING$"
+	.string "   {CIRCLE_DOT}: MA, TỐI\p"
+	.string "   {TRIANGLE}: ĐỘC, SÂU\p"
+	.string "   {BIG_MULT_X}: THƯỜNG, ĐẤU$"
 
 Help_Text_TypeMatchupOwnMoveIce::
 	.string "Tác động lên POKéMON đối thủ:\p"
-	.string "   {CIRCLE_DOT}: GRASS, GROUND, FLYING, DRAGON\p"
-	.string "   {TRIANGLE}: FIRE, WATER, ICE, STEEL$"
+	.string "   {CIRCLE_DOT}: CỎ, ĐẤT, BAY, RỒNG\p"
+	.string "   {TRIANGLE}: LỬA, NƯỚC, BĂNG, THÉP$"
 
 Help_Text_TypeMatchupOwnPokemonIce::
 	.string "Tác động của chiêu đối thủ lên POKéMON mình:\p"
-	.string "   {CIRCLE_DOT}: FIRE, FIGHTING, ROCK, STEEL\p"
-	.string "   {TRIANGLE}: ICE$"
+	.string "   {CIRCLE_DOT}: LỬA, ĐẤU, ĐÁ, THÉP\p"
+	.string "   {TRIANGLE}: BĂNG$"
 
 Help_Text_TypeMatchupOwnMoveGround::
 	.string "Tác động lên POKéMON đối thủ:\p"
-	.string "   {CIRCLE_DOT}: FIRE, ELECTRIC, POISON, ROCK,\n"
-	.string "       STEEL\p"
-	.string "   {TRIANGLE}: GRASS, BUG\n"
-	.string "   {BIG_MULT_X}: FLYING$"
+	.string "   {CIRCLE_DOT}: LỬA, ĐIỆN, ĐỘC, ĐÁ,\n"
+	.string "       THÉP\p"
+	.string "   {TRIANGLE}: CỎ, SÂU\n"
+	.string "   {BIG_MULT_X}: BAY$"
 
 Help_Text_TypeMatchupOwnPokemonGround::
 	.string "Tác động của chiêu đối thủ lên POKéMON mình:\p"
-	.string "   {CIRCLE_DOT}: WATER, GRASS, ICE\p"
-	.string "   {TRIANGLE}: POISON, ROCK\p"
-	.string "   {BIG_MULT_X}: ELECTRIC$"
+	.string "   {CIRCLE_DOT}: NƯỚC, CỎ, BĂNG\p"
+	.string "   {TRIANGLE}: ĐỘC, ĐÁ\p"
+	.string "   {BIG_MULT_X}: ĐIỆN$"
 
 Help_Text_TypeMatchupOwnMoveElectric::
 	.string "Tác động lên POKéMON đối thủ:\p"
-	.string "   {CIRCLE_DOT}: WATER, FLYING\p"
-	.string "   {TRIANGLE}: ELECTRIC, GRASS, DRAGON\p"
-	.string "   {BIG_MULT_X}: GROUND$"
+	.string "   {CIRCLE_DOT}: NƯỚC, BAY\p"
+	.string "   {TRIANGLE}: ĐIỆN, CỎ, RỒNG\p"
+	.string "   {BIG_MULT_X}: ĐẤT$"
 
 Help_Text_TypeMatchupOwnPokemonElectric::
 	.string "Tác động của chiêu đối thủ lên POKéMON mình:\p"
-	.string "   {CIRCLE_DOT}: GROUND\p"
-	.string "   {TRIANGLE}: ELECTRIC, FLYING, STEEL$"
+	.string "   {CIRCLE_DOT}: ĐẤT\p"
+	.string "   {TRIANGLE}: ĐIỆN, BAY, THÉP$"
 
 Help_Text_TypeMatchupOwnMovePoison::
 	.string "Tác động lên POKéMON đối thủ:\p"
-	.string "   {CIRCLE_DOT}: GRASS\p"
-	.string "   {TRIANGLE}: POISON, GROUND, ROCK, GHOST\p"
-	.string "   {BIG_MULT_X}: STEEL$"
+	.string "   {CIRCLE_DOT}: CỎ\p"
+	.string "   {TRIANGLE}: ĐỘC, ĐẤT, ĐÁ, MA\p"
+	.string "   {BIG_MULT_X}: THÉP$"
 
 Help_Text_TypeMatchupOwnPokemonPoison::
 	.string "Tác động của chiêu đối thủ lên POKéMON mình:\p"
-	.string "   {CIRCLE_DOT}: GROUND, PSYCHIC\p"
-	.string "   {TRIANGLE}: GRASS, FIGHTING, POISON, BUG$"
+	.string "   {CIRCLE_DOT}: ĐẤT, TÂM LINH\p"
+	.string "   {TRIANGLE}: CỎ, ĐẤU, ĐỘC, SÂU$"
 
 Help_Text_TypeMatchupOwnMoveDragon::
 	.string "Tác động lên POKéMON đối thủ:\p"
-	.string "   {CIRCLE_DOT}: DRAGON\p"
-	.string "   {TRIANGLE}: STEEL$"
+	.string "   {CIRCLE_DOT}: RỒNG\p"
+	.string "   {TRIANGLE}: THÉP$"
 
 Help_Text_TypeMatchupOwnPokemonDragon::
 	.string "Tác động của chiêu đối thủ lên POKéMON mình:\p"
-	.string "   {CIRCLE_DOT}: ICE, DRAGON\p"
-	.string "   {TRIANGLE}: FIRE, WATER, ELECTRIC, GRASS$"
+	.string "   {CIRCLE_DOT}: BĂNG, RỒNG\p"
+	.string "   {TRIANGLE}: LỬA, NƯỚC, ĐIỆN, CỎ$"
 
 Help_Text_TypeMatchupOwnMoveNormal::
 	.string "Tác động lên POKéMON đối thủ:\p"
-	.string "   {TRIANGLE}: ROCK, STEEL\p"
-	.string "   {BIG_MULT_X}: GHOST$"
+	.string "   {TRIANGLE}: ĐÁ, THÉP\p"
+	.string "   {BIG_MULT_X}: MA$"
 
 Help_Text_TypeMatchupOwnPokemonNormal::
 	.string "Tác động của chiêu đối thủ lên POKéMON mình:\p"
-	.string "   {CIRCLE_DOT}: FIGHTING\p"
-	.string "   {BIG_MULT_X}: GHOST$"
+	.string "   {CIRCLE_DOT}: ĐẤU\p"
+	.string "   {BIG_MULT_X}: MA$"
 
 Help_Text_TypeMatchupOwnMoveSteel::
 	.string "Tác động lên POKéMON đối thủ:\p"
-	.string "   {CIRCLE_DOT}: ICE, ROCK\p"
-	.string "   {TRIANGLE}: FIRE, WATER, ELECTRIC, STEEL$"
+	.string "   {CIRCLE_DOT}: BĂNG, ĐÁ\p"
+	.string "   {TRIANGLE}: LỬA, NƯỚC, ĐIỆN, THÉP$"
 
 Help_Text_TypeMatchupOwnPokemonSteel::
 	.string "Tác động của chiêu đối thủ lên POKéMON mình:\p"
-	.string "   {CIRCLE_DOT}: FIRE, FIGHTING, GROUND\n"
-	.string "   {TRIANGLE}: NORMAL, GRASS, ICE, FLYING,\l"
-	.string "       PSYCHIC, BUG, ROCK, GHOST,\l"
-	.string "       DRAGON, DARK, STEEL\l"
-	.string "   {BIG_MULT_X}: POISON$"
+	.string "   {CIRCLE_DOT}: LỬA, ĐẤU, ĐẤT\n"
+	.string "   {TRIANGLE}: THƯỜNG, CỎ, BĂNG, BAY,\l"
+	.string "       TÂM LINH, SÂU, ĐÁ, MA,\l"
+	.string "       RỒNG, TỐI, THÉP\l"
+	.string "   {BIG_MULT_X}: ĐỘC$"
 
 Help_Text_TypeMatchupOwnMoveFlying::
 	.string "Tác động lên POKéMON đối thủ:\p"
-	.string "   {CIRCLE_DOT}: GRASS, FIGHTING, BUG\p"
-	.string "   {TRIANGLE}: ELECTRIC, ROCK, STEEL$"
+	.string "   {CIRCLE_DOT}: CỎ, ĐẤU, SÂU\p"
+	.string "   {TRIANGLE}: ĐIỆN, ĐÁ, THÉP$"
 
 Help_Text_TypeMatchupOwnPokemonFlying::
 	.string "Tác động của chiêu đối thủ lên POKéMON mình:\p"
-	.string "   {CIRCLE_DOT}: ELECTRIC, ICE, ROCK\p"
-	.string "   {TRIANGLE}: GRASS, FIGHTING, BUG\p"
-	.string "   {BIG_MULT_X}: GROUND$"
+	.string "   {CIRCLE_DOT}: ĐIỆN, BĂNG, ĐÁ\p"
+	.string "   {TRIANGLE}: CỎ, ĐẤU, SÂU\p"
+	.string "   {BIG_MULT_X}: ĐẤT$"
 
 Help_Text_TypeMatchupOwnMoveFire::
 	.string "Tác động lên POKéMON đối thủ:\p"
-	.string "   {CIRCLE_DOT}: GRASS, ICE, BUG, STEEL\p"
-	.string "   {TRIANGLE}: FIRE, WATER, ROCK, DRAGON$"
+	.string "   {CIRCLE_DOT}: CỎ, BĂNG, SÂU, THÉP\p"
+	.string "   {TRIANGLE}: LỬA, NƯỚC, ĐÁ, RỒNG$"
 
 Help_Text_TypeMatchupOwnPokemonFire::
 	.string "Tác động của chiêu đối thủ lên POKéMON mình:\p"
-	.string "   {CIRCLE_DOT}: WATER, GROUND, ROCK\p"
-	.string "   {TRIANGLE}: FIRE, GRASS, ICE, BUG, STEEL$"
+	.string "   {CIRCLE_DOT}: NƯỚC, ĐẤT, ĐÁ\p"
+	.string "   {TRIANGLE}: LỬA, CỎ, BĂNG, SÂU, THÉP$"
 
 Help_Text_TypeMatchupOwnMoveWater::
 	.string "Tác động lên POKéMON đối thủ:\p"
-	.string "   {CIRCLE_DOT}: FIRE, GROUND, ROCK\p"
-	.string "   {TRIANGLE}: WATER, GRASS, DRAGON$"
+	.string "   {CIRCLE_DOT}: LỬA, ĐẤT, ĐÁ\p"
+	.string "   {TRIANGLE}: NƯỚC, CỎ, RỒNG$"
 
 Help_Text_TypeMatchupOwnPokemonWater::
 	.string "Tác động của chiêu đối thủ lên POKéMON mình:\p"
-	.string "   {CIRCLE_DOT}: ELECTRIC, GRASS\p"
-	.string "   {TRIANGLE}: FIRE, WATER, ICE, STEEL$"
+	.string "   {CIRCLE_DOT}: ĐIỆN, CỎ\p"
+	.string "   {TRIANGLE}: LỬA, NƯỚC, BĂNG, THÉP$"
 
 Help_Text_TypeMatchupOwnMoveBug::
 	.string "Tác động lên POKéMON đối thủ:\p"
-	.string "   {CIRCLE_DOT}: GRASS, PSYCHIC, DARK\p"
-	.string "   {TRIANGLE}: FIRE, FIGHTING, POISON,\n"
-	.string "       FLYING, GHOST, STEEL$"
+	.string "   {CIRCLE_DOT}: CỎ, TÂM LINH, TỐI\p"
+	.string "   {TRIANGLE}: LỬA, ĐẤU, ĐỘC,\n"
+	.string "       BAY, MA, THÉP$"
 
 Help_Text_TypeMatchupOwnPokemonBug::
 	.string "Tác động của chiêu đối thủ lên POKéMON mình:\p"
-	.string "   {CIRCLE_DOT}: FIRE, FLYING, ROCK\p"
-	.string "   {TRIANGLE}: GRASS, FIGHTING, GROUND$"
+	.string "   {CIRCLE_DOT}: LỬA, BAY, ĐÁ\p"
+	.string "   {TRIANGLE}: CỎ, ĐẤU, ĐẤT$"
