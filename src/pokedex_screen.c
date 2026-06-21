@@ -201,7 +201,11 @@ const u16 sBlitTiles_WideEllipse[] = INCBIN_U16("graphics/pokedex/blit_wide_elli
 static const u8 gExpandedPlaceholder_PokedexDescription[] = _("");
 
 #include "data/pokemon/pokedex_text.h"
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#include "data/pokemon/pokedex_entries_vi.h"
+#else
 #include "data/pokemon/pokedex_entries.h"
+#endif
 
 static const struct BgTemplate sBgTemplates[] = {
     {

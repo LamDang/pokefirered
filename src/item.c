@@ -16,7 +16,11 @@ EWRAM_DATA struct BagPocket gBagPockets[NUM_BAG_POCKETS] = {};
 void SortAndCompactBagPocket(struct BagPocket * pocket);
 
 // Item descriptions and data
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#include "data/items_vi.h"
+#else
 #include "data/items.h"
+#endif
 
 u16 GetBagItemQuantity(u16 * ptr)
 {

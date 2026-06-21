@@ -21,6 +21,10 @@
 #include "constants/trainers.h"
 #include "constants/weather.h"
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#include "battle_message_vi.h"
+#else
+
 struct BattleWindowText
 {
     u8 fillValue;
@@ -1520,6 +1524,7 @@ static const u16 sGrammarMoveUsedTable[] =
     MOVE_NONE
 };
 
+#endif
 void BufferStringBattle(u16 stringId)
 {
     s32 i;
