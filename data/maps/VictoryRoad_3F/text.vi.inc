@@ -3,7 +3,7 @@ Text_DoubleEdgeTeach::
     .string "đã chiến đấu vượt qua\l"
     .string "Đường VICTOIRE đầy can đảm.\p"
     .string "Để ghi nhận kỳ tích này,\n"
-    .string "ta sẽ dạy cháu ĐẬP MẠN.\p"
+    .string "ta sẽ dạy cháu LIỀU MẠNG.\p"
     .string "Cháu có muốn ta dạy\n"
     .string "tuyệt chiêu đó không?$"
 
@@ -12,7 +12,7 @@ Text_DoubleEdgeDeclined::
     .string "dạy cháu tuyệt chiêu này.$"
 
 Text_DoubleEdgeWhichMon::
-    .string "Ta nên dạy ĐẬP MẠN\n"
+    .string "Ta nên dạy LIỀU MẠNG\n"
     .string "cho POKéMON nào?$"
 
 Text_DoubleEdgeTaught::

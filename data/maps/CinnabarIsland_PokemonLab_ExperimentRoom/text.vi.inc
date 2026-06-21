@@ -3,7 +3,7 @@ Text_MetronomeTeach::
     .string "Tôi sẽ dạy cậu một chiêu hay.\p"
     .string "Dạy nó cho một POKéMON, rồi xem\n"
     .string "điều thú vị diễn ra nhé!\p"
-    .string "Chiêu đó tên là NHẠC CỀ.\n"
+    .string "Chiêu đó tên là NHỊP.\n"
     .string "Cậu có thích không?$"
 
 Text_MetronomeDeclined::
@@ -15,7 +15,7 @@ Text_MetronomeWhichMon::
 
 Text_MetronomeTaught::
     .string "Tách-tách-tách!\n"
-    .string "Đó là âm thanh của NHẠC CỀ.\p"
+    .string "Đó là âm thanh của NHỊP.\p"
     .string "Nó tinh chỉnh não POKéMON để dùng\n"
     .string "cả những chiêu nó chưa từng biết.$"
 

@@ -6,7 +6,7 @@ Text_SeismicTossTeach::
     .string "Nhưng điều đó nên thôi thúc ta\n"
     .string "học chăm hơn, chứ đừng bỏ cuộc.\p"
     .string "Thứ duy nhất nên ném đi…\p"
-    .string "À, hay là chiêu NẬN ĐẤT?\n"
+    .string "À, hay là chiêu QUĂNG ĐẤT?\n"
     .string "Tôi dạy nó cho POKéMON nhé?$"
 
 Text_SeismicTossDeclined::
@@ -15,7 +15,7 @@ Text_SeismicTossDeclined::
 
 Text_SeismicTossWhichMon::
     .string "POKéMON nào muốn học\n"
-    .string "NẬN ĐẤT?$"
+    .string "QUĂNG ĐẤT?$"
 
 Text_SeismicTossTaught::
     .string "Mong cậu đừng bỏ cuộc nhé.\n"

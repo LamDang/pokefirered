@@ -18,7 +18,7 @@ PokedexRating_Text_LessThan10::
 PokedexRating_Text_LessThan20::
 	.string "Có vẻ cháu đang đi\n"
 	.string "đúng hướng rồi đấy!\p"
-	.string "Ta đã đưa một trợ lý HM NHẢY NHẠ.\n"
+	.string "Ta đã đưa một trợ lý HM LÓE SÁNG.\n"
 	.string "Nhớ đi lấy nó nhé!$"
 
 PokedexRating_Text_LessThan30::

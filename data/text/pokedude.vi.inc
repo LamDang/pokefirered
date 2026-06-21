@@ -40,7 +40,7 @@ Pokedude_Text_YayWeManagedToWin::
 	.string "Chúng ta đã thắng!$"
 
 Pokedude_Text_WaterNotVeryEffectiveAgainstGrass::
-	.string "POKé DUDE: Chiêu NHỎ NHẠ là\n"
+	.string "POKé DUDE: Chiêu BỌT NƯỚC là\n"
 	.string "đòn tấn công hệ NƯỚC.\p"
 	.string "Mục tiêu MYSTHERBE là POKéMON\n"
 	.string "hệ CỎ/ĐỘC.\p"
@@ -52,10 +52,10 @@ Pokedude_Text_WaterNotVeryEffectiveAgainstGrass::
 
 Pokedude_Text_GrassEffectiveAgainstWater::
 	.string "Ôi, không ổn rồi!\p"
-	.string "Chiêu HỨP bạn vừa thấy\n"
+	.string "Chiêu HÚT bạn vừa thấy\n"
 	.string "là đòn hệ CỎ.\p"
 	.string "PTITARD là POKéMON hệ NƯỚC.\p"
-	.string "Nên HỨP trở nên cực kỳ\n"
+	.string "Nên HÚT trở nên cực kỳ\n"
 	.string "hiệu quả, gấp đôi sát thương.$"
 
 Pokedude_Text_LetsTryShiftingMons::

@@ -90,7 +90,7 @@ Text_SoftboiledTeach::
     .string "Chắc là may mắn đã đưa\n"
     .string "chúng ta gặp nhau rồi.\p"
     .string "Bác muốn ăn mừng bằng cách dạy\n"
-    .string "cháu chiêu LỤC NGÁT.$"
+    .string "cháu chiêu HỒI MÁU.$"
 
 Text_SoftboiledDeclined::
     .string "Bác sẽ luôn để mắt\n"
@@ -99,7 +99,7 @@ Text_SoftboiledDeclined::
 
 Text_SoftboiledWhichMon::
     .string "Vậy, POKéMON nào sẽ được\n"
-    .string "học LỤC NGÁT đây?$"
+    .string "học HỒI MÁU đây?$"
 
 Text_SoftboiledTaught::
     .string "Chúc cháu nhiều may mắn!$"

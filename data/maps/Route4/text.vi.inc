@@ -26,14 +26,14 @@ Text_MegaPunchTeach::
     .string "Một cú đấm dữ dội như sấm!\p"
     .string "Chứa đầy sức mạnh huỷ diệt!\p"
     .string "Khi vào thế đường cùng,\n"
-    .string "ĐẬP MEGA là chiêu tối thượng!\l"
+    .string "ĐẤM ĐẠI là chiêu tối thượng!\l"
     .string "Cậu đồng ý chứ?\p"
     .string "Nào!\n"
     .string "Để tôi dạy nó cho POKéMON cậu!$"
 
 Text_MegaPunchDeclined::
     .string "Cậu sẽ quay lại khi hiểu\n"
-    .string "giá trị của ĐẬP MEGA.$"
+    .string "giá trị của ĐẤM ĐẠI.$"
 
 Text_MegaPunchWhichMon::
     .string "Được!\n"
@@ -50,14 +50,14 @@ Text_MegaKickTeach::
     .string "Một cú đá tàn bạo dữ dội!\p"
     .string "Chứa đầy sức mạnh huỷ diệt!\p"
     .string "Xét cho cùng thì,\n"
-    .string "ĐÁ MEGA là chiêu tối thượng!\l"
+    .string "ĐÁ ĐẠI là chiêu tối thượng!\l"
     .string "Cậu không đồng ý sao?\p"
     .string "Được rồi!\n"
     .string "Tôi sẽ dạy nó cho POKéMON cậu!$"
 
 Text_MegaKickDeclined::
     .string "Cậu sẽ lết về khi nhận ra\n"
-    .string "giá trị của ĐÁ MEGA.$"
+    .string "giá trị của ĐÁ ĐẠI.$"
 
 Text_MegaKickWhichMon::
     .string "Được rồi!\n"

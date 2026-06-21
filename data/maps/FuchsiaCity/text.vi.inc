@@ -88,17 +88,17 @@ Text_SubstituteTeach::
     .string "Và rúc vào chiếc túi trên bụng\n"
     .string "của mẹ KANGOUREX.\p"
     .string "Nhưng chỉ POKéMON mới dùng được\n"
-    .string "chiêu THẾ…\p"
-    .string "Bạn muốn tớ dạy THẾ cho\n"
+    .string "chiêu BÙ NHÌN…\p"
+    .string "Bạn muốn tớ dạy BÙ NHÌN cho\n"
     .string "một POKéMON của bạn không?$"
 
 Text_SubstituteDeclined::
     .string "Ồ, thật à?\n"
-    .string "THẾ có vẻ vui lắm…$"
+    .string "BÙ NHÌN có vẻ vui lắm…$"
 
 Text_SubstituteWhichMon::
     .string "POKéMON nào muốn học\n"
-    .string "THẾ?$"
+    .string "BÙ NHÌN?$"
 
 Text_SubstituteTaught::
     .string "Chà, tớ thèm được chui vào\n"

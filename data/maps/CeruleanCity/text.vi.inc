@@ -109,7 +109,7 @@ CeruleanCity_Text_PeopleHereWereRobbed::
 
 CeruleanCity_Text_SlowbroUseSonicboom::
     .string "Được! FLAGADOSS!\n"
-    .string "Dùng ÂM THANH!$"
+    .string "Dùng BÙNG ÂM!$"
 
 CeruleanCity_Text_SlowbroPayAttention::
     .string "Thôi nào, FLAGADOSS, tập trung vào!$"

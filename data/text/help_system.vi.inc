@@ -1152,7 +1152,7 @@ Help_Text_BattleStyle::
 	.string "KIỂU ĐẤU$"
 
 Help_Text_Sound::
-	.string "ÂM THANH$"
+	.string "BÙNG ÂM$"
 
 Help_Text_ButtonMode::
 	.string "CHẾ ĐỘ NÚT$"

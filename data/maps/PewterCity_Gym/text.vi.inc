@@ -27,10 +27,10 @@ PewterCity_Gym_Text_BrockDefeat::
     .string "từ PIERRE!{PAUSE_MUSIC}{PLAY_BGM}{MUS_OBTAIN_BADGE}{PAUSE 0xFE}{PAUSE 0x56}{RESUME_MUSIC}\p"
     .string "{FONT_MALE}Chỉ cần có HUY HIỆU ĐÁ là POKéMON\n"
     .string "của cậu sẽ mạnh hơn.\p"
-    .string "Nó còn cho phép dùng chiêu NHẢY NHẠ\n"
+    .string "Nó còn cho phép dùng chiêu LÓE SÁNG\n"
     .string "ở ngoài trận đấu.\p"
     .string "Tất nhiên, POKéMON phải biết chiêu\n"
-    .string "NHẢY NHẠ thì mới dùng được.$"
+    .string "LÓE SÁNG thì mới dùng được.$"
 
 PewterCity_Gym_Text_TakeThisWithYou::
     .string "Khoan đã!\n"

@@ -8,7 +8,7 @@ Route9_Text_AliciaDefeat::
 Route9_Text_AliciaPostBattle::
     .string "Đường hầm phía trước tối\n"
     .string "đen như mực.\p"
-    .string "Cậu cần NHẢY NHẠ mới qua\n"
+    .string "Cậu cần LÓE SÁNG mới qua\n"
     .string "được đó.$"
 
 Route9_Text_ChrisIntro::

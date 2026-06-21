@@ -53,7 +53,7 @@ Text_CounterTeach::
     .string "Cậu chưa xong à? Hay là để tớ\n"
     .string "dạy cậu một chiêu hay nhé?\p"
     .string "Chiêu tớ định dạy là\n"
-    .string "PHẢN ĐỬA.\p"
+    .string "PHẢN ĐÒN.\p"
     .string "Không phải cái quầy tớ đang tựa\n"
     .string "đâu nhé!$"
 
@@ -62,9 +62,9 @@ Text_CounterDeclined::
     .string "cứ đến gặp tớ nhé.$"
 
 Text_CounterWhichMon::
-    .string "Tớ nên dạy PHẢN ĐỬA cho POKéMON\n"
+    .string "Tớ nên dạy PHẢN ĐÒN cho POKéMON\n"
     .string "nào đây?$"
 
 Text_CounterTaught::
-    .string "Cậu có dùng chiêu PHẢN ĐỬA tớ dạy\n"
+    .string "Cậu có dùng chiêu PHẢN ĐÒN tớ dạy\n"
     .string "cho POKéMON của cậu không?$"

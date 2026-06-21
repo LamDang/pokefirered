@@ -17,7 +17,7 @@ CeruleanCity_House1_Text_AttackStatFlash::
     .string "Chỉ số TẤN CÔNG của tất cả\n"
     .string "POKéMON của cháu tăng lên chút.\p"
     .string "Nó còn cho cháu dùng chiêu\n"
-    .string "NHẢY NHẠ ngoài trận đấu.$"
+    .string "LÓE SÁNG ngoài trận đấu.$"
 
 CeruleanCity_House1_Text_ObeyLv30Cut::
     .string "POKéMON đến Lv. 30 sẽ nghe\n"
@@ -59,7 +59,7 @@ CeruleanCity_House1_Text_ObeyLv70RockSmash::
     .string "Nhưng POKéMON cấp cao hơn sẽ\n"
     .string "bất trị trong trận đấu.\p"
     .string "Nó còn cho cháu dùng chiêu\n"
-    .string "ĐÁKY ngoài trận đấu.$"
+    .string "ĐẬP ĐÁ ngoài trận đấu.$"
 
 CeruleanCity_House1_Text_SpStatsWaterfall::
     .string "Chỉ số SP. ATK và SP. DEF của\n"

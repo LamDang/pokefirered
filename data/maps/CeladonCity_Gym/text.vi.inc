@@ -39,7 +39,7 @@ CeladonCity_Gym_Text_ReceivedTM19FromErika::
     .string "từ ERIKA.$"
 
 CeladonCity_Gym_Text_ExplainTM19::
-    .string "TM19 chứa HÚTTUYÊN.\p"
+    .string "TM19 chứa HÚT CỰC ĐẠI.\p"
     .string "Một nửa sát thương nó gây ra\n"
     .string "được hút để hồi máu POKéMON.\p"
     .string "Bạn có thấy đây là một chiêu\n"
