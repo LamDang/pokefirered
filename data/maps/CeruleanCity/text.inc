@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeruleanCity/text.vi.inc"
+#else
 CeruleanCity_Text_RivalIntro::
     .string "{RIVAL}: Yo! {PLAYER}!\p"
     .string "You're still struggling along back\n"
@@ -179,4 +182,4 @@ CeruleanCity_Text_GymSign::
     .string "CERULEAN CITY POKéMON GYM\n"
     .string "LEADER: MISTY\l"
     .string "The Tomboyish Mermaid!$"
-
+#endif

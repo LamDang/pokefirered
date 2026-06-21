@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeruleanCity_Gym/text.vi.inc"
+#else
 CeruleanCity_Gym_Text_MistyIntro::
     .string "Hi, you're a new face!\p"
     .string "Only those TRAINERS who have a\n"
@@ -89,4 +92,4 @@ CeruleanCity_Gym_Text_GymStatuePlayerWon::
     .string "LEADER: MISTY\p"
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}, {PLAYER}$"
-
+#endif

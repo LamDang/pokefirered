@@ -388,8 +388,8 @@ static void InitFlyMap(void);
 static void FreeFlyMap(u8);
 static void SetFlyWarpDestination(u16);
 
-#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
-// Place names are shown in French in the Vietnamese build (same symbols, French text).
+#ifdef NAMES_FR
+// Place names shown in French (PROPER_NAMES=FR), independent of game language.
 #include "data/region_map/region_map_entry_strings_fr.h"
 #else
 #include "data/region_map/region_map_entry_strings.h"

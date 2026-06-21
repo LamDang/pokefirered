@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route22/text.vi.inc"
+#else
 Route22_Text_EarlyRivalIntro::
 	.string "{RIVAL}: Hey! {PLAYER}!\p"
 	.string "You're off to the POKéMON LEAGUE?\n"
@@ -63,4 +66,4 @@ Route22_Text_LateRivalVictory::
 Route22_Text_LeagueGateSign::
 	.string "POKéMON LEAGUE\n"
 	.string "Front Gate$"
-
+#endif

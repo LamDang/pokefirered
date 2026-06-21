@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/ViridianCity_Mart/text.vi.inc"
+#else
 ViridianCity_Mart_Text_YouCameFromPallet::
     .string "Hey!\n"
     .string "You came from PALLET TOWN?$"
@@ -23,4 +26,4 @@ ViridianCity_Mart_Text_GotToBuySomePotions::
     .string "I've got to buy some POTIONS.\p"
     .string "You never know when your POKéMON\n"
     .string "will need quick healing.$"
-
+#endif

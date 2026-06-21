@@ -301,8 +301,8 @@ const union AnimCmd *const gAnims_MonPic[] =
 #include "data/trainer_parties.h"
 #include "data/text/trainer_class_names.h"
 #include "data/trainers.h"
-#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
-// Pokémon names are shown in French in the Vietnamese build (see localization plan).
+#ifdef NAMES_FR
+// Pokémon names shown in French (PROPER_NAMES=FR), independent of game language.
 #include "data/text/species_names_fr.h"
 #else
 #include "data/text/species_names.h"

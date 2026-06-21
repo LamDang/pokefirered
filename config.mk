@@ -3,6 +3,8 @@
 GAME_VERSION  ?= FIRERED
 GAME_REVISION ?= 0
 GAME_LANGUAGE ?= ENGLISH
+# Language of Pokémon / proper names (EN or FR), independent of GAME_LANGUAGE.
+PROPER_NAMES  ?= EN
 
 # Builds the ROM using a modern compiler
 MODERN        ?= 0
@@ -66,4 +68,11 @@ endif
 CHARMAP ?= charmap.txt
 ifeq ($(GAME_LANGUAGE),VIETNAMESE)
   CHARMAP := charmap_vi.txt
+endif
+
+# Proper-name language define (consumed by data.c / region_map.c)
+ifeq ($(PROPER_NAMES),FR)
+  NAMES_DEFINE := NAMES_FR
+else
+  NAMES_DEFINE := NAMES_EN
 endif

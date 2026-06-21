@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PewterCity_Gym/text.vi.inc"
+#else
 PewterCity_Gym_Text_BrockIntro::
     .string "So, you're here. I'm BROCK.\n"
     .string "I'm PEWTER's GYM LEADER.\p"
@@ -119,4 +122,4 @@ PewterCity_Gym_Text_GymStatuePlayerWon::
     .string "LEADER: BROCK\p"
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}, {PLAYER}$"
-
+#endif

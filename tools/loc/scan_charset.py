@@ -17,8 +17,8 @@ import sys
 import unicodedata
 from collections import Counter
 
-# Matches the contents of _("...") allowing escaped quotes.
-STRING_LITERAL = re.compile(r'_\("((?:[^"\\]|\\.)*)"\)')
+# Matches the contents of _("...") (C) and .string "..." (assembly inc/s).
+STRING_LITERAL = re.compile(r'(?:_\(|\.string\s+)"((?:[^"\\]|\\.)*)"')
 # Control tokens like {STR_VAR_1}, {PAUSE_UNTIL_PRESS} — strip before counting.
 CONTROL_TOKEN = re.compile(r'\{[^}]*\}')
 
