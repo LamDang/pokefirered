@@ -24,10 +24,15 @@
 #define LANGUAGE_GERMAN   5
 #define LANGUAGE_KOREAN   6 // 6 goes unused but the theory is it was meant to be Korean
 #define LANGUAGE_SPANISH  7
-#define NUM_LANGUAGES     7
+#define LANGUAGE_VIETNAMESE 8
+#define NUM_LANGUAGES     8
 
 #ifdef ENGLISH
 #define GAME_LANGUAGE (LANGUAGE_ENGLISH)
+#endif
+
+#ifdef VIETNAMESE
+#define GAME_LANGUAGE (LANGUAGE_VIETNAMESE)
 #endif
 
 // capacities of various saveblock objects

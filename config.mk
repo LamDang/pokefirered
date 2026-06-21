@@ -56,3 +56,14 @@ endif
 ifeq ($(GAME_LANGUAGE),ENGLISH)
   GAME_CODE  := $(GAME_CODE)E
 endif
+
+ifeq ($(GAME_LANGUAGE),VIETNAMESE)
+  GAME_CODE  := $(GAME_CODE)V
+  BUILD_NAME := $(BUILD_NAME)_vi
+endif
+
+# Character map (Vietnamese build adds the precomposed Vietnamese letters)
+CHARMAP ?= charmap.txt
+ifeq ($(GAME_LANGUAGE),VIETNAMESE)
+  CHARMAP := charmap_vi.txt
+endif

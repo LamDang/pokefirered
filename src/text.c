@@ -98,6 +98,9 @@ struct
 const u8 gKeypadIconTiles[] = INCBIN_U8("graphics/fonts/keypad_icons.4bpp");
 
 static const u16 sFontSmallLatinGlyphs[] = INCBIN_U16("graphics/fonts/latin_small.latfont");
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#include "text_vi_glyph_widths.h"
+#else
 static const u8 sFontSmallLatinGlyphWidths[] = 
 {
      5,  5,  5,  5,  5,  5,  5,  5,  5,  4,  5,  4,  4,  5, 
@@ -138,9 +141,16 @@ static const u8 sFontSmallLatinGlyphWidths[] =
      8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
      8,  8,  8,  8,  8,  8,  8,  5
 };
+#endif
 static const u16 sFontSmallJapaneseGlyphs[] = INCBIN_U16("graphics/fonts/japanese_small.fwjpnfont");
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+static const u16 sFontNormalCopy1LatinGlyphs[] = INCBIN_U16("graphics/fonts/vietnamese_normal.latfont");
+#else
 static const u16 sFontNormalCopy1LatinGlyphs[] = INCBIN_U16("graphics/fonts/latin_normal.latfont");
+#endif
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#else
 static const u8 sFontNormalCopy1LatinGlyphWidths[] =
 {
      6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,
@@ -181,9 +191,16 @@ static const u8 sFontNormalCopy1LatinGlyphWidths[] =
      8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
      8,  8,  8,  8,  8,  8,  8,  6
 };
+#endif
 static const u16 sFontTallJapaneseGlyphs[] = INCBIN_U16("graphics/fonts/japanese_tall.fwjpnfont");
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+static const u16 sFontNormalLatinGlyphs[] = INCBIN_U16("graphics/fonts/vietnamese_normal.latfont");
+#else
 static const u16 sFontNormalLatinGlyphs[] = INCBIN_U16("graphics/fonts/latin_normal.latfont");
+#endif
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#else
 static const u8 sFontNormalLatinGlyphWidths[] =
 {
      6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,
@@ -224,6 +241,7 @@ static const u8 sFontNormalLatinGlyphWidths[] =
      8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
      8,  8,  8,  8,  8,  8,  8,  6
 };
+#endif
 static const u16 sFontNormalJapaneseGlyphs[] = INCBIN_U16("graphics/fonts/japanese_normal.fwjpnfont");
 static const u8 sFontNormalJapaneseGlyphWidths[] =
 {
@@ -249,7 +267,13 @@ static const u8 sFontNormalJapaneseGlyphWidths[] =
     10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10,  0
 };
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+static const u16 sFontMaleLatinGlyphs[] = INCBIN_U16("graphics/fonts/vietnamese_male.latfont");
+#else
 static const u16 sFontMaleLatinGlyphs[] = INCBIN_U16("graphics/fonts/latin_male.latfont");
+#endif
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#else
 static const u8 sFontMaleLatinGlyphWidths[] =
 {
      6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,
@@ -290,6 +314,7 @@ static const u8 sFontMaleLatinGlyphWidths[] =
      8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
      8,  8,  8,  8,  8,  8,  8,  6
 };
+#endif
 static const u16 sFontMaleJapaneseGlyphs[] = INCBIN_U16("graphics/fonts/japanese_male.fwjpnfont");
 static const u8 sFontMaleJapaneseGlyphWidths[] = 
 {
@@ -315,7 +340,13 @@ static const u8 sFontMaleJapaneseGlyphWidths[] =
     10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10,  0
 };
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+static const u16 sFontFemaleLatinGlyphs[] = INCBIN_U16("graphics/fonts/vietnamese_female.latfont");
+#else
 static const u16 sFontFemaleLatinGlyphs[] = INCBIN_U16("graphics/fonts/latin_female.latfont");
+#endif
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#else
 static const u8 sFontFemaleLatinGlyphWidths[] =
 {
      6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,  6,
@@ -356,6 +387,7 @@ static const u8 sFontFemaleLatinGlyphWidths[] =
      8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,  8,
      8,  8,  8,  8,  8,  8,  8,  6
 };
+#endif
 static const u16 sFontFemaleJapaneseGlyphs[] = INCBIN_U16("graphics/fonts/japanese_female.fwjpnfont");
 static const u8 sFontFemaleJapaneseGlyphWidths[] =
 {
