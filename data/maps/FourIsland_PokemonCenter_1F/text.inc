@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FourIsland_PokemonCenter_1F/text.vi.inc"
+#else
 @ The 5 texts below are supposed to be in FourIsland_House1
 Text_BodySlamTeach::
     .string "Ready?\n"
@@ -42,4 +45,4 @@ FourIsland_PokemonCenter_1F_Text_NewPokemonJournalHasntArrived::
     .string "What's this?\p"
     .string "The new POKéMON JOURNAL hasn't\n"
     .string "arrived on this island?$"
-
+#endif

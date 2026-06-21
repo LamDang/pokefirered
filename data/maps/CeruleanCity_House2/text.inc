@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeruleanCity_House2/text.vi.inc"
+#else
 CeruleanCity_House2_Text_RocketsStoleTMForDig::
     .string "Those miserable ROCKETS!\p"
     .string "Look what they've done to my\n"
@@ -19,4 +22,4 @@ CeruleanCity_House2_Text_TeamRocketTryingToDigIntoNoGood::
 
 CeruleanCity_House2_Text_TeamRocketLeftWayOut::
     .string "TEAM ROCKET left a way out!$"
-
+#endif

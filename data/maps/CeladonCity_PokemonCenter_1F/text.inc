@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeladonCity_PokemonCenter_1F/text.vi.inc"
+#else
 CeladonCity_PokemonCenter_1F_Text_PokeFluteAwakensSleepingMons::
     .string "A POKé FLUTE awakens sleeping\n"
     .string "POKéMON. You know that.\p"
@@ -12,4 +15,4 @@ CeladonCity_PokemonCenter_1F_Text_RodeHereFromFuchsia::
 CeladonCity_PokemonCenter_1F_Text_GoToCyclingRoadIfIHadBike::
     .string "If I had a BIKE, I would go to\n"
     .string "CYCLING ROAD!$"
-
+#endif

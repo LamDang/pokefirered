@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FourIsland_LoreleisHouse/text.vi.inc"
+#else
 FourIsland_LoreleisHouse_Text_IfAnythingWereToHappenToIsland::
     .string "LORELEI: There's something weighing\n"
     .string "heavily on my mind.\p"
@@ -26,4 +29,4 @@ FourIsland_LoreleisHouse_Text_WillDoWhatICanHereAndNow::
 
 FourIsland_LoreleisHouse_Text_StuffedMonDollsGalore::
     .string "Stuffed POKéMON dolls galore!$"
-
+#endif

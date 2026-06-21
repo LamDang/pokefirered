@@ -25,6 +25,7 @@ mainly covers **character names**, which are hardcoded throughout dialogue.
 | AGATHA | AGATHA | Elite Four |
 | LANCE | PETER | Elite Four |
 | BILL | LÉO | PC inventor — **verify** |
+| DAISY | AURORE | Oak's granddaughter — **verify** (used by wave-2 dialogue) |
 | GARY / rival | (player-named) | `{RIVAL}` is set by the player; do not hardcode |
 | TEAM ROCKET | TEAM ROCKET | unchanged |
 

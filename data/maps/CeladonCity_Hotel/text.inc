@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeladonCity_Hotel/text.vi.inc"
+#else
 CeladonCity_Hotel_Text_ThisHotelIsForPeople::
     .string "POKéMON?\n"
     .string "No, this is a hotel for people.\p"
@@ -15,4 +18,4 @@ CeladonCity_Hotel_Text_WhyDidSheBringBrother::
 CeladonCity_Hotel_Text_SisBroughtMeOnVacation::
     .string "Yippee! I'm on vacation!\n"
     .string "My sis brought me along! Awesome!$"
-
+#endif

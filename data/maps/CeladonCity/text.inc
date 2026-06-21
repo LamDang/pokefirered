@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeladonCity/text.vi.inc"
+#else
 CeladonCity_Text_GotMyKoffingInCinnabar::
     .string "I got my KOFFING in CINNABAR.\p"
     .string "It's usually nice, but it breathes\n"
@@ -111,4 +114,4 @@ CeladonCity_Text_SomeoneStoleSilphScope::
     .string "I'm sure of it.\p"
     .string "But I lost sight of him!\n"
     .string "Where'd he go?$"
-
+#endif

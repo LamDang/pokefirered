@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FiveIsland/text.vi.inc"
+#else
 FiveIsland_Text_IslandSign::
     .string "FIVE ISLAND\n"
     .string "Chrono Island: Where Time Goes$"
@@ -13,4 +16,4 @@ FiveIsland_Text_BeenGettingBusierAroundHere::
     .string "these parts lately.\p"
     .string "I haven't been catching many good\n"
     .string "fish lately, either.$"
-
+#endif

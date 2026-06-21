@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeruleanCity_PokemonCenter_1F/text.vi.inc"
+#else
 CeruleanCity_PokemonCenter_1F_Text_BillDoesWhateverForRareMons::
     .string "That BILL!\p"
     .string "I heard that he'll do whatever it\n"
@@ -24,4 +27,4 @@ CeruleanCity_PokemonCenter_1F_Text_TryTradingUpstairs::
     .string "by trading.\p"
     .string "The POKéMON you get in trades grow\n"
     .string "quickly, too.$"
-
+#endif

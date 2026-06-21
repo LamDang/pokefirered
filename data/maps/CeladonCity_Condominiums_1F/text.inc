@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeladonCity_Condominiums_1F/text.vi.inc"
+#else
 CeladonCity_Condominiums_1F_Text_Meowth::
     .string "MEOWTH: Meow!$"
 
@@ -34,4 +37,4 @@ CeladonCity_Condominiums_1F_Text_Nidoran::
 CeladonCity_Condominiums_1F_Text_ManagersSuite::
     .string "CELADON MANSION\n"
     .string "Manager's Suite$"
-
+#endif

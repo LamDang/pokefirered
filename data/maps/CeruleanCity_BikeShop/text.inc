@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeruleanCity_BikeShop/text.vi.inc"
+#else
 CeruleanCity_BikeShop_Text_WelcomeToBikeShop::
     .string "Hi!\n"
     .string "Welcome to our BIKE SHOP.\p"
@@ -54,4 +57,4 @@ CeruleanCity_BikeShop_Text_GermanFoldableBicyleFinallyOnMarket::
 
 CeruleanCity_BikeShop_Text_ShinyNewBicycle::
     .string "A shiny new BICYCLE!$"
-
+#endif

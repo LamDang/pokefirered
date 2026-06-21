@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CinnabarIsland_PokemonCenter_1F/text.vi.inc"
+#else
 CinnabarIsland_PokemonCenter_1F_Text_CinnabarGymLocked::
     .string "I came to visit the CINNABAR GYM,\n"
     .string "but the door is locked tight.\p"
@@ -35,4 +38,4 @@ CinnabarIsland_PokemonCenter_1F_Text_OhNotDoneYet::
 CinnabarIsland_PokemonCenter_1F_Text_LetsGo::
     .string "Well, that's it.\n"
     .string "Let's go!$"
-
+#endif

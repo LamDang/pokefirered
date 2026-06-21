@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FuchsiaCity/text.vi.inc"
+#else
 FuchsiaCity_Text_DidYouTrySafariGame::
     .string "Did you try the SAFARI GAME?\p"
     .string "There are some rare POKéMON that\n"
@@ -109,4 +112,4 @@ FuchsiaCity_Text_MyFatherIsGymLeader::
     .string "this town.\p"
     .string "I'm training to use POISON POKéMON\n"
     .string "as well as my father.$"
-
+#endif

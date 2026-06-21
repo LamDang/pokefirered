@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FiveIsland_LostCave_Room4/text.vi.inc"
+#else
 FiveIsland_LostCave_Room4_Text_LauraIntro::
     .string "I think there is a mysterious power\n"
     .string "at work in this cave.$"
@@ -9,4 +12,4 @@ FiveIsland_LostCave_Room4_Text_LauraDefeat::
 FiveIsland_LostCave_Room4_Text_LauraPostBattle::
     .string "Earlier, a lady went into the caves\n"
     .string "ahead.$"
-
+#endif

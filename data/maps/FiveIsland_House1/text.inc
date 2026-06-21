@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FiveIsland_House1/text.vi.inc"
+#else
 FiveIsland_House1_JPText_HusbandWentOffFishing::
     .string "こんばんの　おかずは\n"
     .string "ようい　しなくて　いいぞ！\p"
@@ -12,4 +15,4 @@ FiveIsland_House1_Text_HusbandWentOffFishing::
     .string "he went off fishing today.\p"
     .string "I'm not sure if I can count on him\n"
     .string "to live up to that promise.$"
-
+#endif

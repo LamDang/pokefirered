@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeladonCity_DepartmentStore_2F/text.vi.inc"
+#else
 CeladonCity_DepartmentStore_2F_Text_SuperRepelMorePowerfulRepel::
     .string "SUPER REPEL keeps weak POKéMON at\n"
     .string "bay…\p"
@@ -17,3 +20,4 @@ CeladonCity_DepartmentStore_2F_Text_LanceComesToBuyCapes::
     .string "He always buys capes.\p"
     .string "I wonder… Does he have many\n"
     .string "identical capes at home?$"
+#endif

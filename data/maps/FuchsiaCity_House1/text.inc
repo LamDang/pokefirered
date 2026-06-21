@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FuchsiaCity_House1/text.vi.inc"
+#else
 FuchsiaCity_House1_Text_WardenIsOldHasFalseTeeth::
     .string "The SAFARI ZONE's WARDEN is old, \n"
     .string "but he's still very much active.\p"
@@ -14,4 +17,4 @@ FuchsiaCity_House1_Text_BillFilesHisOwnMonData::
     .string "BILL files his own POKéMON data on\n"
     .string "his PC.\p"
     .string "Did he show you?$"
-
+#endif

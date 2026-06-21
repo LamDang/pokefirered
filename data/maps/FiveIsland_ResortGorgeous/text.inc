@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FiveIsland_ResortGorgeous/text.vi.inc"
+#else
 FiveIsland_ResortGorgeous_Text_DaisyIntro::
     .string "With these hands, I will create\n"
     .string "my victory!$"
@@ -90,4 +93,4 @@ FiveIsland_ResortGorgeous_Text_SelphyThanksYouMayGoNow::
 
 FiveIsland_ResortGorgeous_Text_SelphysHouse::
     .string "SELPHY'S HOUSE$"
-
+#endif

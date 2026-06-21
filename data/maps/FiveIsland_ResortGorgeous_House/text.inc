@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FiveIsland_ResortGorgeous_House/text.vi.inc"
+#else
 FiveIsland_ResortGorgeous_House_Text_PleaseHearMyWish::
     .string "SELPHY: Oh?\n"
     .string "Do I know you from somewhere?\p"
@@ -65,4 +68,4 @@ FiveIsland_ResortGorgeous_House_Text_LadySelphySmileHasBrillianceOfSun::
     .string "has the brilliance of the sun.\p"
     .string "Please, I beg you to bring joy\n"
     .string "to Lady SELPHY.$"
-
+#endif

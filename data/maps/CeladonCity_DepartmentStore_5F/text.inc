@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeladonCity_DepartmentStore_5F/text.vi.inc"
+#else
 CeladonCity_DepartmentStore_5F_Text_ExplainStatEnhancers::
     .string "POKéMON stat enhancers can be\n"
     .string "bought only here.\p"
@@ -20,4 +23,4 @@ CeladonCity_DepartmentStore_5F_Text_HereForStatEnhancers::
 
 CeladonCity_DepartmentStore_5F_Text_Drugstore::
     .string "5F: DRUGSTORE$"
-
+#endif

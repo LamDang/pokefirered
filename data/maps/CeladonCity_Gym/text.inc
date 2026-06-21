@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeladonCity_Gym/text.vi.inc"
+#else
 CeladonCity_Gym_Text_ErikaIntro::
     .string "Hello…\n"
     .string "Lovely weather, isn't it?\l"
@@ -149,4 +152,4 @@ CeladonCity_Gym_Text_GymStatuePlayerWon::
     .string "LEADER: ERIKA\p"
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}, {PLAYER}$"
-
+#endif

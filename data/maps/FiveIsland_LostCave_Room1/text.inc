@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FiveIsland_LostCave_Room1/text.vi.inc"
+#else
 FiveIsland_LostCave_Room1_Text_LawsonIntro::
     .string "Aiyeeeeeh!\p"
     .string "I thought this was an ancient ruin.\n"
@@ -12,4 +15,4 @@ FiveIsland_LostCave_Room1_Text_LawsonPostBattle::
     .string "I always end up at the same spot.\p"
     .string "Maybe the number of boulders is\n"
     .string "a hint…$"
-
+#endif

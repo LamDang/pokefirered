@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FiveIsland_LostCave_Room10/text.vi.inc"
+#else
 FiveIsland_LostCave_Room10_Text_SelphyIntro::
     .string "W-what do you intend to do with\n"
     .string "me?$"
@@ -13,4 +16,4 @@ FiveIsland_LostCave_Room10_Text_MayIAskYouToTakeMeHome::
     .string "and I am feeling fatigued.\p"
     .string "May I ask you to take me home\n"
     .string "from here?$"
-
+#endif

@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeladonCity_GameCorner/text.vi.inc"
+#else
 CeladonCity_GameCorner_Text_CanExchangeCoinsNextDoor::
     .string "Welcome!\p"
     .string "You can exchange your COINS for\n"
@@ -145,4 +148,4 @@ CeladonCity_GameCorner_Text_OutToLunch::
 CeladonCity_GameCorner_Text_SomeonesKeys::
     .string "Someone's keys!\n"
     .string "They'll be back.$"
-
+#endif

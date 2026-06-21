@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeladonCity_Condominiums_RoofRoom/text.vi.inc"
+#else
 CeladonCity_Condominiums_RoofRoom_Text_TheresNothingIDontKnow::
     .string "There is nothing that I don't know,\n"
     .string "like I wrote on the blackboard.\p"
@@ -49,4 +52,4 @@ CeladonCity_Condominiums_RoofRoom_Text_PamphletOnTMs::
     .string "There are also seven HMs that\n"
     .string "can be used repeatedly.\p"
     .string "SILPH CO.$"
-
+#endif
