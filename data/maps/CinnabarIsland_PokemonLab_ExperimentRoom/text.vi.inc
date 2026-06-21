@@ -64,7 +64,7 @@ CinnabarIsland_PokemonLab_ExperimentRoom_Text_ThatFossilIsOfMonMakeItLiveAgain::
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_HandedFossilToWeirdDoctor::
     .string "Vậy đó!\n"
     .string "Cậu mau đưa cái đó cho ta!\p"
-    .string "{FONT_THƯỜNG}{PLAYER} đã trao\n"
+    .string "{FONT_NORMAL}{PLAYER} đã trao\n"
     .string "{STR_VAR_2} cho ông bác sĩ kỳ lạ.$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_TakesTimeGoForWalk::

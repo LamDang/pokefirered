@@ -23,7 +23,7 @@ PewterCity_Gym_Text_BrockDefeat::
     .string "Để chứng minh chiến thắng, tôi trao\n"
     .string "cho cậu thứ này…HUY HIỆU ĐÁ\l"
     .string "chính thức của LIÊN ĐOÀN POKéMON.\p"
-    .string "{FONT_THƯỜNG}{PLAYER} đã nhận HUY HIỆU ĐÁ\n"
+    .string "{FONT_NORMAL}{PLAYER} đã nhận HUY HIỆU ĐÁ\n"
     .string "từ PIERRE!{PAUSE_MUSIC}{PLAY_BGM}{MUS_OBTAIN_BADGE}{PAUSE 0xFE}{PAUSE 0x56}{RESUME_MUSIC}\p"
     .string "{FONT_MALE}Chỉ cần có HUY HIỆU ĐÁ là POKéMON\n"
     .string "của cậu sẽ mạnh hơn.\p"

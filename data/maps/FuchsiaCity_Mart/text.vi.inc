@@ -5,6 +5,6 @@ FuchsiaCity_Mart_Text_DontTheyHaveSafariZonePennants::
     .string "Chẳng có cả lịch treo tường à?$"
 
 FuchsiaCity_Mart_Text_DidYouTryXSpeed::
-    .string "Bạn đã thử X SPEED chưa?\n"
+    .string "Bạn đã thử X TỐC ĐỘ chưa?\n"
     .string "Nó tăng tốc POKéMON khi chiến đấu.$"
 

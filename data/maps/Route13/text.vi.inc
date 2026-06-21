@@ -53,7 +53,7 @@ Route13_Text_AlmaDefeat::
     .string "Tôi vừa lỡ tay rồi!$"
 
 Route13_Text_AlmaPostBattle::
-    .string "CARBOS tăng SPEED cho\n"
+    .string "CARBOS tăng TỐC ĐỘ cho\n"
     .string "POKéMON của tôi.$"
 
 Route13_Text_PerryIntro::

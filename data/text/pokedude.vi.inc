@@ -8,10 +8,10 @@ Pokedude_Text_MyRattataFasterThanPidgey::
 
 Pokedude_Text_BattlersTakeTurnsAttacking::
 	.string "Hai bên thay phiên tấn công\n"
-	.string "và làm giảm HP của nhau.$"
+	.string "và làm giảm MÁU của nhau.$"
 
 Pokedude_Text_MyRattataWonGetsEXP::
-	.string "RATTATA của tớ đã hạ HP đối\n"
+	.string "RATTATA của tớ đã hạ MÁU đối\n"
 	.string "thủ về không, nên nó thắng!\p"
 	.string "POKéMON tham gia trận đấu sẽ\n"
 	.string "nhận được Điểm EXP.\p"
@@ -24,7 +24,7 @@ Pokedude_Text_UhOhRattataPoisoned::
 	.string "POKé DUDE: Ôi không…\n"
 	.string "RATTATA của tớ bị trúng độc…\p"
 	.string "Nếu POKéMON bị trúng độc, nó\n"
-	.string "sẽ mất HP dần dần.$"
+	.string "sẽ mất MÁU dần dần.$"
 
 Pokedude_Text_HealStatusRightAway::
 	.string "Nếu POKéMON bị tình trạng xấu,\n"
@@ -99,7 +99,7 @@ Pokedude_Text_WeakenMonBeforeCatching::
 	.string "một POKéMON, đừng ném POKé\l"
 	.string "BALL ngay lập tức.\p"
 	.string "Trước hết, hãy làm nó yếu đi\n"
-	.string "bằng cách giảm HP của nó.$"
+	.string "bằng cách giảm MÁU của nó.$"
 
 Pokedude_Text_BestIfTargetStatused::
 	.string "Được rồi, vậy là đủ rồi.\p"

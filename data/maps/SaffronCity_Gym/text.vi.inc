@@ -37,7 +37,7 @@ SaffronCity_Gym_Text_ReceivedTM04FromSabrina::
 SaffronCity_Gym_Text_ExplainTM04::
     .string "TM04 là TĨNH TÂM.\p"
     .string "Nó khiến POKéMON tập trung để\n"
-    .string "tăng cả SP. ATK và SP. DEF.$"
+    .string "tăng cả ĐẶC CÔNG và ĐẶC THỦ.$"
 
 SaffronCity_Gym_Text_BagFullOfOtherItems::
     .string "TÚI của bạn đã đầy vật phẩm khác.$"

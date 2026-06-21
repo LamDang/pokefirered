@@ -249,7 +249,19 @@ TYPE_RE = re.compile(
 SENT = {"\\n": "\x01", "\\p": "\x02", "\\l": "\x03", "\\c": "\x04"}
 
 
+BRACE = re.compile(r"\{[^}]*\}")
+
+
 def transform(s):
+    # Mask {...} formatting tokens so rules never edit token internals like
+    # {COLOR DARK_GRAY} or {FONT_NORMAL} (the type/name regexes match across '_').
+    toks = []
+
+    def _mask(m):
+        toks.append(m.group(0))
+        return f"\x05{len(toks) - 1}\x05"
+
+    s = BRACE.sub(_mask, s)
     for tok, sent in SENT.items():
         s = s.replace(tok, sent)
     for pat, repl in RULES:
@@ -262,6 +274,7 @@ def transform(s):
         s = MOVE_RE.sub(lambda m: MOVE_MAP[m.group(0)], s)
     for tok, sent in SENT.items():
         s = s.replace(sent, tok)
+    s = re.sub(r"\x05(\d+)\x05", lambda m: toks[int(m.group(1))], s)
     return s
 
 

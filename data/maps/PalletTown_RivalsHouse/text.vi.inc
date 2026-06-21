@@ -63,10 +63,10 @@ PalletTown_RivalsHouse_Text_LookingNiceInNoTime::
 
 PalletTown_RivalsHouse_Text_ThereYouGoAllDone::
 #ifdef BUGFIX @ The localizers missed what should be a textcolor change in the localizations.
-    .string "{COLOR TỐI_GRAY}{STR_VAR_1} trông mãn nguyện mơ màng…\p"
+    .string "{COLOR DARK_GRAY}{STR_VAR_1} trông mãn nguyện mơ màng…\p"
     .string "{COLOR RED}DAISY: Đó! Xong rồi nhé.\n"
 #else @ In the JP games, gender-based text used a different font instead of different colors.
-    .string "{FONT_THƯỜNG}{STR_VAR_1} trông mãn nguyện mơ màng…\p"
+    .string "{FONT_NORMAL}{STR_VAR_1} trông mãn nguyện mơ màng…\p"
     .string "{FONT_FEMALE}DAISY: Đó! Xong rồi nhé.\n"
 #endif
     .string "Thấy chưa? Đẹp ghê đúng không?\p"

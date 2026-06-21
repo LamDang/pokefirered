@@ -296,7 +296,7 @@ Help_Text_AnswerWhenCanIUseItem::
 Help_Text_AnswerWhatsABattle::
 	.string "Trong trận đấu, POKéMON cố giảm\n"
 	.string "sinh lực của nhau, thể hiện bằng\l"
-	.string "HP. Nếu HP của một POKéMON về không,\l"
+	.string "MÁU. Nếu MÁU của một POKéMON về không,\l"
 	.string "nó gục, và POKéMON kia\l"
 	.string "thắng. Khi thắng trận, POKéMON\l"
 	.string "nhận Điểm EXP., giúp chúng\l"
@@ -310,9 +310,9 @@ Help_Text_AnswerHowDoIPrepareForBattle::
 	.string "lúc khẩn cấp tại CỬA HÀNG POKéMON.$"
 
 Help_Text_AnswerWhatIsAMonsVitality::
-	.string "Sinh lực của POKéMON thể hiện bằng HP.\n"
-	.string "Nếu POKéMON bị thương trong trận, HP bị\l"
-	.string "trừ đi. Nếu HP về không,\l"
+	.string "Sinh lực của POKéMON thể hiện bằng MÁU.\n"
+	.string "Nếu POKéMON bị thương trong trận, MÁU bị\l"
+	.string "trừ đi. Nếu MÁU về không,\l"
 	.string "POKéMON gục.\l"
 	.string "Chữa POKéMON bị thương hay gục tại\l"
 	.string "TRUNG TÂM POKéMON hoặc dùng vật phẩm.$"
@@ -321,7 +321,7 @@ Help_Text_AnswerMyMonsAreHurt::
 	.string "TRUNG TÂM POKéMON như nhà trọ cho\n"
 	.string "POKéMON. Nó sẽ chữa lành mọi trạng thái\l"
 	.string "bất lợi và hồi phục hoàn toàn\l"
-	.string "HP của chúng bằng máy đặc biệt.\l"
+	.string "MÁU của chúng bằng máy đặc biệt.\l"
 	.string "Dịch vụ miễn phí, nên hãy tập thói\l"
 	.string "quen chữa POKéMON thường xuyên.$"
 
@@ -346,7 +346,7 @@ Help_Text_AnswerWhatHappensIfAllMyMonsFaint::
 Help_Text_AnswerCantCatchMons::
 	.string "Nếu POKéMON hoang dã thoát khỏi POKé\n"
 	.string "BALL, rõ là nó vẫn còn sung sức.\l"
-	.string "Hãy thử giảm HP của nó thêm, và\l"
+	.string "Hãy thử giảm MÁU của nó thêm, và\l"
 	.string "làm nó yếu đi bằng tê liệt hoặc ngủ\l"
 	.string "trước khi thử bắt.\l"
 	.string "Nếu POKé BALL rung một lúc,\l"
@@ -1062,7 +1062,7 @@ Help_Text_HowToUseHallOfFame::
 	.string "   ĐẠI SẢNH DANH VỌNG.$"
 
 Help_Text_HP::
-	.string "HP$"
+	.string "MÁU$"
 
 Help_Text_EXP::
 	.string "EXP. {LEFT_PAREN}Điểm EXP.{RIGHT_PAREN}$"
@@ -1113,7 +1113,7 @@ Help_Text_IDNo::
 	.string "Số ID$"
 
 Help_Text_PP::
-	.string "PP$"
+	.string "LỰC$"
 
 Help_Text_Power::
 	.string "SỨC MẠNH$"
@@ -1191,13 +1191,13 @@ Help_Text_Badges2::
 	.string "HUY HIỆU$"
 
 Help_Text_DefineHP::
-	.string "HP cho biết sinh lực của POKéMON.\n"
-	.string "Nếu HP của POKéMON về không, nó\l"
+	.string "MÁU cho biết sinh lực của POKéMON.\n"
+	.string "Nếu MÁU của POKéMON về không, nó\l"
 	.string "gục và không thể chiến đấu.\l"
 	.string "Vậy nên, mấu chốt trong trận là cố\l"
-	.string "giảm HP của đối thủ về không.\l"
+	.string "giảm MÁU của đối thủ về không.\l"
 	.string "Nếu POKéMON của bạn bị thương, hồi phục\l"
-	.string "HP tại TRUNG TÂM POKéMON hoặc dùng vật phẩm.$"
+	.string "MÁU tại TRUNG TÂM POKéMON hoặc dùng vật phẩm.$"
 
 Help_Text_DefineEXP::
 	.string "Điểm EXP. nghĩa là “Điểm Kinh\n"
@@ -1258,7 +1258,7 @@ Help_Text_DefineLevel::
 	.string "Lv. (Cấp) cho biết sự trưởng thành và\n"
 	.string "sức mạnh của một POKéMON.\l"
 	.string "Nhìn chung, khi POKéMON lên cấp,\l"
-	.string "các chỉ số như HP, TẤN CÔNG, và\l"
+	.string "các chỉ số như MÁU, TẤN CÔNG, và\l"
 	.string "PHÒNG THỦ tăng, khiến nó mạnh hơn.\l"
 	.string "POKéMON có thể học chiêu mới khi\l"
 	.string "lên cấp.$"
@@ -1326,10 +1326,10 @@ Help_Text_DefineIDNo::
 	.string "POKéMON bị trao đổi.$"
 
 Help_Text_DefinePP::
-	.string "PP nghĩa là “Power Points.”\n"
+	.string "LỰC nghĩa là “Power Points.”\n"
 	.string "Nó cho biết số lần một\l"
 	.string "chiêu nhất định dùng được trong trận.\l"
-	.string "Như HP, PP có thể hồi bằng cách ghé\l"
+	.string "Như MÁU, LỰC có thể hồi bằng cách ghé\l"
 	.string "TRUNG TÂM POKéMON hoặc dùng vài\l"
 	.string "vật phẩm.$"
 
@@ -1347,7 +1347,7 @@ Help_Text_DefineAccuracy::
 
 Help_Text_DefineFNT::
 	.string "GỤC nghĩa là “bị hạ gục.”\n"
-	.string "Một POKéMON gục nếu HP của nó về\l"
+	.string "Một POKéMON gục nếu MÁU của nó về\l"
 	.string "không. Nó không thể tham gia\l"
 	.string "chiến đấu.\l"
 	.string "Hồi phục POKéMON gục tại POKéMON\l"
@@ -1472,9 +1472,9 @@ Help_Text_DefineEvolution::
 Help_Text_DefineStatusProblem::
 	.string "Trạng thái bất lợi gồm:\n"
 	.string "Ngủ: Không dùng được chiêu.\l"
-	.string "Độc: Gây mất HP đều đặn.\l"
+	.string "Độc: Gây mất MÁU đều đặn.\l"
 	.string "Tê liệt: Có thể chặn chiêu.\l"
-	.string "Bỏng: Mất HP và giảm TẤN CÔNG.\l"
+	.string "Bỏng: Mất MÁU và giảm TẤN CÔNG.\l"
 	.string "Đóng băng: Không dùng được chiêu.\l"
 	.string "Có thể chữa bằng vật phẩm, v.v.$"
 

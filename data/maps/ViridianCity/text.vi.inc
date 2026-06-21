@@ -113,8 +113,8 @@ ViridianCity_Text_CatchMonsForEasierBattles::
 ViridianCity_Text_MovesLimitedByPP::
     .string "MẸO CHO huấn luyện viên\p"
     .string "Các chiêu thức của POKéMON bị\n"
-    .string "giới hạn bởi POWER POINTS, PP.\p"
-    .string "Để hồi PP, hãy cho POKéMON mệt\n"
+    .string "giới hạn bởi POWER POINTS, LỰC.\p"
+    .string "Để hồi LỰC, hãy cho POKéMON mệt\n"
     .string "mỏi nghỉ ở TRUNG TÂM POKéMON.$"
 
 ViridianCity_Text_GymSign::

@@ -1,7 +1,7 @@
 CeladonCity_DepartmentStore_Roof_Text_ImThirstyGiveHerDrink::
     .string "Con khát quá!\n"
     .string "Con muốn uống gì đó!\p"
-    .string "{FONT_THƯỜNG}Cho bé một ly nước?$"
+    .string "{FONT_NORMAL}Cho bé một ly nước?$"
 
 CeladonCity_DepartmentStore_Roof_Text_GiveWhichDrink::
     .string "Cho bé uống ly nào?$"

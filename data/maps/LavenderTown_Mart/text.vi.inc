@@ -3,8 +3,8 @@ LavenderTown_Mart_Text_SearchingForStatRaiseItems::
     .string "chỉ số cho POKéMON.\p"
     .string "Chúng có tác dụng trong suốt\n"
     .string "một trận đấu.\p"
-    .string "Mình cần X ATTACK, X DEFEND, \n"
-    .string "X SPEED và X SPECIAL.\p"
+    .string "Mình cần X CÔNG, X DEFEND, \n"
+    .string "X TỐC ĐỘ và X ĐẶC BIỆT.\p"
     .string "Bạn biết mua chúng ở đâu không?$"
 
 LavenderTown_Mart_Text_DidYouBuyRevives::

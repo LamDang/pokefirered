@@ -8,7 +8,7 @@ PokedexRating_Text_SeenXOwnedY::
 	.string "hoàn thành là:\p"
 	.string "đã thấy {STR_VAR_1} POKéMON và\n"
 	.string "đã có {STR_VAR_2} POKéMON.\p"
-	.string "{FONT_THƯỜNG}Đánh giá của PROF. CHEN:$"
+	.string "{FONT_NORMAL}Đánh giá của PROF. CHEN:$"
 
 PokedexRating_Text_LessThan10::
 	.string "Cháu vẫn còn nhiều việc lắm.\p"

@@ -61,12 +61,12 @@ VermilionCity_Text_DoYouHaveATicket::
     .string "Xin lỗi, cậu có vé không?$"
 
 VermilionCity_Text_FlashedSSTicket::
-    .string "{FONT_THƯỜNG}{PLAYER} chìa ra VÉ S.S.!\p"
+    .string "{FONT_NORMAL}{PLAYER} chìa ra VÉ S.S.!\p"
     .string "{FONT_MALE}Tuyệt!\n"
     .string "Chào mừng đến tàu OCÉANE!$"
 
 VermilionCity_Text_DontHaveNeededSSTicket::
-    .string "{FONT_THƯỜNG}{PLAYER} không có VÉ S.S.\n"
+    .string "{FONT_NORMAL}{PLAYER} không có VÉ S.S.\n"
     .string "cần thiết.\p"
     .string "{FONT_MALE}Xin lỗi!\p"
     .string "Cậu cần vé mới được lên tàu.$"
@@ -81,7 +81,7 @@ VermilionCity_Text_BoardSeagallopTriPass::
 
 VermilionCity_Text_Seagallop7Departing::
     .string "Được rồi, mọi thứ đã ổn.\p"
-    .string "SEAGALLOP HI-SPEED 7 sẽ khởi\n"
+    .string "SEAGALLOP HI-TỐC ĐỘ 7 sẽ khởi\n"
     .string "hành ngay bây giờ.$"
 
 VermilionCity_Text_BoardSeagallopRainbowPass::
@@ -108,13 +108,13 @@ VermilionCity_Text_BoardSeagallopFerry::
 VermilionCity_Text_Seagallop10Departing::
     .string "Được rồi, mọi thứ đã ổn để cậu\n"
     .string "lên một chuyến phà đặc biệt.\p"
-    .string "SEAGALLOP HI-SPEED 10 sẽ khởi\n"
+    .string "SEAGALLOP HI-TỐC ĐỘ 10 sẽ khởi\n"
     .string "hành ngay bây giờ.$"
 
 VermilionCity_Text_Seagallop12Departing::
     .string "Được rồi, mọi thứ đã ổn để cậu\n"
     .string "lên một chuyến phà đặc biệt.\p"
-    .string "SEAGALLOP HI-SPEED 12 sẽ khởi\n"
+    .string "SEAGALLOP HI-TỐC ĐỘ 12 sẽ khởi\n"
     .string "hành ngay bây giờ.$"
 
 VermilionCity_Text_Route2AideHasPackageForYou::

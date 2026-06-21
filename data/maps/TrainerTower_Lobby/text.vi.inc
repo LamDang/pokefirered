@@ -92,7 +92,7 @@ TrainerTower_Lobby_Text_NeedTwoMonsForDouble::
 
 TrainerTower_Lobby_Text_ExplainTrainerTower::
     .string "Tại TOUR DRESSEUR, có một sự kiện\n"
-    .string "tên là TIME ATTACK.\p"
+    .string "tên là TIME CÔNG.\p"
     .string "Bạn sẽ được tính giờ xem lên\n"
     .string "nhanh thế nào từ quầy tiếp\l"
     .string "tân đến CHỦ NHÂN trên nóc.\p"

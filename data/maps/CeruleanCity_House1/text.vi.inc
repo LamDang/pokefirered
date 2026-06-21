@@ -62,7 +62,7 @@ CeruleanCity_House1_Text_ObeyLv70RockSmash::
     .string "ĐẬP ĐÁ ngoài trận đấu.$"
 
 CeruleanCity_House1_Text_SpStatsWaterfall::
-    .string "Chỉ số SP. ATK và SP. DEF của\n"
+    .string "Chỉ số ĐẶC CÔNG và ĐẶC THỦ của\n"
     .string "mọi POKéMON của cháu tăng chút.\p"
     .string "Nó còn cho cháu dùng chiêu\n"
     .string "THÁC NƯỚC ngoài trận đấu.$"

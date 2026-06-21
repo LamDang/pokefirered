@@ -67,7 +67,7 @@ ViridianCity_School_Text_ExplainSleep::
 
 ViridianCity_School_Text_ExplainBurn::
     .string "Bỏng làm giảm sức TẤN CÔNG.\n"
-    .string "Nó cũng gây mất HP liên tục.\p"
+    .string "Nó cũng gây mất MÁU liên tục.\p"
     .string "Bỏng vẫn còn sau trận đấu.\n"
     .string "Dùng BURN HEAL để chữa bỏng.$"
 

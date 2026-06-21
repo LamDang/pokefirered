@@ -21,7 +21,7 @@ CinnabarIsland_Gym_Text_FireBlastIsUltimateFireMove::
 CinnabarIsland_Gym_Text_ExplainVolcanoBadge::
     .string "Hah!\p"
     .string "BADGE VOLCAN tăng chỉ số\n"
-    .string "SPECIAL cho POKéMON của cháu.\p"
+    .string "ĐẶC BIỆT cho POKéMON của cháu.\p"
     .string "Đây, cầm lấy cái này nữa!$"
 
 CinnabarIsland_Gym_Text_ReceivedTM38FromBlaine::
