@@ -2403,6 +2403,17 @@ static void ChooseTypeOfMoveUsedString(u8 *dst)
     }
 }
 
+// The battle move-select widgets (move names, PP, type) use the small font,
+// which has no Vietnamese glyphs (its 8px-wide format can't hold the 16px VI
+// glyphs). For VI, render them with the normal-family font that does. Note: VI
+// names are wider than the narrow English small font, so the longest move names
+// can still clip the 64px name box — readable but not pixel-perfect.
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#define MOVE_INFO_FONT FONT_NORMAL_COPY_1
+#else
+#define MOVE_INFO_FONT FONT_SMALL
+#endif
+
 static const struct BattleWindowText sTextOnWindowsInfo_Normal[] = {
     [B_WIN_MSG] = {
         .fillValue = PIXEL_FILL(0xf),
@@ -2442,7 +2453,7 @@ static const struct BattleWindowText sTextOnWindowsInfo_Normal[] = {
     },
     [B_WIN_MOVE_NAME_1] = {
         .fillValue = PIXEL_FILL(0xe),
-        .fontId = FONT_SMALL,
+        .fontId = MOVE_INFO_FONT,
         .x = 0,
         .y = 1,
         .letterSpacing = 0,
@@ -2454,7 +2465,7 @@ static const struct BattleWindowText sTextOnWindowsInfo_Normal[] = {
     },
     [B_WIN_MOVE_NAME_2] = {
         .fillValue = PIXEL_FILL(0xe),
-        .fontId = FONT_SMALL,
+        .fontId = MOVE_INFO_FONT,
         .x = 0,
         .y = 1,
         .letterSpacing = 0,
@@ -2466,7 +2477,7 @@ static const struct BattleWindowText sTextOnWindowsInfo_Normal[] = {
     },
     [B_WIN_MOVE_NAME_3] = {
         .fillValue = PIXEL_FILL(0xe),
-        .fontId = FONT_SMALL,
+        .fontId = MOVE_INFO_FONT,
         .x = 0,
         .y = 1,
         .letterSpacing = 0,
@@ -2478,7 +2489,7 @@ static const struct BattleWindowText sTextOnWindowsInfo_Normal[] = {
     },
     [B_WIN_MOVE_NAME_4] = {
         .fillValue = PIXEL_FILL(0xe),
-        .fontId = FONT_SMALL,
+        .fontId = MOVE_INFO_FONT,
         .x = 0,
         .y = 1,
         .letterSpacing = 0,
@@ -2490,7 +2501,7 @@ static const struct BattleWindowText sTextOnWindowsInfo_Normal[] = {
     },
     [B_WIN_PP] = {
         .fillValue = PIXEL_FILL(0xe),
-        .fontId = FONT_SMALL,
+        .fontId = MOVE_INFO_FONT,
         .x = 0,
         .y = 2,
         .letterSpacing = 0,
@@ -2502,7 +2513,7 @@ static const struct BattleWindowText sTextOnWindowsInfo_Normal[] = {
     },
     [B_WIN_MOVE_TYPE] = {
         .fillValue = PIXEL_FILL(0xe),
-        .fontId = FONT_SMALL,
+        .fontId = MOVE_INFO_FONT,
         .x = 0,
         .y = 2,
         .letterSpacing = 0,
