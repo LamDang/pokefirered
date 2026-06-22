@@ -46,9 +46,9 @@ EventScript_DontCutTree::
 
 #ifdef VIETNAMESE
 Text_CutTreeDown::
-	.string "This tree looks like it can be CUT\n"
-	.string "down!\p"
-	.string "Would you like to CUT it?$"
+	.string "Cái cây này trông có vẻ chặt\n"
+	.string "được đấy!\p"
+	.string "Bạn có muốn dùng CUT không?$"
 #else
 Text_CutTreeDown::
 	.string "This tree looks like it can be CUT\n"
@@ -58,7 +58,7 @@ Text_CutTreeDown::
 
 #ifdef VIETNAMESE
 Text_MonUsedMove::
-	.string "{STR_VAR_1} used {STR_VAR_2}!$"
+	.string "{STR_VAR_1} đã dùng {STR_VAR_2}!$"
 #else
 Text_MonUsedMove::
 	.string "{STR_VAR_1} used {STR_VAR_2}!$"
@@ -66,8 +66,8 @@ Text_MonUsedMove::
 
 #ifdef VIETNAMESE
 Text_TreeCanBeCutDown::
-	.string "This tree looks like it can be CUT\n"
-	.string "down!$"
+	.string "Cái cây này trông có vẻ chặt\n"
+	.string "được đấy!$"
 #else
 Text_TreeCanBeCutDown::
 	.string "This tree looks like it can be CUT\n"
@@ -128,8 +128,8 @@ EventScript_DontSmashRock::
 
 #ifdef VIETNAMESE
 Text_UseRockSmash::
-	.string "This rock appears to be breakable.\n"
-	.string "Would you like to use ROCK SMASH?$"
+	.string "Tảng đá này đập vỡ được.\n"
+	.string "Dùng ROCK SMASH không?$"
 #else
 Text_UseRockSmash::
 	.string "This rock appears to be breakable.\n"
@@ -138,8 +138,8 @@ Text_UseRockSmash::
 
 #ifdef VIETNAMESE
 Text_MonMaySmashRock::
-	.string "It's a rugged rock, but a POKéMON\n"
-	.string "may be able to smash it.$"
+	.string "Đá xù xì, nhưng một POKéMON\n"
+	.string "có thể đập vỡ được nó.$"
 #else
 Text_MonMaySmashRock::
 	.string "It's a rugged rock, but a POKéMON\n"
@@ -189,9 +189,9 @@ EventScript_DontUseStrength::
 
 #ifdef VIETNAMESE
 Text_UseStrength::
-	.string "It's a big boulder, but a POKéMON\n"
-	.string "may be able to push it aside.\p"
-	.string "Would you like to use STRENGTH?$"
+	.string "Đá lớn, nhưng một POKéMON\n"
+	.string "có thể đẩy nó sang bên.\p"
+	.string "Dùng STRENGTH không?$"
 #else
 Text_UseStrength::
 	.string "It's a big boulder, but a POKéMON\n"
@@ -201,9 +201,9 @@ Text_UseStrength::
 
 #ifdef VIETNAMESE
 Text_MonUsedStrengthCanMoveBoulders::
-	.string "{STR_VAR_1} used STRENGTH!\p"
-	.string "{STR_VAR_1}'s STRENGTH made it\n"
-	.string "possible to move boulders around!$"
+	.string "{STR_VAR_1} đã dùng STRENGTH!\p"
+	.string "STRENGTH của {STR_VAR_1} giúp\n"
+	.string "đẩy được các tảng đá rồi!$"
 #else
 Text_MonUsedStrengthCanMoveBoulders::
 	.string "{STR_VAR_1} used STRENGTH!\p"
@@ -213,8 +213,8 @@ Text_MonUsedStrengthCanMoveBoulders::
 
 #ifdef VIETNAMESE
 Text_MonMayPushBoulder::
-	.string "It's a big boulder, but a POKéMON\n"
-	.string "may be able to push it aside.$"
+	.string "Đá lớn, nhưng một POKéMON\n"
+	.string "có thể đẩy nó sang bên.$"
 #else
 Text_MonMayPushBoulder::
 	.string "It's a big boulder, but a POKéMON\n"
@@ -223,8 +223,8 @@ Text_MonMayPushBoulder::
 
 #ifdef VIETNAMESE
 Text_StrengthMadeMovingBouldersPossible::
-	.string "STRENGTH made it possible to move\n"
-	.string "boulders around.$"
+	.string "STRENGTH giúp đẩy được\n"
+	.string "các tảng đá rồi.$"
 #else
 Text_StrengthMadeMovingBouldersPossible::
 	.string "STRENGTH made it possible to move\n"
@@ -254,8 +254,8 @@ EventScript_EndWaterfall:
 
 #ifdef VIETNAMESE
 Text_WallOfWaterCrashingDown::
-	.string "A wall of water is crashing down\n"
-	.string "with a mighty roar.$"
+	.string "Bức tường nước đang đổ ầm\n"
+	.string "xuống với tiếng gầm dữ dội.$"
 #else
 Text_WallOfWaterCrashingDown::
 	.string "A wall of water is crashing down\n"
@@ -264,8 +264,8 @@ Text_WallOfWaterCrashingDown::
 
 #ifdef VIETNAMESE
 Text_UseWaterfall::
-	.string "It's a large waterfall.\n"
-	.string "Would you like to use WATERFALL?$"
+	.string "Một thác nước lớn.\n"
+	.string "Dùng WATERFALL không?$"
 #else
 Text_UseWaterfall::
 	.string "It's a large waterfall.\n"
@@ -274,7 +274,7 @@ Text_UseWaterfall::
 
 #ifdef VIETNAMESE
 Text_MonUsedWaterfall::
-	.string "{STR_VAR_1} used WATERFALL.$"
+	.string "{STR_VAR_1} đã dùng WATERFALL.$"
 #else
 Text_MonUsedWaterfall::
 	.string "{STR_VAR_1} used WATERFALL.$"
@@ -329,8 +329,8 @@ EventScript_EndSurface:
 
 #ifdef VIETNAMESE
 Text_MonMayGoUnderwater::
-	.string "The sea is deep here. A POKéMON\n"
-	.string "may be able to go underwater.$"
+	.string "Biển ở đây sâu. Một POKéMON\n"
+	.string "có thể lặn xuống dưới nước.$"
 #else
 Text_MonMayGoUnderwater::
 	.string "The sea is deep here. A POKéMON\n"
@@ -339,8 +339,8 @@ Text_MonMayGoUnderwater::
 
 #ifdef VIETNAMESE
 Text_SeaIsDeepUseDive::
-	.string "The sea is deep here.\n"
-	.string "Would you like to use DIVE?$"
+	.string "Vùng biển này sâu.\n"
+	.string "Bạn có muốn dùng DIVE không?$"
 #else
 Text_SeaIsDeepUseDive::
 	.string "The sea is deep here.\n"
@@ -349,7 +349,7 @@ Text_SeaIsDeepUseDive::
 
 #ifdef VIETNAMESE
 Text_MonUsedDive::
-	.string "{STR_VAR_1} used DIVE.$"
+	.string "{STR_VAR_1} đã dùng DIVE.$"
 #else
 Text_MonUsedDive::
 	.string "{STR_VAR_1} used DIVE.$"
@@ -357,8 +357,8 @@ Text_MonUsedDive::
 
 #ifdef VIETNAMESE
 Text_MonMaySurface::
-	.string "Light is filtering down from above.\n"
-	.string "A POKéMON may be able to surface.$"
+	.string "Ánh sáng lọc xuống từ trên.\n"
+	.string "Một POKéMON có thể nổi lên.$"
 #else
 Text_MonMaySurface::
 	.string "Light is filtering down from above.\n"
@@ -367,8 +367,8 @@ Text_MonMaySurface::
 
 #ifdef VIETNAMESE
 Text_LightFilteringUseDive::
-	.string "Light is filtering down from above.\n"
-	.string "Would you like to use DIVE?$"
+	.string "Ánh sáng lọc xuống từ trên.\n"
+	.string "Bạn có muốn dùng DIVE không?$"
 #else
 Text_LightFilteringUseDive::
 	.string "Light is filtering down from above.\n"
@@ -377,8 +377,8 @@ Text_LightFilteringUseDive::
 
 #ifdef VIETNAMESE
 Text_DiveCantBeUsedHere::
-	.string "There is an obstacle above.\n"
-	.string "DIVE can't be used here.$"
+	.string "Có vật cản ở phía trên.\n"
+	.string "Không thể dùng DIVE ở đây.$"
 #else
 Text_DiveCantBeUsedHere::
 	.string "There is an obstacle above.\n"
@@ -391,7 +391,7 @@ EventScript_FailSweetScent::
 
 #ifdef VIETNAMESE
 Text_LooksLikeNothingHere::
-	.string "Looks like there's nothing here…$"
+	.string "Có vẻ chẳng có gì ở đây…$"
 #else
 Text_LooksLikeNothingHere::
 	.string "Looks like there's nothing here…$"
