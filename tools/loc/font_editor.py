@@ -20,6 +20,7 @@ import os
 import re
 import subprocess
 import sys
+import unicodedata
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse, parse_qs
 
@@ -38,6 +39,11 @@ BOUNDS = {"small": (5, 13)}
 
 def font_path(variant):
     return f"graphics/fonts/vietnamese_{variant}.png"
+
+
+def ref_font_path(variant):
+    # English glyph sheet for the same variant: the "standard" to match.
+    return f"graphics/fonts/latin_{variant}.png"
 
 
 def widths_path(variant):
@@ -90,6 +96,69 @@ def available_variants(requested):
     return found
 
 
+def char_to_byte():
+    """English charmap: char -> byte (Latin entries only). First mapping wins so
+    we keep the Latin byte, not a CJK duplicate."""
+    out = {}
+    if os.path.exists("charmap.txt"):
+        for line in open("charmap.txt", encoding="utf-8"):
+            m = re.match(r"^\s*'(.)'\s*=\s*([0-9A-Fa-f]{2})", line.split("@")[0])
+            if m:
+                ch, b = m.group(1), int(m.group(2), 16)
+                if ch not in out and ord(ch) < 0x3000:
+                    out[ch] = b
+    return out
+
+
+def base_letter(ch):
+    """Strip Vietnamese/French diacritics to the underlying ASCII letter:
+    Ý->Y, Ấ->A, ế->e, ơ->o, đ->d, … ('' if there's no plain-letter base)."""
+    nfd = unicodedata.normalize("NFD", ch)
+    out = "".join(c for c in nfd if not unicodedata.combining(c))
+    out = out.replace("đ", "d").replace("Đ", "D")
+    return out[:1]
+
+
+def read_ref(variant):
+    """Per-byte English reference, chosen BY CHARACTER (not by byte position, which
+    doesn't line up for the Vietnamese-only cells). For each glyph:
+      - exact: the English glyph of the same character, if English has it inked;
+      - else base: the English glyph of the same letter WITHOUT its accent
+        (Ý->Y, ế->e, đ->d) so you get the letter body to add the diacritic to.
+    Returns a list of {px, src, exact} or None (no English source) per byte, or
+    None entirely if there's no latin_<variant>.png."""
+    path = ref_font_path(variant)
+    if not os.path.exists(path):
+        return None
+    im = Image.open(path).convert("P")
+    px = im.load()
+    gw, gh, n = glyph_geom(variant)
+    b2c = byte_to_char()
+    c2b = char_to_byte()
+
+    def grid_at(byte):
+        g = [[1 if px[sheet_xy(variant, byte, x, y)] == 1 else 0 for x in range(gw)]
+             for y in range(gh)]
+        return g, any(any(row) for row in g)
+
+    refs = []
+    for byte in range(n):
+        ch = b2c.get(byte, "")
+        chosen = None
+        if ch and ch in c2b:                       # exact same character
+            g, ink = grid_at(c2b[ch])
+            if ink:
+                chosen = {"px": g, "src": ch, "exact": True}
+        if chosen is None and ch:                  # fall back to base letter
+            base = base_letter(ch)
+            if base and base in c2b:
+                g, ink = grid_at(c2b[base])
+                if ink:
+                    chosen = {"px": g, "src": base, "exact": False}
+        refs.append(chosen)
+    return refs
+
+
 def read_data(variant):
     """Logical glyph bitmaps (decoded from the packed sheet) + labels/widths."""
     im = Image.open(font_path(variant)).convert("P")
@@ -97,15 +166,20 @@ def read_data(variant):
     gw, gh, n = glyph_geom(variant)
     b2c = byte_to_char()
     widths = load_widths(variant)
+    ref = read_ref(variant)
     glyphs = []
     for byte in range(n):
         grid = [[px[sheet_xy(variant, byte, x, y)] for x in range(gw)]
                 for y in range(gh)]
+        r = ref[byte] if ref else None
         glyphs.append({
             "byte": byte,
             "char": b2c.get(byte, ""),
             "width": widths.get(byte, 0),
             "px": grid,
+            "ref": r["px"] if r else None,
+            "refSrc": r["src"] if r else "",
+            "refExact": r["exact"] if r else False,
         })
     return {
         "variant": variant,
@@ -113,6 +187,7 @@ def read_data(variant):
         "glyphH": gh,
         "bound": BOUNDS.get(variant),
         "minWidth": MIN_WIDTH,
+        "hasRef": ref is not None,
         "glyphs": glyphs,
     }
 
@@ -185,8 +260,9 @@ PAGE = r"""<!doctype html>
   <button class="primary" id="save" disabled>Save changes</button>
   <div id="status"></div>
   <div class="muted">Click/drag in the big canvas to toggle pixels.<br>
-    <kbd>←</kbd>/<kbd>→</kbd> prev/next glyph.
-    Red line = advance width (auto from ink). Blue = hard bounds.</div>
+    <kbd>←</kbd>/<kbd>→</kbd> prev/next glyph, <kbd>c</kbd> copy English.<br>
+    Red line = your advance width. Green line = English width.<br>
+    Blue tint = English ink (the target to trace). Blue line = hard bounds.</div>
 </div>
 <div id="main">
   <div class="row" style="margin-bottom:10px">
@@ -194,6 +270,11 @@ PAGE = r"""<!doctype html>
     <button id="next">▶</button>
     <span class="big" id="glyphchar"></span>
     <span class="muted" id="glyphinfo"></span>
+  </div>
+  <div class="row" style="margin-bottom:10px">
+    <button id="copyref" title="Replace this glyph with the English one (key: c)">Copy English glyph</button>
+    <label class="muted"><input type="checkbox" id="showref" checked> English overlay</label>
+    <span class="muted" id="refinfo"></span>
   </div>
   <canvas id="editor"></canvas>
 </div>
@@ -244,13 +325,38 @@ function selectGlyph(byte) {
   $('glyphchar').textContent = g.char || '·';
   $('glyphinfo').textContent = 'byte 0x' + g.byte.toString(16).toUpperCase().padStart(2,'0')
       + '  ·  width ' + curWidth(g) + 'px' + (dirty.has(g.byte) ? '  · edited' : '');
+  const hasRef = !!g.ref;
+  $('copyref').disabled = !hasRef;
+  if (!hasRef)
+    $('refinfo').textContent = 'no English glyph';
+  else if (g.refExact)
+    $('refinfo').textContent = 'English width ' + refWidth(g) + 'px'
+        + (refMatches(g) ? '  · matches ✓' : '');
+  else
+    $('refinfo').textContent = "base letter '" + g.refSrc + "' — copy, then add the accent";
   drawEditor();
+}
+
+// True when this glyph's ink is pixel-identical to the English reference.
+function refMatches(g) {
+  if (!g.ref) return false;
+  for (let y = 0; y < data.glyphH; y++) for (let x = 0; x < data.glyphW; x++)
+    if (isInk(g.px[y][x]) !== !!g.ref[y][x]) return false;
+  return true;
 }
 
 function curWidth(g) {
   let maxx = -1;
   for (let y = 0; y < data.glyphH; y++) for (let x = 0; x < data.glyphW; x++)
     if (isInk(g.px[y][x])) maxx = Math.max(maxx, x);
+  return maxx >= 0 ? maxx + 2 : data.minWidth;
+}
+
+function refWidth(g) {
+  if (!g.ref) return 0;
+  let maxx = -1;
+  for (let y = 0; y < data.glyphH; y++) for (let x = 0; x < data.glyphW; x++)
+    if (g.ref[y][x]) maxx = Math.max(maxx, x);
   return maxx >= 0 ? maxx + 2 : data.minWidth;
 }
 
@@ -261,6 +367,14 @@ function drawEditor() {
   for (let y = 0; y < gh; y++) for (let x = 0; x < gw; x++) {
     ctx.fillStyle = inkColor(g.px[y][x]);
     ctx.fillRect(x * S, y * S, S, S);
+  }
+  // English reference overlay (the glyph to trace): tint cells where English has
+  // ink. Cells you've already inked stay dark on top; blue-only cells are pixels
+  // English has that you don't.
+  if (g.ref && $('showref').checked) {
+    ctx.fillStyle = 'rgba(45,108,223,0.30)';
+    for (let y = 0; y < gh; y++) for (let x = 0; x < gw; x++)
+      if (g.ref[y][x]) ctx.fillRect(x * S, y * S, S, S);
   }
   // grid
   ctx.strokeStyle = '#e2e2e2'; ctx.lineWidth = 1;
@@ -275,6 +389,12 @@ function drawEditor() {
     ctx.strokeStyle = '#2d6cdf'; ctx.lineWidth = 2;
     ctx.beginPath(); ctx.moveTo(data.bound[0]*S,0); ctx.lineTo(data.bound[0]*S,gh*S); ctx.stroke();
     ctx.beginPath(); ctx.moveTo(0,data.bound[1]*S); ctx.lineTo(gw*S,data.bound[1]*S); ctx.stroke();
+  }
+  // English advance width (green) — the target spacing to match
+  if (g.ref) {
+    const rw = refWidth(g);
+    ctx.strokeStyle = '#1a9d4d'; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(rw*S,0); ctx.lineTo(rw*S,gh*S); ctx.stroke();
   }
   // advance width (red)
   const w = curWidth(g);
@@ -318,10 +438,25 @@ $('overview').addEventListener('click', e => {
 });
 $('prev').onclick = () => selectGlyph(sel - 1);
 $('next').onclick = () => selectGlyph(sel + 1);
+$('showref').onchange = () => drawEditor();
+
+// Replace the current glyph with the English reference (ink only), so its advance
+// width recomputes to the English value on save. Leaves Vietnamese-only cells
+// (no reference) untouched.
+function copyEnglish() {
+  const g = data.glyphs[sel];
+  if (!g.ref) return;
+  g.px = g.ref.map(row => row.map(v => v ? 1 : 0));
+  dirty.add(g.byte); updateDirty();
+  selectGlyph(sel); drawOverview();
+}
+$('copyref').onclick = copyEnglish;
+
 window.addEventListener('keydown', e => {
   if (e.target.tagName === 'SELECT') return;
   if (e.key === 'ArrowLeft')  { selectGlyph(sel - 1); e.preventDefault(); }
   if (e.key === 'ArrowRight') { selectGlyph(sel + 1); e.preventDefault(); }
+  if (e.key === 'c' || e.key === 'C') { copyEnglish(); e.preventDefault(); }
 });
 
 function updateDirty() {
