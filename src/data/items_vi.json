@@ -17,7 +17,7 @@
       "secondaryId": 0
     },
     {
-      "english": "Siêu Bóng",
+      "english": "MASTER BALL",
       "itemId": "ITEM_MASTER_BALL",
       "price": 0,
       "holdEffect": "HOLD_EFFECT_NONE",
@@ -33,12 +33,12 @@
       "secondaryId": 0
     },
     {
-      "english": "Bóng Tối Ưu",
+      "english": "HYPER BALL",
       "itemId": "ITEM_ULTRA_BALL",
       "price": 1200,
       "holdEffect": "HOLD_EFFECT_NONE",
       "holdEffectParam": 0,
-      "description_english": "Quả BÓNG hạng rất cao, giúp\\nbắt POKéMON hiệu quả hơn\\nGREAT BALL.",
+      "description_english": "Quả BÓNG hạng rất cao, giúp\\nbắt POKéMON hiệu quả hơn\\nSUPER BALL.",
       "importance": 0,
       "registrability": 0,
       "pocket": "POCKET_POKE_BALLS",
@@ -49,7 +49,7 @@
       "secondaryId": 1
     },
     {
-      "english": "Bóng Tốt",
+      "english": "SUPER BALL",
       "itemId": "ITEM_GREAT_BALL",
       "price": 600,
       "holdEffect": "HOLD_EFFECT_NONE",
@@ -65,7 +65,7 @@
       "secondaryId": 2
     },
     {
-      "english": "Bóng POKé",
+      "english": "POKé BALL",
       "itemId": "ITEM_POKE_BALL",
       "price": 200,
       "holdEffect": "HOLD_EFFECT_NONE",
@@ -81,7 +81,7 @@
       "secondaryId": 3
     },
     {
-      "english": "Bóng Safari",
+      "english": "SAFARI BALL",
       "itemId": "ITEM_SAFARI_BALL",
       "price": 0,
       "holdEffect": "HOLD_EFFECT_NONE",
@@ -97,7 +97,7 @@
       "secondaryId": 4
     },
     {
-      "english": "Bóng Lưới",
+      "english": "FILET BALL",
       "itemId": "ITEM_NET_BALL",
       "price": 1000,
       "holdEffect": "HOLD_EFFECT_NONE",
@@ -113,7 +113,7 @@
       "secondaryId": 5
     },
     {
-      "english": "Bóng Lặn",
+      "english": "SCUBA BALL",
       "itemId": "ITEM_DIVE_BALL",
       "price": 1000,
       "holdEffect": "HOLD_EFFECT_NONE",
@@ -129,7 +129,7 @@
       "secondaryId": 6
     },
     {
-      "english": "Bóng Tổ",
+      "english": "FAIBLO BALL",
       "itemId": "ITEM_NEST_BALL",
       "price": 1000,
       "holdEffect": "HOLD_EFFECT_NONE",
@@ -145,7 +145,7 @@
       "secondaryId": 7
     },
     {
-      "english": "Bóng Lặp",
+      "english": "BIS BALL",
       "itemId": "ITEM_REPEAT_BALL",
       "price": 1000,
       "holdEffect": "HOLD_EFFECT_NONE",
@@ -161,7 +161,7 @@
       "secondaryId": 8
     },
     {
-      "english": "Bóng Đếm",
+      "english": "CHRONO BALL",
       "itemId": "ITEM_TIMER_BALL",
       "price": 1000,
       "holdEffect": "HOLD_EFFECT_NONE",
@@ -177,7 +177,7 @@
       "secondaryId": 9
     },
     {
-      "english": "Bóng Sang",
+      "english": "LUXE BALL",
       "itemId": "ITEM_LUXURY_BALL",
       "price": 1000,
       "holdEffect": "HOLD_EFFECT_NONE",
@@ -193,7 +193,7 @@
       "secondaryId": 10
     },
     {
-      "english": "Bóng Giới",
+      "english": "HONOR BALL",
       "itemId": "ITEM_PREMIER_BALL",
       "price": 200,
       "holdEffect": "HOLD_EFFECT_NONE",

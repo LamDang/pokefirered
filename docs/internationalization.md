@@ -103,11 +103,17 @@ Key facts:
 
 - **General concepts** (verbs, common nouns, UI terms, types, stats) → natural
   **Vietnamese**.
-- **Proper nouns** (Pokémon species, places, characters) → **French**.
+- **Proper nouns** (Pokémon species, places, characters, **Poké Ball type names**)
+  → **French**.
+
+Poké Ball type names (POKé BALL, SUPER BALL, HYPER BALL, …) are proper nouns: they
+keep their official French FireRed names and are **not** translated to Vietnamese.
+They live in [src/data/items_vi.json](../src/data/items_vi.json) (`english` field)
+and the full mapping is in the glossary.
 
 Glossaries (the canonical forms — keep dialogue consistent with them):
 - [translation/glossary/proper_nouns.md](../translation/glossary/proper_nouns.md)
-  — characters (OAK→CHEN, BROCK→PIERRE, MISTY→ONDINE, …).
+  — characters (OAK→CHEN, BROCK→PIERRE, MISTY→ONDINE, …) and Poké Ball types.
 - [translation/glossary/places.md](../translation/glossary/places.md) — places.
 - `src/data/text/species_names_fr.h` — Pokémon (grep it for a species).
 

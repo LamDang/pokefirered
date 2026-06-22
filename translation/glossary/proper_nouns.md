@@ -29,8 +29,33 @@ mainly covers **character names**, which are hardcoded throughout dialogue.
 | GARY / rival | (player-named) | `{RIVAL}` is set by the player; do not hardcode |
 | TEAM ROCKET | TEAM ROCKET | unchanged |
 
+## Poké Ball types (official French FireRed)
+
+Ball type names are **proper nouns** — keep the French name, do **not** translate
+to Vietnamese. Applied in [src/data/items_vi.json](../../src/data/items_vi.json)
+(`english` field, regenerates `items_vi.h`). UPPERCASE to match item-name casing.
+
+| English | French | Notes |
+|---|---|---|
+| MASTER BALL | MASTER BALL | unchanged |
+| ULTRA BALL | HYPER BALL | |
+| GREAT BALL | SUPER BALL | |
+| POKé BALL | POKé BALL | keeps the é glyph; unchanged |
+| SAFARI BALL | SAFARI BALL | unchanged |
+| NET BALL | FILET BALL | |
+| DIVE BALL | SCUBA BALL | |
+| NEST BALL | FAIBLO BALL | |
+| REPEAT BALL | BIS BALL | |
+| TIMER BALL | CHRONO BALL | |
+| LUXURY BALL | LUXE BALL | |
+| PREMIER BALL | HONOR BALL | |
+
+Descriptions stay Vietnamese, but a ball named inside another ball's description
+uses its French name too (e.g. HYPER BALL's text references SUPER BALL).
+
 ## Conventions
 - "POKéMON" keeps the é glyph; do not translate to Vietnamese.
+- Poké Ball **type names** are French proper nouns (table above); never translated.
 - "TM"/"HM"/"PP"/"HP" are kept as-is (these are UI tokens, not translated).
 - Character names are UPPERCASE in dialogue when the original is uppercase
   (e.g. `OAK:` → `CHEN:`).
