@@ -808,57 +808,120 @@ gStdScriptsEnd::
 	.include "data/scripts/trainer_battle.inc"
 
 @ Unused
+#ifdef VIETNAMESE
 Text_WouldYouLikeToMixRecords::
 	.string "Would you like to mix records with\n"
 	.string "other TRAINERS?$"
+#else
+Text_WouldYouLikeToMixRecords::
+	.string "Would you like to mix records with\n"
+	.string "other TRAINERS?$"
+#endif
 
 @ Unused
+#ifdef VIETNAMESE
 Text_WeHopeToSeeYouAgain2::
 	.string "We hope to see you again!$"
+#else
+Text_WeHopeToSeeYouAgain2::
+	.string "We hope to see you again!$"
+#endif
 
 	.include "data/text/pc.inc"
 
 @ Unused
+#ifdef VIETNAMESE
 Text_WelcomeTradeCenter::
 	.string "Welcome to the POKéMON CABLE CLUB\n"
 	.string "TRADE CENTER.$"
+#else
+Text_WelcomeTradeCenter::
+	.string "Welcome to the POKéMON CABLE CLUB\n"
+	.string "TRADE CENTER.$"
+#endif
 
 @ Unused
+#ifdef VIETNAMESE
 Text_WelcomeColosseum::
 	.string "Welcome to the POKéMON CABLE CLUB\n"
 	.string "COLOSSEUM.$"
+#else
+Text_WelcomeColosseum::
+	.string "Welcome to the POKéMON CABLE CLUB\n"
+	.string "COLOSSEUM.$"
+#endif
 
 @ Unused
+#ifdef VIETNAMESE
 Text_WelcomeTimeCapsule::
 	.string "Welcome to the POKéMON CABLE CLUB\n"
 	.string "TIME CAPSULE.$"
+#else
+Text_WelcomeTimeCapsule::
+	.string "Welcome to the POKéMON CABLE CLUB\n"
+	.string "TIME CAPSULE.$"
+#endif
 
+#ifdef VIETNAMESE
 Text_PleaseComeAgain::
 	.string "Please come again!$"
+#else
+Text_PleaseComeAgain::
+	.string "Please come again!$"
+#endif
 
 @ Unused
+#ifdef VIETNAMESE
 Text_HavingDiscountSaleToday::
 	.string "Welcome!\p"
 	.string "We're having a discount sale today!$"
+#else
+Text_HavingDiscountSaleToday::
+	.string "Welcome!\p"
+	.string "We're having a discount sale today!$"
+#endif
 
 @ Unused
+#ifdef VIETNAMESE
 Text_PlayerWhatCanIDoForYou::
 	.string "{PLAYER}{KUN}, welcome!\p"
 	.string "What can I do for you?$"
+#else
+Text_PlayerWhatCanIDoForYou::
+	.string "{PLAYER}{KUN}, welcome!\p"
+	.string "What can I do for you?$"
+#endif
 
 	.include "data/text/obtain_item.inc"
 
+#ifdef VIETNAMESE
 Text_MakingPreparations::
 	.string "じゅんびちゅうです！$"
+#else
+Text_MakingPreparations::
+	.string "じゅんびちゅうです！$"
+#endif
 
+#ifdef VIETNAMESE
 Text_WantWhichFloor::
 	.string "Which floor do you want?$"
+#else
+Text_WantWhichFloor::
+	.string "Which floor do you want?$"
+#endif
 
+#ifdef VIETNAMESE
 Text_BagItemCanBeRegistered::
 	.string "An item in the BAG can be\n"
 	.string "registered to SELECT for easy use.$"
+#else
+Text_BagItemCanBeRegistered::
+	.string "An item in the BAG can be\n"
+	.string "registered to SELECT for easy use.$"
+#endif
 
 @ Unused (email from R/S Rivals computer)
+#ifdef VIETNAMESE
 Text_TrainerSchoolEmail::
 	.string "パソコンに\n"
 	.string "ポケモン　トレーナー　こうざの\l"
@@ -868,147 +931,342 @@ Text_TrainerSchoolEmail::
 	.string "どんな　わざを　おぼえさせるかで\n"
 	.string "トレーナーの　じつりょくが　とわれます！\p"
 	.string "‥‥　‥‥　‥‥$"
+#else
+Text_TrainerSchoolEmail::
+	.string "パソコンに\n"
+	.string "ポケモン　トレーナー　こうざの\l"
+	.string "メールが　きている！\p"
+	.string "‥‥　‥‥　‥‥\p"
+	.string "ポケモンが　おぼえられる　わざは　4つ！\p"
+	.string "どんな　わざを　おぼえさせるかで\n"
+	.string "トレーナーの　じつりょくが　とわれます！\p"
+	.string "‥‥　‥‥　‥‥$"
+#endif
 
+#ifdef VIETNAMESE
 Text_PlayerBootedUpPC::
 	.string "{PLAYER} booted up the PC.$"
+#else
+Text_PlayerBootedUpPC::
+	.string "{PLAYER} booted up the PC.$"
+#endif
 
 @ Unused
+#ifdef VIETNAMESE
 Text_LinkWasCanceled::
 	.string "つうしんは　キャンセルされました$"
+#else
+Text_LinkWasCanceled::
+	.string "つうしんは　キャンセルされました$"
+#endif
 
 @ Unused
+#ifdef VIETNAMESE
 Text_GiveNicknameToReceivedMon::
 	.string "Want to give a nickname to the\n"
 	.string "{STR_VAR_2} you received?$"
+#else
+Text_GiveNicknameToReceivedMon::
+	.string "Want to give a nickname to the\n"
+	.string "{STR_VAR_2} you received?$"
+#endif
 
+#ifdef VIETNAMESE
 gText_PkmnFainted3::
 	.string "{STR_VAR_1} fainted…\p"
 	.string "$"
+#else
+gText_PkmnFainted3::
+	.string "{STR_VAR_1} fainted…\p"
+	.string "$"
+#endif
 
+#ifdef VIETNAMESE
 Text_WelcomeWantToHealPkmn::
 	.string "Welcome to our POKéMON CENTER!\p"
 	.string "Would you like me to heal your\n"
 	.string "POKéMON back to perfect health?$"
+#else
+Text_WelcomeWantToHealPkmn::
+	.string "Welcome to our POKéMON CENTER!\p"
+	.string "Would you like me to heal your\n"
+	.string "POKéMON back to perfect health?$"
+#endif
 
+#ifdef VIETNAMESE
 Text_TakeYourPkmnForFewSeconds::
 	.string "Okay, I'll take your POKéMON for a\n"
 	.string "few seconds.$"
+#else
+Text_TakeYourPkmnForFewSeconds::
+	.string "Okay, I'll take your POKéMON for a\n"
+	.string "few seconds.$"
+#endif
 
+#ifdef VIETNAMESE
 Text_WeHopeToSeeYouAgain::
 	.string "We hope to see you again!$"
+#else
+Text_WeHopeToSeeYouAgain::
+	.string "We hope to see you again!$"
+#endif
 
+#ifdef VIETNAMESE
 Text_RestoredPkmnToFullHealth::
 	.string "Thank you for waiting.\n"
 	.string "We've restored your POKéMON to\l"
 	.string "full health.$"
+#else
+Text_RestoredPkmnToFullHealth::
+	.string "Thank you for waiting.\n"
+	.string "We've restored your POKéMON to\l"
+	.string "full health.$"
+#endif
 
 	.include "data/text/surf.inc"
 
 @ Unused, from R/S
+#ifdef VIETNAMESE
 Text_DoorOpenedFarAway::
 	.string "どこか　とおくの　とびらが\n"
 	.string "ひらいたような　おとだ‥‥$"
+#else
+Text_DoorOpenedFarAway::
+	.string "どこか　とおくの　とびらが\n"
+	.string "ひらいたような　おとだ‥‥$"
+#endif
 
 @ Unused, from R/S
+#ifdef VIETNAMESE
 Text_BigHoleInTheWall::
 	.string "かべに\n"
 	.string "おおきな　あなが　あいている！$"
+#else
+Text_BigHoleInTheWall::
+	.string "かべに\n"
+	.string "おおきな　あなが　あいている！$"
+#endif
 
+#ifdef VIETNAMESE
 Text_WirelessClubUndergoingAdjustments::
 	.string "I'm terribly sorry.\n"
 	.string "The POKéMON WIRELESS CLUB is\l"
 	.string "undergoing adjustments now.$"
+#else
+Text_WirelessClubUndergoingAdjustments::
+	.string "I'm terribly sorry.\n"
+	.string "The POKéMON WIRELESS CLUB is\l"
+	.string "undergoing adjustments now.$"
+#endif
 
+#ifdef VIETNAMESE
 Text_AppearsToBeUndergoingAdjustments::
 	.string "It appears to be undergoing\n"
 	.string "adjustments…$"
+#else
+Text_AppearsToBeUndergoingAdjustments::
+	.string "It appears to be undergoing\n"
+	.string "adjustments…$"
+#endif
 
+#ifdef VIETNAMESE
 Text_HandedOverItem::
 	.string "{PLAYER} handed over the\n"
 	.string "{STR_VAR_1}.$"
+#else
+Text_HandedOverItem::
+	.string "{PLAYER} handed over the\n"
+	.string "{STR_VAR_1}.$"
+#endif
 
+#ifdef VIETNAMESE
 Text_GiveNicknameToThisMon::
 	.string "Do you want to give a nickname to\n"
 	.string "this {STR_VAR_1}?$"
+#else
+Text_GiveNicknameToThisMon::
+	.string "Do you want to give a nickname to\n"
+	.string "this {STR_VAR_1}?$"
+#endif
 
 	.include "data/text/itemfinder.inc"
 	.include "data/text/route23.inc"
 	.include "data/text/aide.inc"
 	.include "data/text/ingame_trade.inc"
 
+#ifdef VIETNAMESE
 Text_CardKeyOpenedDoor::
 	.string "Bingo!\n"
 	.string "The CARD KEY opened the door!$"
+#else
+Text_CardKeyOpenedDoor::
+	.string "Bingo!\n"
+	.string "The CARD KEY opened the door!$"
+#endif
 
+#ifdef VIETNAMESE
 Text_ItNeedsCardKey::
 	.string "No!\n"
 	.string "It needs a CARD KEY!$"
+#else
+Text_ItNeedsCardKey::
+	.string "No!\n"
+	.string "It needs a CARD KEY!$"
+#endif
 
+#ifdef VIETNAMESE
 Text_AccessedProfOaksPC::
 	.string "Accessed PROF. OAK's PC…\p"
 	.string "Accessed the POKéDEX Rating\n"
 	.string "System…$"
+#else
+Text_AccessedProfOaksPC::
+	.string "Accessed PROF. OAK's PC…\p"
+	.string "Accessed the POKéDEX Rating\n"
+	.string "System…$"
+#endif
 
+#ifdef VIETNAMESE
 Text_HavePokedexRated::
 	.string "Would you like to have your\n"
 	.string "POKéDEX rated?$"
+#else
+Text_HavePokedexRated::
+	.string "Would you like to have your\n"
+	.string "POKéDEX rated?$"
+#endif
 
+#ifdef VIETNAMESE
 Text_ClosedLinkToProfOaksPC::
 	.string "Closed link to PROF. OAK's PC.$"
+#else
+Text_ClosedLinkToProfOaksPC::
+	.string "Closed link to PROF. OAK's PC.$"
+#endif
 
+#ifdef VIETNAMESE
 Text_VoiceRangOutDontRunAway::
 	.string "Someone's voice rang out,\n"
 	.string "“Don't run away!”$"
+#else
+Text_VoiceRangOutDontRunAway::
+	.string "Someone's voice rang out,\n"
+	.string "“Don't run away!”$"
+#endif
 
 @ Uncear what the below unused JP texts were for
+#ifdef VIETNAMESE
 Text_IdLikeToSeeRequest::
 	.string "えっとー\n"
 	.string "{STR_VAR_2}が　みてみたいなー\p"
 	.string "それも　{STR_VAR_1}{STR_VAR_3}\n"
 	.string "{STR_VAR_2}が　みてみたいなー$"
+#else
+Text_IdLikeToSeeRequest::
+	.string "えっとー\n"
+	.string "{STR_VAR_2}が　みてみたいなー\p"
+	.string "それも　{STR_VAR_1}{STR_VAR_3}\n"
+	.string "{STR_VAR_2}が　みてみたいなー$"
+#endif
 
+#ifdef VIETNAMESE
 Text_ThankYouForShowingMe::
 	.string "わぁー　すごい！\n"
 	.string "{STR_VAR_1}{STR_VAR_3}{STR_VAR_2}だー！\p"
 	.string "ありがとー\n"
 	.string "また　よろしくねー！$"
+#else
+Text_ThankYouForShowingMe::
+	.string "わぁー　すごい！\n"
+	.string "{STR_VAR_1}{STR_VAR_3}{STR_VAR_2}だー！\p"
+	.string "ありがとー\n"
+	.string "また　よろしくねー！$"
+#endif
 
+#ifdef VIETNAMESE
 Text_ThatsNotRight::
 	.string "それっ　ちがうよー！$"
+#else
+Text_ThatsNotRight::
+	.string "それっ　ちがうよー！$"
+#endif
 
+#ifdef VIETNAMESE
 Text_ISee::
 	.string "そっか‥$"
+#else
+Text_ISee::
+	.string "そっか‥$"
+#endif
 
+#ifdef VIETNAMESE
 Text_TheDoorIsClosed::
 	.string "ドアは　しまっている‥$"
+#else
+Text_TheDoorIsClosed::
+	.string "ドアは　しまっている‥$"
+#endif
 
+#ifdef VIETNAMESE
 Text_TheDoorIsOpen::
 	.string "The door is open…$"
+#else
+Text_TheDoorIsOpen::
+	.string "The door is open…$"
+#endif
 
 	.include "data/text/pc_transfer.inc"
 	.include "data/text/white_out.inc"
 	.include "data/text/poke_mart.inc"
 
+#ifdef VIETNAMESE
 Text_MonFlewAway::
 	.string "The {STR_VAR_1} flew away!$"
+#else
+Text_MonFlewAway::
+	.string "The {STR_VAR_1} flew away!$"
+#endif
 
+#ifdef VIETNAMESE
 Text_TheresBedLetsRest::
 	.string "ベッドが　ある‥‥\n"
 	.string "やすんでいこう$"
+#else
+Text_TheresBedLetsRest::
+	.string "ベッドが　ある‥‥\n"
+	.string "やすんでいこう$"
+#endif
 
+#ifdef VIETNAMESE
 Text_FoundTMHMContainsMove::
 	.string "{PLAYER} found a {STR_VAR_2}!\n"
 	.string "It contains {STR_VAR_1}.$"
+#else
+Text_FoundTMHMContainsMove::
+	.string "{PLAYER} found a {STR_VAR_2}!\n"
+	.string "It contains {STR_VAR_1}.$"
+#endif
 
 	.include "data/text/seagallop.inc"
 
 @ Call for legendary bird trio
+#ifdef VIETNAMESE
 Text_Gyaoo::
 	.string "Gyaoo!$"
+#else
+Text_Gyaoo::
+	.string "Gyaoo!$"
+#endif
 
+#ifdef VIETNAMESE
 Text_MoveCanOnlyBeLearnedOnce::
 	.string "This move can be learned only\n"
 	.string "once. Is that okay?$"
+#else
+Text_MoveCanOnlyBeLearnedOnce::
+	.string "This move can be learned only\n"
+	.string "once. Is that okay?$"
+#endif
 
 EventScript_ResetAllMapFlags::
 	setflag FLAG_HIDE_OAK_IN_HIS_LAB
@@ -1328,9 +1586,15 @@ EventScript_NoMoreRoomForPokemon::
 
 @ Test message!
 @ Welcome to the world of Pokémon!
+#ifdef VIETNAMESE
 Text_TestMsg::
 	.string "テストよう　メッセージです！\n"
 	.string "ポケモンの　せかいへ　ようこそ！$"
+#else
+Text_TestMsg::
+	.string "テストよう　メッセージです！\n"
+	.string "ポケモンの　せかいへ　ようこそ！$"
+#endif
 
 	.include "data/scripts/fame_checker.inc"
 	.include "data/text/fame_checker.inc"

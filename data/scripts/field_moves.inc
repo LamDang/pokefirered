@@ -44,17 +44,35 @@ EventScript_DontCutTree::
 	releaseall
 	end
 
+#ifdef VIETNAMESE
 Text_CutTreeDown::
 	.string "This tree looks like it can be CUT\n"
 	.string "down!\p"
 	.string "Would you like to CUT it?$"
+#else
+Text_CutTreeDown::
+	.string "This tree looks like it can be CUT\n"
+	.string "down!\p"
+	.string "Would you like to CUT it?$"
+#endif
 
+#ifdef VIETNAMESE
 Text_MonUsedMove::
 	.string "{STR_VAR_1} used {STR_VAR_2}!$"
+#else
+Text_MonUsedMove::
+	.string "{STR_VAR_1} used {STR_VAR_2}!$"
+#endif
 
+#ifdef VIETNAMESE
 Text_TreeCanBeCutDown::
 	.string "This tree looks like it can be CUT\n"
 	.string "down!$"
+#else
+Text_TreeCanBeCutDown::
+	.string "This tree looks like it can be CUT\n"
+	.string "down!$"
+#endif
 
 EventScript_RockSmash::
 	goto_if_questlog EventScript_ReleaseEnd
@@ -108,13 +126,25 @@ EventScript_DontSmashRock::
 	releaseall
 	end
 
+#ifdef VIETNAMESE
 Text_UseRockSmash::
 	.string "This rock appears to be breakable.\n"
 	.string "Would you like to use ROCK SMASH?$"
+#else
+Text_UseRockSmash::
+	.string "This rock appears to be breakable.\n"
+	.string "Would you like to use ROCK SMASH?$"
+#endif
 
+#ifdef VIETNAMESE
 Text_MonMaySmashRock::
 	.string "It's a rugged rock, but a POKéMON\n"
 	.string "may be able to smash it.$"
+#else
+Text_MonMaySmashRock::
+	.string "It's a rugged rock, but a POKéMON\n"
+	.string "may be able to smash it.$"
+#endif
 
 EventScript_StrengthBoulder::
 	goto_if_questlog EventScript_ReleaseEnd
@@ -157,23 +187,49 @@ EventScript_DontUseStrength::
 	releaseall
 	end
 
+#ifdef VIETNAMESE
 Text_UseStrength::
 	.string "It's a big boulder, but a POKéMON\n"
 	.string "may be able to push it aside.\p"
 	.string "Would you like to use STRENGTH?$"
+#else
+Text_UseStrength::
+	.string "It's a big boulder, but a POKéMON\n"
+	.string "may be able to push it aside.\p"
+	.string "Would you like to use STRENGTH?$"
+#endif
 
+#ifdef VIETNAMESE
 Text_MonUsedStrengthCanMoveBoulders::
 	.string "{STR_VAR_1} used STRENGTH!\p"
 	.string "{STR_VAR_1}'s STRENGTH made it\n"
 	.string "possible to move boulders around!$"
+#else
+Text_MonUsedStrengthCanMoveBoulders::
+	.string "{STR_VAR_1} used STRENGTH!\p"
+	.string "{STR_VAR_1}'s STRENGTH made it\n"
+	.string "possible to move boulders around!$"
+#endif
 
+#ifdef VIETNAMESE
 Text_MonMayPushBoulder::
 	.string "It's a big boulder, but a POKéMON\n"
 	.string "may be able to push it aside.$"
+#else
+Text_MonMayPushBoulder::
+	.string "It's a big boulder, but a POKéMON\n"
+	.string "may be able to push it aside.$"
+#endif
 
+#ifdef VIETNAMESE
 Text_StrengthMadeMovingBouldersPossible::
 	.string "STRENGTH made it possible to move\n"
 	.string "boulders around.$"
+#else
+Text_StrengthMadeMovingBouldersPossible::
+	.string "STRENGTH made it possible to move\n"
+	.string "boulders around.$"
+#endif
 
 EventScript_Waterfall::
 	goto_if_questlog EventScript_ReleaseEnd
@@ -196,16 +252,33 @@ EventScript_EndWaterfall:
 	releaseall
 	end
 
+#ifdef VIETNAMESE
 Text_WallOfWaterCrashingDown::
 	.string "A wall of water is crashing down\n"
 	.string "with a mighty roar.$"
+#else
+Text_WallOfWaterCrashingDown::
+	.string "A wall of water is crashing down\n"
+	.string "with a mighty roar.$"
+#endif
 
+#ifdef VIETNAMESE
 Text_UseWaterfall::
 	.string "It's a large waterfall.\n"
 	.string "Would you like to use WATERFALL?$"
+#else
+Text_UseWaterfall::
+	.string "It's a large waterfall.\n"
+	.string "Would you like to use WATERFALL?$"
+#endif
 
+#ifdef VIETNAMESE
 Text_MonUsedWaterfall::
 	.string "{STR_VAR_1} used WATERFALL.$"
+#else
+Text_MonUsedWaterfall::
+	.string "{STR_VAR_1} used WATERFALL.$"
+#endif
 
 @ Unused leftover from R/S
 EventScript_DeepWater::
@@ -254,32 +327,72 @@ EventScript_EndSurface:
 	releaseall
 	end
 
+#ifdef VIETNAMESE
 Text_MonMayGoUnderwater::
 	.string "The sea is deep here. A POKéMON\n"
 	.string "may be able to go underwater.$"
+#else
+Text_MonMayGoUnderwater::
+	.string "The sea is deep here. A POKéMON\n"
+	.string "may be able to go underwater.$"
+#endif
 
+#ifdef VIETNAMESE
 Text_SeaIsDeepUseDive::
 	.string "The sea is deep here.\n"
 	.string "Would you like to use DIVE?$"
+#else
+Text_SeaIsDeepUseDive::
+	.string "The sea is deep here.\n"
+	.string "Would you like to use DIVE?$"
+#endif
 
+#ifdef VIETNAMESE
 Text_MonUsedDive::
 	.string "{STR_VAR_1} used DIVE.$"
+#else
+Text_MonUsedDive::
+	.string "{STR_VAR_1} used DIVE.$"
+#endif
 
+#ifdef VIETNAMESE
 Text_MonMaySurface::
 	.string "Light is filtering down from above.\n"
 	.string "A POKéMON may be able to surface.$"
+#else
+Text_MonMaySurface::
+	.string "Light is filtering down from above.\n"
+	.string "A POKéMON may be able to surface.$"
+#endif
 
+#ifdef VIETNAMESE
 Text_LightFilteringUseDive::
 	.string "Light is filtering down from above.\n"
 	.string "Would you like to use DIVE?$"
+#else
+Text_LightFilteringUseDive::
+	.string "Light is filtering down from above.\n"
+	.string "Would you like to use DIVE?$"
+#endif
 
+#ifdef VIETNAMESE
 Text_DiveCantBeUsedHere::
 	.string "There is an obstacle above.\n"
 	.string "DIVE can't be used here.$"
+#else
+Text_DiveCantBeUsedHere::
+	.string "There is an obstacle above.\n"
+	.string "DIVE can't be used here.$"
+#endif
 
 EventScript_FailSweetScent::
 	msgbox Text_LooksLikeNothingHere, MSGBOX_SIGN
 	end
 
+#ifdef VIETNAMESE
 Text_LooksLikeNothingHere::
 	.string "Looks like there's nothing here…$"
+#else
+Text_LooksLikeNothingHere::
+	.string "Looks like there's nothing here…$"
+#endif

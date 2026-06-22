@@ -66,13 +66,44 @@ def line_width(seg):
     return w, bad
 
 
+def vietnamese_line_mask(raw):
+    """Return a set of 1-based line numbers that compile for the VIETNAMESE
+    build, so we skip the English #else branches of migrated script files."""
+    active = []          # stack of bool: is this branch compiled for VI?
+    ok = set()
+    for i, line in enumerate(raw.split("\n"), 1):
+        s = line.strip()
+        if s.startswith("#ifdef") or s.startswith("#ifndef") or s.startswith("#if"):
+            if s.startswith("#ifdef"):
+                active.append("VIETNAMESE" in s)
+            elif s.startswith("#ifndef"):
+                active.append("VIETNAMESE" not in s)
+            else:  # #if defined(...) / #if GAME_LANGUAGE == ...
+                active.append(("VIETNAMESE" in s) if ("VIETNAMESE" in s or "defined" in s or "GAME_LANGUAGE" in s) else True)
+            continue
+        if s == "#else":
+            if active:
+                active[-1] = not active[-1]
+            continue
+        if s.startswith("#endif"):
+            if active:
+                active.pop()
+            continue
+        if all(active):
+            ok.add(i)
+    return ok
+
+
 def check(path, budget):
     raw = open(path, encoding="utf-8").read()
+    vi_lines = vietnamese_line_mask(raw)
     overflow = []
     badchars = set()
     for m in STR.finditer(raw):
         content = m.group(1)
         lineno = raw[: m.start()].count("\n") + 1
+        if lineno not in vi_lines:
+            continue
         for seg in BREAK.split(TOKEN.sub("", content).replace("$", "")):
             if not seg:
                 continue
