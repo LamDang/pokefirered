@@ -51,6 +51,9 @@ CH2B = load_char_to_byte()
 TOKEN = re.compile(r"\{[^}]*\}")
 BREAK = re.compile(r"\\[npl]")
 STR = re.compile(r'(?:\.string\s+"|_\(")((?:[^"\\]|\\.)*)"')
+# JSON (items_vi.json): description field, newlines escaped as \\n (double backslash)
+JSON_FIELD = re.compile(r'"description_english"\s*:\s*"((?:[^"\\]|\\.)*)"')
+JSON_BREAK = re.compile(r"\\\\[npl]")
 
 
 def line_width(seg):
@@ -96,15 +99,17 @@ def vietnamese_line_mask(raw):
 
 def check(path, budget):
     raw = open(path, encoding="utf-8").read()
-    vi_lines = vietnamese_line_mask(raw)
+    is_json = path.endswith(".json")
+    field_re, break_re = (JSON_FIELD, JSON_BREAK) if is_json else (STR, BREAK)
+    vi_lines = vietnamese_line_mask(raw) if not is_json else None
     overflow = []
     badchars = set()
-    for m in STR.finditer(raw):
+    for m in field_re.finditer(raw):
         content = m.group(1)
         lineno = raw[: m.start()].count("\n") + 1
-        if lineno not in vi_lines:
+        if vi_lines is not None and lineno not in vi_lines:
             continue
-        for seg in BREAK.split(TOKEN.sub("", content).replace("$", "")):
+        for seg in break_re.split(TOKEN.sub("", content).replace("$", "")):
             if not seg:
                 continue
             w, bad = line_width(seg)
