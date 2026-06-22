@@ -7,8 +7,8 @@ PalletTown_ProfessorOaksLab_Text_RivalFedUpWithWaiting::
     .string "Cháu chán chờ đợi lắm rồi!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalNoFairWhatAboutMe::
-    .string "{RIVAL}: Ông nội! Không công bằng!\n"
-    .string "Còn cháu thì sao?$"
+    .string "{RIVAL}: Ông nội! Không công\n"
+    .string "bằng! Còn cháu thì sao?$"
 
 PalletTown_ProfessorOaksLab_Text_RivalGoChoosePlayer::
     .string "{RIVAL}: Hề, tao đâu tham lam\n"
@@ -16,7 +16,8 @@ PalletTown_ProfessorOaksLab_Text_RivalGoChoosePlayer::
     .string "Cứ chọn đi, {PLAYER}!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalIllTakeThisOneThen::
-    .string "{RIVAL}: Vậy thì tao chọn con này!$"
+    .string "{RIVAL}: Vậy thì tao chọn\n"
+    .string "con này!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalReceivedMonFromOak::
     .string "{RIVAL} đã nhận {STR_VAR_1}\n"
