@@ -24,7 +24,22 @@ Run from repo root:  python3 tools/loc/build_vi_font.py [variants...]
 """
 import re
 import sys
+import unicodedata
 from PIL import Image, ImageFont, ImageDraw
+
+# Combining marks that make an uppercase vowel a "hat" vowel (mũ / trăng).
+CIRCUMFLEX = "̂"
+BREVE = "̆"
+
+
+def is_hat_capital(ch):
+    """True for Â Ê Ô Ă and their toned variants (Ấ Ề Ộ Ặ …) — uppercase vowels
+    carrying a circumflex or breve, whose stacked marks are cramped at this size.
+    Excludes horn (Ơ Ư), plain tones (Á À), French acute/grave (É È), Đ, Ç."""
+    if not (ch.isupper() and ch.lower() != ch):
+        return False
+    decomp = unicodedata.normalize("NFD", ch)
+    return CIRCUMFLEX in decomp or BREVE in decomp
 
 UNIFONT = "tools/loc/fonts/unifont.otf"
 UNIFONT_SIZE = 16
@@ -105,12 +120,13 @@ def build_variant(variant):
     kept = []
 
     def place(ch, byte):
-        # Readability: accented UPPERCASE letters (Â Ô Ă Ơ É … and toned VI
-        # capitals) stack diacritics on a tall capital and are cramped at this
+        # Readability: hat-vowel UPPERCASE letters (Â Ê Ô Ă and toned variants)
+        # stack a circumflex/breve on a tall capital and are cramped at this
         # size. Render the lowercase glyph in their slot instead. The byte/text
         # is unchanged (still uppercase) — only the drawn shape is lowercase.
-        # Plain ASCII A-Z (ord < 128) are untouched.
-        if ord(ch) > 127 and ch.isalpha() and ch.lower() != ch:
+        # All other capitals (horn Ơ Ư, plain tones, French É È, Đ, A-Z) keep
+        # their uppercase glyph.
+        if is_hat_capital(ch):
             ch = ch.lower()
         r = render_glyph(font, ch)
         if r is None:
