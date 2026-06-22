@@ -16,7 +16,7 @@ OUT = "include/text_vi_glyph_widths.h"
 
 # width-array name in text.c  ->  which measured tsv to apply
 ARRAYS = {
-    "sFontSmallLatinGlyphWidths": None,             # small font not regenerated yet
+    "sFontSmallLatinGlyphWidths": "small",          # condensed VI small font
     "sFontNormalCopy1LatinGlyphWidths": "normal",   # shares normal sheet
     "sFontNormalLatinGlyphWidths": "normal",
     "sFontMaleLatinGlyphWidths": "male",

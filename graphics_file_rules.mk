@@ -63,6 +63,9 @@ $(FONTGFXDIR)/vietnamese_male.latfont: $(FONTGFXDIR)/vietnamese_male.png
 $(FONTGFXDIR)/vietnamese_female.latfont: $(FONTGFXDIR)/vietnamese_female.png
 	$(GFX) $< $@
 
+$(FONTGFXDIR)/vietnamese_small.latfont: $(FONTGFXDIR)/vietnamese_small.png
+	$(GFX) $< $@
+
 $(FONTGFXDIR)/japanese_small.fwjpnfont: $(FONTGFXDIR)/japanese_small.png
 	$(GFX) $< $@
 

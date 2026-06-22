@@ -97,7 +97,11 @@ struct
 
 const u8 gKeypadIconTiles[] = INCBIN_U8("graphics/fonts/keypad_icons.4bpp");
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+static const u16 sFontSmallLatinGlyphs[] = INCBIN_U16("graphics/fonts/vietnamese_small.latfont");
+#else
 static const u16 sFontSmallLatinGlyphs[] = INCBIN_U16("graphics/fonts/latin_small.latfont");
+#endif
 #if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
 #include "text_vi_glyph_widths.h"
 #else
