@@ -29,9 +29,13 @@ def load_widths():
 def load_char_to_byte():
     ch2b = {}
     for line in open(f"{ROOT}/charmap.txt", encoding="utf-8"):
-        mm = re.match(r"^\s*'(.)'\s*=\s*([0-9A-Fa-f]{2})", line.split("@")[0])
+        # single-char entries, incl. escaped ones like '\'' = B4 and '\\' = ..
+        mm = re.match(r"^\s*'(\\.|[^'])'\s*=\s*([0-9A-Fa-f]{2})", line.split("@")[0])
         if mm:
-            ch2b[mm.group(1)] = int(mm.group(2), 16)
+            ch = mm.group(1)
+            if ch.startswith("\\"):
+                ch = ch[1:]   # unescape \' -> ' , \\ -> \
+            ch2b[ch] = int(mm.group(2), 16)
     for line in open(f"{ROOT}/tools/loc/vi_glyph_layout.tsv", encoding="utf-8"):
         if line.startswith("#") or "\t" not in line:
             continue
@@ -80,10 +84,16 @@ def check(path, budget):
 
 
 def main():
-    args = [a for a in sys.argv[1:] if not a.startswith("--")]
     budget = BUDGET
-    if "--budget" in sys.argv:
-        budget = int(sys.argv[sys.argv.index("--budget") + 1])
+    args = []
+    it = iter(sys.argv[1:])
+    for a in it:
+        if a == "--budget":
+            budget = int(next(it))
+        elif a.startswith("--budget="):
+            budget = int(a.split("=", 1)[1])
+        elif not a.startswith("--"):
+            args.append(a)
     total = 0
     for path in args:
         overflow, badchars = check(path, budget)
