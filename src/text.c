@@ -1447,7 +1447,7 @@ static void DecompressGlyph_NormalCopy1(u16 glyphId, bool32 isJapanese)
         DecompressGlyphTile(glyphs + 0x10, (u16 *)(gGlyphInfo.pixels + 0x40));
         DecompressGlyphTile(glyphs + 0x18, (u16 *)(gGlyphInfo.pixels + 0x60));
         gGlyphInfo.width = sFontNormalCopy1LatinGlyphWidths[glyphId];
-        gGlyphInfo.height = 14;
+        gGlyphInfo.height = LATIN_GLYPH_HEIGHT;
     }
 }
 
@@ -1501,7 +1501,7 @@ void DecompressGlyph_Normal(u16 glyphId, bool32 isJapanese)
                 gGlyphInfo.pixels[i] = lastColor | lastColor << 4;
                 // but why
                 gGlyphInfo.width = sFontNormalLatinGlyphWidths[0];
-                gGlyphInfo.height = 14;
+                gGlyphInfo.height = LATIN_GLYPH_HEIGHT;
             }
         }
         else
@@ -1512,7 +1512,7 @@ void DecompressGlyph_Normal(u16 glyphId, bool32 isJapanese)
             DecompressGlyphTile(glyphs + 0x10, (u16 *)(gGlyphInfo.pixels + 0x40));
             DecompressGlyphTile(glyphs + 0x18, (u16 *)(gGlyphInfo.pixels + 0x60));
             gGlyphInfo.width = sFontNormalLatinGlyphWidths[glyphId];
-            gGlyphInfo.height = 14;
+            gGlyphInfo.height = LATIN_GLYPH_HEIGHT;
         }
     }
 }
@@ -1617,7 +1617,7 @@ static void DecompressGlyph_Male(u16 glyphId, bool32 isJapanese)
                 gGlyphInfo.pixels[i] = lastColor | lastColor << 4;
                 // but why
                 gGlyphInfo.width = sFontMaleLatinGlyphWidths[0];
-                gGlyphInfo.height = 14;
+                gGlyphInfo.height = LATIN_GLYPH_HEIGHT;
             }
         }
         else
@@ -1628,7 +1628,7 @@ static void DecompressGlyph_Male(u16 glyphId, bool32 isJapanese)
             DecompressGlyphTile(glyphs + 0x10, (u16 *)(gGlyphInfo.pixels + 0x40));
             DecompressGlyphTile(glyphs + 0x18, (u16 *)(gGlyphInfo.pixels + 0x60));
             gGlyphInfo.width = sFontMaleLatinGlyphWidths[glyphId];
-            gGlyphInfo.height = 14;
+            gGlyphInfo.height = LATIN_GLYPH_HEIGHT;
         }
     }
 }
@@ -1688,7 +1688,7 @@ void DecompressGlyph_Female(u16 glyphId, bool32 isJapanese)
                 gGlyphInfo.pixels[i] = lastColor | lastColor << 4;
                 // but why
                 gGlyphInfo.width = sFontFemaleLatinGlyphWidths[0];
-                gGlyphInfo.height = 14;
+                gGlyphInfo.height = LATIN_GLYPH_HEIGHT;
             }
         }
         else
@@ -1699,7 +1699,7 @@ void DecompressGlyph_Female(u16 glyphId, bool32 isJapanese)
             DecompressGlyphTile(glyphs + 0x10, (u16 *)(gGlyphInfo.pixels + 0x40));
             DecompressGlyphTile(glyphs + 0x18, (u16 *)(gGlyphInfo.pixels + 0x60));
             gGlyphInfo.width = sFontFemaleLatinGlyphWidths[glyphId];
-            gGlyphInfo.height = 14;
+            gGlyphInfo.height = LATIN_GLYPH_HEIGHT;
         }
     }
 }

@@ -28,7 +28,9 @@ from PIL import Image, ImageFont, ImageDraw
 
 UNIFONT = "tools/loc/fonts/unifont.otf"
 UNIFONT_SIZE = 16
-UNIFONT_YOFF = -1          # nudge so caps/diacritics sit inside the 16px cell
+UNIFONT_YOFF = 0           # glyphs span rows 0..15: top stacked marks (ẵ ắ) at
+                           # row 0, below-dots/descenders at row 15 — the full
+                           # 16px envelope. Engine draws 16 rows (LATIN_GLYPH_HEIGHT).
 THRESHOLD = 110
 INK = 1                    # palette index for glyph ink
 CELL = 16

@@ -71,7 +71,7 @@ static const struct FontInfo gFontInfos[] =
     [FONT_NORMAL_COPY_1] = {
         .fontFunction = FontFunc_NormalCopy1,
         .maxLetterWidth = 8,
-        .maxLetterHeight = 14,
+        .maxLetterHeight = LATIN_GLYPH_HEIGHT,
         .letterSpacing = 0,
         .lineSpacing = 0,
         .fgColor = 2,
@@ -81,7 +81,7 @@ static const struct FontInfo gFontInfos[] =
     [FONT_NORMAL] = {
         .fontFunction = FontFunc_Normal,
         .maxLetterWidth = 10,
-        .maxLetterHeight = 14,
+        .maxLetterHeight = LATIN_GLYPH_HEIGHT,
         .letterSpacing = 1,
         .lineSpacing = 0,
         .fgColor = 2,
@@ -91,7 +91,7 @@ static const struct FontInfo gFontInfos[] =
     [FONT_NORMAL_COPY_2] = {
         .fontFunction = FontFunc_NormalCopy2,
         .maxLetterWidth = 10,
-        .maxLetterHeight = 14,
+        .maxLetterHeight = LATIN_GLYPH_HEIGHT,
         .letterSpacing = 1,
         .lineSpacing = 0,
         .fgColor = 2,
@@ -101,7 +101,7 @@ static const struct FontInfo gFontInfos[] =
     [FONT_MALE] = {
         .fontFunction = FontFunc_Male,
         .maxLetterWidth = 10,
-        .maxLetterHeight = 14,
+        .maxLetterHeight = LATIN_GLYPH_HEIGHT,
         .letterSpacing = 0,
         .lineSpacing = 0,
         .fgColor = 2,
@@ -111,7 +111,7 @@ static const struct FontInfo gFontInfos[] =
     [FONT_FEMALE] = {
         .fontFunction = FontFunc_Female,
         .maxLetterWidth = 10,
-        .maxLetterHeight = 14,
+        .maxLetterHeight = LATIN_GLYPH_HEIGHT,
         .letterSpacing = 0,
         .lineSpacing = 0,
         .fgColor = 2,
@@ -407,11 +407,19 @@ u16 AddTextPrinterParameterized2(u8 windowId, u8 fontId, const u8 *str, u8 speed
     printer.windowId = windowId;
     printer.fontId = fontId;
     printer.x = 0;
-    printer.y = 1;
     printer.currentX = 0;
-    printer.currentY = 1;
     printer.letterSpacing = 1;
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    // VI glyphs are 16px tall; drop the 1px top margin and inter-line gap so two
+    // 16px lines fit the 32px (4-tile) standard dialogue window exactly.
+    printer.y = 0;
+    printer.currentY = 0;
+    printer.lineSpacing = 0;
+#else
+    printer.y = 1;
+    printer.currentY = 1;
     printer.lineSpacing = 1;
+#endif
     printer.unk = 0;
     printer.fgColor = fgColor;
     printer.bgColor = bgColor;
