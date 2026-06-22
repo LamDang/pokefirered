@@ -667,7 +667,13 @@ u8 CreateStartMenuWindow(u8 height)
 {
     if (sStartMenuWindowId == 0xFF)
     {
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+        // VI labels (POKéDEX/POKéMON 56px, TÙY CHỌN 61px) need a wider window than
+        // the English 7-tile one; shift left to keep the same right edge.
+        struct WindowTemplate template = SetWindowTemplateFields(0, 0x14, 1, 9, height * 2 - 1, DLG_WINDOW_PALETTE_NUM, 0x13D);
+#else
         struct WindowTemplate template = SetWindowTemplateFields(0, 0x16, 1, 7, height * 2 - 1, DLG_WINDOW_PALETTE_NUM, 0x13D);
+#endif
         sStartMenuWindowId = AddWindow(&template);
         PutWindowTilemap(sStartMenuWindowId);
     }
