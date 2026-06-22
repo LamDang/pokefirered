@@ -227,7 +227,7 @@ firered_vi:             ; @$(MAKE) GAME_VERSION=FIRERED GAME_LANGUAGE=VIETNAMESE
 
 # Vietnamese localization guardrail (line widths, glyphs, forbidden patterns,
 # font bounds). See docs/internationalization.md. Run before committing VI text.
-check_vi:               ; @python3 tools/loc/verify_vi.py
+check_vi:               ; @python3 tools/loc/verify_vi.py && python3 tools/loc/check_buffers.py
 firered_rev1:           ; @$(MAKE) GAME_VERSION=FIRERED GAME_REVISION=1
 firered_switch:          ; @$(MAKE) GAME_VERSION=FIRERED GAME_REVISION=10
 leafgreen:              ; @$(MAKE) GAME_VERSION=LEAFGREEN

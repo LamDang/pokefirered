@@ -1,9 +1,20 @@
 #include "global.h"
 #include "gflib.h"
 
+// Vietnamese strings (pocket names, item names, etc.) are longer than the
+// English originals; the stock 32/20/20 sizes overflow when a buffered string
+// exceeds them (e.g. "NGĂN VẬT PHẨM QUAN TRỌNG" = 24 chars into gStringVar3),
+// corrupting gStringVar4 and sending StringExpandPlaceholders into an infinite
+// loop. Enlarge the small vars to give Vietnamese comfortable headroom.
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+EWRAM_DATA u8 gStringVar1[48] = {};
+EWRAM_DATA u8 gStringVar2[48] = {};
+EWRAM_DATA u8 gStringVar3[48] = {};
+#else
 EWRAM_DATA u8 gStringVar1[32] = {};
 EWRAM_DATA u8 gStringVar2[20] = {};
 EWRAM_DATA u8 gStringVar3[20] = {};
+#endif
 EWRAM_DATA u8 gStringVar4[1000] = {};
 #if REVISION >= 0xA
 EWRAM_DATA u8 gUnknownStringVar[12] = {0};

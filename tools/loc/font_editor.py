@@ -30,9 +30,10 @@ from vi_font_layout import glyph_geom, sheet_xy
 MIN_WIDTH = 3      # advance for blank cells (e.g. space)
 PORT = 8765
 
-# Hard glyph bounds per variant (cols, rows the renderer actually uses); shown
-# as blue guides so you stay inside them. None = full 16x16.
-BOUNDS = {"small": (8, 13)}
+# Blue guide per variant (target advance width, rows the renderer uses). For the
+# small font, match the narrow English metrics: keep the red advance line on/before
+# the blue line at x=5 (~4px of ink) so glyphs fit the battle UI slots. None = full.
+BOUNDS = {"small": (5, 13)}
 
 
 def font_path(variant):
@@ -128,7 +129,9 @@ def save_cells(variant, cells):
         maxx = -1
         for y in range(gh):
             for x in range(gw):
-                v = grid[y][x]
+                # WYSIWYG: the editor shows/edits the letter (index 1) only, so
+                # write a clean 1-bit glyph (drop any baked 2/3 shadow pixels).
+                v = 1 if grid[y][x] == 1 else 0
                 px[sheet_xy(variant, byte, x, y)] = v
                 if v:
                     maxx = max(maxx, x)
@@ -207,8 +210,10 @@ async function load(variant) {
   drawOverview(); selectGlyph(0);
 }
 
-function inkColor(v) { return v === 1 ? '#1a1a1a' : v === 0 ? '#ffffff' : '#d05a9a'; }
-function isInk(v) { return v !== 0; }
+// Font palette: 0=background, 1=letter ink, 2/3=baked drop-shadow. Show/edit the
+// letter (index 1) only; shadow renders as background but is preserved on save.
+function inkColor(v) { return v === 1 ? '#1a1a1a' : '#ffffff'; }
+function isInk(v) { return v === 1; }
 
 const OVN = 16;          // glyphs per overview row
 function ovStep() { return [data.glyphW + 1, data.glyphH + 1]; }
