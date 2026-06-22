@@ -13,4 +13,4 @@ SevenIsland_Mart_Text_NeedToFishOnSevenIsland::
     .string "Vậy là xong chuyến câu cá\n"
     .string "vòng quanh QUẦN ĐẢO SEVII.\p"
     .string "Nhưng nên tích trữ vài\n"
-    .string "POKé BALL trước đã.$"
+    .string "POKéBALL trước đã.$"

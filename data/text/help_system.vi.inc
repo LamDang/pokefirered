@@ -120,7 +120,7 @@ Help_Text_RanOutOfPotions::
 	.string "Tôi hết POTION rồi.$"
 
 Help_Text_CanIBuyPokeBalls::
-	.string "Mua POKé BALL được không?$"
+	.string "Mua POKéBALL được không?$"
 
 Help_Text_WhatsATrainer::
 	.string "Huấn luyện viên là gì?$"
@@ -361,7 +361,7 @@ Help_Text_AnswerWhatHappensIfAllMyMonsFaint::
 
 Help_Text_AnswerCantCatchMons::
 	.string "Nếu POKéMON hoang dã thoát\n"
-	.string "khỏi POKé BALL, rõ là nó\l"
+	.string "khỏi POKéBALL, rõ là nó\l"
 	.string "vẫn còn sung sức. Hãy thử\l"
 	.string "giảm MÁU của nó, làm nó yếu\l"
 	.string "đi bằng tê liệt hay ngủ\l"
@@ -380,12 +380,12 @@ Help_Text_AnswerRanOutOfPotions::
 	.string "CỬA HÀNG.$"
 
 Help_Text_AnswerCanIBuyPokeBalls::
-	.string "Bạn có thể mua POKé BALL ở\n"
+	.string "Bạn có thể mua POKéBALL ở\n"
 	.string "mọi CỬA HÀNG POKéMON ở mỗi\l"
 	.string "thị trấn. Bạn sẽ không thấy\l"
 	.string "CỬA HÀNG POKéMON trên\l"
 	.string "đường, trong rừng hay hang.\l"
-	.string "Hãy trữ sẵn POKé BALL khi\l"
+	.string "Hãy trữ sẵn POKéBALL khi\l"
 	.string "ghé thị trấn có CỬA HÀNG.$"
 
 Help_Text_AnswerWhatsATrainer::
@@ -595,7 +595,7 @@ Help_Text_UsingKeyItem::
 	.string "  Dùng vật phẩm chính$"
 
 Help_Text_UsingPokeBall::
-	.string "  Dùng một POKé BALL$"
+	.string "  Dùng một POKéBALL$"
 
 Help_Text_UsingPlayer::
 	.string " Dùng “{PLAYER}”$"
@@ -760,7 +760,7 @@ Help_Text_HowToUseBag::
 	.string "   để xem các mục dữ liệu:\n"
 	.string "   “VẬT PHẨM”\n"
 	.string "   “VẬT PHẨM CHÍNH”\n"
-	.string "   “POKé BALL”\n"
+	.string "   “POKéBALL”\n"
 	.string "   Bấm lên xuống để chọn.$"
 
 Help_Text_HowToUseAnItem::
@@ -782,12 +782,12 @@ Help_Text_HowToUseKeyItem::
 
 Help_Text_HowToUsePokeBall::
 	.string "{CIRCLE_1} Khi đấu POKéMON hoang dã,\n"
-	.string "   chọn NGĂN “POKé BALL”\n"
+	.string "   chọn NGĂN “POKéBALL”\n"
 	.string "   của TÚI.\n"
 	.string "{CIRCLE_2} Bấm lên hoặc xuống phím {PLUS}\n"
-	.string "   để chọn một POKé BALL.\n"
+	.string "   để chọn một POKéBALL.\n"
 	.string "{CIRCLE_3} Chọn “DÙNG” để ném\n"
-	.string "   POKé BALL đã chọn.$"
+	.string "   POKéBALL đã chọn.$"
 
 Help_Text_HowToUsePlayer::
 	.string "{CIRCLE_1} Chọn “{PLAYER}” trên MENU.\n"
@@ -1028,12 +1028,12 @@ Help_Text_HowToUseBag2::
 	.string "   để xem các mục dữ liệu:\n"
 	.string "   “VẬT PHẨM”\n"
 	.string "   “VẬT PHẨM CHÍNH”\n"
-	.string "   “POKé BALL”\n"
+	.string "   “POKéBALL”\n"
 	.string "   Bấm lên xuống để chọn.$"
 
 Help_Text_HowToReadPokedex::
 	.string "{CIRCLE_1} POKéMON bạn đã bắt có\n"
-	.string "   dấu POKé BALL trên\n"
+	.string "   dấu POKéBALL trên\n"
 	.string "   danh sách POKéDEX.\n"
 	.string "{CIRCLE_2} POKéMON đã bắt sẽ cung cấp\n"
 	.string "   rất nhiều dữ liệu.\n"
@@ -1102,7 +1102,7 @@ Help_Text_HowToRegisterKeyItem::
 	.string "   rồi chọn “ĐĂNG KÝ.”$"
 
 Help_Text_HowToUseBall::
-	.string "{CIRCLE_1} Chọn để ném POKé BALL\n"
+	.string "{CIRCLE_1} Chọn để ném POKéBALL\n"
 	.string "   đặc biệt chỉ dùng ở\n"
 	.string "   PARC SAFARI.\n"
 	.string "Khi POKéMON hoang dã hiện\n"
@@ -1202,7 +1202,7 @@ Help_Text_KeyItems::
 	.string "VẬT PHẨM CHÍNH$"
 
 Help_Text_PokeBalls::
-	.string "POKé BALL$"
+	.string "POKéBALL$"
 
 Help_Text_Pokedex::
 	.string "POKéDEX$"
@@ -1467,9 +1467,9 @@ Help_Text_DefineKeyItems::
 	.string "MENU và TÚI.$"
 
 Help_Text_DefinePokeBalls::
-	.string "POKé BALL, dùng để bắt\n"
+	.string "POKéBALL, dùng để bắt\n"
 	.string "POKéMON hoang dã, được đặt\l"
-	.string "vào NGĂN POKé BALL. POKé\l"
+	.string "vào NGĂN POKéBALL. POKé\l"
 	.string "BALL có thể mua tại\l"
 	.string "CỬA HÀNG POKéMON. Chúng có\l"
 	.string "thể dùng, cho POKéMON giữ,\l"

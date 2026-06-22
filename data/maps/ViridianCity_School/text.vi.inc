@@ -10,7 +10,7 @@ ViridianCity_School_Text_ReadBlackboardCarefully::
 ViridianCity_School_Text_NotebookFirstPage::
     .string "Cùng xem cuốn sổ tay nào.\p"
     .string "Trang đầu tiên…\p"
-    .string "POKé BALL dùng để bắt\n"
+    .string "POKéBALL dùng để bắt\n"
     .string "POKéMON.\p"
     .string "Mỗi đội mang tối đa sáu\n"
     .string "POKéMON.\p"

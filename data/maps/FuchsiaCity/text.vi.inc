@@ -51,7 +51,7 @@ FuchsiaCity_Text_ChanseySign::
 
 FuchsiaCity_Text_VoltorbSign::
     .string "Tên: VOLTORBE\n"
-    .string "Trông y hệt một POKé BALL.$"
+    .string "Trông y hệt một POKéBALL.$"
 
 FuchsiaCity_Text_KangaskhanSign::
     .string "Tên: KANGOUREX\p"

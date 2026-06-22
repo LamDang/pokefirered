@@ -66,9 +66,9 @@ ViridianForest_Text_CharliePostBattle::
     .string "rất nhanh. Chúng vui lắm!$"
 
 ViridianForest_Text_RanOutOfPokeBalls::
-    .string "Tôi ném POKé BALL để bắt\n"
+    .string "Tôi ném POKéBALL để bắt\n"
     .string "POKéMON, rồi hết sạch luôn.\p"
-    .string "Nên có bao nhiêu POKé BALL\n"
+    .string "Nên có bao nhiêu POKéBALL\n"
     .string "cũng không bao giờ thừa.$"
 
 ViridianForest_Text_AvoidGrassyAreasWhenWeak::
@@ -90,7 +90,7 @@ ViridianForest_Text_CantCatchOwnedMons::
     .string "MẸO HUẤN LUYỆN VIÊN\p"
     .string "Bạn không thể bắt POKéMON\n"
     .string "thuộc về người khác.\p"
-    .string "Chỉ ném POKé BALL vào\n"
+    .string "Chỉ ném POKéBALL vào\n"
     .string "POKéMON hoang dã để bắt!$"
 
 ViridianForest_Text_WeakenMonsBeforeCapture::

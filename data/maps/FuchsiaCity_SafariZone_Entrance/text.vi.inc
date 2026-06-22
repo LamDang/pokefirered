@@ -11,7 +11,7 @@ FuchsiaCity_SafariZone_Entrance_Text_PlaySafariGameFor500::
 FuchsiaCity_SafariZone_Entrance_Text_ThatllBe500WeOnlyUseSpecialBalls::
     .string "Vậy là ¥500 nhé!\p"
     .string "Ở đây bọn tôi chỉ dùng loại\n"
-    .string "POKé BALL đặc biệt thôi.$"
+    .string "POKéBALL đặc biệt thôi.$"
 
 FuchsiaCity_SafariZone_Entrance_Text_PlayerReceived30SafariBalls::
     .string "{PLAYER} nhận 30 SAFARI BALL\n"

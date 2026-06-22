@@ -1,5 +1,5 @@
 Route4_PokemonCenter_1F_Text_CanHaveSixMonsWithYou::
-    .string "Được rồi, gắn sáu POKé BALL\n"
+    .string "Được rồi, gắn sáu POKéBALL\n"
     .string "vào thắt lưng…\p"
     .string "Ừ, ổn rồi. Tối đa cậu mang\n"
     .string "theo được sáu POKéMON.$"

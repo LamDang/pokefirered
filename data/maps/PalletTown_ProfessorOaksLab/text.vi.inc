@@ -78,7 +78,7 @@ PalletTown_ProfessorOaksLab_Text_OakThreeMonsChooseOne::
     .string "Có ba POKéMON ở đây.\p"
     .string "Haha!\p"
     .string "Ba POKéMON nằm trong những\n"
-    .string "POKé BALL này.\p"
+    .string "POKéBALL này.\p"
     .string "Hồi trẻ, ta là HUẤN LUYỆN\n"
     .string "VIÊN POKéMON cừ khôi.\p"
     .string "Nhưng nay già rồi, ta chỉ\n"
@@ -92,7 +92,7 @@ PalletTown_ProfessorOaksLab_Text_OakBePatientRival::
 
 PalletTown_ProfessorOaksLab_Text_OakWhichOneWillYouChoose::
     .string "CHEN: Nào, {PLAYER}.\p"
-    .string "Trong ba POKé BALL kia là\n"
+    .string "Trong ba POKéBALL kia là\n"
     .string "các POKéMON.\p"
     .string "Cháu sẽ chọn con nào cho\n"
     .string "mình đây?$"
@@ -153,7 +153,7 @@ PalletTown_ProfessorOaksLab_Text_DeliveredOaksParcel::
 
 PalletTown_ProfessorOaksLab_Text_OakCustomBallIOrdered::
     .string "À! \n"
-    .string "POKé BALL đặt riêng đây mà!\p"
+    .string "POKéBALL đặt riêng đây mà!\p"
     .string "Ta đã đặt mua nó.\n"
     .string "Cảm ơn cháu nhé!$"
 
@@ -185,12 +185,12 @@ PalletTown_ProfessorOaksLab_Text_OakCatchMonsForDataTakeThese::
     .string "để bắt POKéMON hoang.$"
 
 PalletTown_ProfessorOaksLab_Text_ReceivedFivePokeBalls::
-    .string "{PLAYER} đã nhận năm POKé BALL.$"
+    .string "{PLAYER} đã nhận năm POKéBALL.$"
 
 PalletTown_ProfessorOaksLab_Text_OakExplainCatching::
     .string "Khi POKéMON hoang xuất hiện\n"
     .string "thì nó là mục tiêu hợp lệ.\p"
-    .string "Cứ ném POKé BALL vào nó và\n"
+    .string "Cứ ném POKéBALL vào nó và\n"
     .string "thử bắt lấy nó!\p"
     .string "Nhưng không phải lúc nào\ncũng thành công.\p"
     .string "POKéMON khỏe có thể thoát.\n"
@@ -234,7 +234,7 @@ PalletTown_ProfessorOaksLab_Text_BlankEncyclopedia::
     .string "mà các trang đều trống.$"
 
 PalletTown_ProfessorOaksLab_Text_ThoseArePokeBalls::
-    .string "Đó là những POKé BALL.\n"
+    .string "Đó là những POKéBALL.\n"
     .string "Bên trong có POKéMON đấy!$"
 
 PalletTown_ProfessorOaksLab_Text_OaksLastMon::

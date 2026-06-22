@@ -1,5 +1,5 @@
 ViridianCity_Text_CanCarryMonsAnywhere::
-    .string "Mấy POKé BALL bên hông kìa!\n"
+    .string "Mấy POKéBALL bên hông kìa!\n"
     .string "Cậu có POKéMON đúng không?\p"
     .string "Thật hay khi lúc nào cũng\n"
     .string "mang POKéMON theo được.$"

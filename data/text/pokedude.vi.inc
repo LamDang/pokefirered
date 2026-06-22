@@ -121,10 +121,10 @@ Pokedude_Text_CantDoubleUpOnStatus::
 
 Pokedude_Text_LetMeThrowBall::
 	.string "Được rồi!\n"
-	.string "Để tớ ném POKé BALL nào!$"
+	.string "Để tớ ném POKéBALL nào!$"
 
 Pokedude_Text_PickBestKindOfBall::
-	.string "Trước khi ném POKé BALL,\n"
+	.string "Trước khi ném POKéBALL,\n"
 	.string "hãy xem tình trạng và hệ\l"
 	.string "POKéMON, rồi chọn loại BALL\l"
 	.string "phù hợp nhất.$"

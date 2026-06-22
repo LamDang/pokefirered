@@ -54,7 +54,7 @@
       "price": 600,
       "holdEffect": "HOLD_EFFECT_NONE",
       "holdEffectParam": 0,
-      "description_english": "Quả BÓNG chất lượng tốt,\\ngiúp bắt POKéMON hiệu quả\\nhơn POKé BALL.",
+      "description_english": "Quả BÓNG chất lượng tốt,\\ngiúp bắt POKéMON hiệu quả\\nhơn POKéBALL.",
       "importance": 0,
       "registrability": 0,
       "pocket": "POCKET_POKE_BALLS",
@@ -65,7 +65,7 @@
       "secondaryId": 2
     },
     {
-      "english": "POKé BALL",
+      "english": "POKéBALL",
       "itemId": "ITEM_POKE_BALL",
       "price": 200,
       "holdEffect": "HOLD_EFFECT_NONE",

@@ -20,14 +20,14 @@ SilphCo_5F_Text_Grunt1PostBattle::
 
 SilphCo_5F_Text_BeauIntro::
     .string "Tầng này bọn tôi nghiên cứu\n"
-    .string "công nghệ POKé BALL.$"
+    .string "công nghệ POKéBALL.$"
 
 SilphCo_5F_Text_BeauDefeat::
     .string "Chết tiệt!\n"
     .string "Khốn kiếp!$"
 
 SilphCo_5F_Text_BeauPostBattle::
-    .string "Bọn tôi chế tạo POKé BALL\n"
+    .string "Bọn tôi chế tạo POKéBALL\n"
     .string "tối thượng, bắt được tất.$"
 
 SilphCo_5F_Text_DaltonIntro::

@@ -10,7 +10,7 @@ Route1_Text_WorkAtPokeMartTakeSample::
 
 Route1_Text_ComeSeeUsIfYouNeedPokeBalls::
     .string "Hãy ghé nếu bạn cần\n"
-    .string "POKé BALL để bắt POKéMON.$"
+    .string "POKéBALL để bắt POKéMON.$"
 
 Route1_Text_PutPotionAway::
     .string "{PLAYER} đã cất POTION vào\n"
