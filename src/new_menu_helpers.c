@@ -407,19 +407,11 @@ u16 AddTextPrinterParameterized2(u8 windowId, u8 fontId, const u8 *str, u8 speed
     printer.windowId = windowId;
     printer.fontId = fontId;
     printer.x = 0;
-    printer.currentX = 0;
-    printer.letterSpacing = 1;
-#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
-    // VI glyphs are 16px tall; drop the 1px top margin and inter-line gap so two
-    // 16px lines fit the 32px (4-tile) standard dialogue window exactly.
-    printer.y = 0;
-    printer.currentY = 0;
-    printer.lineSpacing = 0;
-#else
     printer.y = 1;
+    printer.currentX = 0;
     printer.currentY = 1;
+    printer.letterSpacing = 1;
     printer.lineSpacing = 1;
-#endif
     printer.unk = 0;
     printer.fgColor = fgColor;
     printer.bgColor = bgColor;

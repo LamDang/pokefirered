@@ -105,6 +105,13 @@ def build_variant(variant):
     kept = []
 
     def place(ch, byte):
+        # Readability: accented UPPERCASE letters (Â Ô Ă Ơ É … and toned VI
+        # capitals) stack diacritics on a tall capital and are cramped at this
+        # size. Render the lowercase glyph in their slot instead. The byte/text
+        # is unchanged (still uppercase) — only the drawn shape is lowercase.
+        # Plain ASCII A-Z (ord < 128) are untouched.
+        if ord(ch) > 127 and ch.isalpha() and ch.lower() != ch:
+            ch = ch.lower()
         r = render_glyph(font, ch)
         if r is None:
             kept.append(ch)
