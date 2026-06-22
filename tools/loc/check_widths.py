@@ -50,10 +50,43 @@ W = load_widths()
 CH2B = load_char_to_byte()
 TOKEN = re.compile(r"\{[^}]*\}")
 BREAK = re.compile(r"\\[npl]")
-STR = re.compile(r'(?:\.string\s+"|_\(")((?:[^"\\]|\\.)*)"')
+# A logical string is introduced by `.string ` (asm) or `_(` (C macro), then one
+# or more adjacent quoted literals that the compiler concatenates. The opener may
+# be separated from its first literal by whitespace/newlines (e.g. `_(\n  "...")`),
+# and a `_(...)` may span many lines of concatenated literals.
+OPENER = re.compile(r'\.string[ \t]+|_\(\s*')
+QUOTED = re.compile(r'"((?:[^"\\]|\\.)*)"')
+WS = re.compile(r"\s*")
 # JSON (items_vi.json): description field, newlines escaped as \\n (double backslash)
 JSON_FIELD = re.compile(r'"description_english"\s*:\s*"((?:[^"\\]|\\.)*)"')
 JSON_BREAK = re.compile(r"\\\\[npl]")
+
+
+def extract_strings(raw):
+    """Yield (lineno, content) for each logical string: the concatenation of the
+    adjacent quoted literals following a `.string`/`_(` opener. lineno is the line
+    of the opener. Handles both single-line and multi-line concatenated forms."""
+    out = []
+    pos = 0
+    n = len(raw)
+    while pos < n:
+        m = OPENER.search(raw, pos)
+        if not m:
+            break
+        lineno = raw[: m.start()].count("\n") + 1
+        cur = m.end()
+        parts = []
+        while True:
+            cur = WS.match(raw, cur).end()
+            q = QUOTED.match(raw, cur)
+            if not q:
+                break
+            parts.append(q.group(1))
+            cur = q.end()
+        if parts:
+            out.append((lineno, "".join(parts)))
+        pos = max(cur, m.end())
+    return out
 
 
 def line_width(seg):
@@ -100,13 +133,17 @@ def vietnamese_line_mask(raw):
 def check(path, budget):
     raw = open(path, encoding="utf-8").read()
     is_json = path.endswith(".json")
-    field_re, break_re = (JSON_FIELD, JSON_BREAK) if is_json else (STR, BREAK)
     vi_lines = vietnamese_line_mask(raw) if not is_json else None
+    if is_json:
+        strings = [(raw[: m.start()].count("\n") + 1, m.group(1))
+                   for m in JSON_FIELD.finditer(raw)]
+        break_re = JSON_BREAK
+    else:
+        strings = extract_strings(raw)
+        break_re = BREAK
     overflow = []
     badchars = set()
-    for m in field_re.finditer(raw):
-        content = m.group(1)
-        lineno = raw[: m.start()].count("\n") + 1
+    for lineno, content in strings:
         if vi_lines is not None and lineno not in vi_lines:
             continue
         for seg in break_re.split(TOKEN.sub("", content).replace("$", "")):

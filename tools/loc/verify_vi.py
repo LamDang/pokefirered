@@ -32,8 +32,8 @@ WIDTH_GROUPS = [
            f"{ROOT}/data/scripts/repel.inc",
            f"{ROOT}/data/scripts/field_moves.inc",
            f"{ROOT}/data/scripts/cable_club.inc"]),
-    (208, [f"{ROOT}/src/battle_message_vi.h",
-           f"{ROOT}/src/data/pokemon/pokedex_text_vi.h"]),
+    (208, [f"{ROOT}/src/battle_message_vi.h"]),
+    (224, [f"{ROOT}/src/data/pokemon/pokedex_text_vi.h"]),  # dex flavor box: 240px-wide, centered, 3 lines
     (118, [f"{ROOT}/src/move_descriptions_vi.h"]),       # move-learn box, <=4 lines
     (230, [f"{ROOT}/src/data/text/abilities_vi.h"]),     # summary skills box
     (200, [f"{ROOT}/src/data/items_vi.json"]),           # bag description box, <=3 lines
