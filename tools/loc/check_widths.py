@@ -1,0 +1,105 @@
+#!/usr/bin/env python3
+"""Check that every visual line in a VI text file fits the dialogue box and uses
+only encodable glyphs. Use this after editing a *.vi.inc / *_vi.h file.
+
+A "visual line" is a run of text between line breaks (\\n \\p \\l) inside a
+.string "..." (or _("...")). {control tokens} are stripped (their width is
+variable / runtime). Width is the real per-glyph advance from the generated
+FONT_NORMAL table (include/text_vi_glyph_widths.h), matching the ROM.
+
+Budget: 208px = the 26-tile standard dialogue window (text x=0). Lines wider
+than this overflow the box and wrap-corrupt the next line in-game.
+
+Usage:  python3 tools/loc/check_widths.py <file> [<file> ...] [--budget 208]
+Exit 0 only if every file is clean (no overflow, no unencodable chars).
+"""
+import re
+import sys
+
+BUDGET = 208
+ROOT = __file__.rsplit("/tools/", 1)[0]
+
+
+def load_widths():
+    hdr = open(f"{ROOT}/include/text_vi_glyph_widths.h", encoding="utf-8").read()
+    m = re.search(r"sFontNormalLatinGlyphWidths\[\]\s*=\s*\{([^}]*)\}", hdr)
+    return [int(x) for x in m.group(1).split(",") if x.strip() != ""]
+
+
+def load_char_to_byte():
+    ch2b = {}
+    for line in open(f"{ROOT}/charmap.txt", encoding="utf-8"):
+        mm = re.match(r"^\s*'(.)'\s*=\s*([0-9A-Fa-f]{2})", line.split("@")[0])
+        if mm:
+            ch2b[mm.group(1)] = int(mm.group(2), 16)
+    for line in open(f"{ROOT}/tools/loc/vi_glyph_layout.tsv", encoding="utf-8"):
+        if line.startswith("#") or "\t" not in line:
+            continue
+        p = line.rstrip("\n").split("\t")
+        if len(p) >= 2 and len(p[0]) == 1:
+            ch2b.setdefault(p[0], int(p[1], 16))
+    ch2b.setdefault(" ", 0)
+    return ch2b
+
+
+W = load_widths()
+CH2B = load_char_to_byte()
+TOKEN = re.compile(r"\{[^}]*\}")
+BREAK = re.compile(r"\\[npl]")
+STR = re.compile(r'(?:\.string\s+"|_\(")((?:[^"\\]|\\.)*)"')
+
+
+def line_width(seg):
+    w = 0
+    bad = set()
+    for c in seg:
+        b = CH2B.get(c)
+        if b is None:
+            bad.add(c)
+            w += 8
+        else:
+            w += W[b] if b < len(W) else 8
+    return w, bad
+
+
+def check(path, budget):
+    raw = open(path, encoding="utf-8").read()
+    overflow = []
+    badchars = set()
+    for m in STR.finditer(raw):
+        content = m.group(1)
+        lineno = raw[: m.start()].count("\n") + 1
+        for seg in BREAK.split(TOKEN.sub("", content).replace("$", "")):
+            if not seg:
+                continue
+            w, bad = line_width(seg)
+            badchars |= bad
+            if w > budget:
+                overflow.append((lineno, w, seg))
+    return overflow, badchars
+
+
+def main():
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    budget = BUDGET
+    if "--budget" in sys.argv:
+        budget = int(sys.argv[sys.argv.index("--budget") + 1])
+    total = 0
+    for path in args:
+        overflow, badchars = check(path, budget)
+        if overflow or badchars:
+            print(f"\n{path}")
+            if badchars:
+                print(f"  !! UNENCODABLE chars (not in charmap_vi): {''.join(sorted(badchars))!r}")
+            for lineno, w, seg in overflow:
+                print(f"  L{lineno}: {w}px (>{budget})  {seg!r}")
+            total += len(overflow) + (1 if badchars else 0)
+    if total == 0:
+        print(f"OK: all {len(args)} file(s) within {budget}px, all glyphs encodable.")
+        return 0
+    print(f"\nFAIL: {total} issue(s).")
+    return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
