@@ -11,10 +11,7 @@ Usage:  python3 tools/loc/font_widths_from_png.py [normal|male|female ...]
 import os
 import sys
 from PIL import Image
-
-CELL = 16
-COLS = 16
-ROWS = 16   # bytes 0x00..0xFF
+from vi_font_layout import sheet_xy, glyph_geom   # source of truth for the layout
 
 
 def recompute(variant):
@@ -29,15 +26,15 @@ def recompute(variant):
                 continue
             b, w = line.split("\t")
             existing[int(b, 16)] = int(w)
+    gw, gh, n = glyph_geom(variant)
     widths = {}
-    for b in range(256):
-        ox, oy = (b % COLS) * CELL, (b // COLS) * CELL
+    for b in range(n):
         maxx = -1
-        for y in range(CELL):
-            for x in range(CELL):
-                if px[ox + x, oy + y] != 0:   # any ink (index 1/2/3)
-                    if x > maxx:
-                        maxx = x
+        for gy in range(gh):
+            for gx in range(gw):
+                if px[sheet_xy(variant, b, gx, gy)] != 0:   # any ink (index 1/2/3)
+                    if gx > maxx:
+                        maxx = gx
         widths[b] = (maxx + 2) if maxx >= 0 else existing.get(b, 3)
     with open(tsv, "w") as fp:
         fp.write("# byte(hex)\twidth\n")

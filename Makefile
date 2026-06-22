@@ -133,7 +133,7 @@ ALL_BUILDS := firered firered_rev1 firered_rev10 leafgreen leafgreen_rev1 leafgr
 ALL_BUILDS += $(ALL_BUILDS:%=%_modern)
 
 RULES_NO_SCAN += clean clean-assets tidy generated clean-generated
-.PHONY: all rom modern compare $(ALL_BUILDS) $(ALL_BUILDS:%=compare_%)
+.PHONY: all rom modern compare check_vi $(ALL_BUILDS) $(ALL_BUILDS:%=compare_%)
 .PHONY: $(RULES_NO_SCAN)
 
 infoshell = $(foreach line, $(shell $1 | sed "s/ /__SPACE__/g"), $(info $(subst __SPACE__, ,$(line))))
@@ -224,6 +224,10 @@ tidy:
 # "friendly" target names for convenience sake
 firered:                ; @$(MAKE) GAME_VERSION=FIRERED
 firered_vi:             ; @$(MAKE) GAME_VERSION=FIRERED GAME_LANGUAGE=VIETNAMESE PROPER_NAMES=FR
+
+# Vietnamese localization guardrail (line widths, glyphs, forbidden patterns,
+# font bounds). See docs/internationalization.md. Run before committing VI text.
+check_vi:               ; @python3 tools/loc/verify_vi.py
 firered_rev1:           ; @$(MAKE) GAME_VERSION=FIRERED GAME_REVISION=1
 firered_switch:          ; @$(MAKE) GAME_VERSION=FIRERED GAME_REVISION=10
 leafgreen:              ; @$(MAKE) GAME_VERSION=LEAFGREEN

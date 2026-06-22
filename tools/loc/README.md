@@ -36,12 +36,22 @@ curl -fL -o tools/loc/fonts/unifont.otf \
 
 Unifont is licensed under the SIL OFL / GNU GPLv2+ with font-embedding exception.
 
-## Building the ROM
+## Building & verifying
 
 ```sh
 make firered_vi      # Vietnamese build (uses charmap_vi.txt + vietnamese_* fonts)
 make                 # English baseline (unchanged) for regression
+make check_vi        # localization guardrail — run before committing VI changes
 ```
 
-## Known follow-ups
-- `latin_small` uses a different glyph layout; the small VI font is not yet generated.
+`make check_vi` (= `verify_vi.py`) checks line widths, glyph encodability,
+forbidden patterns, and font bounds without a full compile. Optional commit guard:
+`ln -sf ../../tools/loc/hooks/pre-commit .git/hooks/pre-commit`.
+
+## Full architecture
+
+See **[docs/internationalization.md](../../docs/internationalization.md)** for the
+whole system: how text / fonts / names are selected, window budgets, the hard
+rules, and the editing workflow. `vi_font_layout.py` is the source of truth for
+the glyph↔sheet mapping (the small font is quadrant-packed — the raw PNG looks
+scrambled; always go through `sheet_xy`).
