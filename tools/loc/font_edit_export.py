@@ -30,6 +30,11 @@ BG_RGB = (255, 255, 255)
 GRID_RGB = (222, 222, 222)
 WIDTH_GUIDE_RGB = (235, 70, 70)
 LABEL_RGB = (90, 90, 160)
+BOUND_RGB = (70, 130, 235)
+
+# Hard glyph bounds per font variant (cols, rows the renderer actually uses).
+# Drawn as blue guides so you stay inside them. None = full 16x16 (normal family).
+BOUNDS = {"small": (8, 13)}
 
 
 def byte_to_char():
@@ -93,7 +98,13 @@ def export(variant):
                     if px[ix + xx, iy + yy] == 1:
                         d.rectangle([gx + xx * SCALE, gy + yy * SCALE,
                                      gx + xx * SCALE + SCALE - 1, gy + yy * SCALE + SCALE - 1], fill=INK_RGB)
-            # current advance-width guide
+            # hard bounds for this variant (blue): glyph must stay inside
+            bound = BOUNDS.get(variant)
+            if bound:
+                bw, bh = bound
+                d.line([(gx + bw * SCALE, gy), (gx + bw * SCALE, gy + CELL * SCALE)], fill=BOUND_RGB, width=2)
+                d.line([(gx, gy + bh * SCALE), (gx + cell_w, gy + bh * SCALE)], fill=BOUND_RGB, width=2)
+            # current advance-width guide (red)
             w = widths.get(byte)
             if w:
                 d.line([(gx + w * SCALE, gy), (gx + w * SCALE, gy + cell_w)], fill=WIDTH_GUIDE_RGB, width=2)
