@@ -15,10 +15,11 @@ SilphCo_4F_Text_Grunt1Defeat::
 
 SilphCo_4F_Text_Grunt1PostBattle::
     .string "Hahaha!\n"
-    .string "SẾP tôi nhắm nơi này lâu rồi!$"
+    .string "SẾP thèm chỗ này lâu rồi!$"
 
 SilphCo_4F_Text_RodneyIntro::
-    .string "POKéMON là đầy tớ trung thành của tôi.$"
+    .string "POKéMON là đầy tớ\n"
+    .string "trung thành của tôi.$"
 
 SilphCo_4F_Text_RodneyDefeat::
     .string "Chết tiệt!\n"
@@ -27,7 +28,7 @@ SilphCo_4F_Text_RodneyDefeat::
 SilphCo_4F_Text_RodneyPostBattle::
     .string "Các cửa bị khóa bằng\n"
     .string "điện tử.\p"
-    .string "Cần có CARD KEY mới mở được\n"
+    .string "Cần CARD KEY mới mở được\n"
     .string "các cửa ở đây.$"
 
 SilphCo_4F_Text_Grunt2Intro::
@@ -37,7 +38,7 @@ SilphCo_4F_Text_Grunt2Defeat::
     .string "Ngươi là ai?$"
 
 SilphCo_4F_Text_Grunt2PostBattle::
-    .string "Phải báo SẾP ở tầng 11F mới được!$"
+    .string "Phải báo SẾP ở tầng 11F!$"
 
 SilphCo_4F_Text_FloorSign::
     .string "TRỤ SỞ CHÍNH SILPH SARL\n"

@@ -1,8 +1,8 @@
 Text_RockSlideTeach::
-    .string "Khi bạn ở trên núi đá\n"
-    .string "như thế này, lở đá là mối nguy.\p"
-    .string "Bạn tưởng tượng được không?\n"
-    .string "Đá tảng lăn xuống người bạn?\p"
+    .string "Khi ở trên núi đá\n"
+    .string "thế này, lở đá rất nguy.\p"
+    .string "Bạn tưởng tượng nổi không?\n"
+    .string "Đá tảng lăn trúng bạn ư?\p"
     .string "Sẽ kiểu như, aaaaaaaaaaaah!\n"
     .string "Kinh hoàng tột độ!\p"
     .string "Bạn có vẻ không sợ nhỉ.\n"
@@ -16,11 +16,11 @@ Text_RockSlideWhichMon::
     .string "LỞ ĐÁ đây?$"
 
 Text_RockSlideTaught::
-    .string "Dùng nó trong đường hầm này\n"
+    .string "Dùng nó trong hầm này\n"
     .string "có lẽ hơi đáng sợ…$"
 
 SeafoamIslands_B4F_Text_BouldersMightChangeWaterFlow::
-    .string "Gợi ý: Đá tảng có thể thay đổi\n"
+    .string "Gợi ý: Đá tảng có thể đổi\n"
     .string "dòng chảy của nước.$"
 
 SeafoamIslands_B4F_Text_DangerFastCurrent::

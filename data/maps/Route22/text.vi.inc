@@ -14,8 +14,8 @@ Route22_Text_EarlyRivalDefeat::
 	.string "Cậu chỉ ăn may thôi!$"
 
 Route22_Text_EarlyRivalPostBattle::
-	.string "Nghe nói LIGUE POKéMON đầy\n"
-	.string "rẫy những HUẤN LUYỆN VIÊN mạnh.\p"
+	.string "Nghe nói LIGUE POKéMON toàn\n"
+	.string "HUẤN LUYỆN VIÊN cứng cựa.\p"
 	.string "Mình phải nghĩ cách để\n"
 	.string "vượt qua họ mới được.\p"
 	.string "Cậu đừng lề mề nữa, đi\n"
@@ -32,12 +32,12 @@ Route22_Text_RivalShouldCatchSomeMons::
 Route22_Text_LateRivalIntro::
 	.string "{RIVAL}: Gì cơ? {PLAYER}!\n"
 	.string "Bất ngờ gặp cậu ở đây ghê!\p"
-	.string "Vậy cậu cũng đến POKéMON\n"
-	.string "LIGUE à?\p"
-	.string "Cậu cũng gom đủ HUY HIỆU rồi?\n"
+	.string "Vậy cậu cũng đến\n"
+	.string "LIGUE POKéMON à?\p"
+	.string "Cậu cũng đủ HUY HIỆU rồi à?\n"
 	.string "Ngầu đấy!\p"
 	.string "Vậy mình quật cậu, {PLAYER}, để\n"
-	.string "khởi động trước LIGUE POKéMON!\p"
+	.string "khởi động cho LIGUE!\p"
 	.string "Lại đây nào!$"
 
 Route22_Text_LateRivalDefeat::
@@ -46,7 +46,7 @@ Route22_Text_LateRivalDefeat::
 
 Route22_Text_LateRivalPostBattle::
 	.string "Trận đó làm mình nóng máy.\n"
-	.string "Sẵn sàng cho LIGUE POKéMON rồi!\p"
+	.string "Sẵn sàng cho LIGUE POKéMON!\p"
 	.string "{PLAYER}, cậu cần luyện thêm.\p"
 	.string "Nhưng mà, cậu biết rồi đấy!\n"
 	.string "Mình đi đây. Gặp lại nhé!$"
@@ -55,7 +55,7 @@ Route22_Text_LateRivalPostBattle::
 Route22_Text_LateRivalVictory::
 	.string "{RIVAL}“Ha ha ha! {PLAYER}!\n"
 	.string "Cố hết sức rồi đó hả!\l"
-	.string "So với tài năng của mình thì\l"
+	.string "So với tài của mình thì\l"
 	.string "{PLAYER} còn non lắm!\p"
 	.string "Đi luyện thêm đi nhé!\n"
 	.string "A ha ha!$"

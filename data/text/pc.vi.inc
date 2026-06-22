@@ -8,7 +8,7 @@ Text_AccessedSomeonesPC::
 	.string "Đã truy cập PC của Ai Đó.$"
 
 Text_OpenedPkmnStorage::
-	.string "Đã mở Hệ Thống Lưu Trữ POKéMON.$"
+	.string "Đã mở Kho Lưu Trữ POKéMON.$"
 
 Text_AccessedPlayersPC::
 	.string "Đã truy cập PC của {PLAYER}.$"

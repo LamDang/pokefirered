@@ -1,5 +1,5 @@
 RockTunnel_1F_Text_LennyIntro::
-    .string "Đường hầm này dài lắm đó nhóc!$"
+    .string "Hầm này dài lắm đó nhóc!$"
 
 RockTunnel_1F_Text_LennyDefeat::
     .string "Hả!\n"
@@ -7,7 +7,7 @@ RockTunnel_1F_Text_LennyDefeat::
 
 RockTunnel_1F_Text_LennyPostBattle::
     .string "Coi chừng ONIX nhé.\n"
-    .string "Chúng chỉ xuất hiện thi thoảng.\p"
+    .string "Chúng hiếm khi xuất hiện.\p"
     .string "Con cấp cao có thể siết\n"
     .string "chặt lấy cậu đấy!$"
 
@@ -22,17 +22,17 @@ RockTunnel_1F_Text_OliverDefeat::
 
 RockTunnel_1F_Text_OliverPostBattle::
     .string "Con POKéMON ngủ ở đường 12\n"
-    .string "khiến tôi phải đi vòng đường này.$"
+    .string "khiến tôi phải đi vòng.$"
 
 RockTunnel_1F_Text_LucasIntro::
-    .string "Người ngoài như cậu phải tỏ ra\n"
+    .string "Kẻ ngoài như cậu phải biết\n"
     .string "tôn trọng tôi chứ!$"
 
 RockTunnel_1F_Text_LucasDefeat::
     .string "Tôi chịu thua!$"
 
 RockTunnel_1F_Text_LucasPostBattle::
-    .string "Cậu đủ tài để leo núi rồi đấy!$"
+    .string "Cậu đủ giỏi để leo núi rồi!$"
 
 RockTunnel_1F_Text_AshtonIntro::
     .string "Đấu POKéMON nào!\n"
@@ -42,7 +42,7 @@ RockTunnel_1F_Text_AshtonDefeat::
     .string "Thua rồi!$"
 
 RockTunnel_1F_Text_AshtonPostBattle::
-    .string "Thôi kệ, tôi đi bắt con NOSFERAPTI vậy!$"
+    .string "Thôi, đi bắt NOSFERAPTI!$"
 
 RockTunnel_1F_Text_LeahIntro::
     .string "Á!\p"
@@ -53,17 +53,17 @@ RockTunnel_1F_Text_LeahDefeat::
     .string "Tối quá nên không thấy gì…$"
 
 RockTunnel_1F_Text_LeahPostBattle::
-    .string "Tôi thấy một con MACHOC trong hầm.$"
+    .string "Tôi thấy MACHOC trong hầm.$"
 
 RockTunnel_1F_Text_DanaIntro::
-    .string "Tôi đi xa thế này để tìm POKéMON\n"
-    .string "hoang dã.$"
+    .string "Tôi lặn lội đến đây để tìm\n"
+    .string "POKéMON hoang dã.$"
 
 RockTunnel_1F_Text_DanaDefeat::
     .string "Tôi hết POKéMON rồi!$"
 
 RockTunnel_1F_Text_DanaPostBattle::
-    .string "Trông cậu dễ thương vô hại lắm.\n"
+    .string "Trông cậu hiền lành vô hại.\n"
     .string "Tôi nhầm to rồi!$"
 
 RockTunnel_1F_Text_ArianaIntro::
@@ -75,7 +75,7 @@ RockTunnel_1F_Text_ArianaDefeat::
 
 RockTunnel_1F_Text_ArianaPostBattle::
     .string "Phù!\n"
-    .string "Giờ tôi mồ hôi nhễ nhại rồi.$"
+    .string "Giờ tôi đẫm mồ hôi rồi.$"
 
 RockTunnel_1F_Text_RouteSign::
     .string "TUNNEL ROCHEUX\n"

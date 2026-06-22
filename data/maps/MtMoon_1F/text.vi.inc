@@ -1,7 +1,7 @@
 MtMoon_1F_Text_MarcosIntro::
     .string "ÔI CHAO!\n"
     .string "Cậu làm tớ giật mình!\l"
-    .string "…Ồ, chỉ là một đứa nhóc thôi!$"
+    .string "…Ồ, chỉ là một đứa nhóc!$"
 
 MtMoon_1F_Text_MarcosDefeat::
     .string "Chà!\n"
@@ -37,13 +37,13 @@ MtMoon_1F_Text_MiriamPostBattle::
 
 MtMoon_1F_Text_JovanIntro::
     .string "Gì cơ!\n"
-    .string "Đừng có lén tới sau lưng tớ!$"
+    .string "Đừng lén tới sau lưng tớ!$"
 
 MtMoon_1F_Text_JovanDefeat::
-    .string "POKéMON của tớ không ổn rồi!$"
+    .string "POKéMON của tớ tệ quá!$"
 
 MtMoon_1F_Text_JovanPostBattle::
-    .string "Tớ phải tìm POKéMON mạnh hơn.\n"
+    .string "Tớ cần POKéMON mạnh hơn.\n"
     .string "Chúng có thể ở đâu nhỉ?$"
 
 MtMoon_1F_Text_IrisIntro::
@@ -59,7 +59,7 @@ MtMoon_1F_Text_IrisPostBattle::
     .string "vài hóa thạch rất quý hiếm.$"
 
 MtMoon_1F_Text_KentIntro::
-    .string "Có mấy gã khả nghi trong hang.\n"
+    .string "Trong hang có kẻ khả nghi.\n"
     .string "Còn cậu thì sao?$"
 
 MtMoon_1F_Text_KentDefeat::
@@ -86,7 +86,7 @@ MtMoon_1F_Text_ZubatIsABloodsucker::
     .string "NOSFERAPTI là loài hút máu!$"
 
 MtMoon_1F_Text_BrockHelpsExcavateFossils::
-    .string "Chào, tớ đang khai quật hóa thạch\n"
+    .string "Chào, tớ đang đào hóa thạch\n"
     .string "dưới MONT SÉLÉNITE.\p"
-    .string "Đôi khi PIERRE ở ARÈNE ARGENTA\n"
-    .string "cũng đến giúp tớ một tay.$"
+    .string "Đôi khi PIERRE ở PHÒNG GYM\n"
+    .string "ARGENTA cũng đến giúp tớ.$"

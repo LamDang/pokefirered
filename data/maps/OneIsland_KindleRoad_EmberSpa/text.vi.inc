@@ -3,15 +3,15 @@ OneIsland_KindleRoad_EmberSpa_Text_WaterWarmsMeToCore::
     .string "Haaaaaaaaaaah!\p"
     .string "Aaaah! Tuyệt vời quá đi!\n"
     .string "Nước ấm thấu tận xương tủy!\p"
-    .string "Cậu cũng nên nhảy vào đi.\p"
-    .string "Ra giữa hồ, thư giãn, và ngâm\n"
+    .string "Cậu cũng nhảy vào đi.\p"
+    .string "Bơi ra giữa, thư giãn, ngâm\n"
     .string "cho thật ấm người!$"
 
 OneIsland_KindleRoad_EmberSpa_Text_EnjoyBowlOfChowder::
-    .string "Phần tôi thích nhất khi tắm sẽ\n"
-    .string "đến ngay sau lúc này.\p"
-    .string "Tôi thưởng thức một tô súp để\n"
-    .string "làm ấm cả từ bên trong nữa!$"
+    .string "Đoạn tôi thích nhất khi tắm\n"
+    .string "sẽ đến ngay sau đây.\p"
+    .string "Tôi xì xụp tô súp để làm\n"
+    .string "ấm cả từ bên trong nữa!$"
 
 OneIsland_KindleRoad_EmberSpa_Text_WaterExquisiteFullyRefreshed::
     .string "Nước ấm vừa phải tuyệt vời.\n"
@@ -20,34 +20,34 @@ OneIsland_KindleRoad_EmberSpa_Text_WaterExquisiteFullyRefreshed::
     .string "hồi phục hoàn toàn!$"
 
 OneIsland_KindleRoad_EmberSpa_Text_HotSpringIsTherapeutic::
-    .string "Người ta nói ngâm mình ở hồ suối\n"
-    .string "nước nóng rất tốt cho sức khỏe.$"
+    .string "Nghe nói ngâm suối nóng\n"
+    .string "rất tốt cho sức khỏe.$"
 
 OneIsland_KindleRoad_EmberSpa_Text_SeeHowSmoothMySkinIs::
     .string "Nhìn mặt tôi xem nào.\n"
     .string "Thấy da tôi mịn màng không?\p"
-    .string "Nước suối nóng giữ cho da tôi\n"
-    .string "trẻ hơn tuổi thật của tôi.$"
+    .string "Nước suối nóng giữ da tôi\n"
+    .string "trẻ hơn tuổi thật.$"
 
 OneIsland_KindleRoad_EmberSpa_Text_BrunoVisitsSpaOnOccasion::
-    .string "Sau một ngày luyện tập miệt mài,\n"
-    .string "chẳng gì sánh bằng việc ngâm mình\l"
-    .string "thư giãn ở hồ suối nước nóng.\p"
+    .string "Sau một ngày tập luyện,\n"
+    .string "chẳng gì bằng ngâm mình\l"
+    .string "thư giãn ở suối nước nóng.\p"
     .string "ALDO, đàn anh đi trước tôi,\n"
-    .string "thỉnh thoảng cũng ghé SPA này.\p"
-    .string "Ông ấy đến để chữa lành thương\n"
-    .string "tích, của cả mình và POKéMON.$"
+    .string "thỉnh thoảng cũng ghé đây.\p"
+    .string "Ông ấy đến để chữa lành vết\n"
+    .string "thương cho mình và POKéMON.$"
 
 OneIsland_KindleRoad_EmberSpa_Text_UsedThisToMakeEmberSpa::
-    .string "Suối nước nóng luôn đi đôi với\n"
-    .string "núi lửa.\p"
-    .string "LỬA NHỎ SPA ở đây, à thì,\n"
-    .string "tôi đã làm ra nó nhiều năm trước.\p"
-    .string "Tôi đã đục cái hồ này ra từ một\n"
-    .string "tảng đá khổng lồ bằng tay.\p"
+    .string "Suối nóng luôn đi liền\n"
+    .string "với núi lửa.\p"
+    .string "EMBER SPA ở đây, à thì,\n"
+    .string "tôi làm ra nó lâu lắm rồi.\p"
+    .string "Tôi tự tay đục cái hồ này\n"
+    .string "ra từ một tảng đá khổng lồ.\p"
     .string "Hồi đó tôi đã dùng cái này.\n"
-    .string "Chắc tôi nhường nó cho cậu được.$"
+    .string "Chắc tôi nhường nó cho cậu.$"
 
 OneIsland_KindleRoad_EmberSpa_Text_ExplainHM06::
-    .string "Nó đập vỡ tảng đá cứ như chúng\n"
-    .string "được làm từ bánh quy vậy.$"
+    .string "Nó đập vỡ đá cứ như chúng\n"
+    .string "làm bằng bánh quy vậy.$"

@@ -1,8 +1,8 @@
 @ Flavor text for interacting with various background objects
 
 Text_Bookshelf::
-	.string "Nó chật cứng những cuốn sách\n"
-	.string "về POKéMON.$"
+	.string "Chật cứng toàn là\n"
+	.string "sách về POKéMON.$"
 
 Text_NothingButPokemonBooks::
 	.string "Trên kệ sách xếp đầy\n"
@@ -28,10 +28,10 @@ Text_Dresser::
 	.string "Chứa được nhiều đồ lắm.$"
 
 Text_Snacks::
-	.string "Có một đống đồ ăn vặt ở đây.$"
+	.string "Có cả đống đồ ăn vặt ở đây.$"
 
 Text_PokemartSign::
-	.string "Đáp ứng mọi nhu cầu vật phẩm!\n"
+	.string "Đáp ứng mọi nhu cầu!\n"
 	.string "CỬA HÀNG POKéMON$"
 
 Text_PokecenterSign::
@@ -40,7 +40,8 @@ Text_PokecenterSign::
 
 Text_Indigo_UltimateGoal::
 	.string "PLATEAU INDIGO\p"
-	.string "Đích đến tối thượng của các huấn luyện viên!\n"
+	.string "Đích đến tối thượng\n"
+	.string "của mọi HUẤN LUYỆN VIÊN!\l"
 	.string "TRỤ SỞ LIGUE POKéMON$"
 
 Text_Indigo_HighestAuthority::
@@ -53,12 +54,12 @@ Text_Food::
 	.string "thứ đồ ăn ngon lành.$"
 
 Text_Blueprints::
-	.string "Một loại bản vẽ kỹ thuật nào đó.\n"
+	.string "Một loại bản vẽ kỹ thuật.\n"
 	.string "Đầy sơ đồ và chữ nghĩa.$"
 
 Text_Painting::
-	.string "Một bức tranh đẹp về một POKéMON.\n"
-	.string "Trông nó có vẻ rất khoan khoái.$"
+	.string "Tranh đẹp vẽ một POKéMON.\n"
+	.string "Trông nó rất khoan khoái.$"
 
 Text_PowerPlantMachine::
 	.string "Cỗ máy này là gì nhỉ?\n"
@@ -73,7 +74,7 @@ Text_Computer::
 	.string "chẳng hiểu gì cả…$"
 
 Text_AdvertisingPoster::
-	.string "Một tấm áp phích quảng cáo về\n"
+	.string "Áp phích quảng cáo\n"
 	.string "đủ loại sản phẩm.$"
 
 Text_TastyFood::
@@ -90,7 +91,7 @@ Text_Cup::
 	.string "POKéMON.$"
 
 Text_PolishedWindow::
-	.string "Cửa sổ được lau chùi rất sạch bóng.$"
+	.string "Cửa sổ lau chùi sạch bóng.$"
 
 Text_BeautifulSkyWindow::
 	.string "Bên ngoài cửa sổ…\p"
@@ -114,7 +115,7 @@ Text_VideoGame::
 	.string "Trông vui ghê!$"
 
 Text_Burglary::
-	.string "Có dấu hiệu trộm cắp rõ ràng\n"
+	.string "Rõ ràng có dấu trộm cắp\n"
 	.string "ở đây…$"
 
 Text_PlayerFacingTVScreen::

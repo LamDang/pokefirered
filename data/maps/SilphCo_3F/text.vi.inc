@@ -4,29 +4,31 @@ SilphCo_3F_Text_WhatAmIToDo::
 
 SilphCo_3F_Text_YouAndYourMonsSavedUs::
     .string "{PLAYER}!\n"
-    .string "Cậu và POKéMON đã cứu chúng tôi!$"
+    .string "POKéMON của cậu đã cứu\l"
+    .string "chúng tôi!$"
 
 SilphCo_3F_Text_GruntIntro::
-    .string "Đừng quấy rầy nữa, nhóc con!$"
+    .string "Đừng quấy rầy nữa, nhóc!$"
 
 SilphCo_3F_Text_GruntDefeat::
     .string "Tôi chịu thua rồi!$"
 
 SilphCo_3F_Text_GruntPostBattle::
-    .string "Một gợi ý nhé? Cậu có thể mở cửa\n"
-    .string "bằng một CARD KEY đấy!$"
+    .string "Mách nhỏ nhé? Mở cửa được\n"
+    .string "nhờ một CARD KEY đấy!$"
 
 SilphCo_3F_Text_JoseIntro::
-    .string "Tôi ủng hộ TEAM ROCKET hơn là\n"
-    .string "ủng hộ SILPH SARL đấy!$"
+    .string "Tôi theo TEAM ROCKET chứ\n"
+    .string "đâu theo SILPH SARL!$"
 
 SilphCo_3F_Text_JoseDefeat::
     .string "Cậu hạ tôi thật rồi!$"
 
 SilphCo_3F_Text_JosePostBattle::
     .string "Hừ…\p"
-    .string "TEAM ROCKET nói nếu tôi giúp họ,\n"
-    .string "họ sẽ cho tôi nghiên cứu POKéMON.$"
+    .string "TEAM ROCKET hứa nếu giúp,\n"
+    .string "tôi được nghiên cứu\l"
+    .string "POKéMON.$"
 
 SilphCo_3F_Text_FloorSign::
     .string "TRỤ SỞ CHÍNH SILPH SARL\n"

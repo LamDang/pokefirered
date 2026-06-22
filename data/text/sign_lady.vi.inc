@@ -17,12 +17,12 @@ PalletTown_Text_PressStartToOpenMenu::
 	.string "Nhấn START để mở MENU!$"
 
 PalletTown_Text_SignsAreUsefulArentThey::
-	.string "Bảng chỉ dẫn hữu ích đó nhỉ?$"
+	.string "Bảng chỉ dẫn hữu ích nhỉ?$"
 
 PalletTown_Text_LookCopiedTrainerTipsSign::
 	.string "Nhìn này, nhìn này!\p"
-	.string "Tớ chép lại lời ghi trên một\n"
-	.string "bảng MẸO HUẤN LUYỆN VIÊN đó!$"
+	.string "Tớ chép lại lời ghi trên\n"
+	.string "bảng MẸO HUẤN LUYỆN VIÊN!$"
 
 @ Used by NPC
 PalletTown_Text_PressStartToOpenMenuCopy::

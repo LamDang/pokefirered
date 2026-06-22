@@ -5,6 +5,6 @@ SSAnne_2F_Room5_Text_HaveYouGoneToSafariZone::
     .string "POKéMON hiếm.$"
 
 SSAnne_2F_Room5_Text_WeThinkSafariZoneIsAwesome::
-    .string "Em và ba em nghĩ PARC SAFARI\n"
-    .string "thật tuyệt vời!\l"
-    .string "Ước gì tụi em được đến đó nữa.$"
+    .string "Em với ba thấy PARC SAFARI\n"
+    .string "tuyệt lắm!\l"
+    .string "Ước gì được tới đó nữa.$"

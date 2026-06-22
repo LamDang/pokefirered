@@ -19,8 +19,8 @@ SSAnne_Deck_Text_EdmondDefeat::
     .string "Cậu giỏi thật đấy!$"
 
 SSAnne_Deck_Text_EdmondPostBattle::
-    .string "Cậu nghĩ trên thế giới rộng lớn này\n"
-    .string "có bao nhiêu loại POKéMON?$"
+    .string "Cậu nghĩ thế giới rộng lớn\n"
+    .string "có bao nhiêu loài POKéMON?$"
 
 SSAnne_Deck_Text_TrevorIntro::
     .string "Chào cậu!\n"
@@ -30,5 +30,6 @@ SSAnne_Deck_Text_TrevorDefeat::
     .string "Tớ chỉ bất cẩn thôi!$"
 
 SSAnne_Deck_Text_TrevorPostBattle::
-    .string "Ba tớ nói có 100 loại POKéMON.\n"
+    .string "Ba tớ nói trên đời\n"
+    .string "có 100 loài POKéMON.\p"
     .string "Tớ nghĩ còn nhiều hơn thế.$"

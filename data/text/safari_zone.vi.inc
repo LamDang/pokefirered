@@ -7,12 +7,12 @@ SafariZone_Text_WouldYouLikeToExit::
 SafariZone_Text_TimesUp::
 	.string "PA: Ding-dong!\p"
 	.string "Hết giờ rồi!\p"
-	.string "PA: SAFARI GAME của bạn kết thúc!$"
+	.string "PA: SAFARI GAME kết thúc!$"
 
 SafariZone_Text_OutOfBalls::
 	.string "PA: Ding-dong!\p"
 	.string "Bạn đã hết SAFARI BALL rồi!\p"
-	.string "PA: SAFARI GAME của bạn kết thúc!$"
+	.string "PA: SAFARI GAME kết thúc!$"
 
 SafariZone_Text_WelcomeToSafariZone::
 	.string "サファリゾーンへ　ようこそ！\p"
@@ -72,7 +72,7 @@ SafariZone_Text_PleaseEnjoyYourself::
 
 SafariZone_Text_ExcuseMeYourPCBoxIsFull::
 	.string "Xin lỗi!\n"
-	.string "PC HỘP của bạn đã đầy.$"
+	.string "HỘP PC của bạn đã đầy rồi.$"
 
 SafariZone_Text_YouNeedPokeblockCase::
 	.string "あ！　おきゃくさん\n"
@@ -147,7 +147,7 @@ Route121_SafariZoneEntrance_Text_TrainerTip::
 
 SafariZone_Southwest_Text_RestHouseSign::
 	.string "あるき　つかれたら　ちょっと　ひといき！\n"
-	.string "‘みんなの　きゅうけいじょ'$"
+	.string "‘みんなの　きゅうけいじょ’$"
 
 SafariZone_RestHouse_Text_Youngster::
 	.string "おれ　ポロック　もってないけど\n"

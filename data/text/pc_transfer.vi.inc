@@ -29,11 +29,11 @@ Text_PlayerObtainedTheMon::
 @ Unused. Translated below
 @ You cannot carry any more Pokemon, so {STR_VAR_2} was sent to PC Box {STR_VAR_1}!
 Text_MonSentToBoxInPC::
-    .string "Bạn không mang thêm được POKéMON nữa\n"
-    .string "nên HỘP “{STR_VAR_1}” của PC\l"
-    .string "đã nhận {STR_VAR_2}!$"
+    .string "Đội của bạn đã đầy POKéMON\n"
+    .string "nên {STR_VAR_2} được chuyển vào\l"
+    .string "HỘP “{STR_VAR_1}” của PC!$"
 
 Text_NoMoreRoomForPokemon::
-    .string "Không còn chỗ cho POKéMON nữa!\p"
+    .string "Không còn chỗ cho POKéMON!\p"
     .string "Các HỘP POKéMON đã đầy và\n"
     .string "không thể nhận thêm nữa!$"

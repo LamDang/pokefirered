@@ -3,6 +3,6 @@ SafariZone_Center_Text_WhereDidErikGo::
     .string "đi đâu rồi nhỉ?$"
 
 SafariZone_Center_Text_CatchingMonsAsGifts::
-    .string "Tôi đang bắt POKéMON để mang về\n"
-    .string "làm quà.$"
+    .string "Tôi đang bắt POKéMON để\n"
+    .string "mang về làm quà.$"
 

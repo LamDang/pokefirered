@@ -1,14 +1,15 @@
 SafariZone_East_Text_KeepAnyItemFoundOnSafari::
-    .string "Bạn được giữ mọi vật phẩm tìm thấy\n"
-    .string "trong PARC SAFARI.\p"
-    .string "Nhưng nếu cố lấy hết một lúc thì\n"
+    .string "Bạn được giữ mọi vật phẩm\n"
+    .string "nhặt trong PARC SAFARI.\p"
+    .string "Nhưng lấy hết cùng lúc thì\n"
     .string "bạn sẽ hết giờ mất.$"
 
 SafariZone_East_Text_PrizeInDeepestPartOfSafariZone::
     .string "Hãy đi tới nơi sâu nhất của\n"
-    .string "PARC SAFARI. Bạn sẽ được thưởng!$"
+    .string "PARC SAFARI. Sẽ có thưởng!$"
 
 SafariZone_East_Text_MyEeveeEvolvedIntoFlareon::
-    .string "ÉVOLI của tôi tiến hóa thành PYROLI.\p"
-    .string "Nhưng ÉVOLI của một người bạn lại hóa\n"
-    .string "thành AQUALI. Lạ thật nhỉ?$"
+    .string "ÉVOLI của tôi tiến hóa\n"
+    .string "thành PYROLI.\p"
+    .string "Nhưng ÉVOLI của bạn tôi lại\n"
+    .string "hóa thành AQUALI. Lạ nhỉ?$"

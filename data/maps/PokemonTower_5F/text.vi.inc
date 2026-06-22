@@ -44,7 +44,7 @@ PokemonTower_5F_Text_JanaePostBattle::
     .string "khổ luyện trên núi…$"
 
 PokemonTower_5F_Text_PurifiedZoneMonsFullyHealed::
-    .string "Đã vào vùng được thanh tẩy và\n"
-    .string "bảo vệ.\p"
+    .string "Đã vào vùng thanh tẩy và\n"
+    .string "được bảo vệ.\p"
     .string "POKéMON của {PLAYER} đã được\n"
     .string "hồi phục hoàn toàn.$"

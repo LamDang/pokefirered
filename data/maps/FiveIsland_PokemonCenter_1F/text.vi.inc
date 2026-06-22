@@ -1,9 +1,9 @@
 FiveIsland_PokemonCenter_1F_Text_OnMyWayToPrepareMeal::
-    .string "Tôi đang đi chuẩn bị bữa ăn\n"
-    .string "cho một vị quý tộc cao sang.$"
+    .string "Tôi đang đi nấu bữa ăn cho\n"
+    .string "một vị quý tộc cao sang.$"
 
 FiveIsland_PokemonCenter_1F_Text_YoureOnQuestToCatchEveryMon::
-    .string "Cậu đang trên hành trình bắt mọi\n"
-    .string "loài POKéMON sao?\p"
-    .string "…Thật phi thường. Hãy báo tôi nếu\n"
-    .string "cậu bắt được con nào mạnh nhé!$"
+    .string "Cậu đang muốn bắt hết\n"
+    .string "mọi loài POKéMON sao?\p"
+    .string "…Thật phi thường. Báo tôi\n"
+    .string "nếu bắt được con mạnh nhé!$"

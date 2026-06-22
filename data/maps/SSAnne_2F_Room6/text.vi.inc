@@ -1,7 +1,6 @@
 SSAnne_2F_Room6_Text_CaptainIsAwfullySick::
-    .string "THUYỀN TRƯỞNG nói ông ấy ốm nặng lắm.\n"
-    .string "Mặt ông ấy tái mét.$"
+    .string "THUYỀN TRƯỞNG bảo ông ốm\n"
+    .string "nặng. Mặt ông tái mét.$"
 
 SSAnne_2F_Room6_Text_ManyPeopleGetSeasick::
-    .string "Nghe nói nhiều người bị say sóng lắm.$"
-
+    .string "Nghe nói nhiều người\nbị say sóng lắm.$"

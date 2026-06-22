@@ -1,81 +1,83 @@
 Route14_Text_CarterIntro::
-    .string "Cậu cần dùng TM để dạy chiêu hay\n"
-    .string "cho POKéMON.$"
+    .string "Cậu cần TM để dạy chiêu\n"
+    .string "hay cho POKéMON.$"
 
 Route14_Text_CarterDefeat::
     .string "Vẫn chưa đủ giỏi đâu.$"
 
 Route14_Text_CarterPostBattle::
-    .string "Cậu có vài HM, đúng không? POKéMON\n"
-    .string "khó quên những chiêu đó lắm.$"
+    .string "Cậu có vài HM nhỉ? POKéMON\n"
+    .string "khó mà quên được chiêu đó.$"
 
 Route14_Text_MitchIntro::
-    .string "POKéMON chim của tôi chắc đã sẵn\n"
-    .string "sàng chiến đấu.$"
+    .string "POKéMON chim của tôi\n"
+    .string "đã sẵn sàng chiến đấu.$"
 
 Route14_Text_MitchDefeat::
     .string "Chưa sẵn sàng mà!$"
 
 Route14_Text_MitchPostBattle::
-    .string "POKéMON chim của tôi cần học chiêu\n"
-    .string "tốt hơn.$"
+    .string "POKéMON chim của tôi\n"
+    .string "cần học chiêu tốt hơn.$"
 
 Route14_Text_BeckIntro::
-    .string "Họ bán TM ở SIÊU THỊ\n"
+    .string "Họ bán TM ở GALERIE\n"
     .string "CÉLADOPOLE đó.\p"
-    .string "TM không hiếm lắm, nhưng ít người\n"
+    .string "TM không hiếm, nhưng ít ai\n"
     .string "có HM lắm.$"
 
 Route14_Text_BeckDefeat::
     .string "Ôi, tiếc quá!$"
 
 Route14_Text_BeckPostBattle::
-    .string "Thử dạy POKéMON một chiêu cùng hệ\n"
-    .string "với nó xem.\p"
-    .string "Nghe nói làm vậy sẽ tăng sức mạnh\n"
-    .string "của chiêu đó.$"
+    .string "Thử dạy POKéMON chiêu\n"
+    .string "cùng hệ với nó xem.\p"
+    .string "Nghe nói vậy sẽ tăng\n"
+    .string "sức mạnh của chiêu đó.$"
 
 Route14_Text_MarlonIntro::
-    .string "Cậu đã dạy POKéMON chim của mình\n"
-    .string "chiêu BAY chưa?\p"
-    .string "Cậu sẽ có thể bay vút lên\n"
-    .string "trời với nó!$"
+    .string "Cậu đã dạy POKéMON chim của\n"
+    .string "mình chiêu BAY chưa?\p"
+    .string "Cậu sẽ bay vút lên trời\n"
+    .string "cùng với nó!$"
 
 Route14_Text_MarlonDefeat::
     .string "Rơi tan tành rồi!$"
 
 Route14_Text_MarlonPostBattle::
-    .string "POKéMON chim là tình yêu duy nhất.\n"
-    .string "Tôi không muốn nuôi gì khác cả.$"
+    .string "POKéMON chim là tình yêu\n"
+    .string "duy nhất của tôi.\p"
+    .string "Tôi chẳng muốn nuôi\n"
+    .string "thứ gì khác cả.$"
 
 Route14_Text_DonaldIntro::
-    .string "Cậu nghe truyền thuyết về những\n"
-    .string "ảo ảnh có cánh chưa?$"
+    .string "Cậu nghe truyền thuyết về\n"
+    .string "những ảo ảnh có cánh chưa?$"
 
 Route14_Text_DonaldDefeat::
     .string "Tại sao?\n"
     .string "Sao tôi lại thua?$"
 
 Route14_Text_DonaldPostBattle::
-    .string "À, những ảo ảnh có cánh chính là\n"
+    .string "À, ảo ảnh có cánh chính là\n"
     .string "POKéMON chim huyền thoại.\p"
     .string "Có ba con: ARTIKODIN,\n"
     .string "ÉLECTHOR, và SULFURA.$"
 
 Route14_Text_BennyIntro::
-    .string "Tôi không hứng lắm, nhưng được.\n"
-    .string "Đấu nào!$"
+    .string "Tôi không hứng, nhưng đành\n"
+    .string "vậy. Đấu nào!$"
 
 Route14_Text_BennyDefeat::
     .string "Tôi biết mà!$"
 
 Route14_Text_BennyPostBattle::
-    .string "Thắng, thua… Chẳng đáng kể gì\n"
-    .string "dưới bầu trời rộng lớn này.$"
+    .string "Thắng hay thua… Chẳng là gì\n"
+    .string "dưới bầu trời bao la này.$"
 
 Route14_Text_LukasIntro::
     .string "Nào, nào.\n"
-    .string "Đấu thôi, đấu thôi, đấu thôi!$"
+    .string "Đấu thôi, đấu thôi nào!$"
 
 Route14_Text_LukasDefeat::
     .string "Hực!\n"
@@ -94,18 +96,19 @@ Route14_Text_IsaacDefeat::
     .string "Cậu á!?$"
 
 Route14_Text_IsaacPostBattle::
-    .string "Nuôi POKéMON mệt thật đó, anh bạn.$"
+    .string "Nuôi POKéMON oải lắm,\n"
+    .string "anh bạn ạ.$"
 
 Route14_Text_GeraldIntro::
-    .string "Bọn tôi cưỡi ra đây vì những\n"
+    .string "Bọn tôi phóng ra đây vì\n"
     .string "khoảng không rộng mở.$"
 
 Route14_Text_GeraldDefeat::
     .string "Toang rồi!$"
 
 Route14_Text_GeraldPostBattle::
-    .string "Hay đó, cậu luyện POKéMON mạnh\n"
-    .string "thật.\p"
+    .string "Hay đó, cậu luyện POKéMON\n"
+    .string "mạnh thật.\p"
     .string "Mạnh là đúng!\n"
     .string "Cậu biết rõ mà!$"
 
@@ -117,27 +120,28 @@ Route14_Text_MalikDefeat::
     .string "Bị thổi bay rồi!$"
 
 Route14_Text_MalikPostBattle::
-    .string "Cậu biết ai thắng mà, cậu với tôi\n"
-    .string "một chọi một!$"
+    .string "Cậu biết ai thắng mà, nếu\n"
+    .string "tôi với cậu một chọi một!$"
 
 Route14_Text_RouteSign::
     .string "ĐƯỜNG 14\n"
     .string "Tây đến PARMANIE$"
 
 Route14_Text_KiriIntro::
-    .string "KIRI: JAN ơi, cùng cố hết sức\n"
-    .string "thật nhiều nhé.$"
+    .string "KIRI: JAN ơi, mình cùng cố\n"
+    .string "hết sức nhé.$"
 
 Route14_Text_KiriDefeat::
     .string "KIRI: Hức…\n"
     .string "Mình thua rồi, phải không?$"
 
 Route14_Text_KiriPostBattle::
-    .string "KIRI: Mình thua vì tớ à?$"
+    .string "KIRI: Bọn mình thua\n"
+    .string "là tại tớ à?$"
 
 Route14_Text_KiriNotEnoughMons::
-    .string "KIRI: Mình đấu được nếu cậu có\n"
-    .string "hai POKéMON.$"
+    .string "KIRI: Bọn mình đấu được\n"
+    .string "nếu cậu có hai POKéMON.$"
 
 Route14_Text_JanIntro::
     .string "JAN: KIRI, đi nào!\n"
@@ -149,7 +153,7 @@ Route14_Text_JanDefeat::
 
 Route14_Text_JanPostBattle::
     .string "JAN: KIRI, đừng khóc!\n"
-    .string "Lần sau mình cố hơn là được.$"
+    .string "Lần sau cố hơn là được.$"
 
 Route14_Text_JanNotEnoughMons::
     .string "JAN: Cậu muốn đấu à?\n"

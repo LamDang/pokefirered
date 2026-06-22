@@ -7,7 +7,7 @@ Text_FillOutQuestionnaire::
 	.string "Bạn muốn điền vào không?$"
 
 Text_QuestionnaireThankYou::
-	.string "Cảm ơn bạn đã dành thời gian\n"
+	.string "Cảm ơn bạn đã bỏ thời gian\n"
 	.string "điền vào bảng khảo sát.\p"
 	.string "Ý kiến của bạn sẽ được dùng\n"
 	.string "cho các lần sau.$"
@@ -21,7 +21,7 @@ Text_YouKnowThoseWords::
 	.string "nhận MYSTERY GIFT!$"
 
 Text_YouCanAccessMysteryGift::
-	.string "Sau khi lưu game, bạn có thể\n"
+	.string "Lưu game xong, bạn có thể\n"
 	.string "truy cập MYSTERY GIFT.$"
 
 Text_ThankYouForAccessingMysteryGift::

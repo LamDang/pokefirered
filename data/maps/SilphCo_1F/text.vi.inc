@@ -5,8 +5,8 @@ SilphCo_1F_Text_WelcomePresidentInBoardroom::
 
 @ Tentative translation. Unknown origin
 SilphCo_1F_Text_DestroyedWontBeFixedForWhile::
-    .string "Nó bị phá nát tan tành rồi\n"
-    .string "chắc lâu lắm mới sửa được‥$"
+    .string "Nó bị phá tan tành rồi\n"
+    .string "chắc lâu lắm mới sửa xong‥$"
 
 SilphCo_1F_Text_FloorSign::
     .string "TRỤ SỞ CHÍNH SILPH SARL\n"

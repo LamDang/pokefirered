@@ -6,12 +6,12 @@ VictoryRoad_1F_Text_NaomiDefeat::
     .string "Tôi thua mất rồi…$"
 
 VictoryRoad_1F_Text_NaomiPostBattle::
-    .string "Tôi chưa từng muốn thua ai cả,\n"
-    .string "nhất là một đứa nhỏ hơn mình…$"
+    .string "Tôi chưa hề muốn thua ai,\n"
+    .string "nhất là một đứa nhỏ hơn…$"
 
 VictoryRoad_1F_Text_RolandoIntro::
     .string "Tôi thấy cậu khá đấy.\n"
-    .string "Để xem cậu giỏi đến đâu nào!$"
+    .string "Để xem giỏi đến đâu nào!$"
 
 VictoryRoad_1F_Text_RolandoDefeat::
     .string "Tôi đã có cơ hội…$"

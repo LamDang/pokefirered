@@ -32,17 +32,17 @@ PokemonLeague_LancesRoom_Text_RematchIntro::
 
 PokemonLeague_LancesRoom_Text_Defeat::
     .string "Đúng vậy!\p"
-    .string "Ta không muốn thừa nhận, nhưng\n"
+    .string "Ta không muốn nhận, nhưng\n"
     .string "ngươi là bậc thầy POKéMON!$"
 
 PokemonLeague_LancesRoom_Text_PostBattle::
-    .string "Ta vẫn không tin nổi đàn rồng\n"
+    .string "Ta vẫn không tin đàn rồng\n"
     .string "đã thua ngươi, {PLAYER}.\p"
     .string "Giờ ngươi là NHÀ VÔ ĐỊCH\n"
     .string "LIGUE POKéMON!\p"
     .string "…Hay đúng ra là vậy, nhưng\n"
-    .string "ngươi còn một thử thách nữa.\p"
-    .string "Còn một HUẤN LUYỆN VIÊN nữa!\n"
+    .string "ngươi còn một thử thách.\p"
+    .string "Còn một HUẤN LUYỆN VIÊN!\n"
     .string "Tên của hắn là…\p"
     .string "{RIVAL}!\p"
     .string "Hắn đã hạ TỨ THIÊN VƯƠNG\n"

@@ -1,10 +1,10 @@
 PalletTown_RivalsHouse_Text_HiBrothersAtLab::
-    .string "DAISY: Chào {PLAYER}!\p"
+    .string "AURORE: Chào {PLAYER}!\p"
     .string "Em trai mình, {RIVAL}, đang ở\n"
     .string "PHÒNG THÍ NGHIỆM của ông.$"
 
 PalletTown_RivalsHouse_Text_HeardYouBattledRival::
-    .string "DAISY: {PLAYER}, mình nghe nói\n"
+    .string "AURORE: {PLAYER}, mình nghe nói\n"
     .string "bạn đã đấu với {RIVAL}.\p"
     .string "Ước gì mình được xem!$"
 
@@ -16,72 +16,72 @@ PalletTown_RivalsHouse_Text_ErrandForGrandpaThisWillHelp::
 
 PalletTown_RivalsHouse_Text_ReceivedTownMapFromDaisy::
     .string "{PLAYER} nhận BẢN ĐỒ THÀNH PHỐ\n"
-    .string "từ DAISY.$"
+    .string "từ AURORE.$"
 
 PalletTown_RivalsHouse_Text_DontHaveSpaceForThis::
     .string "Bạn không còn chỗ trong\n"
     .string "TÚI cho cái này.$"
 
 PalletTown_RivalsHouse_Text_ExplainTownMap::
-    .string "Bạn dùng BẢN ĐỒ THÀNH PHỐ để biết\n"
+    .string "Dùng BẢN ĐỒ THÀNH PHỐ để rõ\n"
     .string "mình đang ở đâu, hoặc xem\l"
     .string "tên các địa điểm.$"
 
 PalletTown_RivalsHouse_Text_PleaseGiveMonsRest::
-    .string "DAISY: Giống con người, POKéMON\n"
-    .string "cũng là sinh vật sống.\p"
+    .string "AURORE: POKéMON cũng sống\n"
+    .string "và biết mệt, như con người.\p"
     .string "Khi chúng mệt, hãy cho\n"
     .string "chúng nghỉ ngơi nhé.$"
 
 PalletTown_RivalsHouse_Text_ItsBigMapOfKanto::
-    .string "Đây là bản đồ lớn vùng KANTO.\n"
-    .string "Cái này sẽ hữu ích đây!$"
+    .string "Bản đồ lớn của vùng KANTO.\n"
+    .string "Cái này hẳn sẽ hữu ích!$"
 
 PalletTown_RivalsHouse_Text_ShelvesCrammedFullOfBooks::
     .string "Kệ sách chật ních những\n"
     .string "cuốn sách về POKéMON.$"
 
 PalletTown_RivalsHouse_Text_LikeMeToGroomMon::
-    .string "DAISY: Chào {PLAYER}!\n"
+    .string "AURORE: Chào {PLAYER}!\n"
     .string "Đúng lúc ghê.\p"
     .string "Mình sắp uống trà đây.\n"
     .string "Bạn muốn tham gia không?\p"
     .string "Ồ, nhưng nhìn này.\n"
-    .string "POKéMON của bạn hơi bẩn rồi.\p"
-    .string "Để mình chải lông một con nhé?$"
+    .string "POKéMON của bạn hơi bẩn.\p"
+    .string "Mình chải lông một con nhé?$"
 
 PalletTown_RivalsHouse_Text_DontNeedAnyGrooming::
     .string "Không cần chải lông à?\n"
-    .string "Được, vậy mình uống trà thôi.$"
+    .string "Vậy mình uống trà thôi nhé.$"
 
 PalletTown_RivalsHouse_Text_GroomWhichOne::
     .string "Mình nên chải con nào đây?$"
 
 PalletTown_RivalsHouse_Text_LookingNiceInNoTime::
-    .string "DAISY: Được, mình sẽ làm nó\n"
+    .string "AURORE: Được, mình làm nó\n"
     .string "đẹp lên ngay thôi.$"
 
 PalletTown_RivalsHouse_Text_ThereYouGoAllDone::
 #ifdef BUGFIX @ The localizers missed what should be a textcolor change in the localizations.
     .string "{COLOR DARK_GRAY}{STR_VAR_1} trông mãn nguyện mơ màng…\p"
-    .string "{COLOR RED}DAISY: Đó! Xong rồi nhé.\n"
+    .string "{COLOR RED}AURORE: Đó! Xong rồi nhé.\n"
 #else @ In the JP games, gender-based text used a different font instead of different colors.
     .string "{FONT_NORMAL}{STR_VAR_1} trông mãn nguyện mơ màng…\p"
-    .string "{FONT_FEMALE}DAISY: Đó! Xong rồi nhé.\n"
+    .string "{FONT_FEMALE}AURORE: Đó! Xong rồi nhé.\n"
 #endif
-    .string "Thấy chưa? Đẹp ghê đúng không?\p"
+    .string "Thấy chưa? Đẹp ghê nhỉ?\p"
     .string "Hí hí…\n"
     .string "POKéMON dễ thương quá đi.$"
 
 PalletTown_RivalsHouse_Text_CantGroomAnEgg::
-    .string "Ồ, xin lỗi. Mình thật sự không\n"
-    .string "chải lông TRỨNG được.$"
+    .string "Ồ, xin lỗi. Mình không thể\n"
+    .string "chải lông cho TRỨNG được.$"
 
 PalletTown_RivalsHouse_Text_MayISeeFirstMon::
-    .string "DAISY: POKéMON sẽ yêu quý bạn\n"
-    .string "nếu bạn nuôi chúng bằng tình thương.\p"
+    .string "AURORE: POKéMON sẽ yêu quý\n"
+    .string "bạn nếu được nuôi tử tế.\p"
     .string "Ví dụ nhé, {PLAYER}, cho mình xem\n"
-    .string "POKéMON đầu tiên của bạn được không?$"
+    .string "POKéMON đầu tiên nhé?$"
 
 PalletTown_RivalsHouse_Text_CouldntLoveYouMore::
     .string "Nó không thể yêu bạn hơn\n"
@@ -100,7 +100,7 @@ PalletTown_RivalsHouse_Text_ItsQuiteFriendly::
 
 PalletTown_RivalsHouse_Text_ItsWarmingUpToYou::
     .string "Nó đang dần quý bạn hơn.\n"
-    .string "Niềm tin giữa hai bên đang lớn lên.$"
+    .string "Hai bên đang tin nhau hơn.$"
 
 PalletTown_RivalsHouse_Text_NotFamiliarWithYouYet::
     .string "Nó vẫn chưa quen với bạn\n"
@@ -118,7 +118,7 @@ PalletTown_RivalsHouse_Text_WhyWouldMonHateYouSoMuch::
     .string "…Ừm, mình khó nói điều này\n"
     .string "lắm, nhưng…\p"
     .string "Có lý do gì khiến POKéMON\n"
-    .string "của bạn ghét bạn đến vậy không?$"
+    .string "ghét bạn đến vậy không?$"
 
 PalletTown_RivalsHouse_Text_LovelyAndSweetClefairy::
     .string "“MÉLOFÉE đáng yêu và\n"

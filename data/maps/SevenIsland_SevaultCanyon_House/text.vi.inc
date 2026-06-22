@@ -15,7 +15,7 @@ SevenIsland_SevaultCanyon_House_Text_DancedChanseyDance::
 
 SevenIsland_SevaultCanyon_House_Text_YoureAllChipperNow::
     .string "Ahahahaha!\p"
-    .string "Đó, giờ cậu vui vẻ rồi!\n"
+    .string "Đó, giờ cậu phấn chấn rồi!\n"
     .string "May mắn nhé!$"
 
 SevenIsland_SevaultCanyon_House_Text_Chansey::

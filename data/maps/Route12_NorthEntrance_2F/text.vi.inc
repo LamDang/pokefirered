@@ -1,12 +1,12 @@
 @ Male and female text identical, differ (presumably) in JP
 Route12_NorthEntrance_2F_Text_TakeTMDontNeedAnymoreMale::
-    .string "Tro cốt POKéMON của tôi để ở\n"
+    .string "Tro cốt POKéMON của tôi ở\n"
     .string "TOUR POKéMON.\p"
     .string "Cậu cầm lấy TM này đi.\n"
     .string "Tôi không cần nó nữa…$"
 
 Route12_NorthEntrance_2F_Text_TakeTMDontNeedAnymoreFemale::
-    .string "Tro cốt POKéMON của tôi để ở\n"
+    .string "Tro cốt POKéMON của tôi ở\n"
     .string "TOUR POKéMON.\p"
     .string "Cậu cầm lấy TM này đi.\n"
     .string "Tôi không cần nó nữa…$"
@@ -16,13 +16,13 @@ Route12_NorthEntrance_2F_Text_ReceivedTM27FromLittleGirl::
     .string "từ cô bé.$"
 
 Route12_NorthEntrance_2F_Text_ExplainTM27::
-    .string "TM27 là chiêu thức tên TRỞ VỀ…\p"
-    .string "Nếu bạn đối xử tốt với POKéMON,\n"
-    .string "nó sẽ đáp lại tình cảm bằng cách\l"
-    .string "chiến đấu hết mình trong trận.$"
+    .string "TM27 là chiêu thức TRỞ VỀ…\p"
+    .string "Hãy tốt với POKéMON, nó sẽ\n"
+    .string "đáp lại tình cảm bằng cách\l"
+    .string "chiến đấu hết mình.$"
 
 Route12_NorthEntrance_2F_Text_DontHaveRoomForThis::
-    .string "Bạn không còn chỗ cho cái này.$"
+    .string "Bạn hết chỗ cho món này.$"
 
 Route12_NorthEntrance_2F_Text_TheresManFishing::
     .string "Xem ống nhòm cho ta thấy gì\n"

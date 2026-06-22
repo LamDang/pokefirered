@@ -1,6 +1,6 @@
 RocketHideout_B3F_Text_Grunt1Intro::
-    .string "Đừng có xen vào chuyện của\n"
-    .string "TEAM ROCKET, không thì biết tay!$"
+    .string "Đừng xen vào chuyện của\n"
+    .string "TEAM ROCKET, kẻo hối hận!$"
 
 RocketHideout_B3F_Text_Grunt1Defeat::
     .string "Á!\n"
@@ -21,5 +21,5 @@ RocketHideout_B3F_Text_Grunt2Defeat::
 
 RocketHideout_B3F_Text_Grunt2PostBattle::
     .string "Cứ đi đi!\p"
-    .string "Nhưng ngươi không thể chạy thang máy\n"
-    .string "nếu thiếu LIFT KEY.$"
+    .string "Nhưng không có LIFT KEY thì\n"
+    .string "thang máy chẳng chạy đâu.$"

@@ -19,21 +19,21 @@ FuchsiaCity_WardensHouse_Text_WardenPoppedInHisTeeth::
     .string "NGƯỜI GÁC đã lắp răng vào!$"
 
 FuchsiaCity_WardensHouse_Text_ThanksSonGiveYouSomething::
-    .string "NGƯỜI GÁC: Cảm ơn cháu trai!\n"
+    .string "NGƯỜI GÁC: Cảm ơn cậu bé!\n"
     .string "Cháu đúng là vị cứu tinh!\p"
     .string "Không ai hiểu nổi một chữ\n"
     .string "ta nói, không một ai cả!\p"
-    .string "Ta xấu hổ đến mức không dám\n"
+    .string "Ta xấu hổ tới mức chẳng dám\n"
     .string "lộ mặt ở VĂN PHÒNG luôn.\p"
     .string "Để ta tặng cháu chút gì đó\n"
     .string "vì đã giúp ta nhé.$"
 
 FuchsiaCity_WardensHouse_Text_ThanksLassieGiveYouSomething::
-    .string "NGƯỜI GÁC: Cảm ơn cháu gái!\n"
+    .string "NGƯỜI GÁC: Cảm ơn cô bé!\n"
     .string "Cháu đúng là vị cứu tinh!\p"
     .string "Không ai hiểu nổi một chữ\n"
     .string "ta nói, không một ai cả!\p"
-    .string "Ta xấu hổ đến mức không dám\n"
+    .string "Ta xấu hổ tới mức chẳng dám\n"
     .string "lộ mặt ở VĂN PHÒNG luôn.\p"
     .string "Để ta tặng cháu chút gì đó\n"
     .string "vì đã giúp ta nhé.$"
@@ -43,12 +43,12 @@ FuchsiaCity_WardensHouse_Text_ReceivedHM04FromWarden::
     .string "từ NGƯỜI GÁC.$"
 
 FuchsiaCity_WardensHouse_Text_ExplainStrength::
-    .string "NGƯỜI GÁC: Trong HM04 cháu sẽ thấy\n"
+    .string "NGƯỜI GÁC: Trong HM04 có\n"
     .string "chiêu SỨC LỰC.\p"
-    .string "Nó giúp POKéMON đẩy tảng đá khi\n"
-    .string "cháu đang ở ngoài trận đấu.\p"
-    .string "À đúng rồi, cháu đã tìm thấy NHÀ\n"
-    .string "BÍ MẬT trong PARC SAFARI chưa?$"
+    .string "Nó cho POKéMON đẩy tảng đá\n"
+    .string "khi cháu ở ngoài trận đấu.\p"
+    .string "À đúng rồi, cháu thấy NHÀ\n"
+    .string "BÍ MẬT ở PARC SAFARI chưa?$"
 
 @ Unused
 FuchsiaCity_WardensHouse_Text_YouHaveTooMuchStuff::
@@ -56,7 +56,7 @@ FuchsiaCity_WardensHouse_Text_YouHaveTooMuchStuff::
     .string "いっぱいやんけ！$"
 
 FuchsiaCity_WardensHouse_Text_MonPhotosFossilsOnDisplay::
-    .string "Ảnh POKéMON và hóa thạch được\n"
+    .string "Ảnh POKéMON và hóa thạch\n"
     .string "trưng bày.$"
 
 FuchsiaCity_WardensHouse_Text_OldMonMerchandiseOnDisplay::

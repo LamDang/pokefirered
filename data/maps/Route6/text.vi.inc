@@ -29,20 +29,20 @@ Route6_Text_KeigoDefeat::
     .string "Cậu đùa à!$"
 
 Route6_Text_KeigoPostBattle::
-    .string "Mình thích côn trùng, nên mình về\n"
+    .string "Mình mê côn trùng, nên về\n"
     .string "FORÊT DE JADE đây.$"
 
 Route6_Text_JeffIntro::
     .string "Hả?\n"
-    .string "Cậu muốn nói chuyện với mình à?$"
+    .string "Cậu muốn nói chuyện à?$"
 
 Route6_Text_JeffDefeat::
     .string "Tệ thật…\n"
-    .string "Mình không vượt qua nổi cậu…$"
+    .string "Mình không thắng nổi cậu…$"
 
 Route6_Text_JeffPostBattle::
-    .string "Mình nên mang theo nhiều POKéMON\n"
-    .string "hơn. Như vậy sẽ yên tâm hơn.$"
+    .string "Mình nên mang theo nhiều\n"
+    .string "POKéMON hơn cho yên tâm.$"
 
 Route6_Text_IsabelleIntro::
     .string "Mình á?\n"
@@ -56,7 +56,7 @@ Route6_Text_IsabellePostBattle::
     .string "Bí quyết của cậu là gì?$"
 
 Route6_Text_ElijahIntro::
-    .string "Chưa từng thấy cậu quanh đây.\n"
+    .string "Chưa thấy cậu quanh đây.\n"
     .string "Cậu giỏi không?$"
 
 Route6_Text_ElijahDefeat::

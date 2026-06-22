@@ -1,13 +1,13 @@
 Route5_PokemonDayCare_Text_WantMeToRaiseMon::
 	.string "Tôi làm dịch vụ DAY-CARE.\p"
-	.string "Cháu có muốn tôi nuôi giúp một\n"
-	.string "con POKéMON không?$"
+	.string "Cháu có muốn tôi nuôi giúp\n"
+	.string "một con POKéMON không?$"
 
 Route5_PokemonDayCare_Text_ComeAgain::
 	.string "Hẹn gặp lại nhé.$"
 
 Route5_PokemonDayCare_Text_WhichMonShouldIRaise::
-	.string "Tôi nên nuôi POKéMON nào đây?$"
+	.string "Tôi nên nuôi con nào đây?$"
 
 Route5_PokemonDayCare_Text_ComeAnytimeYouLike::
 	.string "Được rồi.\n"
@@ -18,7 +18,7 @@ Route5_PokemonDayCare_Text_LookAfterMonForAWhile::
 	.string "{STR_VAR_1} một thời gian.$"
 
 Route5_PokemonDayCare_Text_ComeSeeMeInAWhile::
-	.string "Lát nữa ghé lại gặp tôi nhé.$"
+	.string "Lát nữa ghé lại nhé.$"
 
 Route5_PokemonDayCare_Text_MonNeedsToSpendMoreTime::
 	.string "Cháu quay lại rồi à?\p"
@@ -42,7 +42,7 @@ Route5_PokemonDayCare_Text_OnlyHaveOneMonWithYou::
 	.string "con POKéMON thôi.$"
 
 Route5_PokemonDayCare_Text_WhatWillYouBattleWith::
-	.string "Nếu để con POKéMON đó lại đây,\n"
+	.string "Nếu để con đó lại đây,\n"
 	.string "cháu lấy gì mà chiến đấu?$"
 
 Route5_PokemonDayCare_Text_MonHasGrownByXLevels::
@@ -53,8 +53,8 @@ Route5_PokemonDayCare_Text_MonHasGrownByXLevels::
 	.string "Tôi giỏi chứ hả?$"
 
 Route5_PokemonDayCare_Text_YouveGotNoRoomForIt::
-	.string "Cháu không nhận lại POKéMON này\n"
-	.string "được nếu không còn chỗ trống.$"
+	.string "Đội hình hết chỗ thì cháu\n"
+	.string "không nhận lại được đâu.$"
 
 Route5_PokemonDayCare_Text_DontHaveEnoughMoney::
 	.string "Cháu không đủ tiền rồi.$"
@@ -64,5 +64,5 @@ Route5_PokemonDayCare_Text_WantMeToTakeALookAtYours::
     .string "POKéMON của cháu nhé?$"
 
 Route5_PokemonDayCare_Text_CantAcceptMonWithHM::
-    .string "Xin lỗi, tôi không nhận POKéMON\n"
+    .string "Xin lỗi, tôi không nhận con\n"
     .string "đang có chiêu HM được.$"

@@ -7,19 +7,19 @@ ThreeIsland_DunsparceTunnel_Text_ProspectingForGold::
     .string "một căn nhà ở KANTO.$"
 
 ThreeIsland_DunsparceTunnel_Text_StruckGoldThisIsForYou::
-    .string "Chào cậu! Mọi chuyện sao rồi?\n"
-    .string "Nghe chưa? Tôi tìm được vàng rồi!\p"
+    .string "Chào cậu! Khỏe không?\n"
+    .string "Biết gì không? Có vàng rồi!\p"
     .string "Cậu còn nhớ tôi đang\n"
     .string "đãi tìm vàng chứ?\p"
-    .string "Cậu không thể tưởng tượng nổi\n"
+    .string "Cậu không thể tưởng nổi\n"
     .string "tôi vui đến mức nào đâu.\p"
     .string "Nên là, tôi cho cậu xem!\n"
     .string "Cái này tặng cậu nè!$"
 
 ThreeIsland_DunsparceTunnel_Text_ThatsANugget::
     .string "Đó là một NUGGET!\p"
-    .string "Tôi không cho cậu lời khuyên\n"
-    .string "vàng được, nên đành vậy thôi!$"
+    .string "Tôi chẳng có lời khuyên quý\n"
+    .string "như vàng, nên tặng cậu vậy!$"
 
 ThreeIsland_DunsparceTunnel_Text_WhoopsBagCrammedFull::
     .string "Ối, TÚI của cậu đầy ắp rồi!\n"

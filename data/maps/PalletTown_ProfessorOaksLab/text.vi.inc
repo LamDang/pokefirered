@@ -7,11 +7,11 @@ PalletTown_ProfessorOaksLab_Text_RivalFedUpWithWaiting::
     .string "Cháu chán chờ đợi lắm rồi!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalNoFairWhatAboutMe::
-    .string "{RIVAL}: Này! Ông nội! Không công bằng!\n"
+    .string "{RIVAL}: Ông nội! Không công bằng!\n"
     .string "Còn cháu thì sao?$"
 
 PalletTown_ProfessorOaksLab_Text_RivalGoChoosePlayer::
-    .string "{RIVAL}: Hề, tao đâu cần tham lam\n"
+    .string "{RIVAL}: Hề, tao đâu tham lam\n"
     .string "như mày. Tao chững chạc mà!\p"
     .string "Cứ chọn đi, {PLAYER}!$"
 
@@ -28,8 +28,8 @@ PalletTown_ProfessorOaksLab_Text_RivalMyMonLooksTougher::
 
 PalletTown_ProfessorOaksLab_Text_RivalLetsCheckOutMons::
     .string "{RIVAL}: Đợi đã, {PLAYER}!\n"
-    .string "Thử POKéMON của bọn mình nào!\p"
-    .string "Nào, tao sẽ chiến với mày!$"
+    .string "Đọ POKéMON của hai đứa nào!\p"
+    .string "Nào, tao sẽ đấu với mày!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalDefeat::
     .string "GÌ CƠ?\n"
@@ -60,11 +60,11 @@ PalletTown_ProfessorOaksLab_Text_RivalLeaveItToMeGramps::
 
 PalletTown_ProfessorOaksLab_Text_RivalTellSisNotToGiveYouMap::
     .string "{PLAYER}, tao ghét phải nói, nhưng\n"
-    .string "vụ này không cần đến mày đâu.\p"
+    .string "vụ này không cần đến mày.\p"
     .string "À phải! Tao sẽ mượn BẢN ĐỒ\n"
     .string "TỈNH từ chị tao!\p"
-    .string "Tao sẽ bảo chị đừng cho mày mượn,\n"
-    .string "{PLAYER}! Hahaha!\p"
+    .string "Tao sẽ bảo chị đừng cho mày\n"
+    .string "mượn đâu, {PLAYER}! Hahaha!\p"
     .string "Đừng có mò đến nhà tao\n"
     .string "sau vụ này nhé!$"
 
@@ -76,12 +76,12 @@ PalletTown_ProfessorOaksLab_Text_OakThreeMonsChooseOne::
     .string "Đây, {PLAYER}.\p"
     .string "Có ba POKéMON ở đây.\p"
     .string "Haha!\p"
-    .string "Các POKéMON được giữ bên trong\n"
-    .string "những POKé BALL này.\p"
-    .string "Hồi trẻ, ta từng là một HUẤN\n"
-    .string "LUYỆN VIÊN POKéMON cừ khôi.\p"
-    .string "Nhưng giờ già rồi, ta chỉ còn\n"
-    .string "lại ba con này thôi.\p"
+    .string "Ba POKéMON nằm trong những\n"
+    .string "POKé BALL này.\p"
+    .string "Hồi trẻ, ta là HUẤN LUYỆN\n"
+    .string "VIÊN POKéMON cừ khôi.\p"
+    .string "Nhưng nay già rồi, ta chỉ\n"
+    .string "còn ba con này thôi.\p"
     .string "Cháu lấy một con đi.\n"
     .string "Nào, chọn đi!$"
 
@@ -91,7 +91,7 @@ PalletTown_ProfessorOaksLab_Text_OakBePatientRival::
 
 PalletTown_ProfessorOaksLab_Text_OakWhichOneWillYouChoose::
     .string "CHEN: Nào, {PLAYER}.\p"
-    .string "Bên trong ba POKé BALL kia là\n"
+    .string "Trong ba POKé BALL kia là\n"
     .string "các POKéMON.\p"
     .string "Cháu sẽ chọn con nào cho\n"
     .string "mình đây?$"
@@ -102,7 +102,7 @@ PalletTown_ProfessorOaksLab_Text_OakHeyDontGoAwayYet::
 
 PalletTown_ProfessorOaksLab_Text_OakChoosingCharmander::
     .string "À! Cháu chọn SALAMÈCHE.\n"
-    .string "Hãy nuôi nó thật kiên nhẫn nhé.\p"
+    .string "Hãy nuôi nó thật kiên nhẫn.\p"
     .string "Vậy {PLAYER}, cháu muốn lấy\n"
     .string "POKéMON LỬA SALAMÈCHE chứ?$"
 
@@ -113,8 +113,8 @@ PalletTown_ProfessorOaksLab_Text_OakChoosingSquirtle::
     .string "POKéMON NƯỚC CARAPUCE chứ?$"
 
 PalletTown_ProfessorOaksLab_Text_OakChoosingBulbasaur::
-    .string "À ra vậy! Cháu chọn BULBIZARRE.\n"
-    .string "Nó rất dễ nuôi.\p"
+    .string "À ra vậy! Cháu chọn\n"
+    .string "BULBIZARRE. Nó rất dễ nuôi.\p"
     .string "Vậy {PLAYER}, cháu muốn đi cùng\n"
     .string "POKéMON CỎ BULBIZARRE chứ?$"
 
@@ -127,22 +127,22 @@ PalletTown_ProfessorOaksLab_Text_ReceivedMonFromOak::
     .string "từ GS. CHEN!$"
 
 PalletTown_ProfessorOaksLab_Text_OakCanReachNextTownWithMon::
-    .string "CHEN: Nếu gặp POKéMON hoang dã,\n"
-    .string "POKéMON của cháu có thể đấu.\p"
+    .string "CHEN: Gặp POKéMON hoang,\n"
+    .string "POKéMON của cháu sẽ đấu.\p"
     .string "Có nó bên cạnh, cháu sẽ tới\n"
     .string "được thị trấn kế tiếp.$"
 
 PalletTown_ProfessorOaksLab_Text_OakBattleMonForItToGrow::
     .string "CHEN: {PLAYER}, hãy nuôi POKéMON\n"
     .string "non bằng cách cho nó đấu.\p"
-    .string "Phải đấu thì nó mới lớn lên được.$"
+    .string "Có đấu thì nó mới lớn lên.$"
 
 PalletTown_ProfessorOaksLab_Text_OakHaveSomethingForMe::
     .string "CHEN: Ồ, {PLAYER}!\n"
     .string "POKéMON già của ta sao rồi?\p"
     .string "Chà, có vẻ nó ngày càng\n"
     .string "quyến luyến cháu hơn.\p"
-    .string "Cháu hẳn là một HUẤN LUYỆN VIÊN\n"
+    .string "Cháu hẳn là HUẤN LUYỆN VIÊN\n"
     .string "POKéMON tài năng.\p"
     .string "Gì cơ?\n"
     .string "Cháu có gì cho ta à?$"
@@ -152,206 +152,205 @@ PalletTown_ProfessorOaksLab_Text_DeliveredOaksParcel::
 
 PalletTown_ProfessorOaksLab_Text_OakCustomBallIOrdered::
     .string "À! \n"
-    .string "Là chiếc POKé BALL đặt riêng!\p"
+    .string "POKé BALL đặt riêng đây mà!\p"
     .string "Ta đã đặt mua nó.\n"
     .string "Cảm ơn cháu nhé!$"
 
 PalletTown_ProfessorOaksLab_Text_OakHaveRequestForYouTwo::
     .string "CHEN: À đúng rồi!\n"
-    .string "Ta có một yêu cầu cho hai cháu.$"
+    .string "Ta có việc nhờ hai cháu.$"
 
 PalletTown_ProfessorOaksLab_Text_OakPokedexOnDesk::
-    .string "Trên bàn có phát minh của ta,\n"
-    .string "chính là POKéDEX!\p"
-    .string "Nó tự động ghi lại dữ liệu POKéMON\n"
-    .string "mà cháu đã thấy hoặc bắt được.\p"
-    .string "Một bách khoa toàn thư công nghệ cao!$"
+    .string "Trên bàn là phát minh của\n"
+    .string "ta: POKéDEX!\p"
+    .string "Nó tự ghi dữ liệu POKéMON\n"
+    .string "cháu đã thấy hoặc bắt được.\p"
+    .string "Bách khoa công nghệ cao!$"
 
 PalletTown_ProfessorOaksLab_Text_OakTakeTheseWithYou::
     .string "CHEN: {PLAYER} và {RIVAL}.\n"
-    .string "Hãy mang những thứ này theo.$"
+    .string "Mang theo các thứ này nhé.$"
 
 PalletTown_ProfessorOaksLab_Text_ReceivedPokedexFromOak::
     .string "{PLAYER} đã nhận POKéDEX\n"
     .string "từ GS. CHEN.$"
 
 PalletTown_ProfessorOaksLab_Text_OakCatchMonsForDataTakeThese::
-    .string "CHEN: Cháu không thể có dữ liệu chi\n"
-    .string "tiết về POKéMON chỉ bằng cách nhìn.\p"
+    .string "CHEN: Chỉ nhìn thì không có\n"
+    .string "dữ liệu kỹ về POKéMON.\p"
     .string "Phải bắt được chúng mới có\n"
     .string "dữ liệu đầy đủ.\p"
-    .string "Vậy nên, đây là vài dụng cụ để\n"
-    .string "bắt POKéMON hoang dã.$"
+    .string "Vậy nên, đây là vài dụng cụ\n"
+    .string "để bắt POKéMON hoang.$"
 
 PalletTown_ProfessorOaksLab_Text_ReceivedFivePokeBalls::
     .string "{PLAYER} đã nhận năm POKé BALL.$"
 
 PalletTown_ProfessorOaksLab_Text_OakExplainCatching::
-    .string "Khi một POKéMON hoang dã xuất hiện,\n"
-    .string "nó là mục tiêu chính đáng.\p"
-    .string "Cứ ném một POKé BALL vào nó và\n"
+    .string "Khi POKéMON hoang xuất hiện\n"
+    .string "thì nó là mục tiêu hợp lệ.\p"
+    .string "Cứ ném POKé BALL vào nó và\n"
     .string "thử bắt lấy nó!\p"
-    .string "Tuy nhiên không phải lúc nào cũng được.\p"
-    .string "POKéMON khỏe có thể thoát ra.\n"
-    .string "Cháu phải gặp may mới được!$"
+    .string "Nhưng không phải lúc nào\ncũng thành công.\p"
+    .string "POKéMON khỏe có thể thoát.\n"
+    .string "Phải gặp may mới được!$"
 
 PalletTown_ProfessorOaksLab_Text_OakCompleteMonGuideWasMyDream::
-    .string "Lập một cuốn cẩm nang đầy đủ về\n"
-    .string "mọi POKéMON trên thế giới…\p"
+    .string "Lập cuốn cẩm nang đầy đủ\n"
+    .string "về mọi POKéMON trên đời…\p"
     .string "Đó là ước mơ của ta!\p"
     .string "Nhưng ta già quá rồi.\n"
-    .string "Ta không thể hoàn thành việc đó.\p"
-    .string "Nên ta muốn hai cháu thực hiện\n"
-    .string "ước mơ giúp ta.\p"
+    .string "Ta không thể làm xong nó.\p"
+    .string "Nên ta muốn hai cháu thực\n"
+    .string "hiện ước mơ giúp ta.\p"
     .string "Lên đường đi, hai cháu.\p"
-    .string "Đây là một sự nghiệp vĩ đại\n"
-    .string "trong lịch sử POKéMON!$"
+    .string "Đây là sự nghiệp vĩ đại của\n"
+    .string "lịch sử POKéMON!$"
 
 PalletTown_ProfessorOaksLab_Text_OakMonsAroundWorldWait::
-    .string "POKéMON khắp thế giới đang chờ\n"
-    .string "cháu đấy, {PLAYER}!$"
+    .string "POKéMON khắp thế giới đang\n"
+    .string "chờ cháu đấy, {PLAYER}!$"
 
 PalletTown_ProfessorOaksLab_Text_OakAddedNothingToPokedex::
     .string "À, {PLAYER}!\n"
-    .string "POKéDEX của cháu thế nào rồi?\p"
+    .string "POKéDEX của cháu sao rồi?\p"
     .string "{RIVAL} đã bắt được vài POKéMON\n"
     .string "và bổ sung vào dữ liệu rồi.\p"
     .string "Nào {PLAYER}, để ta xem qua\n"
     .string "POKéDEX của cháu.\p"
     .string "…Có chuyện gì vậy?\n"
-    .string "Cháu chưa thêm dữ liệu mới nào cả.\p"
-    .string "Ta sẽ cho cháu mấy thứ này,\n"
+    .string "Cháu chưa thêm dữ liệu gì.\p"
+    .string "Ta cho cháu mấy thứ này,\n"
     .string "nên hãy cố hơn chút nhé.$"
 
 PalletTown_ProfessorOaksLab_Text_OakComeSeeMeSometime::
-    .string "CHEN: Lúc nào đó ghé thăm ta nhé.\p"
-    .string "Dù sao thì ta cũng muốn biết\n"
-    .string "POKéDEX của cháu tiến triển ra sao.$"
+    .string "CHEN: Lúc nào ghé thăm ta.\p"
+    .string "Dù sao ta cũng muốn biết\n"
+    .string "POKéDEX cháu ra sao.$"
 
 PalletTown_ProfessorOaksLab_Text_BlankEncyclopedia::
-    .string "Nó giống một cuốn bách khoa, nhưng\n"
-    .string "các trang đều trống trơn.$"
+    .string "Nó giống bách khoa thư,\n"
+    .string "mà các trang đều trống.$"
 
 PalletTown_ProfessorOaksLab_Text_ThoseArePokeBalls::
     .string "Đó là những POKé BALL.\n"
     .string "Bên trong có POKéMON đấy!$"
 
 PalletTown_ProfessorOaksLab_Text_OaksLastMon::
-    .string "Đó là POKéMON cuối cùng của GS. CHEN.$"
+    .string "Đó là POKéMON cuối cùng của\nGS. CHEN.$"
 
 PalletTown_ProfessorOaksLab_Text_PressStartToOpenMenu::
     .string "Nhấn START để mở MENU!$"
 
 PalletTown_ProfessorOaksLab_Text_SaveOptionInMenu::
-    .string "Tùy chọn SAVE nằm trong MENU.\n"
+    .string "Tùy chọn SAVE ở trong MENU.\n"
     .string "Hãy dùng nó thường xuyên.$"
 
 PalletTown_ProfessorOaksLab_Text_AllMonTypesHaveStrongAndWeakPoints::
-    .string "Mọi hệ POKéMON đều có điểm mạnh\n"
-    .string "và điểm yếu với hệ khác.$"
+    .string "Mọi hệ POKéMON đều có điểm\n"
+    .string "mạnh, điểm yếu với hệ khác.$"
 
 PalletTown_ProfessorOaksLab_Text_EmailMessage::
     .string "Có một thư điện tử ở đây.\p"
     .string "…\p"
     .string "Cuối cùng cũng tới!\n"
-    .string "Các HUẤN LUYỆN VIÊN đỉnh cao của\l"
-    .string "LIGUE POKéMON đã sẵn sàng\l"
-    .string "tiếp đón mọi thử thách!\p"
-    .string "Hãy mang POKéMON giỏi nhất tới xem\n"
-    .string "tài HUẤN LUYỆN VIÊN của bạn!\p"
+    .string "Các HUẤN LUYỆN VIÊN đỉnh\l"
+    .string "cao của LIGUE POKéMON đã\l"
+    .string "sẵn sàng tiếp thử thách!\p"
+    .string "Hãy mang POKéMON giỏi nhất\n"
+    .string "thử tài HUẤN LUYỆN VIÊN!\p"
     .string "TRỤ SỞ LIGUE POKéMON\n"
     .string "PLATEAU INDIGO\p"
-    .string "GS. CHEN, mời ngài đến thăm!\n"
+    .string "Mời GS. CHEN ghé thăm!\n"
     .string "…$"
 
 PalletTown_ProfessorOaksLab_Text_StudyAsOaksAide::
-    .string "Tôi nghiên cứu POKéMON với tư cách\n"
-    .string "TRỢ LÝ của GS. CHEN.$"
+    .string "Tôi nghiên cứu POKéMON với\n"
+    .string "tư cách TRỢ LÝ GS. CHEN.$"
 
 PalletTown_ProfessorOaksLab_Text_DaisyWillGroomMons::
-    .string "Chào {PLAYER}. Tôi cá là cậu đã thành\n"
-    .string "bạn tốt với POKéMON của mình rồi.\p"
+    .string "Chào {PLAYER}. Hẳn cậu đã thành\n"
+    .string "bạn tốt với POKéMON rồi.\p"
     .string "Mà này, cậu biết về\n"
-    .string "DAISY không?\p"
-    .string "Nếu cho DAISY xem POKéMON, cô ấy\n"
-    .string "sẽ biết nó quý cậu đến mức nào.\p"
-    .string "Thỉnh thoảng, cô ấy còn chăm sóc\n"
-    .string "lông cho POKéMON của cậu nữa.\p"
+    .string "AURORE không?\p"
+    .string "Cho AURORE xem POKéMON, cô\n"
+    .string "ấy biết nó quý cậu cỡ nào.\p"
+    .string "Đôi khi cô ấy còn chải\n"
+    .string "lông cho POKéMON của cậu.\p"
     .string "Đây là bí mật, nên đừng kể\n"
     .string "cho ai nhé.$"
 
 PalletTown_ProfessorOaksLab_Text_OakIsGoingToHaveRadioShow::
-    .string "GS. CHEN sắp có chương trình\n"
-    .string "phát thanh riêng rồi.\p"
-    .string "Chương trình sẽ tên là HỘI THẢO\n"
-    .string "POKéMON của GS. CHEN.$"
+    .string "GS. CHEN sắp có chương\n"
+    .string "trình phát thanh riêng rồi.\p"
+    .string "Chương trình sẽ tên là HỘI\n"
+    .string "THẢO POKéMON của GS. CHEN.$"
 
 PalletTown_ProfessorOaksLab_Text_OakIsAuthorityOnMons::
-    .string "GS. CHEN trông không có gì nổi bật,\n"
-    .string "nhưng ngài là bậc thầy về POKéMON.\p"
-    .string "Nhiều HUẤN LUYỆN VIÊN POKéMON\n"
+    .string "GS. CHEN trông không nổi,\n"
+    .string "nhưng là bậc thầy POKéMON.\p"
+    .string "Nhiều HUẤN LUYỆN VIÊN\n"
     .string "rất kính trọng ngài.$"
 
 PalletTown_ProfessorOaksLab_Text_OakFavorToAskYouPlayer::
     .string "À, thế này thì tuyệt quá!\p"
-    .string "{PLAYER}, ta có một việc quan trọng\n"
-    .string "khác muốn nhờ cháu.\p"
-    .string "Ta cần cháu lắng nghe cho kỹ.$"
+    .string "{PLAYER}, ta có một việc quan\n"
+    .string "trọng khác muốn nhờ cháu.\p"
+    .string "Ta cần cháu nghe cho kỹ.$"
 
 PalletTown_ProfessorOaksLab_Text_OakSightingsOfRareMons::
-    .string "Gần đây, người ta đã thấy nhiều\n"
-    .string "loài POKéMON hiếm xuất hiện.\p"
-    .string "Ta đang nói về những POKéMON\n"
+    .string "Gần đây người ta đã thấy\n"
+    .string "nhiều loài POKéMON hiếm.\p"
+    .string "Ta đang nói về POKéMON\n"
     .string "chưa từng thấy ở KANTO.\p"
-    .string "Ta rất muốn tự đi xem tận mắt,\n"
+    .string "Ta rất muốn tự đi xem,\n"
     .string "nhưng ta già quá rồi.\p"
-    .string "Vì ta không làm được, {PLAYER}, ta\n"
-    .string "muốn cháu đi thay ta.$"
+    .string "Vì ta không làm được, {PLAYER},\n"
+    .string "ta muốn cháu đi thay ta.$"
 
 PalletTown_ProfessorOaksLab_Text_RivalJustLetMeHandleEverything::
     .string "{RIVAL}: Này, cháu nghe thấy đấy!\p"
-    .string "Ông nội, sao lúc nào cũng thiên vị\n"
-    .string "{PLAYER} hơn cháu vậy?\p"
-    .string "Cháu đã đi bắt nhiều POKéMON hơn,\n"
+    .string "Ông nội, sao cứ thiên vị\n"
+    .string "{PLAYER} hơn cháu mãi vậy?\p"
+    .string "Cháu bắt nhiều POKéMON hơn,\n"
     .string "mà còn nhanh hơn nữa.\p"
     .string "Ông cứ để cháu lo liệu\n"
     .string "mọi thứ là được.$"
 
 PalletTown_ProfessorOaksLab_Text_OakNeedYourHelpTooNeedToSeePokedexes::
     .string "CHEN: Ta biết, ta biết mà.\n"
-    .string "Tất nhiên ta cũng cần cháu giúp.\p"
+    .string "Dĩ nhiên ta cũng cần cháu.\p"
     .string "Giờ thì, ta cần xem POKéDEX\n"
     .string "của cả hai cháu.$"
 
 PalletTown_ProfessorOaksLab_Text_OakTookBothPokedexUnits::
-    .string "GS. CHEN đã lấy cả hai chiếc\n"
+    .string "GS. CHEN đã lấy cả hai\n"
     .string "POKéDEX.$"
 
 PalletTown_ProfessorOaksLab_Text_OakNowTheseUnitsCanRecordMoreData::
     .string "… … …  … … …\p"
     .string "… … …  … … …\p"
     .string "…Xong rồi!\p"
-    .string "Giờ những chiếc này có thể ghi dữ\n"
-    .string "liệu nhiều POKéMON hơn nhiều.$"
+    .string "Giờ chúng có thể ghi dữ\n"
+    .string "liệu nhiều POKéMON hơn hẳn.$"
 
 PalletTown_ProfessorOaksLab_Text_PlayersPokedexWasUpgraded::
-    .string "POKéDEX của {PLAYER} đã được nâng cấp!$"
+    .string "POKéDEX của {PLAYER} đã được\nnâng cấp!$"
 
 PalletTown_ProfessorOaksLab_Text_OakMustReallyWorkToFillPokedex::
     .string "Nào, {PLAYER} và {RIVAL}!\p"
-    .string "Lần này, hai cháu phải thực sự\n"
+    .string "Lần này, hai cháu phải gắng\n"
     .string "nỗ lực hoàn thành POKéDEX.\p"
-    .string "Ta mong hai cháu biến chúng thành\n"
-    .string "đầy đủ nhất từ trước tới nay!\p"
-    .string "Quả thực, đây là sự nghiệp vĩ đại\n"
-    .string "bậc nhất trong lịch sử POKéMON!$"
+    .string "Ta mong hai cháu biến chúng\n"
+    .string "thành đầy đủ nhất xưa nay!\p"
+    .string "Quả thực, đây là sự nghiệp\n"
+    .string "vĩ đại nhất sử POKéMON!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalIllCompleteThePokedex::
     .string "{RIVAL}: Ông nội, bình tĩnh nào.\n"
     .string "Đừng kích động thế.\p"
     .string "Cháu sẽ hoàn thành POKéDEX,\n"
     .string "ông đừng lo lắng gì cả.\p"
-    .string "Cháu nghĩ cháu sẽ thử đi xem quanh\n"
+    .string "Cháu nghĩ sẽ thử đi quanh\n"
     .string "ĐẢO MỘT trước…\p"
     .string "Thôi, cháu đi đây!$"
-

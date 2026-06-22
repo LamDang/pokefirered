@@ -1,6 +1,6 @@
 SixIsland_OutcastIsland_Text_RocketIntro::
-    .string "Quanh đây chẳng có POKéMON hiếm\n"
-    .string "nào cả! Một con cũng không!\p"
+    .string "Quanh đây chẳng có POKéMON\n"
+    .string "hiếm nào! Không một con!\p"
     .string "Bực cả mình, anh bạn ạ.\n"
     .string "Tao trút giận lên mày đây!$"
 
@@ -55,10 +55,10 @@ SixIsland_OutcastIsland_Text_AvaIntro::
 
 SixIsland_OutcastIsland_Text_AvaDefeat::
     .string "AVA: Ồ, cậu giỏi thật đấy!\n"
-    .string "Mà còn đơn thương độc mã nữa!$"
+    .string "Mà lại đấu một mình nữa!$"
 
 SixIsland_OutcastIsland_Text_AvaPostBattle::
-    .string "AVA: Cậu biết không, tớ thích\n"
+    .string "AVA: Cậu biết đấy, tớ thích\n"
     .string "biển hơn bất kỳ hồ bơi nào.$"
 
 SixIsland_OutcastIsland_Text_AvaNotEnoughMons::
@@ -82,4 +82,5 @@ SixIsland_OutcastIsland_Text_GebPostBattle::
 SixIsland_OutcastIsland_Text_GebNotEnoughMons::
     .string "GEB: Hãy đấu với em và\n"
     .string "chị em đi!\p"
-    .string "…Ồ, cậu không có hai POKéMON à?$"
+    .string "…Ồ, cậu chưa đủ hai\n"
+    .string "POKéMON ư?$"

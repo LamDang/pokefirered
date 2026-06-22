@@ -1,6 +1,6 @@
 Text_OnlySkilledTrainersAllowedThrough::
-	.string "Chỉ những huấn luyện viên thực sự giỏi\n"
-	.string "mới được phép đi qua.\p"
+	.string "Chỉ huấn luyện viên thật sự\n"
+	.string "giỏi mới được phép đi qua.\p"
 	.string "Bạn vẫn chưa có {STR_VAR_1}\n"
 	.string "đâu!$"
 

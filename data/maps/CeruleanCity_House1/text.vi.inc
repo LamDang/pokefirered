@@ -1,9 +1,9 @@
 CeruleanCity_House1_Text_BadgesHaveAmazingSecrets::
-    .string "Chỉ HUẤN LUYỆN VIÊN giỏi mới\n"
-    .string "thu thập được HUY HIỆU POKéMON.\p"
-    .string "Cháu có ít nhất một cái rồi nhỉ.\p"
-    .string "Những HUY HIỆU đó có bí mật tuyệt\n"
-    .string "vời lắm, cháu biết không?$"
+    .string "Chỉ HLV giỏi mới thu thập\n"
+    .string "được HUY HIỆU POKéMON.\p"
+    .string "Cháu có ít nhất một cái nhỉ.\p"
+    .string "Mấy HUY HIỆU đó ẩn chứa\n"
+    .string "bí mật tuyệt vời đấy nhé.$"
 
 CeruleanCity_House1_Text_DescribeWhichBadge::
     .string "Nào…\p"
@@ -11,11 +11,12 @@ CeruleanCity_House1_Text_DescribeWhichBadge::
     .string "HUY HIỆU nào trong tám cái?$"
 
 CeruleanCity_House1_Text_ComeVisitAnytime::
-    .string "Cứ ghé thăm ta bất cứ lúc nào.$"
+    .string "Cứ ghé thăm ta\n"
+    .string "bất cứ lúc nào nhé.$"
 
 CeruleanCity_House1_Text_AttackStatFlash::
-    .string "Chỉ số TẤN CÔNG của tất cả\n"
-    .string "POKéMON của cháu tăng lên chút.\p"
+    .string "Chỉ số TẤN CÔNG của mọi\n"
+    .string "POKéMON của cháu tăng chút.\p"
     .string "Nó còn cho cháu dùng chiêu\n"
     .string "LÓE SÁNG ngoài trận đấu.$"
 
@@ -24,14 +25,14 @@ CeruleanCity_House1_Text_ObeyLv30Cut::
     .string "lời cháu.\p"
     .string "Kể cả những con cháu nhận\n"
     .string "được qua trao đổi.\p"
-    .string "Nhưng POKéMON cấp cao hơn sẽ\n"
+    .string "Nhưng con cấp cao hơn sẽ\n"
     .string "bất trị trong trận đấu.\p"
     .string "Nó còn cho cháu dùng chiêu\n"
     .string "CẮT ngoài trận đấu.$"
 
 CeruleanCity_House1_Text_SpeedStatFly::
-    .string "Chỉ số TỐC ĐỘ của tất cả\n"
-    .string "POKéMON của cháu tăng lên chút.\p"
+    .string "Chỉ số TỐC ĐỘ của mọi\n"
+    .string "POKéMON của cháu tăng chút.\p"
     .string "Nó còn cho cháu dùng chiêu\n"
     .string "BAY ngoài trận đấu.$"
 
@@ -40,14 +41,14 @@ CeruleanCity_House1_Text_ObeyLv50Strength::
     .string "lời cháu.\p"
     .string "Kể cả những con cháu nhận\n"
     .string "được qua trao đổi.\p"
-    .string "Nhưng POKéMON cấp cao hơn sẽ\n"
+    .string "Nhưng con cấp cao hơn sẽ\n"
     .string "bất trị trong trận đấu.\p"
     .string "Nó còn cho cháu dùng chiêu\n"
     .string "SỨC LỰC ngoài trận đấu.$"
 
 CeruleanCity_House1_Text_DefenseStatSurf::
-    .string "Chỉ số PHÒNG THỦ của tất cả\n"
-    .string "POKéMON của cháu tăng lên chút.\p"
+    .string "Chỉ số PHÒNG THỦ của mọi\n"
+    .string "POKéMON của cháu tăng chút.\p"
     .string "Nó còn cho cháu dùng chiêu\n"
     .string "SÓNG ngoài trận đấu.$"
 
@@ -56,16 +57,17 @@ CeruleanCity_House1_Text_ObeyLv70RockSmash::
     .string "lời cháu.\p"
     .string "Kể cả những con cháu nhận\n"
     .string "được qua trao đổi.\p"
-    .string "Nhưng POKéMON cấp cao hơn sẽ\n"
+    .string "Nhưng con cấp cao hơn sẽ\n"
     .string "bất trị trong trận đấu.\p"
     .string "Nó còn cho cháu dùng chiêu\n"
     .string "ĐẬP ĐÁ ngoài trận đấu.$"
 
 CeruleanCity_House1_Text_SpStatsWaterfall::
-    .string "Chỉ số ĐẶC CÔNG và ĐẶC THỦ của\n"
-    .string "mọi POKéMON của cháu tăng chút.\p"
+    .string "Chỉ số ĐẶC CÔNG và ĐẶC THỦ\n"
+    .string "của POKéMON cháu tăng chút.\p"
     .string "Nó còn cho cháu dùng chiêu\n"
     .string "THÁC NƯỚC ngoài trận đấu.$"
 
 CeruleanCity_House1_Text_AllMonsWillObeyYou::
-    .string "Mọi POKéMON sẽ nghe lời cháu!$"
+    .string "Mọi POKéMON đều sẽ\n"
+    .string "nghe lời cháu!$"

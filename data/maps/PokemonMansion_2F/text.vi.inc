@@ -10,23 +10,23 @@ PokemonMansion_Text_NotQuiteYet::
 
 PokemonMansion_1F_Text_ArnieIntro::
     .string "Tớ không ra được!\n"
-    .string "Chỗ cũ này là một mê cung lớn.$"
+    .string "Chốn cũ này y như mê cung.$"
 
 PokemonMansion_1F_Text_ArnieDefeat::
     .string "Ôi không!\n"
     .string "Túi chiến lợi phẩm của tớ!$"
 
 PokemonMansion_1F_Text_ArniePostBattle::
-    .string "Các công tắc ở đây mở và đóng\n"
+    .string "Công tắc ở đây đóng mở\n"
     .string "luân phiên từng nhóm cửa.$"
 
 PokemonMansion_1F_Text_NewMonDiscoveredInGuyanaJungle::
     .string "Nhật ký: Mùng 5 tháng 7\n"
     .string "Guyana, Nam Mỹ\p"
-    .string "Một POKéMON mới được phát hiện\n"
+    .string "Phát hiện một POKéMON mới\n"
     .string "sâu trong rừng rậm.$"
 
 PokemonMansion_1F_Text_ChristenedDiscoveredMonMew::
     .string "Nhật ký: Mùng 10 tháng 7\n"
-    .string "Chúng tôi đặt tên cho POKéMON\l"
-    .string "mới phát hiện là MEW.$"
+    .string "Chúng tôi đặt tên POKéMON\l"
+    .string "mới này là MEW.$"

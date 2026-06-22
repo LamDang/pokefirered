@@ -4,7 +4,7 @@ SSAnne_1F_Room5_Text_ArthurIntro::
 
 SSAnne_1F_Room5_Text_ArthurDefeat::
     .string "Hừ! Đứa trẻ vô lễ!\n"
-    .string "Cháu chẳng biết phép tắc gì cả!$"
+    .string "Đồ con nít vô phép vô tắc!$"
 
 SSAnne_1F_Room5_Text_ArthurPostBattle::
     .string "Ta muốn được yên tĩnh!\n"

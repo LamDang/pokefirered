@@ -1,6 +1,6 @@
 SSAnne_1F_Room3_Text_CruiseIsElegantAndCozy::
-    .string "Du thuyền vòng quanh thế giới vừa\n"
-    .string "sang lại vừa ấm cúng!$"
+    .string "Du thuyền quanh thế giới\n"
+    .string "vừa sang vừa ấm cúng!$"
 
 SSAnne_1F_Room3_Text_AlwaysTravelWithWigglytuff::
     .string "Tôi luôn đi cùng GRODOUDOU.\n"

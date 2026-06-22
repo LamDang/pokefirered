@@ -5,10 +5,10 @@ CinnabarIsland_Gym_Text_PhotoOfBlaineAndFuji::
     .string "với nụ cười rạng rỡ.$"
 
 CinnabarIsland_PokemonLab_Entrance_Text_StudyMonsExtensively::
-    .string "Chúng tôi nghiên cứu POKéMON\n"
-    .string "kỹ lưỡng mỗi ngày.\p"
-    .string "Người ta hay mang POKéMON hiếm\n"
-    .string "đến cho chúng tôi khảo sát.$"
+    .string "Ngày nào chúng tôi cũng\n"
+    .string "nghiên cứu POKéMON kỹ.\p"
+    .string "Người ta hay mang POKéMON\n"
+    .string "quý hiếm đến nhờ xem.$"
 
 CinnabarIsland_PokemonLab_Entrance_Text_PhotoOfLabFounderDrFuji::
     .string "Ảnh người sáng lập VIỆN…\n"

@@ -1,9 +1,9 @@
 Text_ExplosionTeach::
-    .string "Cậu tưởng tượng được không?\n"
-    .string "Nếu ngọn núi lửa này phun trào?\p"
-    .string "Vụ nổ sẽ là dấu chấm hết cho\n"
-    .string "tất cả chúng ta. Đáng sợ chứ?\p"
-    .string "Nhân lúc đang sợ, cậu có muốn\n"
+    .string "Cậu tưởng tượng nổi không?\n"
+    .string "Lỡ núi lửa này phun trào?\p"
+    .string "Vụ nổ sẽ kết liễu tất cả\n"
+    .string "chúng ta. Đáng sợ chứ?\p"
+    .string "Đang sợ vầy, cậu có muốn\n"
     .string "tôi dạy chiêu NỔ không?$"
 
 Text_ExplosionDeclined::
@@ -52,11 +52,11 @@ MtEmber_Exterior_Text_YoureInTheWayGetLost::
     .string "Mày cản đường. Biến đi.$"
 
 MtEmber_Exterior_Text_PunchedThroughAtLast::
-    .string "Phù, cuối cùng cũng đào thông.\n"
+    .string "Phù, cuối cùng cũng thông.\n"
     .string "Đi săn kho báu nào!$"
 
 MtEmber_Exterior_Text_WhatsPasswordAgain::
-    .string "Kho báu nào tìm được, ta khênh\n"
+    .string "Kho báu tìm được thì khênh\n"
     .string "về NHÀ KHO, rõ chưa?\p"
     .string "…À, mật khẩu là gì ấy nhỉ?\n"
     .string "Ý tôi là ở NHÀ KHO ROCKET.$"
@@ -70,7 +70,7 @@ MtEmber_Exterior_Text_FirstPasswordGoldeen::
 
 MtEmber_Exterior_Text_SnoopsBeenListeningIn::
     .string "Này!\n"
-    .string "Thằng tò mò này nghe lén kìa!$"
+    .string "Thằng tò mò này nghe lén!$"
 
 MtEmber_Exterior_Text_Grunt1Intro::
     .string "Mày nghe lén bọn tao đấy à,\n"
@@ -80,10 +80,10 @@ MtEmber_Exterior_Text_Grunt1Defeat::
     .string "Hả, gì cơ?$"
 
 MtEmber_Exterior_Text_Grunt1PostBattle::
-    .string "Sao mày lại thắng được chứ?$"
+    .string "Sao mày thắng được chứ?$"
 
 MtEmber_Exterior_Text_Grunt2Intro::
-    .string "Định chen vào giành kho báu hả?\n"
+    .string "Định nhào vô giành kho báu?\n"
     .string "Đừng có mơ!$"
 
 MtEmber_Exterior_Text_Grunt2Defeat::
@@ -91,8 +91,8 @@ MtEmber_Exterior_Text_Grunt2Defeat::
     .string "Sao có thể chứ?$"
 
 MtEmber_Exterior_Text_Grunt2PostBattle::
-    .string "Hãy mất trí nhớ ngay đi và\n"
-    .string "quên hết những gì mày nghe được!$"
+    .string "Hãy mắc chứng quên ngay và\n"
+    .string "xóa sạch những gì mày nghe!$"
 
 MtEmber_Exterior_Text_WellRegroupDontStepInsideThere::
     .string "Thật là một bước lùi…\n"
@@ -103,41 +103,41 @@ MtEmber_Exterior_Text_WellRegroupDontStepInsideThere::
     .string "đừng có nghĩ tới chuyện đó!$"
 
 MtEmber_Exterior_Text_LoganIntro::
-    .string "Núi lửa đang hoạt động là núi\n"
+    .string "Núi lửa hoạt động là núi\n"
     .string "đang phun, hoặc sắp phun.$"
 
 MtEmber_Exterior_Text_LoganDefeat::
     .string "Phù… Nóng quá đi!\n"
-    .string "Mồ hôi tôi phun trào như suối!$"
+    .string "Mồ hôi tôi tuôn như suối!$"
 
 MtEmber_Exterior_Text_LoganPostBattle::
-    .string "Họ nói trên thế giới có hơn\n"
-    .string "1.500 núi lửa đang hoạt động.\p"
-    .string "Chỉ cần nghĩ tới chúng là tôi\n"
-    .string "lại thấy nóng ran trong người!$"
+    .string "Nghe nói thế giới có hơn\n"
+    .string "1.500 núi lửa hoạt động.\p"
+    .string "Chỉ cần nghĩ tới chúng, tôi\n"
+    .string "lại nóng ran trong người!$"
 
 MtEmber_Exterior_Text_BethIntro::
-    .string "Cậu biết hang động hình thành\n"
-    .string "trong núi lửa thế nào không?$"
+    .string "Cậu biết hang hình thành\n"
+    .string "trong núi lửa ra sao không?$"
 
 MtEmber_Exterior_Text_BethDefeat::
     .string "Á cha!\n"
     .string "Cậu giỏi đến giật mình!$"
 
 MtEmber_Exterior_Text_BethPostBattle::
-    .string "Khi dung nham trên bề mặt magma\n"
-    .string "đông cứng, magma bên trong chảy\l"
-    .string "ra, để lại những hang động.$"
+    .string "Khi dung nham bề mặt magma\n"
+    .string "đông lại, magma bên trong\l"
+    .string "chảy ra, để lại các hang.$"
 
 MtEmber_Exterior_Text_JocelynIntro::
-    .string "Tôi đang rèn luyện để hàn gắn\n"
+    .string "Tôi rèn luyện để hàn gắn\n"
     .string "trái tim tan vỡ của mình…\p"
     .string "Ít ra nó cũng giúp tôi mạnh\n"
     .string "mẽ hơn về thể chất! Hây-da!$"
 
 MtEmber_Exterior_Text_JocelynDefeat::
-    .string "Hình như tôi đã quá sức rồi…$"
+    .string "Hình như tôi đã quá sức…$"
 
 MtEmber_Exterior_Text_JocelynPostBattle::
-    .string "Cách cậu chiến đấu làm tôi nhớ\n"
-    .string "tới gã đã đá tôi…$"
+    .string "Lối đánh của cậu làm tôi\n"
+    .string "nhớ tới gã đã đá tôi…$"

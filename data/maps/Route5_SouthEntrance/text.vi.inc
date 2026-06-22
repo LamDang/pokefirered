@@ -1,7 +1,7 @@
 Route5_SouthEntrance_Text_ThirstyOnGuardDuty::
     .string "Tôi đang làm nhiệm vụ gác.\n"
     .string "Chà, mà tôi khát quá!\p"
-    .string "Ồ, khoan đã, đường đang đóng.$"
+    .string "À, khoan, đường đang đóng.$"
 
 Route5_SouthEntrance_Text_ThatTeaLooksTasty::
     .string "Ồ, ly TRÀ đó…\n"

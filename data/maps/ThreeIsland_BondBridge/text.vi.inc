@@ -7,7 +7,7 @@ ThreeIsland_BondBridge_Text_NikkiDefeat::
     .string "Có mùi gì khó chịu quá…$"
 
 ThreeIsland_BondBridge_Text_NikkiPostBattle::
-    .string "Chắc cái mùi đó là mùi mồ hôi\n"
+    .string "Chắc đó là mùi mồ hôi\n"
     .string "của POKéMON cậu thôi…$"
 
 ThreeIsland_BondBridge_Text_VioletIntro::
@@ -19,11 +19,11 @@ ThreeIsland_BondBridge_Text_VioletDefeat::
     .string "POKéMON tuyệt vời đấy.$"
 
 ThreeIsland_BondBridge_Text_VioletPostBattle::
-    .string "Cứ đi theo đường này, rồi cậu\n"
-    .string "sẽ đến RỪNG QUẢ MỌNG.$"
+    .string "Cứ đi đường này, cậu sẽ\n"
+    .string "đến được RỪNG QUẢ MỌNG.$"
 
 ThreeIsland_BondBridge_Text_AmiraIntro::
-    .string "Mẹ con bảo con không được bơi\n"
+    .string "Mẹ dặn con không được bơi\n"
     .string "khi chưa có phao.$"
 
 ThreeIsland_BondBridge_Text_AmiraDefeat::
@@ -51,7 +51,7 @@ ThreeIsland_BondBridge_Text_TishaIntro::
 
 ThreeIsland_BondBridge_Text_TishaDefeat::
     .string "Được rồi, cậu thắng!\n"
-    .string "Giờ cậu đi giùm được không?$"
+    .string "Giờ cậu đi giùm đi?$"
 
 ThreeIsland_BondBridge_Text_TishaPostBattle::
     .string "Một con POKéMON cắn rách \n"
@@ -60,7 +60,7 @@ ThreeIsland_BondBridge_Text_TishaPostBattle::
 
 ThreeIsland_BondBridge_Text_JoyIntro::
     .string "JOY: Bọn em sẽ cho cậu biết\n"
-    .string "POKéMON yêu thích của bọn em!$"
+    .string "POKéMON bọn em thích nhất!$"
 
 ThreeIsland_BondBridge_Text_JoyDefeat::
     .string "JOY: Ôi…\n"
@@ -76,15 +76,16 @@ ThreeIsland_BondBridge_Text_JoyNotEnoughMons::
     .string "Một con POKéMON là chưa đủ.$"
 
 ThreeIsland_BondBridge_Text_MegIntro::
-    .string "MEG: Bọn em sẽ cho cậu thấy\n"
-    .string "POKéMON yêu thích của bọn em.$"
+    .string "MEG: Bọn em sẽ cho cậu xem\n"
+    .string "POKéMON bọn em thích nhất.$"
 
 ThreeIsland_BondBridge_Text_MegDefeat::
     .string "MEG: Ôi…\n"
     .string "JOY ơi!$"
 
 ThreeIsland_BondBridge_Text_MegPostBattle::
-    .string "MEG: JOY ơi, vui ghê đúng không?$"
+    .string "MEG: JOY ơi, vui ghê\n"
+    .string "đúng không?$"
 
 ThreeIsland_BondBridge_Text_MegNotEnoughMons::
     .string "MEG: Em muốn đấu chung\n"
@@ -96,5 +97,5 @@ ThreeIsland_BondBridge_Text_BerryForestAhead::
 
 ThreeIsland_BondBridge_Text_BondBridgeSign::
     .string "CẦU BOND\n"
-    .string "Hãy giữ yên lặng khi qua cầu.\p"
+    .string "Hãy im lặng khi qua cầu.\p"
     .string "RỪNG QUẢ MỌNG Ở PHÍA TRƯỚC$"

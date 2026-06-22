@@ -6,7 +6,7 @@ PokemonMansion_B1F_Text_LewisDefeat::
     .string "Á á á!$"
 
 PokemonMansion_B1F_Text_LewisPostBattle::
-    .string "Quanh đây có nhiều đồ rơi vãi.\n"
+    .string "Quanh đây có đồ rơi vãi.\n"
     .string "Chắc cư dân để lại đó.$"
 
 PokemonMansion_B1F_Text_IvanIntro::
@@ -23,5 +23,5 @@ PokemonMansion_B1F_Text_IvanPostBattle::
 PokemonMansion_B1F_Text_MewtwoIsFarTooPowerful::
     .string "Nhật ký: 1 tháng 9\n"
     .string "MEWTWO mạnh quá mức rồi.\p"
-    .string "Chúng tôi không kìm được bản\n"
+    .string "Bọn tôi không kìm nổi bản\n"
     .string "tính hung dữ của nó…$"

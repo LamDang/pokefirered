@@ -7,11 +7,11 @@ OneIsland_TreasureBeach_Text_AmaraDefeat::
     .string "Cảm giác tệ thật.$"
 
 OneIsland_TreasureBeach_Text_AmaraPostBattle::
-    .string "Vùng biển ở đây ấm áp dễ chịu\n"
-    .string "lắm.$"
+    .string "Vùng biển ở đây ấm áp\n"
+    .string "dễ chịu lắm.$"
 
 OneIsland_TreasureBeach_Text_GoodThingsWashUpOnBeach::
-    .string "Dòng hải lưu thường cuốn những\n"
-    .string "thứ hay ho lên bãi biển này.\p"
-    .string "Vì thế mình hay ra đây để tìm\n"
-    .string "đồ trôi dạt.$"
+    .string "Hải lưu thường cuốn nhiều\n"
+    .string "thứ hay ho dạt lên bãi này.\p"
+    .string "Vì thế mình hay ra đây\n"
+    .string "lục tìm đồ trôi dạt.$"

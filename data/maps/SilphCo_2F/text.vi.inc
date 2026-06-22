@@ -7,8 +7,8 @@ SilphCo_2F_Text_ConnorDefeat::
     .string "là người của ROCKET?$"
 
 SilphCo_2F_Text_ConnorPostBattle::
-    .string "Tôi làm cho cả SILPH và TEAM\n"
-    .string "ROCKET.$"
+    .string "Tôi làm cho cả SILPH lẫn\n"
+    .string "TEAM ROCKET.$"
 
 SilphCo_2F_Text_JerryIntro::
     .string "Đây là khu vực cấm!\n"
@@ -18,20 +18,20 @@ SilphCo_2F_Text_JerryDefeat::
     .string "Cậu giỏi đấy.$"
 
 SilphCo_2F_Text_JerryPostBattle::
-    .string "Cậu giải được mê cung này không?\n"
-    .string "Không dễ đâu, tôi nói thật!$"
+    .string "Cậu giải nổi mê cung này?\n"
+    .string "Không dễ đâu, thật đấy!$"
 
 SilphCo_2F_Text_Grunt1Intro::
-    .string "Trẻ con không được vào đây!$"
+    .string "Trẻ con không được vào!$"
 
 SilphCo_2F_Text_Grunt1Defeat::
     .string "Cứng cựa!$"
 
 SilphCo_2F_Text_Grunt1PostBattle::
-    .string "Ô gạch hình thoi là khối dịch\n"
-    .string "chuyển.\p"
-    .string "Chúng truyền người trong tòa\n"
-    .string "nhà công nghệ cao này.$"
+    .string "Ô gạch hình thoi là khối\n"
+    .string "dịch chuyển.\p"
+    .string "Chúng đưa người đi trong\n"
+    .string "tòa nhà công nghệ cao này.$"
 
 SilphCo_2F_Text_Grunt2Intro::
     .string "Này, nhóc!\n"
@@ -47,10 +47,10 @@ SilphCo_2F_Text_Grunt2PostBattle::
 Text_ThunderWaveTeach::
     .string "Á á á!\n"
     .string "Không! Dừng lại! Cứu!\p"
-    .string "Ồ, cậu không thuộc TEAM ROCKET.\n"
+    .string "Ồ, cậu đâu phải ROCKET.\n"
     .string "Xin lỗi, tôi cứ tưởng…\p"
-    .string "Cậu tha lỗi cho tôi nếu tôi dạy\n"
-    .string "cậu chiêu SÓNG ĐIỆN nhé?$"
+    .string "Tôi dạy cậu chiêu SÓNG ĐIỆN\n"
+    .string "để chuộc lỗi nhé?$"
 
 Text_ThunderWaveDeclined::
     .string "Ồ…\n"
@@ -63,9 +63,9 @@ Text_ThunderWaveWhichMon::
 Text_ThunderWaveTaught::
     .string "SÓNG ĐIỆN gây tê liệt cho\n"
     .string "POKéMON đối phương.\p"
-    .string "POKéMON bị tê liệt có thể không\n"
-    .string "cử động được khi đấu.\p"
-    .string "Đây là chiêu hệ ĐIỆN, nên sẽ\n"
+    .string "POKéMON bị tê liệt có thể\n"
+    .string "không cử động khi đấu.\p"
+    .string "Đây là chiêu hệ ĐIỆN, nên\n"
     .string "vô hiệu với vài POKéMON.$"
 
 SilphCo_2F_Text_FloorSign::

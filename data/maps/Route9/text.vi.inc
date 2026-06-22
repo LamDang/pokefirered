@@ -29,7 +29,7 @@ Route9_Text_DrewDefeat::
     .string "Không đọ nổi…$"
 
 Route9_Text_DrewPostBattle::
-    .string "Cậu cũng đi TUNNEL ROCHEUX à?$"
+    .string "Cậu đi TUNNEL ROCHEUX à?$"
 
 Route9_Text_CaitlinIntro::
     .string "Đừng có mà coi thường tôi!$"
@@ -67,16 +67,16 @@ Route9_Text_BricePostBattle::
     .string "Trẻ con phải cứng cỏi chứ!$"
 
 Route9_Text_BrentIntro::
-    .string "Tôi dậy sớm mỗi ngày để nuôi\n"
-    .string "POKéMON từ kén lên đấy!$"
+    .string "Ngày nào tôi cũng dậy sớm\n"
+    .string "ấp POKéMON từ kén lên đấy!$"
 
 Route9_Text_BrentDefeat::
     .string "CÁI GÌ?\p"
     .string "Thật phí thời gian!$"
 
 Route9_Text_BrentPostBattle::
-    .string "Tôi phải sưu tầm nhiều hơn\n"
-    .string "ngoài côn trùng để mạnh hơn…$"
+    .string "Muốn mạnh hơn, tôi phải bắt\n"
+    .string "thêm thứ khác ngoài sâu bọ…$"
 
 Route9_Text_AlanIntro::
     .string "Hahahaha!\n"
@@ -88,10 +88,10 @@ Route9_Text_AlanDefeat::
 
 Route9_Text_AlanPostBattle::
     .string "Hahahaha!\n"
-    .string "Bọn vui tính như tôi luôn cười!$"
+    .string "Vui tính thì hay cười thôi!$"
 
 Route9_Text_ConnerIntro::
-    .string "Tiến lên, POKéMON BỌ siêu cấp!$"
+    .string "Xông lên, lũ POKéMON BỌ!$"
 
 Route9_Text_ConnerDefeat::
     .string "Mấy con bọ của tôi…$"

@@ -9,11 +9,11 @@ SaffronCity_House_Text_Pidgey::
 
 SaffronCity_House_Text_GettingCopycatPokeDoll::
     .string "COPYCAT dễ thương quá!\n"
-    .string "Tớ sẽ mua cho cô ấy POKé DOLL.$"
+    .string "Tớ sẽ tặng cô ấy POKé DOLL.$"
 
 SaffronCity_House_Text_ExplainPPUp::
-    .string "Tôi được tặng một LỰC UP.\p"
-    .string "Nó dùng để tăng LỰC cho\n"
+    .string "Tôi được tặng một PP UP.\p"
+    .string "Nó dùng để tăng PP cho\n"
     .string "chiêu thức của POKéMON.\p"
     .string "Nên dùng cho chiêu mạnh mà\n"
-    .string "chỉ có ít LỰC.$"
+    .string "chỉ có ít PP.$"

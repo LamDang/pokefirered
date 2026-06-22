@@ -28,5 +28,5 @@ PokemonTower_4F_Text_JodyDefeat::
     .string "Ai? Cái gì?$"
 
 PokemonTower_4F_Text_JodyPostBattle::
-    .string "Cầu cho những POKéMON đã khuất\n"
+    .string "Mong các POKéMON đã khuất\n"
     .string "được yên nghỉ…$"

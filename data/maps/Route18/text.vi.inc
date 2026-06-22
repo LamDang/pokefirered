@@ -6,18 +6,18 @@ Route18_Text_WiltonDefeat::
     .string "Trời!$"
 
 Route18_Text_WiltonPostBattle::
-    .string "Ước gì tớ có một chiếc XE ĐẠP!$"
+    .string "Ước gì tớ có một XE ĐẠP!$"
 
 Route18_Text_RamiroIntro::
     .string "Kurukkoo!\n"
-    .string "Cậu thấy tiếng chim của tớ sao?$"
+    .string "Cậu thấy tiếng chim tớ sao?$"
 
 Route18_Text_RamiroDefeat::
     .string "Tớ phải quấy rầy cậu rồi!$"
 
 Route18_Text_RamiroPostBattle::
-    .string "Cuối tuần tớ sưu tầm POKéMON biển\n"
-    .string "vì biển ở rất gần đây.$"
+    .string "Cuối tuần tớ bắt POKéMON\n"
+    .string "biển vì biển ở rất gần.$"
 
 Route18_Text_JacobIntro::
     .string "Đây là địa bàn của tớ!\n"
@@ -27,8 +27,8 @@ Route18_Text_JacobDefeat::
     .string "Chết tiệt!$"
 
 Route18_Text_JacobPostBattle::
-    .string "Đây là khu tớ thích nhất để bắt\n"
-    .string "POKéMON.$"
+    .string "Đây là chỗ tớ thích bắt\n"
+    .string "POKéMON nhất.$"
 
 Route18_Text_RouteSign::
     .string "ĐƯỜNG 18\n"

@@ -1,14 +1,14 @@
 Route10_Text_MarkIntro::
-    .string "Chà, cậu lặn lội đến tận đây à?\n"
+    .string "Chà, cậu tới tận đây cơ à?\n"
     .string "Cậu cũng mê POKéMON chứ?\l"
-    .string "Muốn xem bộ sưu tập của tôi không?$"
+    .string "Xem bộ sưu tập của tôi nhé?$"
 
 Route10_Text_MarkDefeat::
     .string "Hừm.\n"
     .string "Tôi không giận đâu!$"
 
 Route10_Text_MarkPostBattle::
-    .string "Ở nhà tôi còn POKéMON hiếm hơn!$"
+    .string "Ở nhà tôi có\nPOKéMON hiếm hơn nhiều!$"
 
 Route10_Text_ClarkIntro::
     .string "Ha-hahah-ah-ha!$"
@@ -25,7 +25,7 @@ Route10_Text_ClarkPostBattle::
 
 Route10_Text_HermanIntro::
     .string "Chào nhóc!\n"
-    .string "Muốn xem POKéMON của tôi không?$"
+    .string "Xem POKéMON của tôi nhé?$"
 
 Route10_Text_HermanDefeat::
     .string "Ôi, không!\n"
@@ -33,7 +33,7 @@ Route10_Text_HermanDefeat::
 
 Route10_Text_HermanPostBattle::
     .string "Tôi không ưa cậu.\n"
-    .string "Tôi không ưa ai giỏi hơn mình!$"
+    .string "Tôi ghét kẻ giỏi hơn mình!$"
 
 Route10_Text_HeidiIntro::
     .string "Tôi đã tới GYM POKéMON\n"
@@ -47,22 +47,22 @@ Route10_Text_HeidiDefeat::
 Route10_Text_HeidiPostBattle::
     .string "Tôi thấy mấy kẻ mê POKéMON\n"
     .string "lảng vảng quanh đây.\p"
-    .string "Tưởng tượng nổi không? Bọn họ?\n"
+    .string "Tin nổi không? Bọn họ á?\n"
     .string "Lên tận vùng núi này à?$"
 
 Route10_Text_TrentIntro::
     .string "Ah!\n"
-    .string "Không khí núi này thật tuyệt!$"
+    .string "Không khí núi tuyệt thật!$"
 
 Route10_Text_TrentDefeat::
     .string "Đầu óc tôi sảng khoái hẳn!$"
 
 Route10_Text_TrentPostBattle::
-    .string "Tôi no căng không khí núi rồi!$"
+    .string "No căng không khí núi rồi!$"
 
 Route10_Text_CarolIntro::
     .string "Tôi thấy hơi xây xẩm.\n"
-    .string "Lâu rồi tôi chưa đi bộ đường dài.$"
+    .string "Lâu rồi tôi chưa leo núi.$"
 
 Route10_Text_CarolDefeat::
     .string "Tôi mệt quá.\n"
@@ -75,11 +75,11 @@ Route10_Text_CarolPostBattle::
     .string "với họa tiết hoa lá!$"
 
 Route10_Text_RockTunnelDetourToLavender::
-    .string "GROTTE\n"
+    .string "TUNNEL ROCHEUX\n"
     .string "Đường vòng tới LAVANVILLE$"
 
 Route10_Text_RockTunnel::
-    .string "GROTTE$"
+    .string "TUNNEL ROCHEUX$"
 
 Route10_Text_PowerPlant::
     .string "CENTRALE$"

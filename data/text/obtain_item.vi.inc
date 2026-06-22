@@ -29,7 +29,7 @@ Text_CoinCaseIsFull::
 
 Text_NothingToPutThemIn::
 	.string "Tiếc quá!\n"
-	.string "Không có chỗ nào để cất chúng…$"
+	.string "Không có chỗ để cất chúng…$"
 
 Text_FoundXItems::
 	.string "{PLAYER} tìm thấy\n"

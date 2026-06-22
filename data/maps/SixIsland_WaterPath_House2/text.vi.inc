@@ -1,5 +1,5 @@
 SixIsland_WaterPath_House2_Text_MyNeighborMeasuredMe::
-    .string "Chiều cao của mình là 67.0 inch\n"
-    .string "chính xác luôn.\p"
-    .string "Mình biết chính xác như vậy là\n"
-    .string "nhờ hàng xóm đã đo cho mình.$"
+    .string "Mình cao đúng 67.0 inch,\n"
+    .string "không hơn không kém.\p"
+    .string "Mình biết chính xác vậy là\n"
+    .string "nhờ hàng xóm đo cho đó.$"

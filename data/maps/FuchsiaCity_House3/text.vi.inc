@@ -1,7 +1,7 @@
 FuchsiaCity_House3_Text_WouldYouLikeToForgetMove::
     .string "Ờ…\n"
-    .string "À đúng rồi, tôi là NGƯỜI XÓA CHIÊU.\p"
-    .string "Tôi có thể giúp POKéMON quên đi\n"
+    .string "À, tôi là NGƯỜI XÓA CHIÊU.\p"
+    .string "Tôi giúp POKéMON quên đi\n"
     .string "các chiêu thức.\p"
     .string "Cậu muốn tôi làm vậy không?$"
 
@@ -31,4 +31,4 @@ FuchsiaCity_House3_Text_ComeAgainToForgetOtherMoves::
 
 FuchsiaCity_House3_Text_NoEggShouldKnowMoves::
     .string "Hả?\n"
-    .string "TRỨNG thì không biết chiêu nào cả.$"
+    .string "TRỨNG đâu biết chiêu nào.$"

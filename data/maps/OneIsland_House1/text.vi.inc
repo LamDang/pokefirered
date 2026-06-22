@@ -1,8 +1,8 @@
 OneIsland_House1_Text_GazeUponVolcanoOnSunnyDays::
-    .string "Ngày nắng, tôi ra ngoài và ngắm\n"
+    .string "Ngày nắng, tôi ra ngắm\n"
     .string "ngọn núi lửa.\p"
-    .string "Đó là thói quen mỗi ngày của tôi.$"
+    .string "Đó là thói quen mỗi ngày.$"
 
 OneIsland_House1_Text_LastTimeMtEmberErupted::
-    .string "Để tôi nghĩ xem… Lần cuối MONT\n"
-    .string "BRAISE phun trào là khi nào nhỉ?$"
+    .string "Để xem… MONT BRAISE phun\n"
+    .string "trào lần cuối là khi nào?$"

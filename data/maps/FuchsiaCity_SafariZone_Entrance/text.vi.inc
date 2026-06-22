@@ -4,8 +4,8 @@ FuchsiaCity_SafariZone_Entrance_Text_WelcomeToSafariZone::
 FuchsiaCity_SafariZone_Entrance_Text_PlaySafariGameFor500::
     .string "Chỉ ¥500, bạn có thể chơi\n"
     .string "SAFARI GAME.\p"
-    .string "Bạn được tự do dạo khắp safari\n"
-    .string "và bắt thú bạn thích.\p"
+    .string "Bạn tha hồ dạo khu safari\n"
+    .string "và bắt thú mình thích.\p"
     .string "Bạn muốn chơi không?$"
 
 FuchsiaCity_SafariZone_Entrance_Text_ThatllBe500WeOnlyUseSpecialBalls::
@@ -18,8 +18,8 @@ FuchsiaCity_SafariZone_Entrance_Text_PlayerReceived30SafariBalls::
     .string "từ nhân viên.$"
 
 FuchsiaCity_SafariZone_Entrance_Text_CallYouOnPAWhenYouRunOut::
-    .string "Bọn tôi sẽ gọi loa khi bạn hết\n"
-    .string "thời gian hoặc SAFARI BALL.\p"
+    .string "Khi bạn hết giờ hoặc hết\n"
+    .string "SAFARI BALL, loa sẽ báo.\p"
     .string "Vậy nhé, chúc bạn thật\n"
     .string "may mắn!$"
 
@@ -32,7 +32,7 @@ FuchsiaCity_SafariZone_Entrance_Text_OopsNotEnoughMoney::
     .string "Không đủ tiền rồi!$"
 
 FuchsiaCity_SafariZone_Entrance_Text_GoingToLeaveSafariZoneEarly::
-    .string "Bạn định rời khỏi PARC SAFARI\n"
+    .string "Bạn định rời PARC SAFARI\n"
     .string "sớm vậy sao?$"
 
 FuchsiaCity_SafariZone_Entrance_Text_PleaseReturnSafariBalls::
@@ -47,26 +47,26 @@ FuchsiaCity_SafariZone_Entrance_Text_CatchFairShareComeAgain::
     .string "Hẹn gặp lại nhé!$"
 
 FuchsiaCity_SafariZone_Entrance_Text_FirstTimeAtSafariZone::
-    .string "Chào! Đây là lần đầu bạn tới\n"
+    .string "Chào! Lần đầu bạn tới\n"
     .string "PARC SAFARI à?$"
 
 FuchsiaCity_SafariZone_Entrance_Text_ExplainSafariZone::
     .string "PARC SAFARI thật ra có\n"
     .string "bốn khu bên trong.\p"
-    .string "Mỗi khu có nhiều loại POKéMON\n"
-    .string "khác nhau, kể cả loài hiếm.\p"
-    .string "Dùng SAFARI BALL được cấp để\n"
-    .string "bắt chúng.\p"
-    .string "Bạn cũng có thể ném MỒI hay ĐÁ\n"
-    .string "ngoài việc dùng SAFARI BALL.\p"
+    .string "Mỗi khu có nhiều loại\n"
+    .string "POKéMON, kể cả loài hiếm.\p"
+    .string "Hãy dùng SAFARI BALL được\n"
+    .string "phát để bắt chúng.\p"
+    .string "Ngoài SAFARI BALL, bạn còn\n"
+    .string "có thể ném MỒI hoặc ĐÁ.\p"
     .string "Nếu ném MỒI, POKéMON sẽ ít\n"
     .string "muốn chạy hơn, nhưng lại\l"
     .string "khó bắt hơn.\p"
     .string "Nếu ném ĐÁ, POKéMON sẽ dễ\n"
     .string "chạy hơn, nhưng lại\l"
     .string "dễ bắt hơn.\p"
-    .string "Khi hết thời gian hoặc SAFARI\n"
-    .string "BALL, là kết thúc lượt chơi!$"
+    .string "Hết giờ hoặc hết SAFARI\n"
+    .string "BALL là kết thúc lượt chơi!$"
 
 FuchsiaCity_SafariZone_Entrance_Text_SorryYoureARegularHere::
-    .string "Xin lỗi, bạn là khách quen rồi!$"
+    .string "Xin lỗi, bạn là khách quen!$"

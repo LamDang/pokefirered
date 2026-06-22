@@ -7,18 +7,18 @@ RocketHideout_B1F_Text_Grunt1Defeat::
     .string "Thua rồi!$"
 
 RocketHideout_B1F_Text_Grunt1PostBattle::
-    .string "Khốn thật… Ngươi dám coi thường\n"
-    .string "TEAM ROCKET hả?$"
+    .string "Khốn thật… Ngươi dám khinh\n"
+    .string "thường TEAM ROCKET sao?$"
 
 RocketHideout_B1F_Text_Grunt2Intro::
-    .string "Ngươi đột nhập vào căn cứ của\n"
+    .string "Ngươi dám đột nhập căn cứ\n"
     .string "TEAM ROCKET? To gan thật!$"
 
 RocketHideout_B1F_Text_Grunt2Defeat::
     .string "Bùm!$"
 
 RocketHideout_B1F_Text_Grunt2PostBattle::
-    .string "Ngươi sẽ không thoát được đâu,\n"
+    .string "Ngươi đừng hòng thoát,\n"
     .string "nhãi con!$"
 
 RocketHideout_B1F_Text_Grunt3Intro::
@@ -39,10 +39,10 @@ RocketHideout_B1F_Text_Grunt4Defeat::
 
 RocketHideout_B1F_Text_Grunt4PostBattle::
     .string "Được, tao nói…\n"
-    .string "Đi thang máy để gặp BOSS của tao.$"
+    .string "Lên thang máy gặp BOSS đi.$"
 
 RocketHideout_B1F_Text_Grunt5Intro::
-    .string "Lạc đường à, chú chuột nhắt?$"
+    .string "Lạc đường à, chuột nhắt?$"
 
 RocketHideout_B1F_Text_Grunt5Defeat::
     .string "Tại sao…?$"

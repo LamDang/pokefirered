@@ -1,8 +1,8 @@
 CeruleanCity_BikeShop_Text_WelcomeToBikeShop::
     .string "Chào bạn!\n"
-    .string "Chào mừng đến CỬA HÀNG XE ĐẠP.\p"
-    .string "Chúng tôi có đúng chiếc XE ĐẠP\n"
-    .string "dành cho bạn!$"
+    .string "Chào mừng đến TIỆM XE ĐẠP.\p"
+    .string "Bọn mình có chiếc XE ĐẠP\n"
+    .string "hợp với bạn lắm đấy!$"
 
 CeruleanCity_BikeShop_Text_SorryYouCantAffordIt::
     .string "Xin lỗi!\n"
@@ -23,10 +23,10 @@ CeruleanCity_BikeShop_Text_ThankYouComeAgain::
     .string "Hẹn gặp lại lần sau nhé!$"
 
 CeruleanCity_BikeShop_Text_HowDoYouLikeNewBicycle::
-    .string "Bạn thấy XE ĐẠP mới thế nào?\n"
-    .string "Đi có thích không?\p"
-    .string "Bạn có thể đạp trên ĐƯỜNG ĐUA\n"
-    .string "XE ĐẠP, thậm chí cả trong hang!$"
+    .string "XE ĐẠP mới chạy thế nào?\n"
+    .string "Có thích không bạn?\p"
+    .string "Bạn đạp nó trên ĐƯỜNG ĐUA,\n"
+    .string "kể cả khi vào hang nữa!$"
 
 CeruleanCity_BikeShop_Text_MakeRoomForBicycle::
     .string "Bạn nên dọn chỗ cho chiếc\n"
@@ -35,16 +35,16 @@ CeruleanCity_BikeShop_Text_MakeRoomForBicycle::
 CeruleanCity_BikeShop_Text_CityBikeGoodEnoughForMe::
     .string "Một chiếc xe đạp phố thường\n"
     .string "là đủ với tôi rồi.\p"
-    .string "Vì xe đạp địa hình thì đâu có\n"
-    .string "gắn được giỏ đi chợ.$"
+    .string "Vì xe địa hình thì đâu gắn\n"
+    .string "được giỏ đi chợ.$"
 
 CeruleanCity_BikeShop_Text_BikesCoolButExpensive::
-    .string "Mấy chiếc xe này ngầu thật, nhưng\n"
-    .string "đắt kinh khủng!$"
+    .string "Mấy chiếc xe này ngầu thật,\n"
+    .string "nhưng đắt kinh khủng!$"
 
 CeruleanCity_BikeShop_Text_WowYourBikeIsCool::
     .string "Chà.\n"
-    .string "XE ĐẠP của bạn ngầu thật đấy!$"
+    .string "XE ĐẠP của bạn ngầu thật!$"
 
 @ Unused
 CeruleanCity_BikeShop_Text_GermanFoldableBicyleFinallyOnMarket::
@@ -53,4 +53,4 @@ CeruleanCity_BikeShop_Text_GermanFoldableBicyleFinallyOnMarket::
     .string "sản xuất tại Đức!$"
 
 CeruleanCity_BikeShop_Text_ShinyNewBicycle::
-    .string "Một chiếc XE ĐẠP mới sáng bóng!$"
+    .string "Một XE ĐẠP mới bóng loáng!$"

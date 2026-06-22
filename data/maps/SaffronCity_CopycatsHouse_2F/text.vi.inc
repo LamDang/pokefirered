@@ -4,8 +4,8 @@ SaffronCity_CopycatsHouse_2F_Text_MimickingFavoriteHobbyMale::
     .string "{PLAYER}: Ơ, không, tớ hỏi cậu mà.\p"
     .string "{PLAYER}: Hả?\n"
     .string "Cậu kỳ quá đi!\p"
-    .string "BẮT CHƯỚC: Hử? Đừng nhại nữa?\n"
-    .string "Mà đó là sở thích của tớ mà!$"
+    .string "BẮT CHƯỚC: Hử? Thôi đi?\n"
+    .string "Mà đó là sở thích của tớ!$"
 
 SaffronCity_CopycatsHouse_2F_Text_MimickingFavoriteHobbyFemale::
     .string "{PLAYER}: Chào.\n"
@@ -15,8 +15,8 @@ SaffronCity_CopycatsHouse_2F_Text_MimickingFavoriteHobbyFemale::
     .string "{PLAYER}: Sao cơ?\n"
     .string "Cậu kỳ thật đấy!\l"
     .string " \l"
-    .string "BẮT CHƯỚC: Hử? Đừng nhại nữa?\l"
-    .string "Mà đó là sở thích của tớ mà!$"
+    .string "BẮT CHƯỚC: Hử? Thôi đi?\l"
+    .string "Mà đó là sở thích của tớ!$"
 
 Text_MimicTeach::
     .string "Ồ tuyệt vời!\n"
@@ -24,10 +24,10 @@ Text_MimicTeach::
     .string "Cho tớ á?\n"
     .string "Cảm ơn nhé!\p"
     .string "Cậu biết gì không?\n"
-    .string "Tớ dạy được chiêu BẮT CHƯỚC đấy.$"
+    .string "Tớ dạy chiêu BẮT CHƯỚC.$"
 
 Text_MimicDeclined::
-    .string "Cậu không thích BẮT CHƯỚC à?$"
+    .string "Cậu chê chiêu BẮT CHƯỚC à?$"
 
 Text_MimicWhichMon::
     .string "Tớ rất thích BẮT CHƯỚC!\n"
@@ -37,14 +37,14 @@ Text_MimicTaughtMale::
     .string "{PLAYER}: Chào!\n"
     .string "Cảm ơn vụ lúc nãy nhé!\p"
     .string "{PLAYER}: Sao cơ?\p"
-    .string "{PLAYER}: Nhại theo mọi động tác của\n"
-    .string "tớ vui đến vậy à?\p"
+    .string "{PLAYER}: Nhại mọi động tác của tớ\n"
+    .string "vui đến vậy à?\p"
     .string "BẮT CHƯỚC: Chuẩn luôn!\n"
     .string "Vui muốn xỉu!$"
 
 Text_MimicTaughtFemale::
     .string "{PLAYER}: Chào!\n"
-    .string "Cảm ơn vì những gì cậu đã làm.\p"
+    .string "Cảm ơn điều cậu đã làm nhé.\p"
     .string "{PLAYER}: Sao cơ?\p"
     .string "{PLAYER}: Bắt chước lời nói và hành\n"
     .string "động của tớ vui đến vậy à?\p"
@@ -88,7 +88,7 @@ SaffronCity_CopycatsHouse_2F_Text_RareMonOnlyDoll::
     .string "Hả? Chỉ là búp bê thôi mà!$"
 
 SaffronCity_CopycatsHouse_2F_Text_MarioWearingABucket::
-    .string "Một trò chơi có MARIO đội cái xô\n"
+    .string "Một game MARIO đội cái xô\n"
     .string "trên đầu!$"
 
 SaffronCity_CopycatsHouse_2F_Text_MySecrets::

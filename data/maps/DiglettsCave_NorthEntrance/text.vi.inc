@@ -1,5 +1,5 @@
 DiglettsCave_NorthEntrance_RockTunnelPitchBlack::
-    .string "Tôi đã vào TUNNEL ROCHEUX, nhưng\n"
-    .string "trong đó tối om và đáng sợ lắm.\p"
-    .string "Giá mà có POKéMON dùng được\n"
-    .string "LÓE SÁNG để thắp sáng lên…$"
+    .string "Tôi vào TUNNEL ROCHEUX rồi,\n"
+    .string "mà trong đó tối om, sợ lắm.\p"
+    .string "Ước gì có POKéMON biết\n"
+    .string "LÓE SÁNG để soi đường…$"

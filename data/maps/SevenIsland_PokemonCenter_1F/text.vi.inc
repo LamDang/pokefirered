@@ -1,6 +1,6 @@
 SevenIsland_PokemonCenter_1F_Text_EventsDependingOnConnections::
-    .string "Trên hòn đảo này, các sự kiện\n"
-    .string "diễn ra tùy vào mối liên kết.\p"
+    .string "Trên đảo này, các sự kiện\n"
+    .string "diễn ra tùy theo liên kết.\p"
     .string "Những liên kết đó là gì ư?\p"
     .string "Đó là điều bạn phải tự mình\n"
     .string "khám phá.$"

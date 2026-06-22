@@ -7,8 +7,8 @@ PokemonTower_3F_Text_HopeDefeat::
     .string "Mình được cứu rồi!$"
 
 PokemonTower_3F_Text_HopePostBattle::
-    .string "Có thể nhận ra hồn ma\n"
-    .string "nhờ SILPH SCOPE.$"
+    .string "SILPH SCOPE giúp\n"
+    .string "nhận ra hồn ma.$"
 
 PokemonTower_3F_Text_CarlyIntro::
     .string "Kê kê kê…\n"
@@ -31,5 +31,5 @@ PokemonTower_3F_Text_PatriciaDefeat::
     .string "Hồn ma đi rồi!$"
 
 PokemonTower_3F_Text_PatriciaPostBattle::
-    .string "Những người ở trên kia…\n"
-    .string "Chắc họ cũng bị nhập rồi.$"
+    .string "Mấy người ở trên kia…\n"
+    .string "Chắc cũng bị nhập rồi.$"

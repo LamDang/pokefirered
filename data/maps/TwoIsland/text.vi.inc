@@ -12,64 +12,64 @@ TwoIsland_Text_DangerFastCurrent::
 
 TwoIsland_Text_WelcomeToShopMerchandiseLimited::
     .string "Ồ!\n"
-    .string "Chào, hoan nghênh tới cửa hàng tôi!\p"
-    .string "Chúng tôi mới khai trương gần đây.\p"
-    .string "Hàng hóa còn ít, nhưng tôi mong\n"
-    .string "có thể phục vụ nhu cầu của bạn.$"
+    .string "Chào, mời vào tiệm của tôi!\p"
+    .string "Chúng tôi mới mở gần đây.\p"
+    .string "Hàng còn ít, nhưng mong\n"
+    .string "đáp ứng được nhu cầu bạn.$"
 
 TwoIsland_Text_AddedMerchandiseForLostelle::
-    .string "Tôi không biết nói sao cho hết\n"
-    .string "lòng biết ơn vì bạn đã cứu LOSTELLE.\p"
-    .string "Nhờ chiến công của bạn, người dân\n"
-    .string "ĐẢO BA đã thay đổi thái độ\l"
-    .string "với người KANTO.\p"
-    .string "Mà tôi cũng là người KANTO đấy.\p"
-    .string "Người dân ĐẢO BA đã giúp tôi\n"
+    .string "Tôi biết ơn bạn vô cùng vì\n"
+    .string "đã cứu được LOSTELLE.\p"
+    .string "Nhờ công bạn, dân ĐẢO BA\n"
+    .string "đã thay đổi cách nhìn\l"
+    .string "về người KANTO.\p"
+    .string "Mà tôi cũng là dân KANTO.\p"
+    .string "Dân ĐẢO BA đã giúp tôi\n"
     .string "bổ sung thêm hàng hóa.$"
 
 TwoIsland_Text_HopeYouGiveItYourBest::
-    .string "Chào! Tôi đang cố hết sức ở đây.\n"
+    .string "Chào! Tôi đang cố hết sức.\n"
     .string "Mong bạn cũng vậy, {PLAYER}.$"
 
 TwoIsland_Text_BringingItemsFromDistantLands::
     .string "Ồ, chào {PLAYER}!\n"
     .string "Hoan nghênh!\p"
-    .string "Tôi đã bắt đầu nhập các vật phẩm\n"
+    .string "Tôi đã bắt đầu nhập hàng\n"
     .string "từ những vùng đất xa xôi.\p"
-    .string "Tôi cũng có vài món hiếm đấy.\n"
+    .string "Có cả vài món hiếm đấy.\n"
     .string "Mời bạn xem qua nhé!$"
 
 TwoIsland_Text_FellowMovedFromCeladonCity::
-    .string "Anh chàng kia, anh ấy chuyển tới\n"
+    .string "Anh chàng kia chuyển tới\n"
     .string "đây từ CÉLADOPOLE.\p"
     .string "Anh ấy mở cửa hàng cùng với\n"
     .string "em trai của mình.\p"
-    .string "Cũng không biết anh ấy có lường\n"
-    .string "trước được việc này không nữa.$"
+    .string "Chẳng biết anh ấy có lường\n"
+    .string "trước được việc này không.$"
 
 TwoIsland_Text_ShopkeepersBrotherWorksGameCorner::
     .string "Em trai chủ tiệm đã xin\n"
     .string "việc ở CASINO.\p"
     .string "Cậu ấy đang gom góp tiền để\n"
-    .string "họ có thể mua thêm hàng hóa.$"
+    .string "họ mua thêm được hàng hóa.$"
 
 TwoIsland_Text_BrunoCameToIslandWhileBack::
     .string "Nghe này, nghe này.\n"
     .string "Bạn biết chưa?\p"
-    .string "Một HUẤN LUYỆN VIÊN nổi tiếng\n"
-    .string "đã tới ĐẢO này không lâu trước.\p"
-    .string "Anh ấy là một trong TỨ ĐẠI THIÊN VƯƠNG.\n"
-    .string "Tên anh ấy là ALDO.\p"
+    .string "Một HLV nổi tiếng\n"
+    .string "vừa tới ĐẢO này gần đây.\p"
+    .string "Anh ấy tên ALDO, thuộc\n"
+    .string "TỨ ĐẠI THIÊN VƯƠNG.\p"
     .string "Anh ấy ra về thất vọng khi\n"
     .string "biết họ đã bán hết sạch\l"
     .string "kẹo thanh Rage Candybar.$"
 
 TwoIsland_Text_BuyRareItemsHere::
-    .string "HUẤN LUYỆN VIÊN tinh tường biết\n"
-    .string "phải mua vật phẩm hiếm ở đây!$"
+    .string "HLV tinh tường biết phải\n"
+    .string "mua đồ hiếm ở đây!$"
 
 TwoIsland_Text_OldWomanLivesOutOnCape::
-    .string "Có một bà lão sống trong một\n"
+    .string "Có một bà lão sống trong\n"
     .string "ngôi nhà nhỏ ngoài mũi đất.\p"
     .string "Bà ấy chăm sóc POKéMON.\n"
     .string "Hơi rùng rợn một chút.$"

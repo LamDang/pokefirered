@@ -1,18 +1,19 @@
 VictoryRoad_2F_Text_DawsonIntro::
-    .string "Nếu cậu vượt qua được đây,\n"
-    .string "cậu sẽ gặp được TỨ ĐẠI THIÊN VƯƠNG.$"
+    .string "Vượt qua được đây, cậu sẽ\n"
+    .string "gặp được TỨ THIÊN VƯƠNG.$"
 
 VictoryRoad_2F_Text_DawsonDefeat::
     .string "Không!\n"
     .string "Không thể tin nổi!$"
 
 VictoryRoad_2F_Text_DawsonPostBattle::
-    .string "Về kiến thức POKéMON thì tôi\n"
-    .string "vẫn thắng được cậu đấy!$"
+    .string "Về kiến thức POKéMON thì\n"
+    .string "tôi vẫn thắng được cậu!$"
 
 VictoryRoad_2F_Text_DaisukeIntro::
-    .string "Đây là ĐƯỜNG CHIẾN THẮNG.\n"
-    .string "Thử thách cuối cho HUẤN LUYỆN VIÊN!$"
+    .string "Đây là ROUTE VICTOIRE.\n"
+    .string "Thử thách cuối cho mọi\l"
+    .string "HUẤN LUYỆN VIÊN!$"
 
 VictoryRoad_2F_Text_DaisukeDefeat::
     .string "Hắt xì!$"
@@ -23,7 +24,7 @@ VictoryRoad_2F_Text_DaisukePostBattle::
 
 VictoryRoad_2F_Text_NelsonIntro::
     .string "À, vậy cậu muốn thách đấu\n"
-    .string "TỨ ĐẠI THIÊN VƯƠNG sao?$"
+    .string "TỨ THIÊN VƯƠNG sao?$"
 
 VictoryRoad_2F_Text_NelsonDefeat::
     .string "Cậu thắng tôi rồi!$"
@@ -40,17 +41,17 @@ VictoryRoad_2F_Text_VincentDefeat::
 
 VictoryRoad_2F_Text_VincentPostBattle::
     .string "Cậu xứng đáng có mặt trên\n"
-    .string "ĐƯỜNG CHIẾN THẮNG…$"
+    .string "ROUTE VICTOIRE…$"
 
 VictoryRoad_2F_Text_GregoryIntro::
-    .string "ĐƯỜNG CHIẾN THẮNG khó quá à?$"
+    .string "ROUTE VICTOIRE khó quá à?$"
 
 VictoryRoad_2F_Text_GregoryDefeat::
     .string "Giỏi lắm!$"
 
 VictoryRoad_2F_Text_GregoryPostBattle::
-    .string "Nhiều HUẤN LUYỆN VIÊN bỏ cuộc\n"
-    .string "ở đây rồi về nhà.$"
+    .string "Nhiều HUẤN LUYỆN VIÊN bỏ\n"
+    .string "cuộc ở đây rồi về nhà.$"
 
 @ Unused, old text for Moltres
 VictoryRoad_2F_Text_Gyaoo::

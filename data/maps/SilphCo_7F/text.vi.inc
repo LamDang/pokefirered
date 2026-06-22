@@ -1,8 +1,8 @@
 SilphCo_7F_Text_HaveMonForSavingUs::
-    .string "Ồ! Chào! Cậu không phải ROCKET!\n"
+    .string "Ồ! Cậu đâu phải ROCKET!\n"
     .string "Cậu đến cứu chúng tôi à?\l"
     .string "Ôi, cảm ơn cậu!\p"
-    .string "Tôi muốn tặng cậu POKéMON này\n"
+    .string "Tặng cậu POKéMON này\n"
     .string "vì đã cứu chúng tôi.$"
 
 SilphCo_7F_Text_ObtainedLaprasFromEmployee::
@@ -12,16 +12,16 @@ SilphCo_7F_Text_ObtainedLaprasFromEmployee::
 SilphCo_7F_Text_ExplainLapras::
     .string "Đó là một LOKHLASS.\n"
     .string "Một POKéMON rất thông minh.\p"
-    .string "Chúng tôi nuôi nó ở phòng thí\n"
-    .string "nghiệm, nhưng theo cậu sẽ tốt hơn.\p"
-    .string "Tôi nghĩ cậu sẽ là huấn luyện viên giỏi\n"
+    .string "Nó được nuôi ở phòng thí\n"
+    .string "nghiệm, mà theo cậu sẽ hơn.\p"
+    .string "Cậu sẽ là chủ tốt\n"
     .string "cho LOKHLASS!\p"
     .string "Nó bơi rất giỏi.\n"
     .string "Nó sẽ chở cậu qua mặt nước!$"
 
 SilphCo_7F_Text_RocketBossWentToBoardroom::
-    .string "BOSS của TEAM ROCKET đã vào\n"
-    .string "phòng họp!\p"
+    .string "BOSS của TEAM ROCKET vào\n"
+    .string "phòng họp rồi!\p"
     .string "Liệu GIÁM ĐỐC có ổn không?\n"
     .string "Tôi lo lắm.$"
 
@@ -32,20 +32,20 @@ SilphCo_7F_Text_SavedAtLast::
     .string "たすかったよ　ありがと！$"
 
 SilphCo_7F_Text_RocketsAfterMasterBall::
-    .string "TEAM ROCKET nhắm tới MASTER\n"
-    .string "BALL, thứ bắt được mọi POKéMON.$"
+    .string "TEAM ROCKET nhắm MASTER\n"
+    .string "BALL, bắt được mọi POKéMON.$"
 
 SilphCo_7F_Text_CanceledMasterBallProject::
-    .string "Chúng tôi đã hủy dự án MASTER\n"
+    .string "Chúng tôi hủy dự án MASTER\n"
     .string "BALL vì TEAM ROCKET.$"
 
 SilphCo_7F_Text_BadIfTeamRocketTookOver::
     .string "Sẽ tệ nếu TEAM ROCKET chiếm\n"
-    .string "SILPH hay POKéMON của chúng tôi.$"
+    .string "SILPH hay POKéMON của ta.$"
 
 SilphCo_7F_Text_WowYouChasedOffTeamRocket::
     .string "Chà!\p"
-    .string "Cậu tự mình đuổi cổ TEAM ROCKET\n"
+    .string "Cậu tự đuổi cổ TEAM ROCKET\n"
     .string "đi à?$"
 
 SilphCo_7F_Text_ReallyDangerousHere::
@@ -59,25 +59,25 @@ SilphCo_7F_Text_ThankYouSoMuch::
 
 SilphCo_7F_Text_Grunt3Intro::
     .string "Ôi chao!\n"
-    .string "Tao ngửi thấy mùi chuột nhắt!$"
+    .string "Tao ngửi thấy mùi chuột!$"
 
 SilphCo_7F_Text_Grunt3Defeat::
     .string "Tắt đèn rồi!$"
 
 SilphCo_7F_Text_Grunt3PostBattle::
-    .string "Mày chạy lăng quăng cũng chẳng\n"
-    .string "tìm thấy BOSS của tao đâu!$"
+    .string "Cứ chạy loanh quanh thế thì\n"
+    .string "đừng hòng thấy BOSS đâu!$"
 
 SilphCo_7F_Text_JoshuaIntro::
     .string "Hề hề!\p"
-    .string "Mày tưởng tao là nhân viên SILPH?$"
+    .string "Mày tưởng tao là dân SILPH?$"
 
 SilphCo_7F_Text_JoshuaDefeat::
     .string "Tao thua rồi!$"
 
 SilphCo_7F_Text_JoshuaPostBattle::
     .string "Tuy còn nhỏ, mà mày là một\n"
-    .string "Huấn luyện viên cừ khôi đấy!$"
+    .string "huấn luyện viên cừ đấy!$"
 
 SilphCo_7F_Text_Grunt1Intro::
     .string "Tao là một trong bốn ANH EM\n"
@@ -100,8 +100,8 @@ SilphCo_7F_Text_Grunt2Defeat::
     .string "Tao thua!$"
 
 SilphCo_7F_Text_Grunt2PostBattle::
-    .string "Về nhà đi trước khi BOSS của tao\n"
-    .string "nổi cáu lên!$"
+    .string "Về nhà đi, kẻo BOSS của tao\n"
+    .string "nổi cáu bây giờ!$"
 
 SilphCo_7F_Text_RivalWhatKeptYou::
     .string "{RIVAL}: Sao lâu thế, {PLAYER}?$"
@@ -109,14 +109,14 @@ SilphCo_7F_Text_RivalWhatKeptYou::
 SilphCo_7F_Text_RivalIntro::
     .string "{RIVAL}: Hahaha! Tao biết mày sẽ\n"
     .string "tới nếu tao đợi ở đây mà!\p"
-    .string "Chắc TEAM ROCKET làm mày chậm\n"
-    .string "lại! Mà tao chẳng quan tâm!\p"
-    .string "Tao thấy mày ở SAFRANIA, nên muốn\n"
-    .string "xem mày tiến bộ chưa!$"
+    .string "Chắc TEAM ROCKET cản mày!\n"
+    .string "Mà tao chẳng quan tâm!\p"
+    .string "Gặp mày ở SAFRANIA nên tao\n"
+    .string "muốn xem mày tiến bộ chưa!$"
 
 SilphCo_7F_Text_RivalDefeat::
     .string "Ôi trời!\n"
-    .string "Vậy là mày sẵn sàng đấu BOSS\l"
+    .string "Vậy mày sẵn sàng đấu BOSS\l"
     .string "ROCKET rồi!$"
 
 SilphCo_7F_Text_RivalVictory::
@@ -127,15 +127,15 @@ SilphCo_7F_Text_RivalVictory::
 
 SilphCo_7F_Text_RivalPostBattle::
     .string "Này, {PLAYER}!\n"
-    .string "Tao đang tiến lên phía trước đây!\p"
-    .string "Nhờ xem POKéDEX, tao bắt đầu\n"
+    .string "Tao đang tiến lên đây!\p"
+    .string "Nhờ xem POKéDEX, tao dần\n"
     .string "hiểu con nào mạnh và chúng\l"
     .string "tiến hóa thế nào!\p"
-    .string "Tao là thiên tài hay sao ấy nhỉ?\p"
+    .string "Tao đúng là thiên tài nhỉ?\p"
     .string "Tao sẽ tới LIGUE POKéMON để\n"
     .string "hạ bệ TỨ ĐẠI THIÊN VƯƠNG.\p"
-    .string "Tao sẽ thành huấn luyện viên mạnh nhất\n"
-    .string "thế giới!\p"
+    .string "Tao sẽ là huấn luyện viên\n"
+    .string "mạnh nhất thế giới!\p"
     .string "{PLAYER}, thôi, chúc mày may mắn!\n"
     .string "Đừng căng thẳng quá!\l"
     .string "Hẹn gặp lại!$"

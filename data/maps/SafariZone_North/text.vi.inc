@@ -3,7 +3,7 @@ SafariZone_North_Text_RestHouse::
 
 SafariZone_North_Text_SecretHouseStillAhead::
     .string "MẸO HUẤN LUYỆN\p"
-    .string "NGÔI NHÀ BÍ MẬT vẫn còn ở phía trước.$"
+    .string "NGÔI NHÀ BÍ MẬT vẫn còn ở\nphía trước.$"
 
 SafariZone_North_Text_Area2::
     .string "KHU VỰC 2$"

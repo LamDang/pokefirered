@@ -1,32 +1,32 @@
 Text_MetronomeTeach::
     .string "Tách-tách-tách!\n"
-    .string "Tôi sẽ dạy cậu một chiêu hay.\p"
-    .string "Dạy nó cho một POKéMON, rồi xem\n"
+    .string "Tôi có chiêu hay cho cậu.\p"
+    .string "Dạy cho POKéMON, rồi xem\n"
     .string "điều thú vị diễn ra nhé!\p"
     .string "Chiêu đó tên là NHỊP.\n"
     .string "Cậu có thích không?$"
 
 Text_MetronomeDeclined::
-    .string "Tôi nói thật, nó vui lắm đấy!$"
+    .string "Thật đấy, vui lắm cơ mà!$"
 
 Text_MetronomeWhichMon::
     .string "Được!\n"
-    .string "Tôi nên dạy POKéMON nào đây?$"
+    .string "Dạy cho POKéMON nào đây?$"
 
 Text_MetronomeTaught::
     .string "Tách-tách-tách!\n"
     .string "Đó là âm thanh của NHỊP.\p"
-    .string "Nó tinh chỉnh não POKéMON để dùng\n"
-    .string "cả những chiêu nó chưa từng biết.$"
+    .string "Nó kích não POKéMON để dùng\n"
+    .string "cả chiêu chưa từng học.$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_HaveYouAFossilForMe::
     .string "Chào cậu!\p"
     .string "Ta là bác sĩ quan trọng.\n"
-    .string "Đúng vậy, rất quan trọng đấy.\p"
-    .string "Ở đây, ta nghiên cứu hóa thạch\n"
-    .string "POKéMON hiếm. Lúc nào cũng nghiên cứu.\p"
+    .string "Đúng vậy, quan trọng lắm.\p"
+    .string "Ta nghiên cứu hóa thạch\n"
+    .string "POKéMON hiếm. Suốt ngày.\p"
     .string "Cậu!\n"
-    .string "Có hóa thạch nào cho ta không?$"
+    .string "Có hóa thạch cho ta không?$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_NoIsTooBad::
     .string "Không à!\n"
@@ -41,7 +41,7 @@ CinnabarIsland_PokemonLab_ExperimentRoom_Text_TakesTimeGoForWalkJP::
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_FossilMonBackToLife::
     .string "Cậu trễ rồi.\n"
     .string "Cậu đi đâu vậy?\p"
-    .string "Hóa thạch của cậu đã sống lại!\n"
+    .string "Hóa thạch cậu sống lại rồi!\n"
     .string "Đúng là {STR_VAR_1} như ta nghĩ!$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_ReceivedMonFromDoctor::
@@ -56,9 +56,9 @@ CinnabarIsland_PokemonLab_ExperimentRoom_Text_ThatFossilIsOfMonMakeItLiveAgain::
     .string "Ồ!\n"
     .string "Đó là {STR_VAR_2}, đúng vậy!\p"
     .string "Đó là hóa thạch của {STR_VAR_1},\n"
-    .string "một POKéMON đã tuyệt chủng rồi!\p"
+    .string "một POKéMON đã tuyệt chủng!\p"
     .string "Máy Hồi Sinh của ta sẽ làm\n"
-    .string "POKéMON đó sống lại lần nữa!$"
+    .string "POKéMON đó sống lại!$"
 
 @ TODO: Resolve text dump error below?
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_HandedFossilToWeirdDoctor::

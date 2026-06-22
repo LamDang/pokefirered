@@ -1,6 +1,6 @@
 SSAnne_2F_Room2_Text_BrooksIntro::
-    .string "Đấu với lớp trẻ giúp ta luôn\n"
-    .string "thấy mình trẻ trung.$"
+    .string "Đấu với lớp trẻ giúp ta\n"
+    .string "luôn thấy mình trẻ trung.$"
 
 SSAnne_2F_Room2_Text_BrooksDefeat::
     .string "Trận hay đấy!\n"

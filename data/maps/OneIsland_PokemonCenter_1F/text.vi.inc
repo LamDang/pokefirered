@@ -4,7 +4,7 @@ OneIsland_PokemonCenter_1F_Text_BillHeyThereCelio::
 
 OneIsland_PokemonCenter_1F_Text_CelioCantBelieveYouCameOut::
     .string "CELIO: LÉO!\n"
-    .string "Không ngờ cậu lại ra tận đây.$"
+    .string "Không ngờ cậu ra tận đây.$"
 
 OneIsland_PokemonCenter_1F_Text_BillHowsYourResearchComing::
     .string "LÉO: Ừ, đương nhiên rồi!\n"
@@ -16,8 +16,8 @@ OneIsland_PokemonCenter_1F_Text_ThisIsMyBuddyCelio::
     .string "Cậu ấy mê máy PC lắm đấy!$"
 
 OneIsland_PokemonCenter_1F_Text_PlayerIsRisingPokemonChamp::
-    .string "CELIO, đây là {PLAYER}, ngôi sao\n"
-    .string "đang vươn tới ngôi VÔ ĐỊCH POKéMON!$"
+    .string "CELIO, đây là {PLAYER}, ứng viên\n"
+    .string "cho ngôi VÔ ĐỊCH POKéMON!$"
 
 OneIsland_PokemonCenter_1F_Text_PlayerIsReigningPokemonChamp::
     .string "CELIO, đây là {PLAYER}, NHÀ VÔ\n"
@@ -25,9 +25,9 @@ OneIsland_PokemonCenter_1F_Text_PlayerIsReigningPokemonChamp::
 
 OneIsland_PokemonCenter_1F_Text_CelioThatsReallyImpressive::
     .string "CELIO: Thật ấn tượng quá.\p"
-    .string "Tớ ngại nói lắm, nhưng tớ chẳng\n"
-    .string "có chút khiếu chiến đấu nào.\p"
-    .string "Dù sao, rất vui được gặp cậu.$"
+    .string "Ngại quá, nhưng tớ chẳng có\n"
+    .string "chút khiếu chiến đấu nào.\p"
+    .string "Dù sao, vui được gặp cậu.$"
 
 OneIsland_PokemonCenter_1F_Text_BillBringMeUpToSpeed::
     .string "LÉO: Nào, kể tớ nghe đi.\n"
@@ -36,8 +36,8 @@ OneIsland_PokemonCenter_1F_Text_BillBringMeUpToSpeed::
 OneIsland_PokemonCenter_1F_Text_CelioPCsCantLinkWithYours::
     .string "CELIO: Chạy ổn, nhưng ở đây\n"
     .string "xa xôi quá.\p"
-    .string "Mấy máy PC trên đảo này không\n"
-    .string "kết nối được với máy của cậu, LÉO.$"
+    .string "Máy PC đảo này không nối\n"
+    .string "được với máy của cậu, LÉO.$"
 
 OneIsland_PokemonCenter_1F_Text_BillLetMeHelpYou::
     .string "LÉO: Ồ, thế à?\n"
@@ -53,13 +53,13 @@ OneIsland_PokemonCenter_1F_Text_CanYouDeliverThisMeteoritePlayer::
     .string "một việc nhé?\p"
     .string "Hòn đảo bên cạnh đảo này\n"
     .string "tên là ĐẢO HAI.\p"
-    .string "Ở đó có một người điều hành\n"
+    .string "Ở đó có người điều hành\n"
     .string "một SÒNG BÀI.\p"
     .string "Anh ta mê đá quý và đá hiếm\n"
     .string "lắm.\p"
     .string "Bọn tớ hay liên lạc, đều là\n"
     .string "dân mê sưu tầm mà.\p"
-    .string "Vậy cậu giao THIÊN THẠCH này\n"
+    .string "Cậu giao THIÊN THẠCH này\n"
     .string "cho anh ấy giúp tớ nhé?$"
 
 OneIsland_PokemonCenter_1F_Text_AcceptedMeteoriteFromBill::
@@ -68,7 +68,7 @@ OneIsland_PokemonCenter_1F_Text_AcceptedMeteoriteFromBill::
 
 OneIsland_PokemonCenter_1F_Text_CelioPleaseTakeThis::
     .string "CELIO: {PLAYER}, nếu cậu định\n"
-    .string "đến ĐẢO HAI, cầm cái này đi.$"
+    .string "đến ĐẢO HAI, cầm thứ này.$"
 
 OneIsland_PokemonCenter_1F_Text_PassLetsYouTravelBetweenIslands::
     .string "Đây là VÉ cho dịch vụ phà\n"
@@ -87,11 +87,11 @@ OneIsland_PokemonCenter_1F_Text_ReceivedTownMap::
 
 OneIsland_PokemonCenter_1F_Text_BillCatchYouLater::
     .string "LÉO: Hẹn gặp lại cậu sau!\n"
-    .string "Cho tớ gửi lời chào anh ấy nhé!$"
+    .string "Chào anh ấy giúp tớ nhé!$"
 
 OneIsland_PokemonCenter_1F_Text_HmmHowAboutLikeThis::
     .string "Hừm…\p"
-    .string "Hay là ta thử làm như thế này…$"
+    .string "Hay là thử làm thế này xem…$"
 
 OneIsland_PokemonCenter_1F_Text_GotPCWorkingStrollAWhileMore::
     .string "Ồ, chào, {PLAYER}!\p"
@@ -99,14 +99,14 @@ OneIsland_PokemonCenter_1F_Text_GotPCWorkingStrollAWhileMore::
     .string "Bọn tớ làm máy PC chạy rồi!\p"
     .string "Tớ còn vài thứ muốn chỉ cho\n"
     .string "CELIO đây.\p"
-    .string "Cậu ra ngoài dạo một lúc nữa\n"
+    .string "Cậu ra ngoài dạo thêm chút\n"
     .string "được không?$"
 
 OneIsland_PokemonCenter_1F_Text_SorryForBeingPoorHost::
-    .string "Tớ xin lỗi đã chiếm quá nhiều\n"
+    .string "Xin lỗi vì đã chiếm nhiều\n"
     .string "thời gian của LÉO.\p"
     .string "Cũng xin lỗi vì đã tiếp đón\n"
-    .string "cậu chẳng ra gì khi cậu ghé.$"
+    .string "cậu chẳng ra gì khi ghé.$"
 
 OneIsland_PokemonCenter_1F_Text_UsualPCServicesUnavailable::
     .string "Các dịch vụ PC thông thường\n"
@@ -120,7 +120,7 @@ OneIsland_PokemonCenter_1F_Text_BillWeGotItDone::
     .string "LÉO: Sao lâu thế?\n"
     .string "Đi chơi vui chứ?\p"
     .string "Bọn tớ làm xong rồi.\n"
-    .string "Các máy PC đã chạy ngon lành!$"
+    .string "Máy PC chạy ngon lành rồi!$"
 
 OneIsland_PokemonCenter_1F_Text_CelioJobWentQuick::
     .string "CELIO: Công việc xong nhanh\n"
@@ -130,7 +130,7 @@ OneIsland_PokemonCenter_1F_Text_CelioJobWentQuick::
 OneIsland_PokemonCenter_1F_Text_BillYouveLearnedALot::
     .string "LÉO: Không, không! Hầu như\n"
     .string "chẳng còn gì để tớ làm cả.\p"
-    .string "CELIO, tớ phải công nhận đấy.\n"
+    .string "CELIO, tớ phải nể cậu thật.\n"
     .string "Cậu học được nhiều lắm.$"
 
 OneIsland_PokemonCenter_1F_Text_CelioOhReallyEhehe::
@@ -145,17 +145,17 @@ OneIsland_PokemonCenter_1F_Text_BillWeShouldHeadBackToKanto::
 
 OneIsland_PokemonCenter_1F_Text_CelioPromiseIllShowYouAroundSometime::
     .string "CELIO: {PLAYER}, tớ thật xin lỗi\n"
-    .string "vì hôm nay để cậu đi một mình.\p"
-    .string "Tớ hứa, lúc nào đó tớ sẽ dẫn cậu\n"
+    .string "vì nay để cậu đi một mình.\p"
+    .string "Tớ hứa, hôm nào sẽ dẫn cậu\n"
     .string "đi khắp mấy hòn đảo này.$"
 
 OneIsland_PokemonCenter_1F_Text_CelioImModifyingMyNetworkMachine::
     .string "CELIO: Chào!\n"
-    .string "Trông cậu lúc nào cũng bận rộn.\p"
+    .string "Trông cậu lúc nào cũng bận.\p"
     .string "Tớ thế nào à?\p"
     .string "Ừm, tớ đang chỉnh sửa Máy\n"
     .string "Mạng của tớ.\p"
-    .string "Khi nào làm xong, tớ mong cậu là\n"
+    .string "Làm xong, tớ mong cậu là\n"
     .string "người đầu tiên dùng nó,\l"
     .string "{PLAYER}.$"
 
@@ -170,9 +170,9 @@ OneIsland_PokemonCenter_1F_Text_CelioCaughtMoreMonMaybeICanBeUseful::
 OneIsland_PokemonCenter_1F_Text_YoullBeTradingFromTrainersFarAway::
     .string "Tớ đang chỉnh Máy Mạng\n"
     .string "ngay lúc này.\p"
-    .string "Tớ đang sửa nó để có thể\n"
-    .string "trao đổi qua khoảng cách xa.\p"
-    .string "Khi xong, cậu sẽ trao đổi được\n"
+    .string "Tớ đang sửa nó để trao đổi\n"
+    .string "được qua khoảng cách xa.\p"
+    .string "Xong rồi, cậu sẽ đổi được\n"
     .string "những POKéMON lạ từ các\l"
     .string "HUẤN LUYỆN VIÊN ở xa.$"
 
@@ -187,12 +187,12 @@ OneIsland_PokemonCenter_1F_Text_NeedsSpecialGemstone::
 OneIsland_PokemonCenter_1F_Text_TryingToFindGem::
     .string "Tớ vừa nghiên cứu vừa cố\n"
     .string "tìm viên đá đó.\p"
-    .string "Kết quả là cả việc tìm kiếm lẫn\n"
-    .string "nghiên cứu đều chẳng tiến triển…\p"
-    .string "Nếu nhờ LÉO, chắc chắn nghiên\n"
+    .string "Rốt cuộc cả tìm kiếm lẫn\n"
+    .string "nghiên cứu đều giậm chân…\p"
+    .string "Nếu nhờ LÉO, chắc nghiên\n"
     .string "cứu của tớ sẽ tiến nhanh.\p"
-    .string "Nhưng lần này, tớ muốn tự mình\n"
-    .string "làm mọi thứ.$"
+    .string "Nhưng lần này, tớ muốn tự\n"
+    .string "mình làm mọi thứ.$"
 
 OneIsland_PokemonCenter_1F_Text_OhThats::
     .string "Ồ!\n"
@@ -206,20 +206,20 @@ OneIsland_PokemonCenter_1F_Text_MayIAskOneMoreFavor::
     .string "Cảm ơn cậu!\n"
     .string "{PLAYER}, cậu thật tuyệt vời.\p"
     .string "… … …  … … …\p"
-    .string "Ừm… Tớ nhờ cậu thêm một việc\n"
+    .string "Ừm… Tớ nhờ cậu thêm việc\n"
     .string "lớn nữa được không?$"
 
 OneIsland_PokemonCenter_1F_Text_PleaseINeedYourHelp::
-    .string "Không… Chẳng có gì kỳ lạ đâu.\n"
+    .string "Không… Chẳng có gì lạ đâu.\n"
     .string "Làm ơn, tớ cần cậu giúp.$"
 
 OneIsland_PokemonCenter_1F_Text_AnotherGemstoneInSeviiIslands::
-    .string "Trong lúc nghiên cứu đá quý,\n"
-    .string "tớ phát hiện một điều quan trọng.\p"
-    .string "Có một viên đá khác tạo thành\n"
-    .string "một cặp với viên HỒNG NGỌC này.\p"
-    .string "Viên đá kia được cho là nằm ở\n"
-    .string "QUẦN ĐẢO SEVII.\p"
+    .string "Khi nghiên cứu đá quý, tớ\n"
+    .string "phát hiện điều quan trọng.\p"
+    .string "Có một viên đá khác kết\n"
+    .string "cặp với HỒNG NGỌC này.\p"
+    .string "Viên đá kia được cho là\n"
+    .string "nằm ở QUẦN ĐẢO SEVII.\p"
     .string "{PLAYER}, làm ơn, tớ cần cậu đi\n"
     .string "tìm viên đá còn lại.\p"
     .string "{PLAYER}, cho tớ mượn VÉ phà và\n"
@@ -238,34 +238,34 @@ OneIsland_PokemonCenter_1F_Text_PassLetYouGetToAllIslands::
     .string "Nó cho cậu tới được tất cả\n"
     .string "các QUẦN ĐẢO SEVII.\p"
     .string "{PLAYER}, làm ơn, không có cậu\n"
-    .string "giúp tớ không làm được đâu.$"
+    .string "giúp, tớ không làm nổi đâu.$"
 
 OneIsland_PokemonCenter_1F_Text_HandedSapphireToCelio::
     .string "{PLAYER} đã đưa viên LAM NGỌC\n"
     .string "cho CELIO.$"
 
 OneIsland_PokemonCenter_1F_Text_ThankYouGiveMeTime::
-    .string "CELIO: Vậy đây là viên đá tạo\n"
-    .string "thành cặp với HỒNG NGỌC…\p"
+    .string "CELIO: Vậy đây là viên kết\n"
+    .string "cặp với HỒNG NGỌC…\p"
     .string "{PLAYER}, cậu đã vất vả lắm\n"
-    .string "mới có được nó, đúng không?\p"
-    .string "Cậu không cần nói đâu. Tớ biết\n"
+    .string "mới có được nó nhỉ?\p"
+    .string "Cậu khỏi cần nói. Tớ biết\n"
     .string "nó chẳng dễ dàng gì.\p"
     .string "Cảm ơn cậu rất nhiều!\p"
-    .string "Giờ đến lượt tớ làm cho cậu!\n"
-    .string "Cho tớ một chút thời gian nhé.$"
+    .string "Giờ đến lượt tớ giúp cậu!\n"
+    .string "Cho tớ chút thời gian nhé.$"
 
 OneIsland_PokemonCenter_1F_Text_OkayThisIsGood::
     .string "Được, thế này là ổn…$"
 
 OneIsland_PokemonCenter_1F_Text_LinkedUpWithLanette::
     .string "Tớ làm được rồi!\n"
-    .string "Tớ kết nối được với LANETTE!$"
+    .string "Tớ kết nối với LANETTE rồi!$"
 
 OneIsland_PokemonCenter_1F_Text_ManagedToLinkWithHoennThankYou::
     .string "{PLAYER}…\n"
     .string "{PLAYER}, tớ làm được rồi!\p"
-    .string "Tớ đã kết nối được với các HUẤN\n"
+    .string "Tớ đã kết nối với các HUẤN\n"
     .string "LUYỆN VIÊN ở vùng HOENN!\p"
     .string "Cuối cùng, Máy Mạng đã hoạt\n"
     .string "động hoàn toàn!\p"
@@ -279,7 +279,7 @@ OneIsland_PokemonCenter_1F_Text_WishYouBestOfLuck::
     .string "Thôi, đừng nói về tớ nữa!\p"
     .string "{PLAYER}, cậu sẽ tiếp tục đi tìm\n"
     .string "những POKéMON lạ chứ?\p"
-    .string "Chúc cậu thật nhiều may mắn!$"
+    .string "Chúc cậu nhiều may mắn nhé!$"
 
 OneIsland_PokemonCenter_1F_Text_CelioHearingRumorsAboutYou::
     .string "CELIO: Chào!\p"
@@ -289,19 +289,19 @@ OneIsland_PokemonCenter_1F_Text_CelioHearingRumorsAboutYou::
 OneIsland_PokemonCenter_1F_Text_BillsFirstMonWasAbra::
     .string "{PLAYER}, cậu thích loại\n"
     .string "POKéMON nào nhất?\p"
-    .string "LÉO là dân cuồng POKéMON, nên\n"
-    .string "cậu ấy thích đủ mọi loại.\p"
-    .string "Nghe nói con đầu tiên cậu ấy\n"
-    .string "bắt là một ABRA.$"
+    .string "LÉO cuồng POKéMON, nên cậu\n"
+    .string "ấy thích đủ mọi loại.\p"
+    .string "Nghe nói con đầu tiên cậu\n"
+    .string "ấy bắt là một ABRA.$"
 
 OneIsland_PokemonCenter_1F_Text_BillsHometownInGoldenrod::
     .string "À này, {PLAYER}, cậu đến từ\n"
     .string "BOURG PALETTE phải không?\p"
-    .string "Tớ nghe nói đó là một nơi yên\n"
-    .string "tĩnh và dễ chịu.\p"
-    .string "Quê LÉO là ĐÔ THỊ DORÉVILLE,\n"
-    .string "nơi gia đình cậu ấy vẫn sống.\p"
-    .string "Nghe nói đó là một thành phố\n"
+    .string "Nghe nói đó là nơi yên tĩnh\n"
+    .string "và dễ chịu.\p"
+    .string "Quê LÉO là DORÉVILLE, nơi\n"
+    .string "gia đình cậu ấy vẫn sống.\p"
+    .string "Nghe nói đó là thành phố\n"
     .string "náo nhiệt, sôi động.\p"
     .string "Lúc nào đó tớ muốn đến đó.$"
 
@@ -318,38 +318,38 @@ OneIsland_PokemonCenter_1F_Text_CameFromPalletDontKnowIt::
     .string "Tớ không biết nơi đó!$"
 
 OneIsland_PokemonCenter_1F_Text_EnormousVolcanoOnIsland::
-    .string "Trên đảo này có một ngọn núi\n"
-    .string "lửa khổng lồ.\p"
+    .string "Trên đảo này có một núi lửa\n"
+    .string "khổng lồ.\p"
     .string "Dạo này nó chưa phun, nên\n"
-    .string "đi bộ leo núi một chuyến nhé?$"
+    .string "đi leo núi một chuyến nhé?$"
 
 OneIsland_PokemonCenter_1F_Text_WishICouldTradeWithBoyfriend::
-    .string "Ước gì tớ trao đổi POKéMON được\n"
+    .string "Ước gì đổi được POKéMON\n"
     .string "với bạn trai ở nơi xa…$"
 
 OneIsland_PokemonCenter_1F_Text_TradedWithFarAwayBoyfriend::
-    .string "Tớ đã trao đổi POKéMON với bạn\n"
+    .string "Tớ đã đổi POKéMON với bạn\n"
     .string "trai ở nơi xa rồi!\p"
-    .string "Mọi người đều nói phải cảm ơn\n"
+    .string "Ai cũng bảo phải cảm ơn\n"
     .string "cậu và CELIO.\p"
     .string "Vậy nên, cảm ơn cậu!$"
 
 OneIsland_PokemonCenter_1F_Text_MachineUnderAdjustment::
     .string "Máy Mạng\n"
     .string "Mức Kết Nối 0\p"
-    .string "…Hệ thống Lưu trữ POKéMON đang\n"
-    .string "được điều chỉnh…$"
+    .string "…Hệ thống Lưu trữ POKéMON\n"
+    .string "đang được điều chỉnh…$"
 
 OneIsland_PokemonCenter_1F_Text_MachineLinkedWithKanto::
     .string "Máy Mạng\n"
     .string "Mức Kết Nối 1\p"
-    .string "Đã thiết lập kết nối với vùng\n"
+    .string "Đã kết nối với vùng\n"
     .string "KANTO.$"
 
 OneIsland_PokemonCenter_1F_Text_MachineLinkedWithKantoAndHoenn::
     .string "Máy Mạng\n"
     .string "Mức Kết Nối 2\p"
-    .string "Đã thiết lập kết nối với vùng\n"
+    .string "Đã kết nối với vùng\n"
     .string "KANTO và HOENN.$"
 
 OneIsland_PokemonCenter_1F_Text_ObtainedTriPass::

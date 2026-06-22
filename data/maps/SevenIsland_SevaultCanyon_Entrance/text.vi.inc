@@ -1,6 +1,6 @@
 SevenIsland_SevaultCanyon_Entrance_Text_MiahIntro::
     .string "Kyahaha!\n"
-    .string "Tớ sẽ búng bay cậu dễ như chơi!$"
+    .string "Tớ sẽ hất cậu bay đi dễ ợt!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MiahDefeat::
     .string "Hứ!\n"
@@ -9,7 +9,7 @@ SevenIsland_SevaultCanyon_Entrance_Text_MiahDefeat::
 SevenIsland_SevaultCanyon_Entrance_Text_MiahPostBattle::
     .string "Gì cơ?\n"
     .string "Tớ không như vẻ ngoài sao?\p"
-    .string "Hề, đó là một phần chiến thuật!$"
+    .string "Hề, đó là chiến lược đấy!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MasonIntro::
     .string "Chào nhé!\n"
@@ -17,7 +17,7 @@ SevenIsland_SevaultCanyon_Entrance_Text_MasonIntro::
 
 SevenIsland_SevaultCanyon_Entrance_Text_MasonDefeat::
     .string "Ồ, vậy cậu không phải fan…\p"
-    .string "Thôi, tớ đổi được điều đó mà.\n"
+    .string "Để tớ thay đổi điều đó nhé.\n"
     .string "Để tớ hát cho cậu nghe!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MasonPostBattle::
@@ -27,19 +27,19 @@ SevenIsland_SevaultCanyon_Entrance_Text_MasonPostBattle::
 
 SevenIsland_SevaultCanyon_Entrance_Text_NicolasIntro::
     .string "Đảo này rộng quá đỗi…\n"
-    .string "Tuần tra nơi này chẳng dễ chút nào.$"
+    .string "Tuần tra nơi này khó lắm.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_NicolasDefeat::
     .string "Ờ-hữm…$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_NicolasPostBattle::
-    .string "Mấy huấn luyện viên từ phố như cậu,\n"
-    .string "đúng là rất cứng cựa.\p"
+    .string "Dân thành phố như cậu,\n"
+    .string "đúng là cứng cựa thật.\p"
     .string "Cậu sẽ tới THÁP chứ,\n"
     .string "phải không?$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MadelineIntro::
-    .string "Tôi trừng phạt kẻ ngược đãi\n"
+    .string "Tôi trừng trị kẻ ngược đãi\n"
     .string "POKéMON!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MadelineDefeat::
@@ -48,36 +48,36 @@ SevenIsland_SevaultCanyon_Entrance_Text_MadelineDefeat::
 
 SevenIsland_SevaultCanyon_Entrance_Text_MadelinePostBattle::
     .string "Nếu cậu đối xử tử tế với\n"
-    .string "POKéMON, chúng sẽ hiểu thôi.$"
+    .string "POKéMON, chúng sẽ hiểu mà.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_EveIntro::
-    .string "EVE: Tớ sẽ bắt cặp với JON và\n"
-    .string "đánh cùng nhau.$"
+    .string "EVE: Tớ sẽ bắt cặp với JON,\n"
+    .string "đấu cùng nhau.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_EveDefeat::
-    .string "EVE: Tớ với JON, bọn tớ thua rồi.\n"
+    .string "EVE: Tớ với JON thua rồi.\n"
     .string "Ê hê hê.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_EvePostBattle::
-    .string "EVE: Tớ sẽ cố gắng hơn nữa cùng\n"
-    .string "JON.$"
+    .string "EVE: Tớ sẽ cố gắng hơn nữa\n"
+    .string "cùng JON.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_EveNotEnoughMons::
-    .string "EVE: Tớ muốn bắt cặp với JON\n"
+    .string "EVE: Tớ muốn cặp với JON\n"
     .string "khi đấu với cậu.\p"
-    .string "Quay lại với hai POKéMON nhé?$"
+    .string "Mang hai POKéMON lại nhé?$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_JonIntro::
     .string "JON: Khi ở bên EVE, tớ thấy\n"
-    .string "như bọn tớ chẳng bao giờ thua.$"
+    .string "như bọn tớ không thể thua.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_JonDefeat::
     .string "JON: Khi ở bên EVE,\n"
-    .string "tớ chẳng cảm thấy mình đã thua!$"
+    .string "tớ không thấy mình đã thua!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_JonPostBattle::
     .string "JON: Khi ở bên EVE, tớ thấy\n"
-    .string "lâng lâng dù thắng hay thua.\p"
+    .string "lâng lâng dù thắng hay bại.\p"
     .string "Thật kỳ diệu!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_JonNotEnoughMons::
@@ -88,5 +88,5 @@ SevenIsland_SevaultCanyon_Entrance_Text_JonNotEnoughMons::
 
 SevenIsland_SevaultCanyon_Entrance_Text_RouteSign::
     .string "LỐI VÀO HẺM NÚI SEVAULT\p"
-    .string "Đề nghị các huấn luyện viên không làm\n"
-    .string "hư hại cây cối trong HẺM NÚI.$"
+    .string "Đề nghị HLV không phá hại\n"
+    .string "cây cối trong HẺM NÚI.$"

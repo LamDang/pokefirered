@@ -1,7 +1,8 @@
 CeladonCity_Text_GotMyKoffingInCinnabar::
-    .string "Tôi bắt SMOGO ở CRAMOIS'ÎLE.\p"
-    .string "Nó thường dễ chịu, nhưng phun\n"
-    .string "độc khi tức giận.$"
+    .string "Tôi bắt SMOGO này\n"
+    .string "ở CRAMOIS’ÎLE.\p"
+    .string "Thường nó hiền, nhưng nổi\n"
+    .string "giận thì phun độc.$"
 
 CeladonCity_Text_GymIsGreatFullOfWomen::
     .string "Hề hề! GYM này tuyệt lắm!\n"
@@ -15,14 +16,14 @@ CeladonCity_Text_GameCornerIsBadForCitysImage::
 
 CeladonCity_Text_BlewItAllAtSlots::
     .string "Hu hu…\n"
-    .string "Tôi nướng hết vào máy đánh bạc!\p"
+    .string "Tôi nướng sạch vào slot!\p"
     .string "Lẽ ra tôi nên đổi XU\n"
     .string "lấy phần thưởng mới phải!$"
 
 CeladonCity_Text_MyTrustedPalPoliwrath::
-    .string "Đây là bạn thân của tôi, TARTARD.\p"
+    .string "TARTARD là bạn thân tôi.\p"
     .string "Nó tiến hóa từ TÊTARTE khi\n"
-    .string "tôi dùng NƯỚC STONE.$"
+    .string "tôi dùng ĐÁ NƯỚC.$"
 
 CeladonCity_Text_Poliwrath::
     .string "TARTARD: Ộp ộp ộp!$"
@@ -32,12 +33,12 @@ CeladonCity_Text_GetLostOrIllPunchYou::
     .string "Biến đi, không tôi đấm cho.$"
 
 CeladonCity_Text_KeepOutOfTeamRocketsWay::
-    .string "Đừng cản đường TEAM ROCKET!$"
+    .string "Tránh đường TEAM ROCKET!$"
 
 CeladonCity_Text_ExplainXAccuracyDireHit::
     .string "MẸO HUẤN LUYỆN\p"
-    .string "X ACCURACY tăng độ chính xác\n"
-    .string "của các đòn đánh.\p"
+    .string "X ACCURACY tăng độ chính\n"
+    .string "xác cho đòn đánh.\p"
     .string "DIRE HIT tăng khả năng\n"
     .string "tung đòn chí mạng.\p"
     .string "Mua vật phẩm tại\n"
@@ -48,9 +49,9 @@ CeladonCity_Text_CitySign::
     .string "Thành Phố Giấc Mơ Cầu Vồng$"
 
 CeladonCity_Text_GymSign::
-    .string "POKéMON PHÒNG GYM CÉLADOPOLE\n"
+    .string "PHÒNG GYM CÉLADOPOLE\n"
     .string "THỦ LĨNH: ERIKA\l"
-    .string "Nàng Công Chúa Yêu Thiên Nhiên!$"
+    .string "Công Chúa Yêu Thiên Nhiên!$"
 
 CeladonCity_Text_MansionSign::
     .string "BIỆT THỰ CÉLADOPOLE$"
@@ -81,16 +82,16 @@ CeladonCity_Text_ScaldedTongueOnTea::
     .string "Bà cụ tử tế trong BIỆT THỰ\n"
     .string "cho tôi ít TRÀ.\p"
     .string "Nhưng nó nóng bỏng!\n"
-    .string "Phải để nguội mới uống được.$"
+    .string "Để nguội mới uống được.$"
 
 Text_SoftboiledTeach::
     .string "Chào cháu!\p"
-    .string "Bác thấy cháu quanh đây, nhưng\n"
+    .string "Bác thấy cháu quanh đây mà\n"
     .string "chưa có dịp trò chuyện.\p"
     .string "Chắc là may mắn đã đưa\n"
     .string "chúng ta gặp nhau rồi.\p"
-    .string "Bác muốn ăn mừng bằng cách dạy\n"
-    .string "cháu chiêu HỒI MÁU.$"
+    .string "Để ăn mừng, bác sẽ dạy cháu\n"
+    .string "chiêu HỒI MÁU.$"
 
 Text_SoftboiledDeclined::
     .string "Bác sẽ luôn để mắt\n"

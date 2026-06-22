@@ -125,8 +125,8 @@ gNameChoice_Suzi::
     .string "SUZI$"
 
 gControlsGuide_Text_Intro::
-    .string "Các nút bấm sẽ được giải thích theo\n"
-    .string "thứ tự mức độ quan trọng.$"
+    .string "Các nút được giải thích\n"
+    .string "theo thứ tự quan trọng.$"
 
 gControlsGuide_Text_DPad::
     .string "Di chuyển nhân vật chính.\n"
@@ -134,11 +134,11 @@ gControlsGuide_Text_DPad::
     .string "dữ liệu khác nhau.$"
 
 gControlsGuide_Text_AButton::
-    .string "Dùng để xác nhận lựa chọn, kiểm tra\n"
-    .string "đồ vật, trò chuyện và cuộn chữ.$"
+    .string "Dùng để xác nhận, kiểm tra\n"
+    .string "đồ vật, nói chuyện và đọc.$"
 
 gControlsGuide_Text_BButton::
-    .string "Dùng để thoát, hủy lựa chọn,\n"
+    .string "Dùng để thoát, hủy lựa chọn\n"
     .string "và hủy chế độ.$"
 
 gControlsGuide_Text_StartButton::
@@ -146,42 +146,43 @@ gControlsGuide_Text_StartButton::
     .string "MENU.$"
 
 gControlsGuide_Text_SelectButton::
-    .string "Dùng để dời vật phẩm và dùng\n"
+    .string "Dùng để dời và sử dụng\n"
     .string "vật phẩm đã đăng ký.$"
 
 gControlsGuide_Text_LRButtons::
-    .string "Nếu bạn cần trợ giúp khi chơi\n"
-    .string "hoặc cách làm các thứ,\n"
+    .string "Nếu cần trợ giúp khi chơi\n"
+    .string "hoặc cách làm các việc,\n"
     .string "hãy nhấn nút L hoặc R.$"
 
 gOakSpeech_Text_AskPlayerGender::
-    .string "Giờ cho ta biết. Cháu là con trai?\n"
-    .string "Hay cháu là con gái?$"
+    .string "Giờ nói ta biết. Cháu là\n"
+    .string "con trai hay con gái?$"
 
 gPikachuIntro_Text_Page1::
     .string "Trong thế giới mà bạn sắp\n"
-    .string "bước vào, bạn sẽ khởi đầu một\n"
-    .string "cuộc phiêu lưu lớn với vai trò người hùng.\n"
+    .string "bước vào, bạn sẽ bắt đầu\n"
+    .string "một cuộc phiêu lưu lớn với\n"
+    .string "vai trò người hùng.\n"
     .string "\n"
-    .string "Hãy nói chuyện với mọi người và xem xét\n"
-    .string "mọi thứ ở bất cứ đâu, dù là thị trấn,\n"
-    .string "đường sá hay hang động. Thu thập thông tin\n"
-    .string "và manh mối từ mọi nguồn.$"
+    .string "Hãy trò chuyện với người\n"
+    .string "và xem mọi thứ khắp nơi,\n"
+    .string "dù là thị trấn hay hang.\n"
+    .string "Hãy thu thập tin từ mọi nơi.$"
 
 gPikachuIntro_Text_Page2::
-    .string "Lối đi mới sẽ mở ra khi bạn giúp đỡ\n"
-    .string "những người gặp khó khăn, vượt qua\n"
-    .string "thử thách và giải các bí ẩn.\n"
+    .string "Lối đi mới sẽ mở ra khi bạn\n"
+    .string "giúp người gặp khó, vượt\n"
+    .string "thử thách và giải bí ẩn.\n"
     .string "\n"
-    .string "Đôi khi, bạn sẽ bị người khác thách đấu\n"
-    .string "và bị sinh vật hoang dã tấn công.\n"
-    .string "Hãy can đảm và tiến lên.$"
+    .string "Đôi khi bạn sẽ bị kẻ khác\n"
+    .string "thách đấu, và bị thú hoang\n"
+    .string "tấn công. Hãy luôn can đảm.$"
 
 gPikachuIntro_Text_Page3::
-    .string "Qua cuộc phiêu lưu, chúng tôi mong\n"
-    .string "rằng bạn sẽ giao lưu với đủ loại\n"
-    .string "người và trưởng thành hơn về bản thân.\n"
-    .string "Đó là mục tiêu lớn nhất của chúng tôi.\n"
+    .string "Qua phiêu lưu, chúng tôi\n"
+    .string "mong bạn sẽ gặp gỡ đủ loại\n"
+    .string "người và dần trưởng thành.\n"
+    .string "Đó là điều tôi mong nhất.\n"
     .string "\n"
     .string "Hãy nhấn nút A, và để cuộc\n"
     .string "phiêu lưu của bạn bắt đầu!$"
@@ -189,7 +190,8 @@ gPikachuIntro_Text_Page3::
 gOakSpeech_Text_WelcomeToTheWorld::
     .string "Xin chào cháu!\n"
     .string "Rất vui được gặp cháu!\p"
-    .string "Chào mừng đến thế giới POKéMON!\p"
+    .string "Chào mừng đến với\n"
+    .string "thế giới POKéMON!\p"
     .string "Ta tên là CHEN.\p"
     .string "Mọi người thân mật gọi ta\n"
     .string "là GIÁO SƯ POKéMON.\p$"
@@ -198,21 +200,23 @@ gOakSpeech_Text_ThisWorld::
     .string "Thế giới này…$"
 
 gOakSpeech_Text_IsInhabitedFarAndWide::
-    .string "…có khắp nơi sinh sống bởi những\n"
-    .string "sinh vật gọi là POKéMON.\p$"
+    .string "…là nơi muôn loài sinh sống\n"
+    .string "khắp chốn, gọi là POKéMON.\p$"
 
 gOakSpeech_Text_IStudyPokemon::
-    .string "Với một số người, POKéMON là thú cưng.\n"
-    .string "Người khác dùng chúng để chiến đấu.\p"
+    .string "Với người này, POKéMON\n"
+    .string "là thú cưng.\p"
+    .string "Người khác cho chúng đấu.\p"
     .string "Còn ta thì…\p"
-    .string "Ta nghiên cứu POKéMON như một nghề.\p$"
+    .string "Ta nghiên cứu POKéMON\n"
+    .string "như một nghề.\p$"
 
 gOakSpeech_Text_TellMeALittleAboutYourself::
-    .string "Nhưng trước hết, hãy kể ta nghe đôi\n"
-    .string "chút về cháu.\p$"
+    .string "Nhưng trước tiên, hãy kể\n"
+    .string "ta nghe đôi chút về cháu.\p$"
 
 gOakSpeech_Text_YourNameWhatIsIt::
-    .string "Bắt đầu với tên của cháu nhé.\n"
+    .string "Bắt đầu từ tên cháu nhé.\n"
     .string "Tên cháu là gì?\p$"
 
 gOakSpeech_Text_SoYourNameIsPlayer::
@@ -221,23 +225,24 @@ gOakSpeech_Text_SoYourNameIsPlayer::
 
 gOakSpeech_Text_WhatWasHisName::
     .string "Đây là cháu trai của ta.\p"
-    .string "Nó là kỳ phùng địch thủ của cháu từ khi\n"
-    .string "cả hai còn là trẻ con.\p"
+    .string "Nó là đối thủ của cháu\n"
+    .string "từ khi cả hai còn bé tí.\p"
     .string "…Ờm, tên nó là gì nhỉ?$"
 
 gOakSpeech_Text_YourRivalsNameWhatWasIt::
-    .string "Tên của địch thủ của cháu, là gì nhỉ?$"
+    .string "Tên đối thủ cháu là gì nhỉ?$"
 
 gOakSpeech_Text_ConfirmRivalName::
     .string "…Ờ, có phải là {RIVAL} không?$"
 
 gOakSpeech_Text_RememberRivalsName::
-    .string "Đúng rồi! Giờ ta nhớ ra rồi!\n"
+    .string "Đúng rồi! Ta nhớ ra rồi!\n"
     .string "Tên nó là {RIVAL}!\p$"
 
 gOakSpeech_Text_LetsGo::
     .string "{PLAYER}!\p"
-    .string "Huyền thoại POKéMON của riêng cháu\n"
-    .string "sắp mở ra rồi!\p"
-    .string "Một thế giới của ước mơ và phiêu lưu\n"
-    .string "cùng POKéMON đang chờ! Đi thôi!$"
+    .string "Huyền thoại POKéMON của\n"
+    .string "riêng cháu sắp mở ra rồi!\p"
+    .string "Một thế giới mơ ước\n"
+    .string "và phiêu lưu cùng POKéMON\l"
+    .string "đang chờ! Lên đường thôi!$"

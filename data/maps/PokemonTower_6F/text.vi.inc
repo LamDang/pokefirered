@@ -6,7 +6,7 @@ PokemonTower_6F_Text_AngelicaDefeat::
     .string "Hự!$"
 
 PokemonTower_6F_Text_AngelicaPostBattle::
-    .string "Ta thấy thiếu máu và yếu quá…$"
+    .string "Ta thấy thiếu máu, yếu quá…$"
 
 PokemonTower_6F_Text_EmiliaIntro::
     .string "Urff…\n"
@@ -38,5 +38,5 @@ PokemonTower_6F_Text_GhostWasCubonesMother::
     .string "của mẹ OSSELAIT!$"
 
 PokemonTower_6F_Text_MothersSpiritWasCalmed::
-    .string "Linh hồn người mẹ đã yên nghỉ.\p"
+    .string "Linh hồn mẹ đã yên nghỉ.\p"
     .string "Nó đã đi về cõi vĩnh hằng…$"

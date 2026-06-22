@@ -1,32 +1,32 @@
 CeladonCity_DepartmentStore_3F_Text_OTStandsForOriginalTrainer::
-    .string "POKéMON bắt được sẽ được đăng ký\n"
-    .string "với một số ID và OT.\p"
-    .string "OT nghĩa là “HUẤN LUYỆN VIÊN gốc” -\n"
-    .string "Huấn luyện viên đầu tiên đã bắt được nó.$"
+    .string "POKéMON bắt được sẽ ghi\n"
+    .string "kèm số ID và OT.\p"
+    .string "OT nghĩa là “HLV gốc” -\n"
+    .string "người đầu tiên bắt được nó.$"
 
 CeladonCity_DepartmentStore_3F_Text_BuddyTradingKangaskhanForHaunter::
     .string "Tuyệt!\p"
-    .string "Bạn tớ sắp đổi cho tớ con\n"
-    .string "KANGOUREX lấy con SPECTRUM của tớ!$"
+    .string "Bạn tớ sắp đổi KANGOUREX\n"
+    .string "lấy con SPECTRUM của tớ!$"
 
 CeladonCity_DepartmentStore_3F_Text_HaunterEvolvedOnTrade::
     .string "Cố lên nào, SPECTRUM!\p"
     .string "Tớ mê SPECTRUM lắm!\n"
     .string "Tớ sưu tầm chúng đó!\p"
     .string "Hả?\p"
-    .string "SPECTRUM đã biến thành một POKéMON\n"
+    .string "SPECTRUM hóa thành POKéMON\n"
     .string "khác trong lúc trao đổi!$"
 
 CeladonCity_DepartmentStore_3F_Text_CanIdentifyTradeMonsByID::
-    .string "Bạn có thể nhận biết POKéMON đổi\n"
-    .string "được qua số ID của chúng.$"
+    .string "Bạn có thể nhận ra POKéMON\n"
+    .string "đổi được qua số ID của nó.$"
 
 CeladonCity_DepartmentStore_3F_Text_ItsSuperNES::
     .string "Đây là máy Super NES.$"
 
 CeladonCity_DepartmentStore_3F_Text_AnRPG::
     .string "Một game nhập vai!\n"
-    .string "Không có thời gian chơi đâu!$"
+    .string "Không có thời giờ chơi đâu!$"
 
 CeladonCity_DepartmentStore_3F_Text_SportsGame::
     .string "Một game thể thao!\n"
@@ -50,21 +50,21 @@ CeladonCity_DepartmentStore_3F_Text_RedGreenBothArePokemon::
 Text_CounterTeach::
     .string "Ồ, chào!\n"
     .string "Tớ chơi xong POKéMON rồi.\p"
-    .string "Cậu chưa xong à? Hay là để tớ\n"
-    .string "dạy cậu một chiêu hay nhé?\p"
+    .string "Cậu chưa xong à? Để tớ dạy\n"
+    .string "cậu một chiêu hay nhé?\p"
     .string "Chiêu tớ định dạy là\n"
     .string "PHẢN ĐÒN.\p"
-    .string "Không phải cái quầy tớ đang tựa\n"
-    .string "đâu nhé!$"
+    .string "Không phải cái quầy tớ đang\n"
+    .string "tựa đâu nhé!$"
 
 Text_CounterDeclined::
-    .string "Cậu không quan tâm à? Đổi ý thì\n"
-    .string "cứ đến gặp tớ nhé.$"
+    .string "Cậu không thích à? Đổi ý\n"
+    .string "thì cứ đến gặp tớ nhé.$"
 
 Text_CounterWhichMon::
-    .string "Tớ nên dạy PHẢN ĐÒN cho POKéMON\n"
-    .string "nào đây?$"
+    .string "Tớ nên dạy PHẢN ĐÒN cho\n"
+    .string "POKéMON nào đây?$"
 
 Text_CounterTaught::
-    .string "Cậu có dùng chiêu PHẢN ĐÒN tớ dạy\n"
-    .string "cho POKéMON của cậu không?$"
+    .string "Cậu có dùng chiêu PHẢN ĐÒN\n"
+    .string "tớ dạy cho POKéMON không?$"

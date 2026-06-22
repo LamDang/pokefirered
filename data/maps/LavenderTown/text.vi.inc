@@ -7,19 +7,20 @@ LavenderTown_Text_SoThereAreBelievers::
 
 LavenderTown_Text_JustImaginingWhiteHand::
     .string "Haha, chắc là không rồi.\p"
-    .string "Bàn tay trắng trên vai bạn đó…\n"
-    .string "Chỉ là tôi tưởng tượng thôi.$"
+    .string "Bàn tay trắng trên vai bạn…\n"
+    .string "Tôi chỉ tưởng tượng thôi.$"
 
 LavenderTown_Text_TownKnownAsMonGraveSite::
-    .string "Thị trấn này nổi tiếng là nơi\n"
-    .string "an nghỉ của POKéMON.\p"
-    .string "Lễ tưởng niệm được tổ chức ở\n"
-    .string "THÁP POKéMON.$"
+    .string "Thị trấn này nổi tiếng là\n"
+    .string "nơi an nghỉ của POKéMON.\p"
+    .string "Lễ tưởng niệm được tổ chức\n"
+    .string "tại TOUR POKéMON.$"
 
 LavenderTown_Text_GhostsAppearedInTower::
-    .string "Ma đã xuất hiện ở THÁP POKéMON.\p"
-    .string "Tôi nghĩ đó là hồn của những\n"
-    .string "POKéMON bị bọn ROCKET giết hại.$"
+    .string "Ma đã xuất hiện\n"
+    .string "ở TOUR POKéMON.\p"
+    .string "Tôi nghĩ đó là hồn POKéMON\n"
+    .string "bị bọn ROCKET sát hại.$"
 
 LavenderTown_Text_TownSign::
     .string "LAVANVILLE\n"

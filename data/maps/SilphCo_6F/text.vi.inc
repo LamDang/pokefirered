@@ -14,7 +14,7 @@ SilphCo_6F_Text_WeGotEngaged::
     .string "Hêhê!$"
 
 SilphCo_6F_Text_ThatManIsSuchACoward::
-    .string "Người đàn ông bên cạnh tôi…\n"
+    .string "Gã đàn ông bên cạnh tôi…\n"
     .string "Anh ấy nhát gan lắm!$"
 
 SilphCo_6F_Text_NeedsMeToLookAfterHim::
@@ -22,16 +22,16 @@ SilphCo_6F_Text_NeedsMeToLookAfterHim::
     .string "người như tôi chăm sóc.$"
 
 SilphCo_6F_Text_RocketsTryingToConquerWorld::
-    .string "TEAM ROCKET đang định thống trị\n"
-    .string "thế giới bằng POKéMON.$"
+    .string "TEAM ROCKET muốn dùng\n"
+    .string "POKéMON thống trị thế giới.$"
 
 SilphCo_6F_Text_RocketsRanAwayBecauseOfYou::
-    .string "TEAM ROCKET đã bỏ chạy, tất cả\n"
+    .string "TEAM ROCKET đã bỏ chạy, đều\n"
     .string "là nhờ có cậu đấy!$"
 
 SilphCo_6F_Text_TargetedSilphForOurMonProducts::
-    .string "Chắc chúng nhắm vào SILPH vì\n"
-    .string "các sản phẩm POKéMON của ta.$"
+    .string "Chắc chúng nhắm SILPH vì\n"
+    .string "sản phẩm POKéMON của ta.$"
 
 SilphCo_6F_Text_ComeWorkForSilphWhenYoureOlder::
     .string "Lớn lên hãy đến làm cho\n"
@@ -53,24 +53,24 @@ SilphCo_6F_Text_TaylorIntro::
     .string "Đáng đời lão vì đã tống tôi\n"
     .string "đi CHI NHÁNH TIKSI!\p"
     .string "Chính vì thế mà TEAM ROCKET\n"
-    .string "săn lùng bọn tôi, chắc chắn đó!$"
+    .string "săn lùng bọn tôi, chắc đó!$"
 
 SilphCo_6F_Text_TaylorDefeat::
     .string "Trời ạ!$"
 
 SilphCo_6F_Text_TaylorPostBattle::
     .string "CHI NHÁNH TIKSI à?\n"
-    .string "Nó ở vùng đất hoang nước Nga!$"
+    .string "Nó ở vùng đất hoang Nga!$"
 
 SilphCo_6F_Text_Grunt2Intro::
-    .string "Mày dám phản TEAM ROCKET sao?$"
+    .string "Mày dám phản TEAM ROCKET?$"
 
 SilphCo_6F_Text_Grunt2Defeat::
     .string "Đồ phản bội!$"
 
 SilphCo_6F_Text_Grunt2PostBattle::
-    .string "Nếu mày bênh vực công lý, thì\n"
-    .string "mày phản bội bọn xấu chúng tao!$"
+    .string "Mày theo công lý, tức là\n"
+    .string "phản bội bọn xấu chúng tao!$"
 
 SilphCo_6F_Text_FloorSign::
     .string "TRỤ SỞ CHÍNH SILPH SARL\n"

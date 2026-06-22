@@ -1,7 +1,7 @@
 Route7_EastEntrance_Text_ThirstyOnGuardDuty::
-    .string "Tôi đang làm nhiệm vụ canh gác.\n"
+    .string "Tôi đang làm nhiệm vụ gác.\n"
     .string "Chà, nhưng mà khát quá đi!\p"
-    .string "Ồ, khoan đã, đường đang bị đóng.$"
+    .string "Ồ khoan, đường đóng rồi đó.$"
 
 Route7_EastEntrance_Text_ThatTeaLooksTasty::
     .string "Ồ, ly TRÀ đó…\n"
@@ -14,7 +14,7 @@ Route7_EastEntrance_Text_ThanksIllShareTeaWithGuards::
     .string "Ực, ực…\l"
     .string "… …\l"
     .string "Ực…\l"
-    .string "Nếu cậu muốn đến SAFFRANIA\l"
+    .string "Nếu cậu muốn đến SAFRANIA\l"
     .string "…\l"
     .string "… …\l"
     .string "Cậu có thể đi qua đây.\p"

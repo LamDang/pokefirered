@@ -30,7 +30,7 @@ Trade_Text_WellIfYouDontWantTo::
 Trade_Text_ThisIsntMon::
 	.string "Hửm?\n"
 	.string "Đây không phải {STR_VAR_1}.\p"
-	.string "Có rồi thì nhớ tới mình nhé.$"
+	.string "Có rồi thì nhớ mình nhé.$"
 
 Trade_Text_Thanks::
 	.string "Cảm ơn nhé!$"
@@ -50,7 +50,7 @@ Trade_Text_ThatsTooBad::
 
 Trade_Text_ThisIsNoMon::
 	.string "…Đây đâu phải {STR_VAR_1}.\p"
-	.string "Có rồi thì đổi với mình nhé.$"
+	.string "Có thì đổi cho mình nhé.$"
 
 Trade_Text_ThanksYoureAPal::
 	.string "Cảm ơn, cậu tốt quá!$"

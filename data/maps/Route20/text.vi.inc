@@ -1,17 +1,17 @@
 Route20_Text_BarryIntro::
     .string "Nước ở đây khá nông.\n"
-    .string "Có nhiều người đang bơi lắm.$"
+    .string "Nhiều người đang bơi lắm.$"
 
 Route20_Text_BarryDefeat::
     .string "Tõm!$"
 
 Route20_Text_BarryPostBattle::
-    .string "Ước gì tôi cưỡi được POKéMON.\n"
-    .string "Cá là cậu chẳng mệt chút nào.$"
+    .string "Ước gì cưỡi được POKéMON.\n"
+    .string "Hẳn cậu chẳng mệt gì.$"
 
 Route20_Text_ShirleyIntro::
-    .string "SEAFOAM là chốn nghỉ yên tĩnh.\n"
-    .string "Tôi đang đi nghỉ ở đây.$"
+    .string "ÉCUME là chốn nghỉ yên ả.\n"
+    .string "Tôi đang nghỉ mát ở đây.$"
 
 Route20_Text_ShirleyDefeat::
     .string "Thôi đi!$"
@@ -22,7 +22,7 @@ Route20_Text_ShirleyPostBattle::
 
 Route20_Text_TiffanyIntro::
     .string "Tôi thích nổi cùng đàn cá\n"
-    .string "giữa những con sóng nơi đây.$"
+    .string "giữa sóng nước nơi đây.$"
 
 Route20_Text_TiffanyDefeat::
     .string "Á đau!$"
@@ -37,11 +37,12 @@ Route20_Text_IreneDefeat::
     .string "Chẳng nương tay gì cả!$"
 
 Route20_Text_IrenePostBattle::
-    .string "Xa xưa, SEAFOAM từng là một\n"
+    .string "Xa xưa, ÉCUME từng là một\n"
     .string "hòn đảo duy nhất.$"
 
 Route20_Text_DeanIntro::
-    .string "Ngắm cơ bắp cuồn cuộn của tôi đi!$"
+    .string "Ngắm cơ bắp cuồn cuộn\n"
+    .string "của tôi đi!$"
 
 Route20_Text_DeanDefeat::
     .string "Yếu ớt quá!$"
@@ -59,46 +60,49 @@ Route20_Text_DarrinDefeat::
     .string "Bị bắn trúng rồi!$"
 
 Route20_Text_DarrinPostBattle::
-    .string "Cưỡi POKéMON trông vui thật đấy!$"
+    .string "Cưỡi POKéMON trông vui\n"
+    .string "thật đấy!$"
 
 Route20_Text_RogerIntro::
-    .string "Tôi cưỡi POKéMON chim đến đây.$"
+    .string "Tôi cưỡi POKéMON chim\n"
+    .string "đến đây.$"
 
 Route20_Text_RogerDefeat::
     .string "Ôi không!\n"
     .string "Giờ tôi phải làm sao đây?$"
 
 Route20_Text_RogerPostBattle::
-    .string "Lũ chim của tôi kiệt sức rồi.\n"
-    .string "Chúng không BAY tôi về được!$"
+    .string "Lũ chim của tôi kiệt sức.\n"
+    .string "Không BAY tôi về được nữa!$"
 
 Route20_Text_NoraIntro::
-    .string "Bạn trai tặng tôi ngọc trai to.$"
+    .string "Bạn trai tặng tôi\n"
+    .string "viên ngọc trai to.$"
 
 Route20_Text_NoraDefeat::
-    .string "Ôi không!\n"
-    .string "Ngọc trai của tôi ở trong đó!$"
+    .string "Ôi không! Ngọc trai\n"
+    .string "của tôi ở trong đó!$"
 
 Route20_Text_NoraPostBattle::
-    .string "Ngọc trai có lớn thêm khi nằm\n"
-    .string "trong CRUSTABRI không nhỉ?$"
+    .string "Ngọc trai trong CRUSTABRI\n"
+    .string "có lớn thêm không nhỉ?$"
 
 Route20_Text_MissyIntro::
-    .string "Tôi bơi từ CRAMOIS'ÎLE đến.\n"
+    .string "Tôi bơi từ CRAMOIS’ÎLE đến.\n"
     .string "Nói thật, chẳng dễ chút nào.$"
 
 Route20_Text_MissyDefeat::
     .string "Tôi thất vọng quá!$"
 
 Route20_Text_MissyPostBattle::
-    .string "POKéMON đã chiếm một biệt thự\n"
-    .string "bỏ hoang ở CRAMOIS'ÎLE.\p"
+    .string "POKéMON đã chiếm một biệt\n"
+    .string "thự bỏ hoang ở CRAMOIS’ÎLE.\p"
     .string "Giờ người ta gọi nó là\n"
     .string "MANOIR POKéMON.$"
 
 Route20_Text_MelissaIntro::
-    .string "CRAMOIS'ÎLE ở phía tây có một LAB\n"
-    .string "dành cho POKéMON.\p"
+    .string "CRAMOIS’ÎLE phía tây có một\n"
+    .string "LAB dành cho POKéMON.\p"
     .string "Bố tôi làm việc ở đó.$"
 
 Route20_Text_MelissaDefeat::
@@ -106,15 +110,16 @@ Route20_Text_MelissaDefeat::
     .string "Cậu phải chờ chứ!$"
 
 Route20_Text_MelissaPostBattle::
-    .string "CRAMOIS'ÎLE là hòn đảo núi lửa.\p"
-    .string "Nghe nói nó trồi lên từ biển\n"
+    .string "CRAMOIS’ÎLE là đảo núi lửa.\p"
+    .string "Nghe nói nó nhô lên từ biển\n"
     .string "khi một núi lửa phun trào.$"
 
 Route20_Text_SeafoamIslands::
     .string "ÎLES ÉCUME$"
 
 Route20_Text_MistyTrainsHere::
-    .string "Huấn luyện viên mạnh và POKéMON HỆ NƯỚC\n"
-    .string "là cảnh thường thấy ở vùng này.\p"
-    .string "Nghe nói ONDINE của\n"
-    .string "PHÒNG GYM AZURIA luyện tập ở đây.$"
+    .string "Huấn luyện viên mạnh và\n"
+    .string "POKéMON HỆ NƯỚC là cảnh\l"
+    .string "thường thấy ở vùng này.\p"
+    .string "Nghe nói ONDINE của PHÒNG\n"
+    .string "GYM AZURIA luyện tập ở đây.$"

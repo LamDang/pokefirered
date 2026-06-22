@@ -1,11 +1,11 @@
 FuchsiaCity_Text_DidYouTrySafariGame::
-    .string "Bạn đã thử SAFARI GAME chưa?\p"
+    .string "Bạn thử SAFARI GAME chưa?\p"
     .string "Có vài POKéMON hiếm mà chỉ\n"
     .string "có thể bắt được ở đó thôi.$"
 
 FuchsiaCity_Text_SafariZoneZooInFront::
-    .string "PARC SAFARI có một sở thú ngay\n"
-    .string "trước lối vào.\p"
+    .string "PARC SAFARI có một sở thú\n"
+    .string "ngay trước lối vào.\p"
     .string "Phía sau là SAFARI GAME để\n"
     .string "bắt POKéMON.$"
 
@@ -14,7 +14,7 @@ FuchsiaCity_Text_WheresSara::
     .string "Tớ hẹn gặp cô ấy ở đây mà.$"
 
 FuchsiaCity_Text_ItemBallInThere::
-    .string "Quả bóng vật phẩm trong đó…\n"
+    .string "Quả bóng vật phẩm kia…\n"
     .string "Bạn cũng muốn nó à?\p"
     .string "Tớ cũng vậy!\n"
     .string "…Hả? Đó là POKéMON sao?$"
@@ -47,20 +47,20 @@ FuchsiaCity_Text_GymSign::
 
 FuchsiaCity_Text_ChanseySign::
     .string "Tên: LEVEINARD\n"
-    .string "Bắt được hay không là do may rủi.$"
+    .string "Bắt được là chuyện hên xui.$"
 
 FuchsiaCity_Text_VoltorbSign::
     .string "Tên: VOLTORBE\n"
-    .string "Giống hệt một quả POKé BALL.$"
+    .string "Trông y hệt một POKé BALL.$"
 
 FuchsiaCity_Text_KangaskhanSign::
     .string "Tên: KANGOUREX\p"
-    .string "POKéMON từ mẫu nuôi con trong\n"
+    .string "POKéMON mẹ nuôi con trong\n"
     .string "chiếc túi trên bụng mình.$"
 
 FuchsiaCity_Text_SlowpokeSign::
     .string "Tên: RAMOLOSS\n"
-    .string "Thân thiện và di chuyển rất chậm.$"
+    .string "Thân thiện và rất chậm.$"
 
 FuchsiaCity_Text_LaprasSign::
     .string "Tên: LOKHLASS\n"
@@ -85,10 +85,10 @@ Text_SubstituteTeach::
     .string "KANGOUREX.\p"
     .string "Tớ rất muốn làm bản sao của\n"
     .string "bé đó…\p"
-    .string "Và rúc vào chiếc túi trên bụng\n"
+    .string "Và rúc vào túi trên bụng\n"
     .string "của mẹ KANGOUREX.\p"
-    .string "Nhưng chỉ POKéMON mới dùng được\n"
-    .string "chiêu BÙ NHÌN…\p"
+    .string "Nhưng chỉ POKéMON mới dùng\n"
+    .string "được chiêu BÙ NHÌN…\p"
     .string "Bạn muốn tớ dạy BÙ NHÌN cho\n"
     .string "một POKéMON của bạn không?$"
 
@@ -102,10 +102,10 @@ Text_SubstituteWhichMon::
 
 Text_SubstituteTaught::
     .string "Chà, tớ thèm được chui vào\n"
-    .string "túi bụng KANGOUREX biết bao…$"
+    .string "túi bụng KANGOUREX quá…$"
 
 FuchsiaCity_Text_MyFatherIsGymLeader::
     .string "Cha tôi là THỦ LĨNH GYM của\n"
     .string "thị trấn này.\p"
-    .string "Tôi đang luyện dùng POKéMON ĐỘC\n"
-    .string "giỏi như cha tôi vậy.$"
+    .string "Tôi đang luyện POKéMON ĐỘC\n"
+    .string "giỏi như cha vậy.$"

@@ -2,26 +2,27 @@
 
 PetalburgCity_Gym_Text_GiveEnigmaBerry::
 	.string "BỐ: Chào con, {PLAYER}!\p"
-	.string "Bố vừa kiếm được một quả mọng hiếm\n"
-	.string "nên tặng cho con đây!$"
+	.string "Bố kiếm được quả mọng hiếm\n"
+	.string "tặng con đây!$"
 
 Route104_Text_PlantBerriesInSoilTakeThis::
-	.string "Quả mọng mọc trên đất tơi xốp thì\n"
-	.string "ai cũng được hái thoải mái...\p"
-	.string "Nhưng nên trồng lại một quả vào\n"
-	.string "chỗ cũ, đó mới là lịch sự đấy\p"
-	.string "Này, để ta chia cho cháu nhé$"
+	.string "Quả mọng mọc trên đất tơi\n"
+	.string "xốp thì ai hái cũng được...\p"
+	.string "Nhưng nên trồng lại một quả\n"
+	.string "vào chỗ cũ mới lịch sự đấy\p"
+	.string "Này, ta chia cho cháu nhé$"
 
 Route104_Text_TrainersOftenMakeMonHoldBerries::
-	.string "Nhìn cháu chắc là Huấn Luyện Viên nhỉ?\p"
-	.string "Huấn Luyện Viên thường cho POKéMON\n"
-	.string "cầm theo quả mọng đấy\p"
-	.string "Nhân giống hay dùng là tùy cháu$"
+	.string "Trông cháu là\n"
+	.string "Huấn Luyện Viên nhỉ?\p"
+	.string "Huấn Luyện Viên hay cho\n"
+	.string "POKéMON cầm theo quả mọng\p"
+	.string "Nhân lên hay dùng tùy cháu$"
 
 Route111_Text_WateredPlantsEveryDayTakeBerry::
-	.string "Nhờ ngày nào cũng tưới nước mà\n"
+	.string "Ngày nào cũng tưới nên\n"
 	.string "hoa nở thật nhiều\p"
-	.string "Và quả mọng cũng ra rất nhiều!\p"
+	.string "Quả mọng cũng ra rất nhiều!\p"
 	.string "Đây!\n"
 	.string "Cho cháu này$"
 
@@ -34,20 +35,20 @@ Route111_Text_WhatColorBerriesToLookForToday::
 	.string "đây ta...$"
 
 Route114_Text_GatheringBerriesForContest::
-	.string "Để nhắm vô địch Cuộc Thi POKéMON,\n"
-	.string "tớ đang đi gom quả mọng\p"
-	.string "Nếu được thì chia cho cậu một ít nhé!$"
+	.string "Tớ đang gom quả mọng để\n"
+	.string "vô địch Cuộc Thi POKéMON\p"
+	.string "Được thì chia cho cậu nhé!$"
 
 Route114_Text_GoodLuckToYouToo::
 	.string "Cậu cũng cố lên nhé!$"
 
 Route114_Text_WhatBerriesShouldIPlantToday::
-	.string "Hôm nay nên trồng quả mọng nào...\n"
-	.string "rồi làm POKéCHẮN màu gì đây...\p"
-	.string "Băn khoăn cũng là một niềm vui$"
+	.string "Hôm nay trồng mọng gì...\n"
+	.string "làm POKéCHẮN màu gì đây...\p"
+	.string "Băn khoăn cũng là niềm vui$"
 
 Route120_Text_PokeblocksExpressionOfLove::
-	.string "POKéCHẮN rơi ra khi lắc hộp...\p"
+	.string "Lắc hộp, POKéCHẮN rơi ra...\p"
 	.string "Rồi POKéMON đớp lấy và\n"
 	.string "ăn ngon lành...\p"
 	.string "Đó chính là tình yêu nhỉ?$"
@@ -59,21 +60,22 @@ Route120_Text_YouUnderstandTakeThis::
 
 Route120_Text_OwnImpressionsImportantTakeThis::
 	.string "Vậy à...\n"
-	.string "Nhưng thấy khác đi cũng quan trọng đó\p"
+	.string "Nhưng nghĩ khác cũng hay đó\p"
 	.string "Cho cậu này$"
 
 Route120_Text_BerryIsRareRaiseItWithCare::
-	.string "Nghe nói quả mọng đó hiếm lắm,\n"
-	.string "nên hãy chăm sóc thật kỹ nhé!$"
+	.string "Nghe nói quả mọng đó hiếm\n"
+	.string "nên chăm sóc thật kỹ nhé!$"
 
 Route120_Text_IllGetMoreBerriesFromBerryMaster::
-	.string "Mình đi xin Bậc Thầy Quả Mọng thêm vậy$"
+	.string "Đi xin Bậc Thầy Quả Mọng\n"
+	.string "thêm vậy$"
 
 LilycoveCity_Text_BerrySuitsYou::
 	.string "Quả nhiên là\p"
 	.string "như bộ vest hợp với tôi,\n"
-	.string "gió biển hợp với mặt biển vậy\l"
-	.string "Còn cậu thì hợp với quả mọng đấy...\p"
+	.string "gió biển hợp với biển vậy\l"
+	.string "Còn cậu thì hợp quả mọng...\p"
 	.string "Sao lại thế nhỉ?$"
 
 LilycoveCity_Text_BecauseYoureTrainer::
@@ -83,34 +85,35 @@ LilycoveCity_Text_BecauseYoureTrainer::
 LilycoveCity_Text_PokeblocksSuitPokemon::
 	.string "Quả nhiên là\p"
 	.string "như sự giản dị hợp với tôi,\n"
-	.string "POKéCHẮN hợp với POKéMON vậy$"
+	.string "POKéCHẮN hợp POKéMON vậy$"
 
 Route123_BerryMastersHouse_Text_YoureDeservingOfBerry::
-	.string "Người ta gọi ta là Bậc Thầy Quả Mọng\p"
-	.string "Ta trồng quả mọng để phủ kín\n"
-	.string "cả thế giới bằng hoa thật đẹp\l"
-	.string "rồi đem đi tặng khắp nơi đấy\p"
-	.string "Ta cũng chia cho cháu quả mọng nhé!$"
+	.string "Người ta gọi ta là Bậc Thầy\n"
+	.string "Quả Mọng đấy\p"
+	.string "Ta trồng quả mọng để phủ\n"
+	.string "cả thế giới bằng hoa đẹp\l"
+	.string "rồi đem tặng khắp nơi\p"
+	.string "Ta chia cho cháu mấy quả!$"
 
 Route123_BerryMastersHouse_Text_WhyBeStingyTakeAnother::
-	.string "Này, đừng ngại, lấy thêm một quả nữa!$"
+	.string "Này, đừng ngại, lấy thêm!$"
 
 Route123_BerryMastersHouse_Text_VisitPrettyPetalFlowerShop::
-	.string "Tiệm hoa tên Sun-Touka gần Kanazumi\n"
-	.string "cũng ghé thăm nhé\p"
-	.string "Hãy làm thế giới nở rộ hoa nào!$"
+	.string "Ghé cả tiệm hoa Sun-Touka\n"
+	.string "gần ARGENTA nhé\p"
+	.string "Hãy làm thế giới đầy hoa!$"
 
 Route123_BerryMastersHouse_Text_DoneForToday::
 	.string "Hôm nay đến đây thôi\n"
 	.string "Lần sau lại ghé nhé\p"
-	.string "Hãy làm thế giới nở rộ hoa nào!$"
+	.string "Hãy làm thế giới đầy hoa!$"
 
 Route123_BerryMastersHouse_Text_HeardAGoodSayingLately::
-	.string "Cách trồng quả mọng của ông ấy\n"
-	.string "thì đúng là nhất thế giới\p"
-	.string "Tôi cũng thấy nở mày nở mặt theo\p"
-	.string "Mà này, cậu có nghe được\n"
-	.string "câu nói nào hay ho không?$"
+	.string "Cách trồng quả mọng của ông\n"
+	.string "ấy đúng là nhất thế giới\p"
+	.string "Tôi cũng thấy nở mày nở mặt\p"
+	.string "Mà này, cậu nghe được\n"
+	.string "câu nói nào hay không?$"
 
 Route123_BerryMastersHouse_Text_InspirationalTakeThis::
 	.string "Ồ! Câu nói hay quá!\n"
@@ -123,9 +126,9 @@ Route123_BerryMastersHouse_Text_GoodSayingTakeThis::
 	.string "Này, cầm lấy cái này mà đi$"
 
 Route123_BerryMastersHouse_Text_JoyNeverGoesOutOfMyLife::
-	.string "Bốn đứa cháu rồi cũng sẽ thành\n"
+	.string "Bốn đứa cháu rồi cũng thành\n"
 	.string "nhân vật lớn hơn cả ông nó\p"
-	.string "Đời này niềm vui mãi không cạn!$"
+	.string "Đời này niềm vui mãi còn!$"
 
 Route123_BerryMastersHouse_Text_Ah::
 	.string "Chà......$"
@@ -133,49 +136,51 @@ Route123_BerryMastersHouse_Text_Ah::
 Route104_PrettyPetalFlowerShop_Text_ThisIsPrettyPetalFlowerShop::
 	.string "Xin chào!\p"
 	.string "Đây là tiệm hoa Sun-Touka,\n"
-	.string "nơi mang hoa đến khắp thế giới!$"
+	.string "mang hoa đến khắp thế giới!$"
 
 Route104_PrettyPetalFlowerShop_Text_LearnAboutBerries::
-	.string "{PLAYER}{KUN} muốn biết về quả mọng không?$"
+	.string "{PLAYER}{KUN} muốn biết về\n"
+	.string "quả mọng không?$"
 
 Route104_PrettyPetalFlowerShop_Text_IntroLearnAboutBerries::
 	.string "Tên của bạn là......\p"
 	.string "{PLAYER}{KUN} à!\n"
 	.string "Tên hay quá đi mất!\l"
-	.string "{PLAYER}{KUN} muốn biết về quả mọng không?$"
+	.string "{PLAYER}{KUN} muốn biết về\l"
+	.string "quả mọng không?$"
 
 Route104_PrettyPetalFlowerShop_Text_BerriesExplanation::
-	.string "Quả mọng ấy mà, thỉnh thoảng hái được\n"
-	.string "ở chỗ đất đen tơi xốp đó\l"
+	.string "Quả mọng ấy mà, đôi khi\n"
+	.string "hái được ở đất đen tơi xốp\l"
 	.string "Rồi nè...\p"
-	.string "Hái xong thì lại trồng một quả xuống!\p"
-	.string "Làm vậy thì từ quả mọng đó\n"
+	.string "Hái xong thì trồng lại một!\p"
+	.string "Vậy là từ quả mọng đó\n"
 	.string "sẽ nảy mầm, lên cây, ra hoa\l"
 	.string "rồi lại kết thêm quả mọng\p"
 	.string "Cứ thế nhân hoa lên\n"
-	.string "rồi phủ hoa khắp thế giới\l"
+	.string "phủ hoa khắp thế giới\l"
 	.string "là ước mơ của mình đấy!\p"
 	.string "Nên {PLAYER}{KUN} cũng trồng quả mọng\n"
-	.string "và làm hoa nở khắp thế giới nhé!$"
+	.string "cho hoa nở khắp nơi nhé!$"
 
 Route104_PrettyPetalFlowerShop_Text_FlowersBringHappiness::
-	.string "Hoa khiến lòng mình thấy thật\n"
-	.string "hạnh phúc nhỉ$"
+	.string "Hoa khiến lòng mình thấy\n"
+	.string "thật hạnh phúc nhỉ$"
 
 Route104_PrettyPetalFlowerShop_Text_YouCanHaveThis::
 	.string "Xin chào!\p"
-	.string "Hoa càng được chăm sóc thì càng\n"
+	.string "Hoa càng chăm sóc thì càng\n"
 	.string "nở nhiều và đẹp hơn đấy\p"
-	.string "Bạn cũng muốn chăm sóc rồi phải không?\n"
+	.string "Bạn cũng muốn chăm sóc nhỉ?\n"
 	.string "Cho bạn cái này nhé$"
 
 Route104_PrettyPetalFlowerShop_Text_WailmerPailExplanation::
-	.string "Mỗi khi quả mọng lớn lên thì\n"
-	.string "nhớ dùng bình tưới nước cho nó nhé!\p"
+	.string "Quả mọng mỗi khi lớn lên\n"
+	.string "nhớ tưới nước cho nó nhé!\p"
 	.string "Còn nữa nè\p"
-	.string "Nếu cứ để mặc quả mọng quá lâu\n"
+	.string "Để mặc quả mọng quá lâu\n"
 	.string "thì nó sẽ rụng xuống đất đó\l"
-	.string "Nhưng từ đó nó lại nảy mầm tiếp!\p"
+	.string "Nhưng từ đó nó lại nảy mầm!\p"
 	.string "Tuyệt nhỉ!\n"
 	.string "Cảm nhận được sức sống đấy$"
 
@@ -185,11 +190,11 @@ Route104_PrettyPetalFlowerShop_Text_ImGrowingFlowers::
 	.string "Đây! Cho anh này!$"
 
 Route104_PrettyPetalFlowerShop_Text_MachineMixesBerries::
-	.string "Quả mọng có thể trồng cho lớn lên\n"
-	.string "hay cho POKéMON cầm theo\p"
-	.string "Mà gần đây nghe nói có máy trộn\n"
-	.string "vài quả mọng lại với nhau\l"
-	.string "thành bánh kẹo cho POKéMON đấy\p"
+	.string "Quả mọng có thể trồng cho\n"
+	.string "lớn hay cho POKéMON cầm\p"
+	.string "Mà nghe nói gần đây có máy\n"
+	.string "trộn vài quả mọng với nhau\l"
+	.string "thành kẹo cho POKéMON đấy\p"
 	.string "Mình cũng muốn ăn kẹo ghê$"
 
 SootopolisCity_Text_NameIsKiriHaveOneOfThese::
@@ -197,30 +202,31 @@ SootopolisCity_Text_NameIsKiriHaveOneOfThese::
 	.string "...... ...... ......\n"
 	.string "Ồ, hay đó\p"
 	.string "Mình tên là Kiri đấy\p"
-	.string "Bố mẹ gửi gắm ước nguyện mong mình\n"
-	.string "lớn lên khỏe mạnh và thành cô gái\l"
+	.string "Bố mẹ gửi gắm ước mong\n"
+	.string "mình lớn lên khỏe mạnh\l"
+	.string "thành cô gái\l"
 	.string "có trái tim ấm áp đó!\p"
 	.string "Cho {STR_VAR_1} cái này nữa nè$"
 
 SootopolisCity_Text_GiveYouThisBerryToo::
 	.string "Còn nữa, Kiri tặng {STR_VAR_1} luôn\n"
-	.string "quả mọng mà mình thích nhất này!$"
+	.string "quả mọng mình thích nhất!$"
 
 SootopolisCity_Text_WhatKindOfWishInYourName::
 	.string "Trong tên của {STR_VAR_1}\n"
-	.string "có gửi gắm ước nguyện gì vậy?$"
+	.string "gửi gắm ước mong gì vậy?$"
 
 SootopolisCity_Text_LikeSeasonBornIn::
 	.string "Xuân hạ thu đông\n"
-	.string "sinh vào mùa xuân thì thích mùa xuân\l"
-	.string "sinh vào mùa hạ thì thích mùa hạ nhỉ?$"
+	.string "sinh mùa nào thì thích\l"
+	.string "mùa đó nhỉ?$"
 
 SootopolisCity_Text_ThenILoveAutumn::
-	.string "Vậy thì Kiri sinh vào mùa thu\n"
-	.string "nên thích mùa thu nhất!\p"
+	.string "Kiri sinh vào mùa thu nên\n"
+	.string "thích mùa thu nhất!\p"
 	.string "{STR_VAR_1} thích mùa nào?$"
 
 SootopolisCity_Text_OhDoesntMatter::
 	.string "Vậy à...\n"
 	.string "Không liên quan à...\p"
-	.string "Điều muốn biết nhiều thật đấy$"
+	.string "Điều muốn biết nhiều ghê$"

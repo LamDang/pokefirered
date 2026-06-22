@@ -1,7 +1,7 @@
 Route6_NorthEntrance_Text_ThirstyOnGuardDuty::
     .string "Tôi đang làm nhiệm vụ gác.\n"
     .string "Chà, mà tôi khát nước quá!\p"
-    .string "Ồ, khoan, đường này đóng rồi.$"
+    .string "Ồ, khoan, đường đóng rồi.$"
 
 Route6_NorthEntrance_Text_ThatTeaLooksTasty::
     .string "Ồ, ly TRÀ kia…\n"

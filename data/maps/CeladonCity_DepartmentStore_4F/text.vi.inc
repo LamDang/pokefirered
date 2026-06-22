@@ -6,13 +6,13 @@ CeladonCity_DepartmentStore_4F_Text_GettingPokeDollAsPresent::
 
 CeladonCity_DepartmentStore_4F_Text_CanRunAwayWithPokeDoll::
     .string "Tớ nghe được điều hữu ích.\p"
-    .string "Khi POKéMON hoang xuất hiện, bạn\n"
-    .string "có thể dụ nó bằng POKé DOLL.\p"
-    .string "Bạn có thể bỏ chạy lúc POKéMON\n"
-    .string "hoang đang bị phân tâm.$"
+    .string "Khi POKéMON hoang hiện ra,\n"
+    .string "dụ nó bằng POKé DOLL được.\p"
+    .string "Lúc nó đang mất tập trung,\n"
+    .string "bạn có thể bỏ chạy.$"
 
 CeladonCity_DepartmentStore_4F_Text_FloorSign::
-    .string "Gửi gắm tình cảm qua quà tặng!\n"
+    .string "Trao gửi tình cảm bằng quà!\n"
     .string "4F: QUÀ TẶNG TINH TẾ\p"
     .string "Đặc biệt Tiến hóa!\n"
     .string "ĐÁ nguyên tố đang giảm giá!$"

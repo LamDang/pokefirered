@@ -2,13 +2,13 @@ Route12_FishingHouse_Text_DoYouLikeToFish::
     .string "Tôi là em trai của BẬC THẦY\n"
     .string "CÂU CÁ.\p"
     .string "Tôi mêêê câu cá lắm!\n"
-    .string "Không câu là chịu không nổi.\p"
-    .string "Này, cậu có thích câu cá không?$"
+    .string "Không câu là chịu chả nổi.\p"
+    .string "Này, cậu thích câu cá chứ?$"
 
 Route12_FishingHouse_Text_TakeThisAndFish::
-    .string "Tuyệt! Tôi thích phong cách của cậu.\n"
-    .string "Mình có thể làm bạn được đấy.\p"
-    .string "Cầm cái này mà câu nhé, bạn trẻ!$"
+    .string "Tuyệt! Tôi thích cậu đấy.\n"
+    .string "Ta làm bạn được rồi.\p"
+    .string "Cầm cái này mà câu nhé!$"
 
 Route12_FishingHouse_Text_ReceivedSuperRod::
     .string "{PLAYER} nhận được SUPER ROD từ\n"
@@ -17,13 +17,13 @@ Route12_FishingHouse_Text_ReceivedSuperRod::
 Route12_FishingHouse_Text_IfYouCatchBigMagikarpShowMe::
     .string "Câu cá là một lối sống!\n"
     .string "Như áng thơ tuyệt diệu vậy.\p"
-    .string "Từ biển cả đến sông ngòi, hãy ra\n"
-    .string "ngoài và câu con thật bự, bạn ơi.\p"
+    .string "Từ biển tới sông, hãy ra đó\n"
+    .string "câu con thật bự, bạn ơi.\p"
     .string "Giờ, tôi có một lời nhờ vả.\p"
-    .string "Nếu cậu câu được con MAGICARPE bự \n"
-    .string "bằng CẦN đó, tôi muốn xem nó.\p"
-    .string "Tôi mê câu cá, nhưng cũng mê\n"
-    .string "ngắm MAGICARPE khổng lồ nữa.$"
+    .string "Nếu câu được MAGICARPE bự\n"
+    .string "bằng CẦN đó, cho tôi xem.\p"
+    .string "Tôi mê câu cá, mà cũng mê\n"
+    .string "ngắm MAGICARPE khổng lồ.$"
 
 Route12_FishingHouse_Text_OhThatsDisappointing::
     .string "Ôi…\n"
@@ -32,28 +32,28 @@ Route12_FishingHouse_Text_OhThatsDisappointing::
 Route12_FishingHouse_Text_TryFishingBringMeMagikarp::
     .string "Chào cậu, {PLAYER}!\n"
     .string "Cậu đi câu cá chưa?\p"
-    .string "Hãy thử câu bằng SUPER ROD ở\n"
+    .string "Thử câu bằng SUPER ROD ở\n"
     .string "bất cứ vùng nước nào.\p"
-    .string "Cậu sẽ thấy các POKéMON khác nhau\n"
+    .string "Cậu sẽ thấy POKéMON khác\n"
     .string "ở những nơi khác nhau.\p"
-    .string "À, đừng quên mang cho tôi con\n"
+    .string "À, đừng quên mang cho tôi\n"
     .string "MAGICARPE khổng lồ nhé.$"
 
 Route12_FishingHouse_Text_OhMagikarpAllowMeToSee::
     .string "Ồ? {PLAYER}?\n"
-    .string "Chà, một con MAGICARPE đấy à!\p"
+    .string "Ồ, một con MAGICARPE kìa!\p"
     .string "Cho tôi xem nó, nhanh nào!$"
 
 Route12_FishingHouse_Text_WhoaXInchesTakeThis::
     .string "… … …Chà!\n"
     .string "{STR_VAR_2} inch!\p"
-    .string "Cậu thật sự cảm nhận được vẻ đẹp\n"
-    .string "thi vị, tinh tế của việc câu cá!\p"
+    .string "Cậu cảm nhận được vẻ đẹp\n"
+    .string "thi vị, tinh tế của câu cá!\p"
     .string "Cậu phải nhận cái này.\n"
     .string "Tôi nài đấy!$"
 
 Route12_FishingHouse_Text_LookForwardToGreaterRecords::
-    .string "Tôi mong được thấy những kỷ lục\n"
+    .string "Tôi mong thấy những kỷ lục\n"
     .string "lớn hơn nữa từ cậu!$"
 
 Route12_FishingHouse_Text_HuhXInchesSameSizeAsLast::
@@ -74,8 +74,8 @@ Route12_FishingHouse_Text_DoesntLookLikeMagikarp::
 
 Route12_FishingHouse_Text_NoRoomForGift::
     .string "Ôi không!\p"
-    .string "Tôi có quà cho cậu, nhưng cậu\n"
-    .string "không còn chỗ chứa nó.$"
+    .string "Tôi có quà cho cậu, mà cậu\n"
+    .string "không còn chỗ chứa rồi.$"
 
 Route12_FishingHouse_Text_MostGiganticMagikarpXInches::
     .string "Con MAGICARPE khổng lồ nhất\n"
@@ -83,6 +83,6 @@ Route12_FishingHouse_Text_MostGiganticMagikarpXInches::
     .string "{STR_VAR_3} inch!$"
 
 Route12_FishingHouse_Text_BlankChartOfSomeSort::
-    .string "Đây là một loại bảng trống nào đó.\p"
+    .string "Đây là một loại bảng trống.\p"
     .string "Nó có chỗ trống để ghi vào\n"
     .string "các kỷ lục gì đó.$"

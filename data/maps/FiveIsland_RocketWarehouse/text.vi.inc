@@ -1,24 +1,24 @@
 FiveIsland_RocketWarehouse_Text_ManyMonsLockedInPen::
-    .string "Có rất nhiều POKéMON bị nhốt\n"
+    .string "Có nhiều POKéMON bị nhốt\n"
     .string "trong chuồng…$"
 
 FiveIsland_RocketWarehouse_Text_PenUnlockedMonsFled::
     .string "Cửa chuồng đã được mở.\n"
-    .string "Lũ POKéMON dường như đã chạy mất.$"
+    .string "Lũ POKéMON như đã chạy mất.$"
 
 FiveIsland_RocketWarehouse_Text_Grunt2Intro::
-    .string "Mày tới đây mà biết đây là\n"
-    .string "KHO của TEAM ROCKET à?$"
+    .string "Mày biết đây là KHO TEAM\n"
+    .string "ROCKET mà còn dám tới à?$"
 
 FiveIsland_RocketWarehouse_Text_Grunt2Defeat::
-    .string "Mày nghĩ mày đang làm gì hả?!$"
+    .string "Mày làm cái quái gì vậy?!$"
 
 FiveIsland_RocketWarehouse_Text_Grunt2PostBattle::
     .string "TEAM ROCKET tan rã rồi?\n"
-    .string "Mày từ hành tinh nào tới vậy?$"
+    .string "Mày ở hành tinh nào tới?$"
 
 FiveIsland_RocketWarehouse_Text_Grunt1Intro::
-    .string "Ồ, POKéMON của mày trông mạnh đó.\n"
+    .string "Ồ, POKéMON của mày mạnh đó.\n"
     .string "Mày muốn bán chúng chứ?\p"
     .string "Hả?\n"
     .string "Mày muốn đấu à?$"
@@ -34,20 +34,20 @@ FiveIsland_RocketWarehouse_Text_Grunt1PostBattle::
 FiveIsland_RocketWarehouse_Text_Grunt3Intro::
     .string "Tao nghe đám kia kể về mày\n"
     .string "rồi.\p"
-    .string "Nhưng nhóc như mày làm sao mà biết\n"
+    .string "Nhưng nhóc như mày sao biết\n"
     .string "SẾP GIOVANNI của bọn tao!$"
 
 FiveIsland_RocketWarehouse_Text_Grunt3Defeat::
     .string "Đừng…có…mà…cười…$"
 
 FiveIsland_RocketWarehouse_Text_Grunt3PostBattle::
-    .string "Đừng xen vào chuyện người lớn,\n"
+    .string "Đừng xen chuyện người lớn,\n"
     .string "đồ nhãi ranh kiêu căng!$"
 
 FiveIsland_RocketWarehouse_Text_Admin1Intro::
-    .string "Tao không biết và không quan tâm\n"
-    .string "việc tao làm là đúng hay sai…\p"
-    .string "Tao chỉ đặt niềm tin vào GIOVANNI\n"
+    .string "Tao không biết, cũng chẳng\n"
+    .string "cần biết đúng hay sai…\p"
+    .string "Tao chỉ tin vào GIOVANNI\n"
     .string "và làm theo lời được dặn.$"
 
 FiveIsland_RocketWarehouse_Text_Admin1Defeat::
@@ -60,56 +60,56 @@ FiveIsland_RocketWarehouse_Text_Admin1PostBattle::
     .string "Giờ tôi hiểu rồi…$"
 
 FiveIsland_RocketWarehouse_Text_MadeItSoYouCanComeBackThrough::
-    .string "Tôi đã làm cho cậu có thể quay\n"
-    .string "lại qua chỗ đó.\p"
-    .string "Sao cậu không đi nghỉ ngơi và\n"
-    .string "lấy lại sức cho chặng đường sắp tới?\p"
-    .string "ADMIN sau tôi cao hơn tôi rất\n"
-    .string "nhiều về cấp HUẤN LUYỆN VIÊN.\p"
-    .string "Cậu nên chuẩn bị tinh thần cho\n"
-    .string "một thử thách khắc nghiệt.$"
+    .string "Tôi đã mở để cậu có thể\n"
+    .string "quay lại qua chỗ đó.\p"
+    .string "Sao cậu không nghỉ ngơi cho\n"
+    .string "khỏe trước khi đi tiếp?\p"
+    .string "ADMIN sau tôi là HUẤN LUYỆN\n"
+    .string "VIÊN giỏi hơn tôi nhiều.\p"
+    .string "Cậu nên chuẩn bị tinh thần\n"
+    .string "cho một trận đấu cam go.$"
 
 FiveIsland_RocketWarehouse_Text_Admin2Intro::
-    .string "Đủ rồi đấy, cái trò đóng vai\n"
+    .string "Đủ rồi đấy, cái trò làm\n"
     .string "anh hùng của mày, nhóc.\p"
-    .string "Loan tin đồn nhảm rằng TEAM\n"
+    .string "Loan tin nhảm rằng TEAM\n"
     .string "ROCKET đã giải tán…\p"
-    .string "Rõ ràng là mưu đồ gây hoang\n"
-    .string "mang trong hàng ngũ bọn tao.\p"
-    .string "May là bọn tao không ngu ngốc\n"
-    .string "mà tin lời nói dối của trẻ con!\p"
-    .string "Và giờ, tao sẽ cho mày thấy người\n"
-    .string "lớn nổi giận đáng sợ thế nào!$"
+    .string "Rõ là âm mưu gây hoang\n"
+    .string "mang trong nội bộ bọn tao.\p"
+    .string "May là bọn tao không ngu\n"
+    .string "mà tin lời con nít nói dối!\p"
+    .string "Giờ tao cho mày thấy người\n"
+    .string "lớn nổi giận đáng sợ sao!$"
 
 FiveIsland_RocketWarehouse_Text_Admin2Defeat::
     .string "Hự…\n"
     .string "Mày mạnh quá…\p"
     .string "…\n"
-    .string "Đ-đó là HUY HIỆU của GIOVANNI!\p"
+    .string "Đ-đó là HUY HIỆU GIOVANNI!\p"
     .string "Vậy là thật sao?\n"
-    .string "TEAM ROCKET đã giải tán thật à?$"
+    .string "TEAM ROCKET tan rã thật à?$"
 
 FiveIsland_RocketWarehouse_Text_Admin2PostBattle::
     .string "Bọn tao sẽ bỏ KHO này…\p"
     .string "Nhưng đừng tưởng đã xong.\n"
-    .string "Tao sẽ không để đây là kết thúc.\p"
+    .string "Tao không để nó kết thúc.\p"
     .string "Tao sẽ tìm ra GIOVANNI.\n"
-    .string "Và tao sẽ hồi sinh TEAM ROCKET!\l"
+    .string "Và hồi sinh TEAM ROCKET!\l"
     .string "Tao sẽ…\p"
     .string "Tới lúc đó, tạm biệt!$"
 
 FiveIsland_RocketWarehouse_Text_ReportWithGraphsAndText::
-    .string "Một báo cáo có biểu đồ và chữ\n"
-    .string "trên màn hình PC.\p"
+    .string "Một báo cáo có biểu đồ và\n"
+    .string "chữ hiện trên màn hình PC.\p"
     .string "“Ảnh Hưởng Của Sóng Từ\n"
     .string "Lên Sự Tiến Hóa POKéMON”…\p"
     .string "… … … … … …\p"
     .string "Khó hiểu quá đi…$"
 
 FiveIsland_RocketWarehouse_Text_GideonIntro::
-    .string "Tao suýt nữa bán được viên\n"
+    .string "Tao suýt bán được viên\n"
     .string "SAPPHIRE với giá khổng lồ…\p"
-    .string "Rồi mày phải nhảy vào và\n"
+    .string "Rồi mày nhảy vào và\n"
     .string "phá tan cả thương vụ!\p"
     .string "Hừ hừ… Hừ hừ hừ…\n"
     .string "Không tha thứ cho mày được!$"
@@ -119,7 +119,7 @@ FiveIsland_RocketWarehouse_Text_GideonDefeat::
     .string "Khốn kiếp! Khốn kiếp!$"
 
 FiveIsland_RocketWarehouse_Text_GideonPostBattle::
-    .string "Bán không được thì vô giá trị!\n"
+    .string "Bán không được thì vô dụng!\n"
     .string "Lấy đi, cứ lấy đi!$"
 
 FiveIsland_RocketWarehouse_Text_GetLostLeaveMeBe::
@@ -131,6 +131,6 @@ FiveIsland_RocketWarehouse_Text_GiovannisKidHasRedHair::
     .string "Mày… Mày không phải con của\n"
     .string "GIOVANNI chứ?\p"
     .string "Không, không thể nào!\n"
-    .string "Con của GIOVANNI có tóc đỏ.\p"
-    .string "Mày chẳng có lý do gì để quấy\n"
+    .string "Con của GIOVANNI tóc đỏ cơ.\p"
+    .string "Mày chẳng có cớ gì để quấy\n"
     .string "rầy tao. Để tao yên!$"

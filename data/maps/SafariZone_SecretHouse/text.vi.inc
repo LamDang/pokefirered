@@ -1,6 +1,6 @@
 SafariZone_SecretHouse_Text_CongratsYouveWon::
     .string "A! Cuối cùng cũng tới!\p"
-    .string "Cậu là người đầu tiên đến được\n"
+    .string "Cậu là người đầu tiên tới\n"
     .string "NGÔI NHÀ BÍ MẬT!\p"
     .string "Dù tôi đã làm cả chiến dịch\n"
     .string "cho buổi khai trương,\p"
@@ -17,9 +17,9 @@ SafariZone_SecretHouse_Text_ExplainSurf::
     .string "HM03 là SÓNG.\p"
     .string "POKéMON sẽ có thể chở cậu\n"
     .string "vượt qua mặt nước nhờ nó.\p"
-    .string "Và HM này không dùng một lần, nên\n"
-    .string "cậu có thể dùng đi dùng lại.\p"
-    .string "Cậu thật may mắn khi thắng được\n"
+    .string "HM này không xài một lần là\n"
+    .string "hết, cậu dùng mãi vẫn được.\p"
+    .string "Cậu thật may khi thắng được\n"
     .string "giải thưởng tuyệt vời này!$"
 
 SafariZone_SecretHouse_Text_DontHaveRoomForPrize::

@@ -3,10 +3,10 @@ SaffronCity_CopycatsHouse_1F_Text_DaughterIsSelfCentered::
     .string "Nó chẳng có mấy bạn bè.$"
 
 SaffronCity_CopycatsHouse_1F_Text_DaughterLikesToMimicPeople::
-    .string "Con gái tôi thích bắt chước người ta.\n"
-    .string "Cũng hơi phiền toái.\p"
-    .string "Tài nhái của nó khiến nó có biệt\n"
-    .string "danh COPYCAT ở quanh đây.$"
+    .string "Con gái tôi hay nhái người.\n"
+    .string "Cũng hơi phiền phức.\p"
+    .string "Tài nhái khiến nó bị gọi là\n"
+    .string "COPYCAT ở đây.$"
 
 SaffronCity_CopycatsHouse_1F_Text_Chansey::
     .string "LEVEINARD: Chaan! Sii!$"

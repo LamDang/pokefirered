@@ -1,7 +1,7 @@
 Text_UltimateMoveThatMon::
-    .string "Ta đã hoàn thiện chiêu tối thượng\n"
-    .string "thuộc hệ của nó…\p"
-    .string "Nhưng chẳng ai chịu học nó để\n"
+    .string "Ta đã luyện ra tuyệt chiêu\n"
+    .string "của hệ này…\p"
+    .string "Vậy mà chẳng ai chịu học để\n"
     .string "dùng về sau sao?\p"
     .string "…Hử? Hừmmm!\p"
     .string "C-cậu…\n"
@@ -15,7 +15,7 @@ Text_AllowMeToTeachMonUltimateMove::
     .string "Ồ! Đúng là nó rồi!\n"
     .string "Chính là con POKéMON này!\p"
     .string "Con {STR_VAR_1} này xứng đáng\n"
-    .string "học chiêu tối thượng của ta!\p"
+    .string "học tuyệt chiêu của ta!\p"
     .string "Cậu cho phép chứ?\p"
     .string "Cậu cho phép {STR_VAR_1} của mình\n"
     .string "học {STR_VAR_2} của ta chứ?$"
@@ -32,22 +32,22 @@ Text_LetMeConferUltimateMove::
 
 Text_TaughtMove::
     .string "Hộc, hộc, hộc…\p"
-    .string "Ta không ngờ mình còn dạy được\n"
+    .string "Ta không ngờ còn dạy nổi\n"
     .string "chiêu đó khi vẫn còn sống…$"
 
 Text_MakeBestUseOfMove::
-    .string "Ta mong cậu hãy tận dụng tốt\n"
-    .string "chiêu đó và trở nên mạnh hơn!$"
+    .string "Hãy dùng tốt chiêu này\n"
+    .string "để mạnh mẽ hơn nhé!$"
 
 Text_PassedOnEverythingIKnow::
     .string "Hộc, hộc, hộc…\p"
-    .string "Giờ ta không còn gì hối tiếc.\n"
-    .string "Ta đã truyền hết những gì ta biết.\p"
-    .string "Giờ ta có thể sống nốt phần đời\n"
-    .string "biết rằng việc của mình đã xong.$"
+    .string "Giờ ta chẳng còn gì tiếc.\n"
+    .string "Ta đã trao hết hiểu biết.\p"
+    .string "Giờ ta có thể an hưởng\n"
+    .string "tuổi già thanh thản.$"
 
 Text_FeelRejuvenated::
-    .string "Sau khi truyền lại kiến thức cho\n"
-    .string "cậu, ta thấy nhẹ nhõm vô cùng.\p"
-    .string "Thật ra, ta thấy như trẻ lại,\n"
-    .string "như thể mình lại trẻ trung vậy!$"
+    .string "Trao kiến thức cho cậu,\n"
+    .string "ta thấy nhẹ nhõm vô cùng.\p"
+    .string "Thật ra ta thấy mình như\n"
+    .string "trẻ lại vậy!$"

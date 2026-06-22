@@ -1,26 +1,27 @@
 ViridianCity_Mart_Text_YouCameFromPallet::
-    .string "Này!\n"
-    .string "Cậu đến từ BOURG PALETTE à?$"
+    .string "Này! Cậu từ\n"
+    .string "BOURG PALETTE tới à?$"
 
 ViridianCity_Mart_Text_TakeThisToProfOak::
     .string "Cậu biết PROF. CHEN nhỉ?\p"
     .string "Hàng ông ấy đặt đã về.\n"
-    .string "Cậu mang giúp tôi được không?$"
+    .string "Cậu mang đến giúp tôi nhé?$"
 
 ViridianCity_Mart_Text_ReceivedOaksParcelFromClerk::
     .string "{PLAYER} nhận GÓI ĐỒ CHEN\n"
-    .string "từ nhân viên CỬA HÀNG POKéMON.$"
+    .string "từ nhân viên TIỆM POKéMON.$"
 
 ViridianCity_Mart_Text_SayHiToOakForMe::
-    .string "Được, cảm ơn nhé! Cho tôi gửi\n"
-    .string "lời chào PROF. CHEN nữa nhé.$"
+    .string "Được, cảm ơn nhé! Gửi lời\n"
+    .string "chào PROF. CHEN hộ tôi.$"
 
 ViridianCity_Mart_Text_ShopDoesGoodBusinessInAntidotes::
-    .string "Nghe nói tiệm này bán THUỐC GIẢI\n"
-    .string "ĐỘC rất chạy đấy.$"
+    .string "Nghe nói tiệm này bán\n"
+    .string "THUỐC GIẢI ĐỘC rất chạy.$"
 
 ViridianCity_Mart_Text_GotToBuySomePotions::
-    .string "Tôi phải mua ít POTION mới được.\p"
-    .string "Đâu biết khi nào POKéMON của bạn\n"
-    .string "cần được hồi máu gấp đâu.$"
+    .string "Tôi phải mua ít POTION\n"
+    .string "mới được.\p"
+    .string "Biết đâu POKéMON lại cần\n"
+    .string "hồi máu gấp thì sao.$"
 

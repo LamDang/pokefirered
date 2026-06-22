@@ -7,8 +7,8 @@ FiveIsland_Meadow_Text_EnteredPasswordAnotherNeeded::
     .string "{PLAYER} đã nhập một mật khẩu.\p"
     .string "“POISSIRÈNE cần khúc gỗ.”\p"
     .string "… …  … …  … …\p"
-    .string "Cần thêm một mật khẩu nữa để\n"
-    .string "mở cánh cửa…$"
+    .string "Cần thêm một mật khẩu nữa\n"
+    .string "để mở cửa…$"
 
 FiveIsland_Meadow_Text_EnteredPasswordDoorOpened::
     .string "{PLAYER} đã nhập hai mật khẩu.\p"
@@ -29,16 +29,16 @@ FiveIsland_Meadow_Text_Rocket1Defeat::
     .string "Thật vậy sao?$"
 
 FiveIsland_Meadow_Text_Rocket1PostBattle::
-    .string "Ngươi chẳng có việc gì ở đây cả!\n"
+    .string "Ngươi đâu có việc gì ở đây!\n"
     .string "Về nhà đi!$"
 
 FiveIsland_Meadow_Text_Rocket2Intro::
-    .string "Qua chỗ này chẳng còn gì ngoài\n"
+    .string "Qua đây chẳng còn gì ngoài\n"
     .string "NHÀ KHO của bọn ta.\p"
     .string "Vậy ngươi đến đây làm gì?$"
 
 FiveIsland_Meadow_Text_Rocket2Defeat::
-    .string "Lẽ ra không nên xảy ra thế này…$"
+    .string "Lẽ ra không nên thế này…$"
 
 FiveIsland_Meadow_Text_Rocket2PostBattle::
     .string "Ngươi muốn biết bên trong\n"
@@ -47,12 +47,12 @@ FiveIsland_Meadow_Text_Rocket2PostBattle::
     .string "Vì lợi ích của ngươi đấy.$"
 
 FiveIsland_Meadow_Text_Rocket3Intro::
-    .string "Có vượt qua được ta thì ngươi\n"
-    .string "cũng chỉ phí thời gian thôi.$"
+    .string "Vượt qua được ta thì ngươi\n"
+    .string "cũng chỉ phí công thôi.$"
 
 FiveIsland_Meadow_Text_Rocket3Defeat::
-    .string "Ôi, làm ta tức điên lên được!$"
+    .string "Ôi, tức điên lên được!$"
 
 FiveIsland_Meadow_Text_Rocket3PostBattle::
-    .string "Dù sao ngươi cũng không vào được\n"
-    .string "nếu không có mật khẩu đâu.$"
+    .string "Không có mật khẩu thì ngươi\n"
+    .string "cũng chẳng vào được đâu.$"

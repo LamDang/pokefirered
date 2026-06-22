@@ -26,8 +26,8 @@ SootopolisCity_Text_IveSeenBiggerMonThanThisOne::
     .string "còn to hơn con này cơ···$"
 
 SootopolisCity_Text_QuiteSomethingButNotMon::
-    .string "Ồ, con này cũng khá đấy··· mà\n"
-    .string "đây đâu phải {STR_VAR_1} chứ!$"
+    .string "Ồ, cũng khá đấy··· nhưng mà\n"
+    .string "đây đâu phải {STR_VAR_1}!$"
 
 SootopolisCity_Text_TooBadDontHaveBigMon::
     .string "Cháu không có {STR_VAR_1} to à?\l"

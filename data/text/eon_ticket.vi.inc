@@ -5,9 +5,9 @@ Text_DadLetterArrivedForYouPlayer::
 	.string "Có thư gửi cho {PLAYER} đấy!$"
 
 Text_DadPassForShipNeverSeenBefore::
-	.string "BỐ: “Đây là vé một con tàu mà\n"
-	.string "bố cũng chưa từng thấy bao giờ...\l"
-	.string "Con thử đến Lilycove xem sao.$"
+	.string "BỐ: “Đây là vé một con tàu\n"
+	.string "mà bố chưa từng thấy qua...\l"
+	.string "Con thử đến Lilycove xem.$"
 
 Text_FerryToSlateportOhThatPass::
 	.string "Phà đi Slateport đây...\p"
@@ -15,17 +15,17 @@ Text_FerryToSlateportOhThatPass::
 	.string "Tấm vé đó là...!$"
 
 Text_YoureOneWhoBroughtOddPass::
-	.string "Cháu chính là người đã mang\n"
+	.string "Cháu là người đã mang\n"
 	.string "tấm vé kỳ lạ này đến à?\p"
-	.string "Nơi cháu định đi là một hòn đảo\n"
+	.string "Nơi cháu định đi là hòn đảo\n"
 	.string "bé tí tận cùng phía nam...\p"
 	.string "Ở đó sẽ xảy ra chuyện gì\n"
-	.string "thì chẳng ai biết được cả...\l"
-	.string "Hừm, máu thuỷ thủ trong ta sôi sục!\p"
+	.string "thì chẳng ai biết được...\l"
+	.string "Hừm, máu thuỷ thủ sôi lên!\p"
 	.string "Nào, lên tàu đi!$"
 
 Text_NothingHereSailBackToLilycove::
-	.string "Hòn đảo bé tí, chẳng có gì cả...\n"
+	.string "Hòn đảo bé tí, trống trơn...\n"
 	.string "Quay về Lilycove chứ?$"
 
 Text_SailHomeWeWill::
@@ -36,9 +36,9 @@ Text_AsYouLikeThen::
 	.string "Thôi thì tuỳ cháu vậy.$"
 
 SouthernIsland_Interior_Text_Sign::
-	.string "Mọi giấc mơ đều là một thực tại khác\n"
-	.string "Đừng bao giờ quên điều đó...$"
+	.string "Mọi giấc mơ là một cõi thực\n"
+	.string "Chớ bao giờ quên điều đó...$"
 
 SouthernIsland_Exterior_Text_Sign::
 	.string "Kẻ có ký ức đã phai mờ\n"
-	.string "hãy khắc ghi vào tận trong tim...$"
+	.string "hãy khắc ghi vào tim...$"

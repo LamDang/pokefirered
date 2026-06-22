@@ -1,15 +1,15 @@
 FiveIsland_Text_IslandSign::
-    .string "Đảo số 5\n"
-    .string "Chrono Island: Nơi Thời Gian Trôi$"
+    .string "ĐẢO SỐ 5 - Chrono Island\n"
+    .string "Nơi Thời Gian Trôi$"
 
 FiveIsland_Text_WeirdBuildingInMeadow::
-    .string "Chán thật. Tớ muốn chơi ở ngoài\n"
-    .string "ĐỒNG CỎ cơ.\p"
-    .string "Nhưng người ta dựng một tòa nhà\n"
-    .string "kỳ lạ lên đó, nên không chơi được.$"
+    .string "Chán quá. Tớ muốn ra ngoài\n"
+    .string "ĐỒNG CỎ chơi cơ.\p"
+    .string "Nhưng họ dựng tòa nhà kỳ lạ\n"
+    .string "lên đó, hết chơi được rồi.$"
 
 FiveIsland_Text_BeenGettingBusierAroundHere::
-    .string "Dạo này vùng này ngày càng\n"
-    .string "nhộn nhịp hơn.\p"
-    .string "Mà gần đây tôi cũng chẳng câu\n"
+    .string "Vùng này gần đây ngày càng\n"
+    .string "nhộn nhịp hơn hẳn.\p"
+    .string "Mà tôi thì cũng chẳng câu\n"
     .string "được mấy con cá ngon nữa.$"

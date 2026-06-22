@@ -15,7 +15,7 @@ PokemonMansion_1F_Text_SimonDefeat::
     .string "Á a!$"
 
 PokemonMansion_1F_Text_SimonPostBattle::
-    .string "Không biết đồng đội tôi đi đâu rồi.$"
+    .string "Đồng đội tôi đâu mất rồi?$"
 
 PokemonMansion_1F_Text_BraydonIntro::
     .string "Thầy tôi từng sống ở đây.$"
@@ -31,4 +31,4 @@ PokemonMansion_1F_Text_BraydonPostBattle::
 PokemonMansion_1F_Text_MewGaveBirthToMewtwo::
     .string "Nhật ký: 6 tháng 2\n"
     .string "MEW đã sinh con.\p"
-    .string "Chúng tôi đặt tên là MEWTWO.$"
+    .string "Đặt tên nó là MEWTWO.$"

@@ -1,7 +1,7 @@
 RockTunnel_B1F_Text_SofiaIntro::
-    .string "Bạn có biết làm sao để không\n"
-    .string "bị lạc trong núi không?\p"
-    .string "Bạn có thể bẻ cong cành cây để\n"
+    .string "Bạn biết cách để không bị\n"
+    .string "lạc trong núi không?\p"
+    .string "Cứ bẻ cong cành cây nhỏ để\n"
     .string "làm dấu đường.$"
 
 RockTunnel_B1F_Text_SofiaDefeat::
@@ -13,14 +13,14 @@ RockTunnel_B1F_Text_SofiaPostBattle::
 
 RockTunnel_B1F_Text_DudleyIntro::
     .string "Hahaha!\n"
-    .string "Cậu thắng nổi sức mạnh của tôi à?$"
+    .string "Cậu hạ nổi sức mạnh tôi à?$"
 
 RockTunnel_B1F_Text_DudleyDefeat::
     .string "Ối!\n"
     .string "Bị lấn lướt rồi!$"
 
 RockTunnel_B1F_Text_DudleyPostBattle::
-    .string "Tôi chọn sức mạnh vì tôi ghét\n"
+    .string "Tôi chọn sức mạnh vì lười\n"
     .string "phải suy nghĩ.$"
 
 RockTunnel_B1F_Text_CooperIntro::
@@ -43,9 +43,9 @@ RockTunnel_B1F_Text_SteveDefeat::
     .string "Thôi, vậy là xong.$"
 
 RockTunnel_B1F_Text_StevePostBattle::
-    .string "Cosplay POKéMON là hóa trang\n"
+    .string "Cosplay POKéMON là hóa thân\n"
     .string "thành POKéMON cho vui.\p"
-    .string "MÉLOFÉE được yêu thích nhất.$"
+    .string "MÉLOFÉE được chuộng nhất.$"
 
 RockTunnel_B1F_Text_AllenIntro::
     .string "Kỹ thuật POKéMON của tôi sẽ\n"
@@ -60,8 +60,8 @@ RockTunnel_B1F_Text_AllenPostBattle::
     .string "POKéMON hệ ĐÁ.$"
 
 RockTunnel_B1F_Text_MarthaIntro::
-    .string "Tôi ít khi đến đây, nhưng tôi sẽ\n"
-    .string "đấu với cậu.$"
+    .string "Tôi ít khi đến đây, nhưng\n"
+    .string "sẽ đấu với cậu.$"
 
 RockTunnel_B1F_Text_MarthaDefeat::
     .string "Ồ!\n"
@@ -78,8 +78,8 @@ RockTunnel_B1F_Text_EricDefeat::
     .string "Bắn hết rồi!$"
 
 RockTunnel_B1F_Text_EricPostBattle::
-    .string "Tôi sẽ rèn POKéMON để đánh bại\n"
-    .string "của cậu, nhóc à.$"
+    .string "Tôi sẽ rèn POKéMON để hạ\n"
+    .string "lũ của cậu, nhóc à.$"
 
 RockTunnel_B1F_Text_WinstonIntro::
     .string "Lúc ở nhà tôi hay vẽ tranh\n"
@@ -90,5 +90,5 @@ RockTunnel_B1F_Text_WinstonDefeat::
     .string "Tôi kiệt sức rồi…$"
 
 RockTunnel_B1F_Text_WinstonPostBattle::
-    .string "Tôi là họa sĩ, không phải chiến binh.\n"
+    .string "Họa sĩ chứ đâu phải lính.\n"
     .string "Tôi sẽ về nhà để vẽ.$"

@@ -2,28 +2,29 @@ CeladonCity_Condominiums_1F_Text_Meowth::
     .string "MIAOUSS: Meo!$"
 
 CeladonCity_Condominiums_1F_Text_TryThisDrinkInstead::
-    .string "Cháu không nên tiêu hết tiền\n"
-    .string "vào đồ uống đâu.\p"
-    .string "Thử cái này thay vào đó nhé.$"
+    .string "Cháu đừng tiêu hết tiền\n"
+    .string "vào đồ uống nhé.\p"
+    .string "Thử cái này xem sao.$"
 
 CeladonCity_Condominiums_1F_Text_NothingBeatsThirstLikeTea::
-    .string "Không gì giải khát bằng một tách\n"
-    .string "TRÀ nóng cả.\p"
+    .string "Không gì giải khát bằng\n"
+    .string "một tách TRÀ nóng cả.\p"
     .string "Nó thật sự là ngon nhất.$"
 
 CeladonCity_Condominiums_1F_Text_MyDearMonsKeepMeCompany::
-    .string "Lũ POKéMON thân yêu bầu bạn với ta.\n"
-    .string "MIAOUSS còn mang tiền về nhà nữa!$"
+    .string "POKéMON thân yêu bầu bạn\n"
+    .string "với ta.\p"
+    .string "MIAOUSS còn kiếm tiền về!$"
 
 CeladonCity_Condominiums_1F_Text_DaisyComesToBuyTea::
     .string "Ồ, chào cháu yêu.\n"
-    .string "Cháu thấy TRÀ của ta ngon chứ?\p"
-    .string "À mà này cháu. Cháu có phải tình cờ\n"
-    .string "đến từ BOURG PALETTE không?\p"
-    .string "Có cô bé tên AURORE ở BOURG PALETTE,\n"
-    .string "ngày nào cũng thích uống TRÀ.\p"
-    .string "Cô bé ghé SIÊU THỊ CÉLADOPOLE\n"
-    .string "để mua chút TRÀ.$"
+    .string "TRÀ của ta ngon chứ cháu?\p"
+    .string "À này cháu. Cháu có tình cờ\n"
+    .string "từ BOURG PALETTE không?\p"
+    .string "Có cô bé tên AURORE ở đó,\n"
+    .string "ngày nào cũng uống TRÀ.\p"
+    .string "Cô bé hay ghé GALERIE\n"
+    .string "CÉLADOPOLE mua TRÀ.$"
 
 CeladonCity_Condominiums_1F_Text_Clefairy::
     .string "MÉLOFÉE: Pi pippippi!$"

@@ -1,16 +1,16 @@
 Text_SwordsDanceTeach::
     .string "Ít người ra tận đây lắm.\p"
-    .string "Nếu tập luyện ở đây, tôi tin rằng\n"
+    .string "Tập luyện ở đây, tôi tin\n"
     .string "mình sẽ ngày càng mạnh hơn.\p"
-    .string "Phải, mạnh hơn và mạnh hơn nữa…\p"
+    .string "Phải, mạnh hơn mãi mãi…\p"
     .string "Cậu có muốn học một chiêu\n"
-    .string "như vậy không? Đó là MÚA KIẾM.$"
+    .string "như vậy không? Là MÚA KIẾM.$"
 
 Text_SwordsDanceDeclined::
     .string "À, vậy cũng không sao.$"
 
 Text_SwordsDanceWhichMon::
-    .string "Được rồi, hãy chọn POKéMON nào\n"
+    .string "Được rồi, chọn POKéMON nào\n"
     .string "để tôi dạy nó nhé.$"
 
 Text_SwordsDanceTaught::
@@ -32,6 +32,6 @@ SevenIsland_Text_IslandsMadeInSevenDays::
 
 SevenIsland_Text_IslandVirtuallyUntouched::
     .string "Đảo này gần như vẫn còn\n"
-    .string "nguyên vẹn ở trạng thái tự nhiên.\p"
+    .string "nguyên vẹn vẻ tự nhiên.\p"
     .string "Vì thế việc đi bộ quanh đây\n"
     .string "có thể hơi vất vả một chút.$"

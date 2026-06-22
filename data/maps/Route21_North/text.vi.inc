@@ -6,29 +6,31 @@ Route21_North_Text_RonaldDefeat::
 	.string "Trời ạ!$"
 
 Route21_North_Text_RonaldPostBattle::
-	.string "Tôi chẳng câu được gì ngon cả.\n"
-	.string "Không một POKéMON nào ra hồn!$"
+	.string "Tôi câu chẳng được gì hay.\n"
+	.string "Chẳng POKéMON nào ra hồn!$"
 
 Route21_North_Text_WadeIntro::
 	.string "Tôi vừa câu được mẻ lớn!\n"
 	.string "Muốn thử sức không?$"
 
 Route21_North_Text_WadeDefeat::
-	.string "Hề hề, MAGICARPE đâu có ăn ai\n"
-	.string "đâu, đúng không?$"
+	.string "Hề hề, MAGICARPE đâu ra gì,\n"
+	.string "đúng không nào?$"
 
 Route21_North_Text_WadePostBattle::
-	.string "Tôi chỉ câu được MAGICARPE thôi!$"
+	.string "Hình như tôi chỉ câu được\n"
+	.string "mỗi MAGICARPE thôi!$"
 
 Route21_North_Text_SpencerIntro::
-	.string "Biển cả thanh lọc thân và tâm tôi!$"
+	.string "Biển cả thanh lọc thân và\n"
+	.string "tâm hồn tôi!$"
 
 Route21_North_Text_SpencerDefeat::
 	.string "Á á!$"
 
 Route21_North_Text_SpencerPostBattle::
-	.string "Biển thì tuyệt thật, nhưng tôi\n"
-	.string "cũng thích núi non nữa.$"
+	.string "Biển thì tuyệt thật, nhưng\n"
+	.string "tôi cũng thích núi non nữa.$"
 
 @ Below is the battle text for the Cue Ball that was on Route 21 in Gen 1.
 @ This trainer wasnt used in Gen 3 so their text goes unused/untranslated

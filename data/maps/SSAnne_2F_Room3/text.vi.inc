@@ -1,6 +1,6 @@
 SSAnne_2F_Room3_Text_SeenMonsFerryPeople::
-    .string "À, đúng vậy, tôi từng thấy POKéMON\n"
-    .string "chở người qua sông đấy!$"
+    .string "À, đúng đó, tôi từng thấy\n"
+    .string "POKéMON chở khách qua sông!$"
 
 SSAnne_2F_Room3_Text_SomeTreesCanBeCutDown::
     .string "Cây nhỏ có thể bị đốn ngã\n"

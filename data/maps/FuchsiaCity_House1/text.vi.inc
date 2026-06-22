@@ -1,7 +1,7 @@
 FuchsiaCity_House1_Text_WardenIsOldHasFalseTeeth::
-    .string "QUẢN LÝ của PARC SAFARI đã già, \n"
-    .string "nhưng ông ấy vẫn rất năng động.\p"
-    .string "Có điều răng ông ấy là răng giả.$"
+    .string "QUẢN LÝ PARC SAFARI đã già,\n"
+    .string "mà vẫn rất năng động.\p"
+    .string "Mỗi tội ông toàn răng giả.$"
 
 FuchsiaCity_House1_Text_BillIsMyGrandson::
     .string "Hửm?\n"
@@ -11,6 +11,6 @@ FuchsiaCity_House1_Text_BillIsMyGrandson::
     .string "đủ thứ rồi!$"
 
 FuchsiaCity_House1_Text_BillFilesHisOwnMonData::
-    .string "LÉO tự lưu dữ liệu POKéMON của\n"
-    .string "mình vào PC.\p"
+    .string "LÉO tự lưu dữ liệu POKéMON\n"
+    .string "vào PC của mình.\p"
     .string "Nó cho cháu xem chưa?$"

@@ -4,14 +4,14 @@ SafariZone_West_Text_RestHouse::
 SafariZone_West_Text_PleaseFindWardensLostTeeth::
     .string "THÔNG BÁO TÌM ĐỒ\p"
     .string "Hãy tìm giúp BỘ RĂNG VÀNG\n"
-    .string "thất lạc của QUẢN LÝ SAFARI.\l"
+    .string "thất lạc của QUẢN LÝ.\l"
     .string "Nó ở đâu đó quanh đây.\p"
     .string "Có thưởng đấy!\n"
     .string "Liên hệ: QUẢN LÝ$"
 
 SafariZone_West_Text_SearchForSecretHouse::
     .string "MẸO HUẤN LUYỆN\p"
-    .string "Chiến dịch Khám phá Khu vực!\n"
+    .string "Hãy đi Khám phá Khu vực!\n"
     .string "Tìm NGÔI NHÀ BÍ MẬT!$"
 
 SafariZone_West_Text_AreaSign::

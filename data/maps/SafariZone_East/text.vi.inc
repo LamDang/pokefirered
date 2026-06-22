@@ -1,5 +1,5 @@
 SafariZone_East_Text_RestHouse::
-    .string "NHÀ NGHỉ$"
+    .string "NHÀ NGHỈ$"
 
 SafariZone_East_Text_TimeDeclinesOnlyWhileYouWalk::
     .string "MẸO HUẤN LUYỆN VIÊN\p"

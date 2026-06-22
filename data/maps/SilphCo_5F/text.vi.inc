@@ -1,14 +1,14 @@
 SilphCo_5F_Text_RocketsInUproarAboutIntruder::
-    .string "TEAM ROCKET đang nháo nhào vì\n"
-    .string "có kẻ đột nhập.\p"
+    .string "TEAM ROCKET đang nháo nhào\n"
+    .string "vì có kẻ đột nhập.\p"
     .string "Là cậu, đúng không?$"
 
 SilphCo_5F_Text_YoureOurHeroThankYou::
     .string "TEAM ROCKET đã chuồn rồi!\n"
-    .string "Cậu là anh hùng! Cảm ơn cậu!$"
+    .string "Cậu là anh hùng! Cảm ơn!$"
 
 SilphCo_5F_Text_Grunt1Intro::
-    .string "Tôi nghe nói có một đứa nhóc\n"
+    .string "Nghe nói có một đứa nhóc\n"
     .string "đang lảng vảng quanh đây.$"
 
 SilphCo_5F_Text_Grunt1Defeat::
@@ -19,31 +19,31 @@ SilphCo_5F_Text_Grunt1PostBattle::
     .string "không khôn ngoan đâu!$"
 
 SilphCo_5F_Text_BeauIntro::
-    .string "Bọn tôi nghiên cứu công nghệ POKé\n"
-    .string "BALL ở tầng này.$"
+    .string "Tầng này bọn tôi nghiên cứu\n"
+    .string "công nghệ POKé BALL.$"
 
 SilphCo_5F_Text_BeauDefeat::
     .string "Chết tiệt!\n"
     .string "Khốn kiếp!$"
 
 SilphCo_5F_Text_BeauPostBattle::
-    .string "Bọn tôi đã chế tạo POKé BALL\n"
-    .string "tối thượng, bắt được mọi thứ.$"
+    .string "Bọn tôi chế tạo POKé BALL\n"
+    .string "tối thượng, bắt được tất.$"
 
 SilphCo_5F_Text_DaltonIntro::
     .string "Cááái gì?\p"
-    .string "Lẽ ra không được có đứa trẻ nào\n"
-    .string "ở đây!$"
+    .string "Lẽ ra không được có đứa trẻ\n"
+    .string "nào ở đây!$"
 
 SilphCo_5F_Text_DaltonDefeat::
     .string "Ôi, trời ơi!$"
 
 SilphCo_5F_Text_DaltonPostBattle::
     .string "Cậu mới chỉ ở tầng 5 thôi.\n"
-    .string "Còn xa mới tới BOSS của tôi!$"
+    .string "Còn xa mới tới BOSS đấy!$"
 
 SilphCo_5F_Text_Grunt2Intro::
-    .string "Tôn trọng TEAM ROCKET một chút đi!$"
+    .string "Tôn trọng TEAM ROCKET đi!$"
 
 SilphCo_5F_Text_Grunt2Defeat::
     .string "Khụ…\n"
@@ -51,22 +51,23 @@ SilphCo_5F_Text_Grunt2Defeat::
 
 SilphCo_5F_Text_Grunt2PostBattle::
     .string "Nhắc mới nhớ.\p"
-    .string "SMOGO tiến hóa thành SMOGOGO!$"
+    .string "SMOGO tiến hóa thành\n"
+    .string "SMOGOGO!$"
 
 SilphCo_5F_Text_PorygonFirstVRMon::
     .string "Một BÁO CÁO POKéMON!\p"
-    .string "POKéMON LAB đã tạo ra PORYGON,\n"
-    .string "POKéMON thực tế ảo đầu tiên.$"
+    .string "POKéMON LAB tạo ra PORYGON,\n"
+    .string "POKéMON ảo đầu tiên.$"
 
 SilphCo_5F_Text_Over350TechniquesConfirmed::
     .string "Một BÁO CÁO POKéMON!\p"
-    .string "Hơn 350 chiêu thức POKéMON đã\n"
-    .string "được xác nhận.$"
+    .string "Hơn 350 chiêu thức POKéMON\n"
+    .string "đã được xác nhận.$"
 
 SilphCo_5F_Text_SomeMonsEvolveWhenTraded::
     .string "Một BÁO CÁO POKéMON!\p"
-    .string "Một số POKéMON được xác nhận\n"
-    .string "tiến hóa khi đem trao đổi.$"
+    .string "Một số POKéMON được xác\n"
+    .string "nhận tiến hóa khi trao đổi.$"
 
 SilphCo_5F_Text_FloorSign::
     .string "TRỤ SỞ CHÍNH SILPH SARL\n"
@@ -75,7 +76,7 @@ SilphCo_5F_Text_FloorSign::
 SilphCo_5F_Text_RocketBossLookingForStrongMons::
     .string "Lũ côn đồ chiếm tòa nhà của\n"
     .string "chúng tôi…\p"
-    .string "BOSS của chúng nói hắn đang tìm\n"
-    .string "POKéMON mạnh.\p"
-    .string "Mong là CHỦ TỊCH của chúng tôi\n"
+    .string "BOSS của chúng nói hắn đang\n"
+    .string "tìm POKéMON mạnh.\p"
+    .string "Mong CHỦ TỊCH của bọn tôi\n"
     .string "tránh được rắc rối…$"

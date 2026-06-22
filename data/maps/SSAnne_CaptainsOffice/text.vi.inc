@@ -10,16 +10,16 @@ SSAnne_CaptainsOffice_Text_RubbedCaptainsBack::
     .string "Xoa-xoa…$"
 
 SSAnne_CaptainsOffice_Text_ThankYouHaveHMForCut::
-    .string "THUYỀN TRƯỞNG: Phù! Cảm ơn cậu!\n"
-    .string "Giờ tôi thấy khá hơn nhiều rồi.\p"
+    .string "THUYỀN TRƯỞNG: Phù! Cảm ơn\n"
+    .string "cậu! Tôi đỡ hơn nhiều rồi.\p"
     .string "Cậu muốn xem chiêu CHẶT\n"
     .string "bí truyền của tôi không?\p"
-    .string "Tôi sẽ trổ chiêu CHẶT quý báu\n"
-    .string "nếu không bị say sóng vậy…\p"
-    .string "À đúng rồi! Cậu cầm cái này đi!\n"
+    .string "Tôi sẽ cho cậu xem CHẶT\n"
+    .string "nếu không bị say sóng…\p"
+    .string "À phải rồi! Cầm cái này đi!\n"
     .string "Đây là HIDDEN MACHINE!\p"
-    .string "Dạy CHẶT cho POKéMON của cậu,\n"
-    .string "lúc nào cũng xem nó CHẶT được!$"
+    .string "Dạy CHẶT cho POKéMON,\n"
+    .string "rồi xem nó CHẶT mọi lúc!$"
 
 SSAnne_CaptainsOffice_Text_ObtainedHM01FromCaptain::
     .string "{PLAYER} nhận được HM01\n"
