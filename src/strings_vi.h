@@ -902,7 +902,7 @@ const u8 gStartMenuDesc_Option[] = _("Chỉnh các thiết lập trò chơi như
 const u8 gStartMenuDesc_Exit[] = _("Đóng cửa sổ MENU này.");
 const u8 gStartMenuDesc_Retire[] = _("Rời khỏi SAFARI GAME và quay lại\nquầy đăng ký.");
 
-#include "data/text/quest_log.h"
+#include "data/text/quest_log_vi.h"
 
 const u8 gText_WasUsedOn[] = _(" được dùng cho\n");
 const u8 gText_Period[] = _(".");
