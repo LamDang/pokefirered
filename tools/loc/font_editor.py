@@ -25,9 +25,8 @@ from urllib.parse import urlparse, parse_qs
 
 from PIL import Image
 
-CELL = 16          # font pixels per glyph cell (also the cell stride in the sheet)
-COLS = 16          # glyph cells per row
-ROWS = 16          # editable rows = bytes 0x00..0xFF (top half of the sheet)
+from vi_font_layout import glyph_geom, sheet_xy
+
 MIN_WIDTH = 3      # advance for blank cells (e.g. space)
 PORT = 8765
 
@@ -45,12 +44,18 @@ def widths_path(variant):
 
 
 def byte_to_char():
+    # charmap.txt = base labels; several chars can map to one byte (Latin + a
+    # Japanese duplicate). Prefer the non-CJK char so we don't label, say, 0x59
+    # as 'ケ'. vi_glyph_layout.tsv is authoritative for the VI font and overrides.
     out = {}
     if os.path.exists("charmap.txt"):
         for line in open("charmap.txt", encoding="utf-8"):
             m = re.match(r"^\s*'(.)'\s*=\s*([0-9A-Fa-f]{2})", line.split("@")[0])
             if m:
-                out[int(m.group(2), 16)] = m.group(1)
+                b, c = int(m.group(2), 16), m.group(1)
+                cur = out.get(b)
+                if cur is None or (ord(cur) >= 0x3000 and ord(c) < 0x3000):
+                    out[b] = c
     layout = "tools/loc/vi_glyph_layout.tsv"
     if os.path.exists(layout):
         for line in open(layout, encoding="utf-8"):
@@ -58,7 +63,7 @@ def byte_to_char():
                 continue
             p = line.rstrip("\n").split("\t")
             if len(p) >= 2 and len(p[0]) == 1:
-                out.setdefault(int(p[1], 16), p[0])
+                out[int(p[1], 16)] = p[0]   # VI layout wins
     return out
 
 
@@ -85,15 +90,16 @@ def available_variants(requested):
 
 
 def read_data(variant):
-    """Per-cell palette-index grids + labels/widths/bounds for the page."""
+    """Logical glyph bitmaps (decoded from the packed sheet) + labels/widths."""
     im = Image.open(font_path(variant)).convert("P")
     px = im.load()
+    gw, gh, n = glyph_geom(variant)
     b2c = byte_to_char()
     widths = load_widths(variant)
     glyphs = []
-    for byte in range(ROWS * COLS):
-        ix, iy = (byte % COLS) * CELL, (byte // COLS) * CELL
-        grid = [[px[ix + xx, iy + yy] for xx in range(CELL)] for yy in range(CELL)]
+    for byte in range(n):
+        grid = [[px[sheet_xy(variant, byte, x, y)] for x in range(gw)]
+                for y in range(gh)]
         glyphs.append({
             "byte": byte,
             "char": b2c.get(byte, ""),
@@ -102,9 +108,8 @@ def read_data(variant):
         })
     return {
         "variant": variant,
-        "cell": CELL,
-        "cols": COLS,
-        "rows": ROWS,
+        "glyphW": gw,
+        "glyphH": gh,
         "bound": BOUNDS.get(variant),
         "minWidth": MIN_WIDTH,
         "glyphs": glyphs,
@@ -112,21 +117,21 @@ def read_data(variant):
 
 
 def save_cells(variant, cells):
-    """cells: [{byte, px: 16x16 palette indices}]. Writes PNG + widths + header."""
+    """cells: [{byte, px: gh x gw indices}]. Writes PNG + widths + header."""
     im = Image.open(font_path(variant)).convert("P")
     px = im.load()
+    gw, gh, _ = glyph_geom(variant)
     widths = load_widths(variant)
     for cell in cells:
         byte = cell["byte"]
         grid = cell["px"]
-        ix, iy = (byte % COLS) * CELL, (byte // COLS) * CELL
         maxx = -1
-        for yy in range(CELL):
-            for xx in range(CELL):
-                v = grid[yy][xx]
-                px[ix + xx, iy + yy] = v
+        for y in range(gh):
+            for x in range(gw):
+                v = grid[y][x]
+                px[sheet_xy(variant, byte, x, y)] = v
                 if v:
-                    maxx = max(maxx, xx)
+                    maxx = max(maxx, x)
         widths[byte] = (maxx + 2) if maxx >= 0 else MIN_WIDTH
     im.save(font_path(variant))
 
@@ -191,7 +196,6 @@ PAGE = r"""<!doctype html>
 </div>
 <script>
 const S = 30;            // screen px per font pixel in the editor
-const OVS = 16;          // screen px per glyph in the overview (1px/font-px)
 let data = null, sel = 0;
 const dirty = new Set();
 const $ = id => document.getElementById(id);
@@ -206,21 +210,26 @@ async function load(variant) {
 function inkColor(v) { return v === 1 ? '#1a1a1a' : v === 0 ? '#ffffff' : '#d05a9a'; }
 function isInk(v) { return v !== 0; }
 
+const OVN = 16;          // glyphs per overview row
+function ovStep() { return [data.glyphW + 1, data.glyphH + 1]; }
 function drawOverview() {
-  const c = $('overview'), n = data.cols, cell = data.cell;
-  c.width = n * OVS; c.height = data.rows * OVS;
+  const c = $('overview'), gw = data.glyphW, gh = data.glyphH;
+  const [sx, sy] = ovStep();
+  const rows = Math.ceil(data.glyphs.length / OVN);
+  c.width = OVN * sx; c.height = rows * sy;
   const ctx = c.getContext('2d');
-  ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, c.width, c.height);
+  ctx.fillStyle = '#eaeaec'; ctx.fillRect(0, 0, c.width, c.height);
   for (const g of data.glyphs) {
-    const gx = (g.byte % n) * OVS, gy = ((g.byte / n) | 0) * OVS;
-    for (let y = 0; y < cell; y++) for (let x = 0; x < cell; x++) {
+    const ox = (g.byte % OVN) * sx, oy = ((g.byte / OVN) | 0) * sy;
+    ctx.fillStyle = '#fff'; ctx.fillRect(ox, oy, gw, gh);
+    for (let y = 0; y < gh; y++) for (let x = 0; x < gw; x++) {
       const v = g.px[y][x];
-      if (v) { ctx.fillStyle = inkColor(v); ctx.fillRect(gx + x, gy + y, 1, 1); }
+      if (v) { ctx.fillStyle = inkColor(v); ctx.fillRect(ox + x, oy + y, 1, 1); }
     }
   }
   // selection box
   ctx.strokeStyle = '#2d6cdf'; ctx.lineWidth = 1;
-  ctx.strokeRect((sel % n) * OVS + 0.5, ((sel / n) | 0) * OVS + 0.5, OVS - 1, OVS - 1);
+  ctx.strokeRect((sel % OVN) * sx - 0.5, ((sel / OVN) | 0) * sy - 0.5, gw + 1, gh + 1);
 }
 
 function selectGlyph(byte) {
@@ -235,35 +244,37 @@ function selectGlyph(byte) {
 
 function curWidth(g) {
   let maxx = -1;
-  for (let y = 0; y < data.cell; y++) for (let x = 0; x < data.cell; x++)
+  for (let y = 0; y < data.glyphH; y++) for (let x = 0; x < data.glyphW; x++)
     if (isInk(g.px[y][x])) maxx = Math.max(maxx, x);
   return maxx >= 0 ? maxx + 2 : data.minWidth;
 }
 
 function drawEditor() {
-  const g = data.glyphs[sel], cell = data.cell;
-  const c = $('editor'); c.width = cell * S; c.height = cell * S;
+  const g = data.glyphs[sel], gw = data.glyphW, gh = data.glyphH;
+  const c = $('editor'); c.width = gw * S; c.height = gh * S;
   const ctx = c.getContext('2d');
-  for (let y = 0; y < cell; y++) for (let x = 0; x < cell; x++) {
+  for (let y = 0; y < gh; y++) for (let x = 0; x < gw; x++) {
     ctx.fillStyle = inkColor(g.px[y][x]);
     ctx.fillRect(x * S, y * S, S, S);
   }
   // grid
   ctx.strokeStyle = '#e2e2e2'; ctx.lineWidth = 1;
-  for (let i = 0; i <= cell; i++) {
-    ctx.beginPath(); ctx.moveTo(i*S+.5,0); ctx.lineTo(i*S+.5,cell*S); ctx.stroke();
-    ctx.beginPath(); ctx.moveTo(0,i*S+.5); ctx.lineTo(cell*S,i*S+.5); ctx.stroke();
+  for (let i = 0; i <= gw; i++) {
+    ctx.beginPath(); ctx.moveTo(i*S+.5,0); ctx.lineTo(i*S+.5,gh*S); ctx.stroke();
+  }
+  for (let i = 0; i <= gh; i++) {
+    ctx.beginPath(); ctx.moveTo(0,i*S+.5); ctx.lineTo(gw*S,i*S+.5); ctx.stroke();
   }
   // hard bounds (blue)
   if (data.bound) {
     ctx.strokeStyle = '#2d6cdf'; ctx.lineWidth = 2;
-    ctx.beginPath(); ctx.moveTo(data.bound[0]*S,0); ctx.lineTo(data.bound[0]*S,cell*S); ctx.stroke();
-    ctx.beginPath(); ctx.moveTo(0,data.bound[1]*S); ctx.lineTo(cell*S,data.bound[1]*S); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(data.bound[0]*S,0); ctx.lineTo(data.bound[0]*S,gh*S); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(0,data.bound[1]*S); ctx.lineTo(gw*S,data.bound[1]*S); ctx.stroke();
   }
   // advance width (red)
   const w = curWidth(g);
   ctx.strokeStyle = '#eb4646'; ctx.lineWidth = 2;
-  ctx.beginPath(); ctx.moveTo(w*S,0); ctx.lineTo(w*S,cell*S); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(w*S,0); ctx.lineTo(w*S,gh*S); ctx.stroke();
 }
 
 let painting = false, paintVal = 0;
@@ -271,7 +282,7 @@ function pixelAt(ev) {
   const c = $('editor'), r = c.getBoundingClientRect();
   const x = Math.floor((ev.clientX - r.left) / S);
   const y = Math.floor((ev.clientY - r.top) / S);
-  if (x < 0 || y < 0 || x >= data.cell || y >= data.cell) return null;
+  if (x < 0 || y < 0 || x >= data.glyphW || y >= data.glyphH) return null;
   return [x, y];
 }
 function paint(ev) {
@@ -295,9 +306,10 @@ window.addEventListener('pointerup', () => { painting = false; });
 
 $('overview').addEventListener('click', e => {
   const r = e.target.getBoundingClientRect();
-  const x = Math.floor((e.clientX - r.left) / OVS);
-  const y = Math.floor((e.clientY - r.top) / OVS);
-  selectGlyph(y * data.cols + x);
+  const [sx, sy] = ovStep();
+  const col = Math.floor((e.clientX - r.left) / sx);
+  const row = Math.floor((e.clientY - r.top) / sy);
+  if (col >= 0 && col < OVN) selectGlyph(row * OVN + col);
 });
 $('prev').onclick = () => selectGlyph(sel - 1);
 $('next').onclick = () => selectGlyph(sel + 1);

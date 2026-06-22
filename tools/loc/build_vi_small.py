@@ -15,6 +15,8 @@ Usage:  python3 tools/loc/build_vi_small.py
 """
 from PIL import Image
 
+from vi_font_layout import sheet_xy
+
 CELL = 16
 COLS = 16
 ROWS = 16
@@ -70,10 +72,11 @@ def main():
     widths = {}
     for b in range(256):
         cg, w = condense(glyphs[b], drop)
-        ox, oy = (b % COLS) * CELL, (b // COLS) * CELL
-        for y in range(CELL):
-            for x in range(CELL):
-                op[ox + x, oy + y] = 1 if cg[y][x] else 0
+        # write the condensed 8x16 glyph into its quadrant-packed sheet location
+        for gy in range(CELL):
+            for gx in range(MAX_W):
+                sx, sy = sheet_xy("small", b, gx, gy)
+                op[sx, sy] = 1 if cg[gy][gx] else 0
         widths[b] = w
     out.save("graphics/fonts/vietnamese_small.png")
     with open("tools/loc/vi_widths_small.tsv", "w") as fp:

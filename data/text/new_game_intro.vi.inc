@@ -162,11 +162,10 @@ gPikachuIntro_Text_Page1::
     .string "Trong thế giới mà bạn sắp\n"
     .string "bước vào, bạn sẽ bắt đầu\n"
     .string "một cuộc phiêu lưu lớn với\n"
-    .string "vai trò người hùng.\n"
+    .string "vai trò nhân vật chính.\n"
     .string "\n"
     .string "Hãy trò chuyện với người\n"
-    .string "và xem mọi thứ khắp nơi,\n"
-    .string "dù là thị trấn hay hang.\n"
+    .string "và khám phá mọi thứ.\n"
     .string "Hãy thu thập tin từ mọi nơi.$"
 
 gPikachuIntro_Text_Page2::
