@@ -302,10 +302,33 @@ void ListMenuGetScrollAndRow(u8 listTaskId, u16 *cursorPos, u16 *itemsAbove)
         *itemsAbove = list->itemsAbove;
 }
 
+// Per-row vertical pitch for a list menu. Vietnamese dialogue glyphs are 16px
+// tall (vs 14px Latin), but AddTextPrinter trims 2px off the top so they still
+// fit a 14px-tall slot. Match the pitch to that trimmed height; otherwise every
+// row drifts 2px lower than the last and the lower entries clip out of the
+// fixed-height list window (bag, Poké Mart, PC, etc.). See src/text_printer.c.
+static u8 ListMenuGetRowPitch(const struct ListMenu *list)
+{
+    u8 height = GetFontAttribute(list->template.fontId, FONTATTR_MAX_LETTER_HEIGHT);
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    switch (list->template.fontId)
+    {
+    case FONT_NORMAL:
+    case FONT_NORMAL_COPY_1:
+    case FONT_NORMAL_COPY_2:
+    case FONT_MALE:
+    case FONT_FEMALE:
+        height -= 2;
+        break;
+    }
+#endif
+    return height + list->template.itemVerticalPadding;
+}
+
 u16 ListMenuGetYCoordForPrintingArrowCursor(u8 listTaskId)
 {
     struct ListMenu *list = (struct ListMenu *)gTasks[listTaskId].data;
-    u8 yMultiplier = GetFontAttribute(list->template.fontId, FONTATTR_MAX_LETTER_HEIGHT) + list->template.itemVerticalPadding;
+    u8 yMultiplier = ListMenuGetRowPitch(list);
 
     return list->itemsAbove * yMultiplier + list->template.upText_Y;
 }
@@ -362,7 +385,7 @@ static void ListMenuPrintEntries(struct ListMenu *list, u16 startIndex, u16 yOff
 {
     s32 i;
     u8 x, y;
-    u8 yMultiplier = GetFontAttribute(list->template.fontId, FONTATTR_MAX_LETTER_HEIGHT) + list->template.itemVerticalPadding;
+    u8 yMultiplier = ListMenuGetRowPitch(list);
 
     for (i = 0; i < count; i++)
     {
@@ -380,7 +403,7 @@ static void ListMenuPrintEntries(struct ListMenu *list, u16 startIndex, u16 yOff
 
 static void ListMenuDrawCursor(struct ListMenu *list)
 {
-    u8 yMultiplier = GetFontAttribute(list->template.fontId, FONTATTR_MAX_LETTER_HEIGHT) + list->template.itemVerticalPadding;
+    u8 yMultiplier = ListMenuGetRowPitch(list);
     u8 x = list->template.cursor_X;
     u8 y = list->itemsAbove * yMultiplier + list->template.upText_Y;
     
@@ -423,7 +446,7 @@ static void ListMenuErasePrintedCursor(struct ListMenu *list, u16 itemsAbove)
     u8 cursorKind = list->template.cursorKind;
     if (cursorKind == 0)
     {
-        u8 yMultiplier = GetFontAttribute(list->template.fontId, FONTATTR_MAX_LETTER_HEIGHT) + list->template.itemVerticalPadding;
+        u8 yMultiplier = ListMenuGetRowPitch(list);
         u8 width  = GetMenuCursorDimensionByFont(list->template.fontId, 0);
         u8 height = GetMenuCursorDimensionByFont(list->template.fontId, 1);
         FillWindowPixelRect(list->template.windowId,
@@ -524,7 +547,7 @@ static void ListMenuScroll(struct ListMenu *list, u8 count, bool8 movingDown)
     }
     else
     {
-        u8 yMultiplier = GetFontAttribute(list->template.fontId, FONTATTR_MAX_LETTER_HEIGHT) + list->template.itemVerticalPadding;
+        u8 yMultiplier = ListMenuGetRowPitch(list);
 
         if (!movingDown)
         {

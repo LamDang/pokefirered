@@ -547,12 +547,6 @@ bool8 BuyMenuBuildListMenuTemplate(void)
         v = 5;
     else
         v = 6;
-#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
-    // Vietnamese glyphs are 16px tall (vs 14px Latin), so each row needs an 18px
-    // pitch instead of 16px. Six rows overflow the 96px-tall list window and clip
-    // the lower entries, so show one fewer row to keep them inside the window.
-    v -= 1;
-#endif
 
     if ((sShopData.itemCount + 1) > v)
         gMultiuseListMenuTemplate.maxShowed = v;
