@@ -1,4 +1,4 @@
 Route7_Text_UndergroundPathSign::
-    .string "ĐƯỜNG HẦM\n"
+    .string "SOUTERRAIN\n"
     .string "CÉLADOPOLE - LAVANVILLE$"
 

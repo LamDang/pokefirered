@@ -1,11 +1,11 @@
 SevenIsland_House_Room1_Text_OnlyEnjoymentWatchingBattles::
     .string "Giờ trông ta chẳng ra gì,\n"
     .string "nhưng hồi còn trẻ…\p"
-    .string "Ta bay khắp nơi, thách đấu\n"
-    .string "mọi Huấn luyện viên ta gặp.\p"
-    .string "Giờ niềm vui duy nhất là\n"
-    .string "ôn chuyện xưa trong lúc\l"
-    .string "xem các trận đấu.$"
+    .string "Ta bay khắp nơi, gặp huấn\n"
+    .string "luyện viên nào là thách đấu.\p"
+    .string "Giờ niềm vui duy nhất của ta\n"
+    .string "là vừa xem các trận đấu\l"
+    .string "vừa hồi tưởng chuyện xưa.$"
 
 SevenIsland_House_Room1_Text_SlightBreezeAroundBox::
     .string "Có một làn gió nhẹ thổi\n"
@@ -13,13 +13,13 @@ SevenIsland_House_Room1_Text_SlightBreezeAroundBox::
 
 SevenIsland_House_Room1_Text_ChallengeVisitingTrainer::
     .string "À!\n"
-    .string "Chào mừng, bạn ta!\p"
-    .string "Để ta kể nghe. Có một căn\n"
-    .string "phòng giấu dưới tầng hầm.\p"
-    .string "Một Huấn luyện viên tên\n"
+    .string "Chào mừng cháu!\p"
+    .string "Ta nói cháu nghe này. Dưới\n"
+    .string "tầng hầm có một phòng bí mật.\p"
+    .string "Một huấn luyện viên tên\n"
     .string "{STR_VAR_1} đang chờ ở đó.\p"
-    .string "Nói ta nghe, cháu đến đấu\n"
-    .string "{STR_VAR_1}, đúng không nào?$"
+    .string "Cháu đến để thách đấu\n"
+    .string "{STR_VAR_1}, phải không nào?$"
 
 SevenIsland_House_Room1_Text_OhYouWontBattle::
     .string "Ồ…\n"
@@ -31,15 +31,15 @@ SevenIsland_House_Room1_Text_OhYouWontBattle::
 
 SevenIsland_House_Room1_Text_LimitThreeMonsPerSide::
     .string "À!\n"
-    .string "Cháu sẽ đấu giúp ta chứ?\p"
+    .string "Cháu sẽ đấu cho ta xem chứ?\p"
     .string "Vậy thì công ta dời thùng\n"
     .string "ra cũng đáng đấy.\p"
     .string "… …\n"
     .string "Nhưng có một vấn đề nhỏ.\p"
-    .string "Căn phòng giấu này xây\n"
-    .string "không chắc chắn lắm.\p"
-    .string "Cháu giới hạn trận đấu chỉ\n"
-    .string "ba POKéMON mỗi bên nhé?$"
+    .string "Căn phòng bí mật này xây\n"
+    .string "không được chắc chắn lắm.\p"
+    .string "Cháu đấu mỗi bên ba POKéMON\n"
+    .string "thôi được không?$"
 
 SevenIsland_House_Room1_Text_SaveProgressBeforeBattle::
     .string "Được! Trước trận đấu, cháu\n"
@@ -47,7 +47,7 @@ SevenIsland_House_Room1_Text_SaveProgressBeforeBattle::
 
 SevenIsland_House_Room1_Text_DontHoldAnythingBack::
     .string "Được rồi.\n"
-    .string "Đừng giữ sức gì cả nhé!$"
+    .string "Cứ dốc hết sức nhé!$"
 
 @ Unused
 SevenIsland_House_Room1_Text_StrVar1_1::
@@ -69,13 +69,13 @@ SevenIsland_House_Room1_Text_StrVar1_2::
 
 SevenIsland_House_Room1_Text_AstoundingBattle::
     .string "Hoan hô!\p"
-    .string "Hoan hô, đúng vậy!\n"
-    .string "Một trận đấu kinh ngạc sao!\p"
-    .string "Kinh ngạc đến mức cứ làm\n"
-    .string "mắt ta đẫm lệ!\p"
+    .string "Hoan hô, thật sự hoan hô!\n"
+    .string "Một trận đấu đáng kinh ngạc!\p"
+    .string "Tuyệt đến mức ta cứ rưng\n"
+    .string "rưng nước mắt!\p"
     .string "Đòn tấn công và phản công\n"
     .string "bằng kỹ thuật điêu luyện!\p"
-    .string "Sức mạnh va vào sức mạnh!\p"
+    .string "Sức mạnh đối chọi sức mạnh!\p"
     .string "Đúng vậy!\n"
     .string "Thật là tuyệt diệu vô cùng!$"
 

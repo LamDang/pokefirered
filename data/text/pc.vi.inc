@@ -5,7 +5,7 @@ Text_AccessWhichPC::
 	.string "Truy cập PC nào đây?$"
 
 Text_AccessedSomeonesPC::
-	.string "Đã truy cập PC của Ai Đó.$"
+	.string "Đã truy cập PC của AI ĐÓ.$"
 
 Text_OpenedPkmnStorage::
 	.string "Đã mở Kho Lưu Trữ POKéMON.$"

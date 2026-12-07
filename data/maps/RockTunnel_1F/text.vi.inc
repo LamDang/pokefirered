@@ -2,7 +2,7 @@ RockTunnel_1F_Text_LennyIntro::
     .string "Hầm này dài lắm đó nhóc!$"
 
 RockTunnel_1F_Text_LennyDefeat::
-    .string "Hả!\n"
+    .string "Chậc!\n"
     .string "Cậu thắng rồi!$"
 
 RockTunnel_1F_Text_LennyPostBattle::
@@ -21,11 +21,11 @@ RockTunnel_1F_Text_OliverDefeat::
     .string "Lối ra đâu nhỉ?$"
 
 RockTunnel_1F_Text_OliverPostBattle::
-    .string "Con POKéMON ngủ ở đường 12\n"
-    .string "khiến tôi phải đi vòng.$"
+    .string "Con POKéMON nằm ngủ ở đường\n"
+    .string "12 làm tôi phải đi đường vòng.$"
 
 RockTunnel_1F_Text_LucasIntro::
-    .string "Kẻ ngoài như cậu phải biết\n"
+    .string "Dân ngoài như cậu phải biết\n"
     .string "tôn trọng tôi chứ!$"
 
 RockTunnel_1F_Text_LucasDefeat::
@@ -39,10 +39,11 @@ RockTunnel_1F_Text_AshtonIntro::
     .string "Sẵn sàng, bắt đầu!$"
 
 RockTunnel_1F_Text_AshtonDefeat::
-    .string "Thua rồi!$"
+    .string "Hết trò rồi!$"
 
 RockTunnel_1F_Text_AshtonPostBattle::
-    .string "Thôi, đi bắt NOSFERAPTI!$"
+    .string "Thôi, tiện đường tôi bắt một\n"
+    .string "con NOSFERAPTI vậy!$"
 
 RockTunnel_1F_Text_LeahIntro::
     .string "Á!\p"
@@ -50,10 +51,11 @@ RockTunnel_1F_Text_LeahIntro::
     .string "bóng tối nhé!$"
 
 RockTunnel_1F_Text_LeahDefeat::
-    .string "Tối quá nên không thấy gì…$"
+    .string "Tại tối quá đấy…$"
 
 RockTunnel_1F_Text_LeahPostBattle::
-    .string "Tôi thấy MACHOC trong hầm.$"
+    .string "Tôi từng thấy MACHOC trong\n"
+    .string "đường hầm này.$"
 
 RockTunnel_1F_Text_DanaIntro::
     .string "Tôi lặn lội đến đây để tìm\n"
@@ -71,12 +73,12 @@ RockTunnel_1F_Text_ArianaIntro::
     .string "Bắt đầu thôi!$"
 
 RockTunnel_1F_Text_ArianaDefeat::
-    .string "Cậu chơi rắn quá!$"
+    .string "Cậu chơi máu quá!$"
 
 RockTunnel_1F_Text_ArianaPostBattle::
     .string "Phù!\n"
-    .string "Giờ tôi đẫm mồ hôi rồi.$"
+    .string "Mồ hôi đầm đìa luôn rồi.$"
 
 RockTunnel_1F_Text_RouteSign::
-    .string "TUNNEL ROCHEUX\n"
+    .string "GROTTE\n"
     .string "AZURIA - LAVANVILLE$"

@@ -1,7 +1,7 @@
 @ Unused
 Text_ItemfinderResponding::
-	.string "Ồ! Máy dò Dowsing\n"
-	.string "đang có phản ứng!\p"
+	.string "Ồ! Thiết bị tìm\n"
+	.string "đang phản ứng kìa!\p"
 	.string "Có vật phẩm chôn dưới đất!\n"
 	.string "‥‥‥$"
 

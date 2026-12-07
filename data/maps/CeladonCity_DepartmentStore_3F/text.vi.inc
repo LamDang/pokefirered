@@ -1,7 +1,7 @@
 CeladonCity_DepartmentStore_3F_Text_OTStandsForOriginalTrainer::
-    .string "POKéMON bắt được sẽ ghi\n"
+    .string "POKéMON bắt được sẽ được ghi\n"
     .string "kèm số ID và OT.\p"
-    .string "OT nghĩa là “HLV gốc” -\n"
+    .string "OT là “huấn luyện viên gốc” -\n"
     .string "người đầu tiên bắt được nó.$"
 
 CeladonCity_DepartmentStore_3F_Text_BuddyTradingKangaskhanForHaunter::
@@ -26,7 +26,7 @@ CeladonCity_DepartmentStore_3F_Text_ItsSuperNES::
 
 CeladonCity_DepartmentStore_3F_Text_AnRPG::
     .string "Một game nhập vai!\n"
-    .string "Không có thời giờ chơi đâu!$"
+    .string "Làm gì có thời gian mà chơi!$"
 
 CeladonCity_DepartmentStore_3F_Text_SportsGame::
     .string "Một game thể thao!\n"
@@ -66,5 +66,5 @@ Text_CounterWhichMon::
     .string "POKéMON nào đây?$"
 
 Text_CounterTaught::
-    .string "Cậu có dùng chiêu PHẢN ĐÒN\n"
-    .string "tớ dạy cho POKéMON không?$"
+    .string "POKéMON của cậu có dùng chiêu\n"
+    .string "PHẢN ĐÒN tớ dạy không đấy?$"

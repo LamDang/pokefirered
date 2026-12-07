@@ -4,4 +4,4 @@ Text_WhereDoYouWantToGo::
 
 Text_AllAboardSeagallopNum::
 	.string "Được rồi! Mời lên tàu\n"
-	.string "SEAGALLOP HI-SPEED {STR_VAR_1} nào!$"
+	.string "FLÈCHE DES MERS {STR_VAR_1} nào!$"

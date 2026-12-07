@@ -1,8 +1,8 @@
 ThreeIsland_Port_Text_WereKantoRiderFederation::
-    .string "Tao thuộc HỘI XE ĐUA KANTO!\n"
+    .string "Bọn tao là HỘI QUÁI XẾ KANTO!\n"
     .string "Vroom! Vavavavooom! Vroom!\p"
     .string "Xe tao yếu xìu, nên phải tự\n"
-    .string "miệng làm tiếng pô đó!$"
+    .string "lấy miệng giả tiếng pô đấy!$"
 
 ThreeIsland_Port_Text_ForkOverMoney::
     .string "Ê, ê, cô kia!\n"
@@ -14,12 +14,12 @@ ThreeIsland_Port_Text_IllCallThePolice::
     .string "Tôi… tôi gọi cảnh sát đó!$"
 
 ThreeIsland_Port_Text_ThankGoodnessBikersGone::
-    .string "Mấy tên XE ĐUA đó…\n"
-    .string "Họ đi rồi chứ?\p"
+    .string "Mấy tên QUÁI XẾ đó…\n"
+    .string "Chúng đi rồi chứ?\p"
     .string "Ôi, may quá!\n"
-    .string "Họ làm tôi sợ chết khiếp!$"
+    .string "Chúng làm tôi sợ chết khiếp!$"
 
 ThreeIsland_Port_Text_EverythingTurnedOutForBest::
-    .string "Bọn XE ĐUA chạy mất rồi,\n"
+    .string "Bọn QUÁI XẾ chạy mất rồi,\n"
     .string "LOSTELLE cũng đã an toàn.\p"
     .string "Mọi chuyện đều ổn cả rồi!$"

@@ -8,15 +8,15 @@ OneIsland_KindleRoad_EmberSpa_Text_WaterWarmsMeToCore::
     .string "cho thật ấm người!$"
 
 OneIsland_KindleRoad_EmberSpa_Text_EnjoyBowlOfChowder::
-    .string "Đoạn tôi thích nhất khi tắm\n"
-    .string "sẽ đến ngay sau đây.\p"
-    .string "Tôi xì xụp tô súp để làm\n"
-    .string "ấm cả từ bên trong nữa!$"
+    .string "Phần tôi thích nhất khi tắm\n"
+    .string "suối là ngay sau đây cơ.\p"
+    .string "Lúc đó tôi được xì xụp một bát\n"
+    .string "súp nóng cho ấm cả bụng!$"
 
 OneIsland_KindleRoad_EmberSpa_Text_WaterExquisiteFullyRefreshed::
-    .string "Nước ấm vừa phải tuyệt vời.\n"
+    .string "Nước ấm vừa phải.\n"
     .string "Cảm giác thật tuyệt diệu…\p"
-    .string "{PLAYER} và lũ POKéMON đã\n"
+    .string "{PLAYER} và các POKéMON đã\n"
     .string "hồi phục hoàn toàn!$"
 
 OneIsland_KindleRoad_EmberSpa_Text_HotSpringIsTherapeutic::
@@ -33,20 +33,20 @@ OneIsland_KindleRoad_EmberSpa_Text_BrunoVisitsSpaOnOccasion::
     .string "Sau một ngày tập luyện,\n"
     .string "chẳng gì bằng ngâm mình\l"
     .string "thư giãn ở suối nước nóng.\p"
-    .string "ALDO, đàn anh đi trước tôi,\n"
-    .string "thỉnh thoảng cũng ghé đây.\p"
-    .string "Ông ấy đến để chữa lành vết\n"
-    .string "thương cho mình và POKéMON.$"
+    .string "ALDO, đàn anh của tôi,\n"
+    .string "thỉnh thoảng cũng ghé SPA này.\p"
+    .string "Anh ấy đến để chữa chấn thương\n"
+    .string "cho cả mình lẫn POKéMON.$"
 
 OneIsland_KindleRoad_EmberSpa_Text_UsedThisToMakeEmberSpa::
     .string "Suối nóng luôn đi liền\n"
     .string "với núi lửa.\p"
-    .string "EMBER SPA ở đây, à thì,\n"
+    .string "SOURCE BRAISE ở đây, à thì,\n"
     .string "tôi làm ra nó lâu lắm rồi.\p"
     .string "Tôi tự tay đục cái hồ này\n"
     .string "ra từ một tảng đá khổng lồ.\p"
     .string "Hồi đó tôi đã dùng cái này.\n"
-    .string "Chắc tôi nhường nó cho cậu.$"
+    .string "Chắc giờ tôi tặng cậu được rồi.$"
 
 OneIsland_KindleRoad_EmberSpa_Text_ExplainHM06::
     .string "Nó đập vỡ đá cứ như chúng\n"

@@ -832,8 +832,8 @@ Text_WeHopeToSeeYouAgain2::
 @ Unused
 #ifdef VIETNAMESE
 Text_WelcomeTradeCenter::
-	.string "Chào mừng đến\n"
-	.string "TRUNG TÂM TRAO ĐỔI CLB CÁP.$"
+	.string "Chào mừng đến TRUNG TÂM\n"
+	.string "TRAO ĐỔI CLB CÁP POKéMON.$"
 #else
 Text_WelcomeTradeCenter::
 	.string "Welcome to the POKéMON CABLE CLUB\n"
@@ -904,7 +904,7 @@ Text_MakingPreparations::
 
 #ifdef VIETNAMESE
 Text_WantWhichFloor::
-	.string "Bạn muốn xuống tầng nào?$"
+	.string "Bạn muốn đến tầng nào?$"
 #else
 Text_WantWhichFloor::
 	.string "Which floor do you want?$"
@@ -912,8 +912,8 @@ Text_WantWhichFloor::
 
 #ifdef VIETNAMESE
 Text_BagItemCanBeRegistered::
-	.string "Vật phẩm trong TÚI có thể\n"
-	.string "gán vào nút SELECT để dùng.$"
+	.string "Có thể gán một vật phẩm trong\n"
+	.string "TÚI vào nút SELECT cho tiện dùng.$"
 #else
 Text_BagItemCanBeRegistered::
 	.string "An item in the BAG can be\n"
@@ -927,9 +927,9 @@ Text_TrainerSchoolEmail::
 	.string "từ khóa học HUẤN LUYỆN VIÊN\l"
 	.string "POKéMON!\p"
 	.string "…… …… ……\p"
-	.string "POKéMON chỉ học 4 chiêu!\p"
-	.string "Dạy chiêu nào sẽ quyết định\n"
-	.string "thực lực của HLV!\p"
+	.string "POKéMON chỉ học được 4 chiêu!\p"
+	.string "Chọn dạy chiêu nào sẽ cho thấy\n"
+	.string "thực lực của HUẤN LUYỆN VIÊN!\p"
 	.string "…… …… ……$"
 #else
 Text_TrainerSchoolEmail::
@@ -983,10 +983,10 @@ gText_PkmnFainted3::
 
 #ifdef VIETNAMESE
 Text_WelcomeWantToHealPkmn::
-	.string "Chào mừng đến\n"
+	.string "Chào mừng bạn đến\n"
 	.string "TRUNG TÂM POKéMON!\p"
-	.string "Bạn muốn mình chữa POKéMON\l"
-	.string "khỏe lại như mới không?$"
+	.string "Bạn có muốn mình chữa cho\n"
+	.string "POKéMON khỏe lại như mới không?$"
 #else
 Text_WelcomeWantToHealPkmn::
 	.string "Welcome to our POKéMON CENTER!\p"
@@ -996,7 +996,7 @@ Text_WelcomeWantToHealPkmn::
 
 #ifdef VIETNAMESE
 Text_TakeYourPkmnForFewSeconds::
-	.string "Được, mình giữ POKéMON\n"
+	.string "Vâng, cho mình giữ POKéMON\n"
 	.string "của bạn một lát nhé.$"
 #else
 Text_TakeYourPkmnForFewSeconds::
@@ -1014,8 +1014,8 @@ Text_WeHopeToSeeYouAgain::
 
 #ifdef VIETNAMESE
 Text_RestoredPkmnToFullHealth::
-	.string "Cảm ơn đã chờ.\n"
-	.string "POKéMON của bạn đã hồi phục\l"
+	.string "Cảm ơn bạn đã chờ.\n"
+	.string "POKéMON của bạn đã khỏe lại\l"
 	.string "hoàn toàn rồi.$"
 #else
 Text_RestoredPkmnToFullHealth::
@@ -1056,7 +1056,7 @@ Text_WirelessClubUndergoingAdjustments::
 #else
 Text_WirelessClubUndergoingAdjustments::
 	.string "I'm terribly sorry.\n"
-	.string "The POKéMON WIRELESS CLUB is\l"
+	.string "The CLB KHÔNG DÂY POKéMON is\l"
 	.string "undergoing adjustments now.$"
 #endif
 
@@ -1072,7 +1072,7 @@ Text_AppearsToBeUndergoingAdjustments::
 
 #ifdef VIETNAMESE
 Text_HandedOverItem::
-	.string "{PLAYER} đã trao\n"
+	.string "{PLAYER} đã giao\n"
 	.string "{STR_VAR_1}.$"
 #else
 Text_HandedOverItem::
@@ -1097,8 +1097,8 @@ Text_GiveNicknameToThisMon::
 
 #ifdef VIETNAMESE
 Text_CardKeyOpenedDoor::
-	.string "Bingo!\n"
-	.string "THẺ KHÓA đã mở được cửa!$"
+	.string "Trúng phóc!\n"
+	.string "THẺ TỪ đã mở được cửa!$"
 #else
 Text_CardKeyOpenedDoor::
 	.string "Bingo!\n"
@@ -1107,8 +1107,8 @@ Text_CardKeyOpenedDoor::
 
 #ifdef VIETNAMESE
 Text_ItNeedsCardKey::
-	.string "Không!\n"
-	.string "Cần có THẺ KHÓA!$"
+	.string "Ôi không!\n"
+	.string "Phải có THẺ TỪ mới mở được!$"
 #else
 Text_ItNeedsCardKey::
 	.string "No!\n"
@@ -1118,8 +1118,8 @@ Text_ItNeedsCardKey::
 #ifdef VIETNAMESE
 Text_AccessedProfOaksPC::
 	.string "Đã truy cập PC của GS. CHEN…\p"
-	.string "Đã truy cập Hệ thống\n"
-	.string "Đánh giá POKéDEX…$"
+	.string "Đã truy cập hệ thống\n"
+	.string "đánh giá POKéDEX…$"
 #else
 Text_AccessedProfOaksPC::
 	.string "Accessed PROF. OAK's PC…\p"
@@ -1129,7 +1129,7 @@ Text_AccessedProfOaksPC::
 
 #ifdef VIETNAMESE
 Text_HavePokedexRated::
-	.string "Bạn có muốn được đánh giá\n"
+	.string "Bạn có muốn nhờ đánh giá\n"
 	.string "POKéDEX không?$"
 #else
 Text_HavePokedexRated::
@@ -1139,7 +1139,8 @@ Text_HavePokedexRated::
 
 #ifdef VIETNAMESE
 Text_ClosedLinkToProfOaksPC::
-	.string "Đã ngắt kết nối PC của CHEN.$"
+	.string "Đã ngắt kết nối với PC\n"
+	.string "của GS. CHEN.$"
 #else
 Text_ClosedLinkToProfOaksPC::
 	.string "Closed link to PROF. OAK's PC.$"
@@ -1147,8 +1148,8 @@ Text_ClosedLinkToProfOaksPC::
 
 #ifdef VIETNAMESE
 Text_VoiceRangOutDontRunAway::
-	.string "Có tiếng ai đó vang lên,\n"
-	.string "“Đừng chạy trốn!”$"
+	.string "Có tiếng ai đó vang lên:\n"
+	.string "“Đừng hòng bỏ chạy!”$"
 #else
 Text_VoiceRangOutDontRunAway::
 	.string "Someone's voice rang out,\n"
@@ -1174,8 +1175,8 @@ Text_IdLikeToSeeRequest::
 Text_ThankYouForShowingMe::
 	.string "Oa, tuyệt quá!\n"
 	.string "{STR_VAR_1}{STR_VAR_3}{STR_VAR_2} kìa!\p"
-	.string "Cảm ơn nha\n"
-	.string "Lần sau lại nhờ nhé!$"
+	.string "Cảm ơn nha!\n"
+	.string "Lần sau lại cho tớ xem nữa nhé!$"
 #else
 Text_ThankYouForShowingMe::
 	.string "わぁー　すごい！\n"
@@ -1186,7 +1187,7 @@ Text_ThankYouForShowingMe::
 
 #ifdef VIETNAMESE
 Text_ThatsNotRight::
-	.string "Cái đó không đúng rồi!$"
+	.string "Không phải cái đó đâu!$"
 #else
 Text_ThatsNotRight::
 	.string "それっ　ちがうよー！$"
@@ -1230,8 +1231,8 @@ Text_MonFlewAway::
 
 #ifdef VIETNAMESE
 Text_TheresBedLetsRest::
-	.string "Có một cái giường……\n"
-	.string "Nghỉ một chút thôi$"
+	.string "Có một chiếc giường……\n"
+	.string "Nghỉ một lát thôi nào.$"
 #else
 Text_TheresBedLetsRest::
 	.string "ベッドが　ある‥‥\n"
@@ -1241,7 +1242,7 @@ Text_TheresBedLetsRest::
 #ifdef VIETNAMESE
 Text_FoundTMHMContainsMove::
 	.string "{PLAYER} tìm thấy {STR_VAR_2}!\n"
-	.string "Nó chứa chiêu {STR_VAR_1}.$"
+	.string "Bên trong là chiêu {STR_VAR_1}.$"
 #else
 Text_FoundTMHMContainsMove::
 	.string "{PLAYER} found a {STR_VAR_2}!\n"

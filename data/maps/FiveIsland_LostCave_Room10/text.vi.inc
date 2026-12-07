@@ -9,7 +9,7 @@ FiveIsland_LostCave_Room10_Text_SelphyDefeat::
 FiveIsland_LostCave_Room10_Text_MayIAskYouToTakeMeHome::
     .string "Tôi mừng quá vì bạn tình cờ\n"
     .string "đến được đây.\p"
-    .string "Tôi đi bộ chán quá rồi,\n"
-    .string "và tôi cảm thấy mệt mỏi.\p"
-    .string "Bạn đưa tôi từ đây về nhà\n"
+    .string "Tôi đi bộ mãi cũng chán,\n"
+    .string "lại thấy mệt mỏi nữa.\p"
+    .string "Phiền bạn đưa tôi về nhà\n"
     .string "được không?$"

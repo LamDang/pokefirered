@@ -1,6 +1,6 @@
 MtMoon_1F_Text_MarcosIntro::
     .string "ÔI CHAO!\n"
-    .string "Cậu làm tớ giật mình!\l"
+    .string "Cậu làm tôi giật mình!\l"
     .string "…Ồ, chỉ là một đứa nhóc!$"
 
 MtMoon_1F_Text_MarcosDefeat::

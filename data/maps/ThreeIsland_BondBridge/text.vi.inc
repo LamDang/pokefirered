@@ -7,8 +7,8 @@ ThreeIsland_BondBridge_Text_NikkiDefeat::
     .string "Có mùi gì khó chịu quá…$"
 
 ThreeIsland_BondBridge_Text_NikkiPostBattle::
-    .string "Chắc đó là mùi mồ hôi\n"
-    .string "của POKéMON cậu thôi…$"
+    .string "Chắc mùi đó là mùi mồ hôi\n"
+    .string "của POKéMON nhà cậu thôi…$"
 
 ThreeIsland_BondBridge_Text_VioletIntro::
     .string "Cậu đi đâu mà vội vàng\n"
@@ -20,7 +20,7 @@ ThreeIsland_BondBridge_Text_VioletDefeat::
 
 ThreeIsland_BondBridge_Text_VioletPostBattle::
     .string "Cứ đi đường này, cậu sẽ\n"
-    .string "đến được RỪNG QUẢ MỌNG.$"
+    .string "đến được BOIS BAIES.$"
 
 ThreeIsland_BondBridge_Text_AmiraIntro::
     .string "Mẹ dặn con không được bơi\n"
@@ -39,7 +39,7 @@ ThreeIsland_BondBridge_Text_AlexisIntro::
     .string "POKéMON!$"
 
 ThreeIsland_BondBridge_Text_AlexisDefeat::
-    .string "Giờ thì sao đây?$"
+    .string "Giờ sao nữa đây?$"
 
 ThreeIsland_BondBridge_Text_AlexisPostBattle::
     .string "Con vừa thắng à?\n"
@@ -51,10 +51,10 @@ ThreeIsland_BondBridge_Text_TishaIntro::
 
 ThreeIsland_BondBridge_Text_TishaDefeat::
     .string "Được rồi, cậu thắng!\n"
-    .string "Giờ cậu đi giùm đi?$"
+    .string "Giờ cậu đi chỗ khác giùm nhé?$"
 
 ThreeIsland_BondBridge_Text_TishaPostBattle::
-    .string "Một con POKéMON cắn rách \n"
+    .string "Một con POKéMON cắn rách\n"
     .string "đồ bơi của tôi rồi.\p"
     .string "Tôi không lên bờ được!$"
 
@@ -68,7 +68,7 @@ ThreeIsland_BondBridge_Text_JoyDefeat::
 
 ThreeIsland_BondBridge_Text_JoyPostBattle::
     .string "JOY: Vui ghê đúng không?\n"
-    .string "Mong là mình đấu lại được!$"
+    .string "Mong là mình lại được đấu!$"
 
 ThreeIsland_BondBridge_Text_JoyNotEnoughMons::
     .string "JOY: Em rất muốn đấu cùng\n"
@@ -93,9 +93,9 @@ ThreeIsland_BondBridge_Text_MegNotEnoughMons::
     .string "Một con POKéMON là chưa đủ.$"
 
 ThreeIsland_BondBridge_Text_BerryForestAhead::
-    .string "RỪNG QUẢ MỌNG Ở PHÍA TRƯỚC$"
+    .string "BOIS BAIES PHÍA TRƯỚC$"
 
 ThreeIsland_BondBridge_Text_BondBridgeSign::
-    .string "CẦU BOND\n"
-    .string "Hãy im lặng khi qua cầu.\p"
-    .string "RỪNG QUẢ MỌNG Ở PHÍA TRƯỚC$"
+    .string "PONT DU LIEN\n"
+    .string "Xin giữ yên lặng khi qua cầu.\p"
+    .string "BOIS BAIES PHÍA TRƯỚC$"

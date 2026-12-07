@@ -1,74 +1,74 @@
 PokedexRating_Text_HowIsPokedexComingAlong::
 	.string "CHEN: Gặp cháu mừng quá!\n"
-	.string "POKéDEX cháu thế nào rồi?\p"
+	.string "POKéDEX của cháu tới đâu rồi?\p"
 	.string "Nào, để ta xem thử nhé.$"
 
 PokedexRating_Text_SeenXOwnedY::
-	.string "Tiến độ POKéDEX mà cháu đã\n"
-	.string "hoàn thành là:\p"
+	.string "Tiến độ POKéDEX của cháu\n"
+	.string "hiện giờ là:\p"
 	.string "đã thấy {STR_VAR_1} POKéMON và\n"
 	.string "đã có {STR_VAR_2} POKéMON.\p"
-	.string "{FONT_NORMAL}Đánh giá của PROF. CHEN:$"
+	.string "{FONT_NORMAL}Đánh giá của GS. CHEN:$"
 
 PokedexRating_Text_LessThan10::
-	.string "Cháu còn nhiều việc lắm.\p"
-	.string "Hãy lùng từng bụi cỏ\n"
+	.string "Cháu còn nhiều việc phải làm lắm.\p"
+	.string "Hãy lùng sục mọi bãi cỏ\n"
 	.string "để tìm POKéMON nhé!$"
 
 PokedexRating_Text_LessThan20::
 	.string "Có vẻ cháu đang đi\n"
 	.string "đúng hướng rồi đấy!\p"
-	.string "Ta đã giao HM FLASH cho\n"
+	.string "Ta đã gửi HM LÓE SÁNG cho\n"
 	.string "một trợ lý. Nhớ đi lấy nhé!$"
 
 PokedexRating_Text_LessThan30::
-	.string "POKéDEX cháu vẫn cần\n"
-	.string "thêm một chút nữa!\p"
+	.string "POKéDEX của cháu vẫn còn\n"
+	.string "mỏng lắm!\p"
 	.string "Hãy thử bắt thêm các loài\n"
 	.string "POKéMON khác nhé!$"
 
 PokedexRating_Text_LessThan40::
 	.string "Tốt lắm, rõ ràng cháu\n"
 	.string "đang rất cố gắng!\p"
-	.string "Ta đã giao ITEMFINDER cho\n"
+	.string "Ta đã gửi ITEMFINDER cho\n"
 	.string "một trợ lý. Nhớ đi lấy nhé!$"
 
 PokedexRating_Text_LessThan50::
-	.string "POKéDEX cháu đang tiến\n"
+	.string "POKéDEX của cháu đang tiến\n"
 	.string "triển khá tốt đấy!\p"
-	.string "Ta đã giao AMULET COIN cho\n"
+	.string "Ta đã gửi AMULET COIN cho\n"
 	.string "một trợ lý. Nhớ đi lấy nhé!$"
 
 PokedexRating_Text_LessThan60::
 	.string "À, cuối cùng cháu đã vượt\n"
 	.string "mốc 50 loài rồi!\p"
-	.string "Ta đã giao EXP. SHARE cho\n"
+	.string "Ta đã gửi EXP. SHARE cho\n"
 	.string "một trợ lý. Nhớ đi lấy nhé!$"
 
 PokedexRating_Text_LessThan70::
-	.string "Hô hô! Nó dần thành một\n"
-	.string "POKéDEX rất đáng nể đấy!$"
+	.string "Hô hô! Cuốn POKéDEX này đang\n"
+	.string "trở nên đáng nể lắm đấy!$"
 
 PokedexRating_Text_LessThan80::
 	.string "Rất tốt!\p"
-	.string "Ta nghĩ cháu sẽ bắt được\n"
-	.string "nhiều POKéMON hơn khi câu!$"
+	.string "Ta nghĩ cháu sẽ bắt được nhiều\n"
+	.string "POKéMON hơn nữa nếu đi câu đấy!$"
 
 PokedexRating_Text_LessThan90::
-	.string "Tuyệt vời! Để ta đoán… Cháu\n"
-	.string "thích sưu tầm phải không?$"
+	.string "Tuyệt vời! Để ta đoán nhé… Cháu\n"
+	.string "thích sưu tầm lắm, phải không?$"
 
 PokedexRating_Text_LessThan100::
-	.string "Ta rất ấn tượng đấy!\n"
-	.string "Chắc hẳn đã khó khăn lắm!$"
+	.string "Ta thật sự ấn tượng đấy!\n"
+	.string "Chắc hẳn vất vả lắm nhỉ!$"
 
 PokedexRating_Text_LessThan110::
-	.string "Cuối cùng đạt 100 loài!\n"
-	.string "Không ngờ cháu giỏi vậy!$"
+	.string "Cuối cùng cháu đã đạt 100 loài!\n"
+	.string "Không ngờ cháu giỏi đến thế!$"
 
 PokedexRating_Text_LessThan120::
-	.string "Cháu có cả các dạng tiến\n"
-	.string "hóa của POKéMON! Siêu quá!$"
+	.string "Cháu có cả các dạng tiến hóa\n"
+	.string "của POKéMON nữa! Siêu thật!$"
 
 PokedexRating_Text_LessThan130::
 	.string "Xuất sắc! Hãy trao đổi với\n"
@@ -76,11 +76,11 @@ PokedexRating_Text_LessThan130::
 
 PokedexRating_Text_LessThan140::
 	.string "Tuyệt đỉnh!\n"
-	.string "Cháu là cao thủ thực thụ!$"
+	.string "Cháu thành cao thủ thực thụ rồi!$"
 
 PokedexRating_Text_LessThan150::
-	.string "Ta không còn gì để nói nữa!\n"
-	.string "Cháu là GIÁO SƯ POKéMON!$"
+	.string "Ta chẳng còn gì để nói nữa!\n"
+	.string "Giờ cháu mới là GIÁO SƯ POKéMON!$"
 
 PokedexRating_Text_Complete::
 	.string "POKéDEX của cháu đã hoàn\n"
@@ -112,15 +112,15 @@ PokedexRating_Text_HaHa::
 
 PokedexRating_Text_ThankYouMadeDreamReality::
 	.string "Cảm ơn cháu, {PLAYER}!\n"
-	.string "Thật lòng, cảm ơn cháu!\l"
-	.string "Cháu đã biến ước mơ ta\l"
+	.string "Thật lòng cảm ơn cháu!\l"
+	.string "Cháu đã biến giấc mơ của ta\l"
 	.string "thành sự thật!$"
 
 PokedexRating_Text_LoveSeeingYourPokedex::
-	.string "CHEN: À, chào mừng cháu!\p"
-	.string "Nói ta nghe, POKéDEX cháu\n"
-	.string "thế nào rồi?\p"
+	.string "CHEN: À, chào cháu!\p"
+	.string "Nào, POKéDEX của cháu\n"
+	.string "tới đâu rồi?\p"
 	.string "Wahaha!\p"
 	.string "Thật ra ta biết rồi, nhưng\n"
-	.string "vẫn thích ngắm nó lắm!\p"
-	.string "Nào để xem…$"
+	.string "vẫn thích được xem lắm!\p"
+	.string "Để ta xem nào…$"

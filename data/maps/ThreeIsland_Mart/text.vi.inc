@@ -4,13 +4,13 @@ ThreeIsland_Mart_Text_TrueThatCeldadonDeptStoreBigger::
     .string "mấy lần cửa hàng này hả?$"
 
 ThreeIsland_Mart_Text_PeopleHealWithBerriesFromForest::
-    .string "Tớ hay mua thuốc ở đây.\p"
-    .string "Mà lắm người chữa POKéMON\n"
-    .string "bằng QUẢ ở FORÊT DES BAIES.\p"
-    .string "Suy cho cùng, QUẢ miễn phí\n"
-    .string "và chẳng bao giờ hết.$"
+    .string "Thỉnh thoảng tớ mua thuốc ở đây.\p"
+    .string "Mà lắm người chữa POKéMON bằng\n"
+    .string "quả mọng hái ở BOIS BAIES.\p"
+    .string "Dù gì thì quả mọng cũng miễn\n"
+    .string "phí mà chẳng bao giờ hết.$"
 
 ThreeIsland_Mart_Text_BikersWereAboutToTrashMart::
-    .string "Đám BIKER suýt phá tan\n"
+    .string "Đám QUÁI XẾ suýt đập phá\n"
     .string "CỬA HÀNG POKéMON này rồi.\p"
-    .string "May mà chúng chịu rút lui!$"
+    .string "May mà chúng chịu bỏ đi!$"

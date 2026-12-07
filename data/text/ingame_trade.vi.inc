@@ -5,7 +5,7 @@ Trade_Text_LookingForMonWannaTradeForMon::
 	.string "{STR_VAR_2} của mình nhé?$"
 
 Trade_Text_AwwOhWell::
-	.string "Aww!\n"
+	.string "Ôi!\n"
 	.string "Thôi vậy…$"
 
 Trade_Text_WhatThatsNoMon::
@@ -13,14 +13,14 @@ Trade_Text_WhatThatsNoMon::
 	.string "Đây đâu phải {STR_VAR_1}!$"
 
 Trade_Text_HeyThanks::
-	.string "Ơ, cảm ơn nhé!$"
+	.string "Ê, cảm ơn nhé!$"
 
 Trade_Text_IsntMyOldMonGreat::
 	.string "Con {STR_VAR_2} cũ của mình tuyệt nhỉ?$"
 
 Trade_Text_DoYouHaveMonWouldYouTradeForMon::
-	.string "Chào cậu! Cậu có tình cờ\n"
-	.string "sở hữu con {STR_VAR_1} không?\p"
+	.string "Chào cậu! Không biết cậu có\n"
+	.string "con {STR_VAR_1} nào không?\p"
 	.string "Cậu chịu đổi nó lấy con\n"
 	.string "{STR_VAR_2} của mình chứ?$"
 
@@ -29,18 +29,18 @@ Trade_Text_WellIfYouDontWantTo::
 
 Trade_Text_ThisIsntMon::
 	.string "Hửm?\n"
-	.string "Đây không phải {STR_VAR_1}.\p"
-	.string "Có rồi thì nhớ mình nhé.$"
+	.string "Đây đâu phải {STR_VAR_1}.\p"
+	.string "Nếu có thì nhớ đến mình nhé.$"
 
 Trade_Text_Thanks::
 	.string "Cảm ơn nhé!$"
 
 Trade_Text_HasTradedMonGrownStronger::
-	.string "Con {STR_VAR_2} mình đổi cho cậu,\n"
-	.string "nó mạnh hơn chưa?$"
+	.string "Con {STR_VAR_2} mình đổi cho cậu\n"
+	.string "đã mạnh lên chưa?$"
 
 Trade_Text_DoYouHaveMonWantToTradeForMon::
-	.string "Chào!\n"
+	.string "Chào cậu!\n"
 	.string "Cậu có con {STR_VAR_1} không?\p"
 	.string "Đổi nó lấy con {STR_VAR_2}\n"
 	.string "của mình nhé?$"
@@ -50,10 +50,10 @@ Trade_Text_ThatsTooBad::
 
 Trade_Text_ThisIsNoMon::
 	.string "…Đây đâu phải {STR_VAR_1}.\p"
-	.string "Có thì đổi cho mình nhé.$"
+	.string "Nếu có thì đổi cho mình nhé.$"
 
 Trade_Text_ThanksYoureAPal::
-	.string "Cảm ơn, cậu tốt quá!$"
+	.string "Cảm ơn nhé, đúng là bạn tốt!$"
 
 Trade_Text_HowIsMyOldMon::
 	.string "Con {STR_VAR_2} cũ của mình sao rồi?\n"

@@ -2681,7 +2681,9 @@ void DexScreen_PrintMonCategory(u8 windowId, u16 species, u8 x, u8 y)
     index = 0;
     if (DexScreen_GetSetPokedexFlag(species, FLAG_GET_CAUGHT, FALSE))
     {
-#if REVISION == 0
+#if REVISION == 0 && GAME_LANGUAGE != LANGUAGE_VIETNAMESE
+        // VI categories are multi-word ("HẠT GIỐNG"); stopping at the
+        // first space would cut them, so VI always copies to EOS.
         while ((categoryName[index] != CHAR_SPACE) && (index < 11))
 #else
         while ((categoryName[index] != EOS) && (index < 11))
@@ -2702,9 +2704,18 @@ void DexScreen_PrintMonCategory(u8 windowId, u16 species, u8 x, u8 y)
 
     categoryStr[index] = EOS;
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    // Vietnamese puts the head noun first: "POKéMON HẠT GIỐNG", not
+    // "HẠT GIỐNG POKéMON". gText_PokedexPokemon is " POKéMON"; skip its
+    // leading space, and use its full width (space included) as the gap.
+    DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, &gText_PokedexPokemon[1], x, y, 0);
+    x += GetStringWidth(FONT_SMALL, gText_PokedexPokemon, 0);
+    DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, categoryStr, x, y, 0);
+#else
     DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, categoryStr, x, y, 0);
     x += GetStringWidth(FONT_SMALL, categoryStr, 0);
     DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, gText_PokedexPokemon, x, y, 0);
+#endif
 }
 
 void DexScreen_PrintMonHeight(u8 windowId, u16 species, u8 x, u8 y)

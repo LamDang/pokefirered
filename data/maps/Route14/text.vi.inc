@@ -7,7 +7,7 @@ Route14_Text_CarterDefeat::
 
 Route14_Text_CarterPostBattle::
     .string "Cậu có vài HM nhỉ? POKéMON\n"
-    .string "khó mà quên được chiêu đó.$"
+    .string "khó mà quên được mấy chiêu đó.$"
 
 Route14_Text_MitchIntro::
     .string "POKéMON chim của tôi\n"
@@ -89,7 +89,7 @@ Route14_Text_LukasPostBattle::
 
 Route14_Text_IsaacIntro::
     .string "Tôi cần giết thời gian.\n"
-    .string "Im đi rồi đấu.$"
+    .string "Im mồm mà đấu đi.$"
 
 Route14_Text_IsaacDefeat::
     .string "Cái gì?\n"
@@ -97,11 +97,11 @@ Route14_Text_IsaacDefeat::
 
 Route14_Text_IsaacPostBattle::
     .string "Nuôi POKéMON oải lắm,\n"
-    .string "anh bạn ạ.$"
+    .string "biết không.$"
 
 Route14_Text_GeraldIntro::
     .string "Bọn tôi phóng ra đây vì\n"
-    .string "khoảng không rộng mở.$"
+    .string "chỗ này rộng thênh thang.$"
 
 Route14_Text_GeraldDefeat::
     .string "Toang rồi!$"
@@ -109,7 +109,7 @@ Route14_Text_GeraldDefeat::
 Route14_Text_GeraldPostBattle::
     .string "Hay đó, cậu luyện POKéMON\n"
     .string "mạnh thật.\p"
-    .string "Mạnh là đúng!\n"
+    .string "Mạnh là lẽ phải!\n"
     .string "Cậu biết rõ mà!$"
 
 Route14_Text_MalikIntro::
@@ -120,8 +120,8 @@ Route14_Text_MalikDefeat::
     .string "Bị thổi bay rồi!$"
 
 Route14_Text_MalikPostBattle::
-    .string "Cậu biết ai thắng mà, nếu\n"
-    .string "tôi với cậu một chọi một!$"
+    .string "Một chọi một thì cậu biết\n"
+    .string "ai thắng rồi đấy!$"
 
 Route14_Text_RouteSign::
     .string "ĐƯỜNG 14\n"

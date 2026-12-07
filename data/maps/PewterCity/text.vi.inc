@@ -1,13 +1,13 @@
 Text_DreamEaterTeach::
-    .string "Ngáp!\n"
-    .string "Tôi ngủ quên dưới nắng rồi.\p"
-    .string "Tôi mơ một giấc kỳ lạ về\n"
-    .string "một con SOPORIFIK ăn mộng.\p"
-    .string "Và…\n"
-    .string "Tôi học được cách ăn mộng…\p"
+    .string "Oáp!\n"
+    .string "Tôi ngủ quên dưới nắng mất rồi.\p"
+    .string "Tôi mơ thấy một con SOPORIFIK\n"
+    .string "ăn mất giấc mơ của tôi.\p"
+    .string "Rồi…\n"
+    .string "tôi học được cách ăn mộng…\p"
     .string "Ôi, rùng rợn quá đi mất!\p"
     .string "Để tôi dạy nó cho POKéMON\n"
-    .string "rồi quên nó đi!$"
+    .string "rồi quên phứt đi cho xong!$"
 
 Text_DreamEaterDeclined::
     .string "…Khò khò…$"
@@ -21,16 +21,16 @@ Text_DreamEaterTaught::
     .string "Tôi…không ăn…nổi nữa…$"
 
 PewterCity_Text_ClefairyCameFromMoon::
-    .string "MÉLOFÉE đến từ mặt trăng.\n"
-    .string "Tin đồn là vậy đó.\p"
-    .string "Chúng có khi PIERRE LUNE\n"
-    .string "rơi xuống MONT SÉLÉNITE.$"
+    .string "Người ta đồn MÉLOFÉE\n"
+    .string "đến từ mặt trăng đấy.\p"
+    .string "Chúng xuất hiện sau khi ĐÁ\n"
+    .string "MẶT TRĂNG rơi xuống MONT SÉLÉNITE.$"
 
 PewterCity_Text_BrockOnlySeriousTrainerHere::
     .string "Ở đây ít HUẤN LUYỆN VIÊN\n"
     .string "POKéMON nghiêm túc lắm.\p"
-    .string "Họ toàn kiểu BẮT BỌ thôi,\n"
-    .string "toàn dân nghiệp dư ấy mà.\p"
+    .string "Toàn kiểu NHÓC BẮT BỌ thôi,\n"
+    .string "dân nghiệp dư ấy mà.\p"
     .string "Nhưng PIERRE ở PHÒNG GYM\n"
     .string "ARGENTA thì khác hẳn.$"
 
@@ -38,12 +38,12 @@ PewterCity_Text_DidYouCheckOutMuseum::
     .string "Bạn đã ghé BẢO TÀNG chưa?$"
 
 PewterCity_Text_WerentThoseFossilsAmazing::
-    .string "Hóa thạch từ MONT SÉLÉNITE\n"
-    .string "tuyệt vời đúng không?$"
+    .string "Mấy hóa thạch từ MONT SÉLÉNITE\n"
+    .string "tuyệt thật, nhỉ?$"
 
 PewterCity_Text_ReallyYouHaveToGo::
     .string "Thật sao?\n"
-    .string "Bạn nhất định phải đi đó!$"
+    .string "Bạn nhất định phải ghé đấy!$"
 
 PewterCity_Text_ThisIsTheMuseum::
     .string "Đây rồi, BẢO TÀNG.\p"
@@ -52,15 +52,15 @@ PewterCity_Text_ThisIsTheMuseum::
 
 PewterCity_Text_DoYouKnowWhatImDoing::
     .string "Suỵt!\n"
-    .string "Bạn biết tôi làm gì không?$"
+    .string "Bạn biết tôi đang làm gì không?$"
 
 PewterCity_Text_ThatsRightItsHardWork::
-    .string "Đúng vậy!\n"
-    .string "Vất vả lắm đó!$"
+    .string "Đúng rồi!\n"
+    .string "Vất vả lắm đấy!$"
 
 PewterCity_Text_SprayingRepelToKeepWildMonsOut::
-    .string "Tôi xịt REPEL đuổi POKéMON\n"
-    .string "hoang ra khỏi vườn nhà!$"
+    .string "Tôi đang xịt thuốc XUA ĐUỔI để\n"
+    .string "POKéMON hoang không vào vườn!$"
 
 PewterCity_Text_BrocksLookingForChallengersFollowMe::
     .string "Bạn là HUẤN LUYỆN VIÊN nhỉ?\p"
@@ -74,12 +74,12 @@ PewterCity_Text_GoTakeOnBrock::
 PewterCity_Text_TrainerTipsEarningEXP::
     .string "MẸO HUẤN LUYỆN VIÊN\p"
     .string "Mọi POKéMON ra trận, dù chỉ\n"
-    .string "thoáng qua, đều nhận EXP.$"
+    .string "thoáng qua, đều nhận điểm EXP.$"
 
 PewterCity_Text_CallPoliceIfInfoOnThieves::
     .string "THÔNG BÁO!\p"
-    .string "Bọn trộm đã cướp hóa thạch\n"
-    .string "POKéMON từ MONT SÉLÉNITE.\p"
+    .string "Có kẻ trộm đang lấy cắp hóa\n"
+    .string "thạch POKéMON ở MONT SÉLÉNITE.\p"
     .string "Hãy báo CẢNH SÁT ARGENTA\n"
     .string "nếu bạn biết thông tin gì.$"
 
@@ -121,10 +121,10 @@ PewterCity_Text_OhPlayer::
     .string "Ồ, {PLAYER}{KUN}!$"
 
 PewterCity_Text_AskedToDeliverThis::
-    .string "May quá, tôi đuổi kịp bạn.\n"
-    .string "TRỢ LÝ của PROF. CHEN đây.\p"
-    .string "Tôi được nhờ giao cái này,\n"
-    .string "nên đây, của bạn nè.$"
+    .string "May quá, tôi đuổi kịp bạn rồi.\n"
+    .string "Tôi là TRỢ LÝ của GS. CHEN.\p"
+    .string "Tôi được nhờ mang cái này\n"
+    .string "đến cho bạn. Của bạn đây.$"
 
 PewterCity_Text_ReceivedRunningShoesFromAide::
     .string "{PLAYER} đã nhận GIÀY CHẠY\n"
@@ -135,12 +135,12 @@ PewterCity_Text_SwitchedShoesWithRunningShoes::
     .string "GIÀY CHẠY.$"
 
 PewterCity_Text_ExplainRunningShoes::
-    .string "Nhấn Nút B để chạy.\n"
-    .string "Nhưng chỉ ở nơi rộng thôi!$"
+    .string "Giữ Nút B để chạy.\n"
+    .string "Nhưng chỉ ở nơi đủ rộng thôi!$"
 
 PewterCity_Text_MustBeGoingBackToLab::
-    .string "Thôi, tôi phải về lại PHÒNG\n"
-    .string "THÍ NGHIỆM đây.\p"
+    .string "Thôi, tôi phải quay về\n"
+    .string "PHÒNG THÍ NGHIỆM đây.\p"
     .string "Tạm biệt!$"
 
 PewterCity_Text_RunningShoesLetterFromMom::

@@ -19,7 +19,7 @@ Route16_Text_KojiPostBattle::
     .string "Bỏ đi, ai cần XE ĐẠP đó!$"
 
 Route16_Text_LukeIntro::
-    .string "Ra chơi đi, chú chuột nhắt!$"
+    .string "Ra đây chơi nào, chuột nhắt!$"
 
 Route16_Text_LukeDefeat::
     .string "Đồ chuột nhắt!$"
@@ -62,26 +62,26 @@ Route16_Text_RubenDefeat::
     .string "Đừng có chọc tao điên!$"
 
 Route16_Text_RubenPostBattle::
-    .string "Tao khoái chọc người bằng\n"
-    .string "lũ POKéMON hôi rình.\p"
+    .string "Tao khoái dùng lũ POKéMON hôi\n"
+    .string "rình để quấy người ta.\p"
     .string "Chúng dọa người giỏi lắm.\n"
     .string "Mà còn biết cắn nữa cơ.$"
 
 Route16_Text_MonSprawledOutInSlumber::
-    .string "Một con POKéMON đang nằm\n"
-    .string "ngủ say sưa, thoải mái.$"
+    .string "Một POKéMON đang nằm dài\n"
+    .string "ngủ say sưa rất ngon lành.$"
 
 Route16_Text_CyclingRoadSign::
     .string "Tận hưởng con dốc nào!\n"
-    .string "ĐƯỜNG ĐUA XE ĐẠP$"
+    .string "ĐƯỜNG XE ĐẠP$"
 
 Route16_Text_RouteSign::
-    .string "Đường 16\n"
+    .string "ĐƯỜNG 16\n"
     .string "CÉLADOPOLE - PARMANIE$"
 
 Route16_Text_JedIntro::
-    .string "JED: Tình yêu của ta vô bờ.\n"
-    .string "Ta yêu nhau và phô ra hết!$"
+    .string "JED: Tình yêu tụi tôi là vô bờ.\n"
+    .string "Yêu là phải cho cả thế giới biết!$"
 
 Route16_Text_JedDefeat::
     .string "JED: Ôi, không!\n"
@@ -92,8 +92,8 @@ Route16_Text_JedPostBattle::
     .string "Em nên bớt để ý đến anh đi.$"
 
 Route16_Text_JedNotEnoughMons::
-    .string "JED: Mày có mỗi POKéMON à?\n"
-    .string "Trái tim mày vô cảm vậy à?$"
+    .string "JED: Cậu chỉ có một POKéMON?\n"
+    .string "Tim cậu không có tình yêu sao?$"
 
 Route16_Text_LeaIntro::
     .string "LEA: Đôi khi tình yêu nồng\n"
@@ -108,7 +108,7 @@ Route16_Text_LeaPostBattle::
     .string "JED ngầu quá đi mất.$"
 
 Route16_Text_LeaNotEnoughMons::
-    .string "LEA: Ồ, mày không có đủ hai\n"
-    .string "con POKéMON bên mình à?\p"
-    .string "Mày và POKéMON của mày có\n"
+    .string "LEA: Ồ, cậu không mang theo\n"
+    .string "đủ hai POKéMON à?\p"
+    .string "Cậu và POKéMON của cậu có\n"
     .string "thấy cô đơn không?$"

@@ -1,37 +1,37 @@
 SaffronCity_Dojo_Text_MasterKoichiIntro::
-    .string "Hậu sinh!\p"
+    .string "Hừm!\p"
     .string "Ta là VÕ SƯ KARATE!\n"
     .string "Ta là THỦ LĨNH nơi này!\p"
     .string "Ngươi muốn thách đấu sao?\n"
     .string "Đừng mong được nương tay!\p"
-    .string "Quào!$"
+    .string "Hyaaa!$"
 
 SaffronCity_Dojo_Text_MasterKoichiDefeat::
     .string "Hự!\n"
     .string "Á! Bại trận rồi!$"
 
 SaffronCity_Dojo_Text_ChoosePrizedFightingMon::
-    .string "Đúng vậy, ta đã thua!\p"
-    .string "Nhưng xin đừng lấy huy\n"
-    .string "hiệu của ta đi mà!\p"
-    .string "Đổi lại, ta tặng ngươi một\n"
-    .string "POKéMON HỆ ĐẤU QUÝ GIÁ!\p"
-    .string "Chọn con nào ngươi thích!$"
+    .string "Phải, ta đã thua!\p"
+    .string "Nhưng ta xin ngươi, đừng lấy\n"
+    .string "bảng hiệu võ đường đi mà!\p"
+    .string "Đổi lại, ta sẽ tặng ngươi một\n"
+    .string "POKéMON hệ ĐẤU quý giá!\p"
+    .string "Thích con nào cứ chọn đi!$"
 
 SaffronCity_Dojo_Text_StayAndTrainWithUs::
-    .string "Hậu sinh!\n"
-    .string "Ở lại luyện karate đi!$"
+    .string "Hừm!\n"
+    .string "Ở lại luyện karate với bọn ta đi!$"
 
 SaffronCity_Dojo_Text_MikeIntro::
-    .string "Hoá!\n"
+    .string "Hây-a!\n"
     .string "Cởi giày ra!$"
 
 SaffronCity_Dojo_Text_MikeDefeat::
     .string "Tôi chịu thua!$"
 
 SaffronCity_Dojo_Text_MikePostBattle::
-    .string "Chờ cậu gặp VÕ SƯ đi!\n"
-    .string "Tôi thua xa ngài ấy nhiều!$"
+    .string "Cứ đợi gặp VÕ SƯ đi rồi biết!\n"
+    .string "So với thầy, tôi chỉ là tép riu!$"
 
 SaffronCity_Dojo_Text_HidekiIntro::
     .string "Nghe nói cậu giỏi lắm!\n"
@@ -42,46 +42,46 @@ SaffronCity_Dojo_Text_HidekiDefeat::
     .string "Một điểm!$"
 
 SaffronCity_Dojo_Text_HidekiPostBattle::
-    .string "VÕ SƯ bọn tôi là cao thủ.\n"
-    .string "Hãy chuẩn bị thua đi!$"
+    .string "VÕ SƯ bọn tôi là cao thủ đấy.\n"
+    .string "Chuẩn bị tinh thần thua đi!$"
 
 SaffronCity_Dojo_Text_AaronIntro::
     .string "Hi-ya!\n"
-    .string "Tôi chẳng sợ gì khó cả!\p"
-    .string "Mỗi ngày tôi đập vỡ tảng đá\n"
-    .string "để luyện tập!$"
+    .string "Khó mấy tôi cũng chẳng sợ!\p"
+    .string "Ngày nào tôi cũng đập vỡ\n"
+    .string "đá tảng để luyện tập!$"
 
 SaffronCity_Dojo_Text_AaronDefeat::
-    .string "Á!\n"
-    .string "Trẹo ngón tay rồi!$"
+    .string "Ối!\n"
+    .string "Va trúng ngón tay rồi!$"
 
 SaffronCity_Dojo_Text_AaronPostBattle::
     .string "Thứ duy nhất bọn tôi sợ là\n"
     .string "sức mạnh tâm linh!$"
 
 SaffronCity_Dojo_Text_HitoshiIntro::
-    .string "Hoáaa!\p"
-    .string "Cậu đang xâm phạm VÕ ĐƯỜNG\n"
-    .string "HỆ ĐẤU của bọn tôi!$"
+    .string "Hây-aaa!\p"
+    .string "Cậu dám xâm phạm VÕ ĐƯỜNG\n"
+    .string "của bọn tôi!$"
 
 SaffronCity_Dojo_Text_HitoshiDefeat::
     .string "Hự!\n"
     .string "Tôi chịu thua!$"
 
 SaffronCity_Dojo_Text_HitoshiPostBattle::
-    .string "Võ sĩ hàng đầu khắp xứ này\n"
+    .string "Võ sĩ giỏi nhất khắp xứ\n"
     .string "đều luyện tập ở đây.$"
 
 SaffronCity_Dojo_Text_YouWantHitmonlee::
-    .string "Cậu muốn chú KICKLEE\n"
-    .string "đá cực mạnh chứ?$"
+    .string "Cậu muốn KICKLEE với\n"
+    .string "cú đá cực mạnh chứ?$"
 
 SaffronCity_Dojo_Text_ReceivedMonFromKarateMaster::
     .string "{PLAYER} đã nhận được {STR_VAR_1}\n"
     .string "từ VÕ SƯ KARATE.$"
 
 SaffronCity_Dojo_Text_YouWantHitmonchan::
-    .string "Cậu muốn chú TYGNON\n"
+    .string "Cậu muốn TYGNON với cú\n"
     .string "đấm như pít-tông chứ?$"
 
 SaffronCity_Dojo_Text_ReceivedMonFromKarateMaster2::
@@ -89,13 +89,13 @@ SaffronCity_Dojo_Text_ReceivedMonFromKarateMaster2::
     .string "từ VÕ SƯ KARATE!$"
 
 SaffronCity_Dojo_Text_BetterNotGetGreedy::
-    .string "Đừng nên tham lam…$"
+    .string "Đừng nên tham lam thì hơn…$"
 
 SaffronCity_Dojo_Text_EnemiesOnEverySide::
-    .string "Kẻ thù vây tứ phía!$"
+    .string "Bốn bề thọ địch!$"
 
 SaffronCity_Dojo_Text_GoesAroundComesAround::
     .string "Gieo nhân nào gặt quả nấy.$"
 
 SaffronCity_Dojo_Text_FightingDojo::
-    .string "VÕ ĐƯỜNG HỆ ĐẤU$"
+    .string "VÕ ĐƯỜNG$"

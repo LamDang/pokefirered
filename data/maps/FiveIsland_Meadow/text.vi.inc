@@ -1,7 +1,7 @@
 @ Unused
 FiveIsland_Meadow_Text_DoorNeedsTwoPasswords::
     .string "Để mở cánh cửa này\n"
-    .string "có vẻ cần đến 2 mật khẩu$"
+    .string "có vẻ cần đến 2 mật khẩu.$"
 
 FiveIsland_Meadow_Text_EnteredPasswordAnotherNeeded::
     .string "{PLAYER} đã nhập một mật khẩu.\p"
@@ -26,7 +26,7 @@ FiveIsland_Meadow_Text_Rocket1Intro::
     .string "Ra ngoài, ra ngoài!$"
 
 FiveIsland_Meadow_Text_Rocket1Defeat::
-    .string "Thật vậy sao?$"
+    .string "Thật thế này sao?$"
 
 FiveIsland_Meadow_Text_Rocket1PostBattle::
     .string "Ngươi đâu có việc gì ở đây!\n"
@@ -38,13 +38,13 @@ FiveIsland_Meadow_Text_Rocket2Intro::
     .string "Vậy ngươi đến đây làm gì?$"
 
 FiveIsland_Meadow_Text_Rocket2Defeat::
-    .string "Lẽ ra không nên thế này…$"
+    .string "Lẽ ra đâu phải thế này…$"
 
 FiveIsland_Meadow_Text_Rocket2PostBattle::
     .string "Ngươi muốn biết bên trong\n"
     .string "NHÀ KHO này có gì à?\p"
     .string "Tốt hơn là ngươi đừng biết.\n"
-    .string "Vì lợi ích của ngươi đấy.$"
+    .string "Ta nói vậy là vì ngươi đấy.$"
 
 FiveIsland_Meadow_Text_Rocket3Intro::
     .string "Vượt qua được ta thì ngươi\n"

@@ -3,113 +3,113 @@ SaffronCity_Text_WhatDoYouWantGetLost::
     .string "Cút đi!$"
 
 SaffronCity_Text_BossTakeTownForTeamRocket::
-    .string "ÔNG CHỦ sẽ chiếm thành này\n"
-    .string "nhân danh TEAM ROCKET!$"
+    .string "SẾP nói sẽ chiếm thành phố\n"
+    .string "này nhân danh TEAM ROCKET!$"
 
 SaffronCity_Text_DontGetDefiantOrIllHurtYou::
-    .string "Đừng có chống đối!\n"
-    .string "Không tao đánh cho đấy!$"
+    .string "Đừng có mà chống đối!\n"
+    .string "Không thì tao đánh đấy!$"
 
 SaffronCity_Text_SaffronBelongsToTeamRocket::
-    .string "SAFRANIA là của ROCKET!$"
+    .string "SAFRANIA thuộc về TEAM ROCKET!$"
 
 SaffronCity_Text_CriminalLifeMakesMeFeelAlive::
-    .string "Đời tội phạm khiến tao thấy\n"
-    .string "thật sống động!$"
+    .string "Làm tội phạm khiến tao thấy\n"
+    .string "mình sống sung sức hẳn!$"
 
 SaffronCity_Text_WatchWhereYoureWalking::
     .string "Á!\n"
     .string "Đi đứng cẩn thận chứ!$"
 
 SaffronCity_Text_WeCanExploitMonsAroundWorld::
-    .string "Nắm được SILPH, ta có thể\n"
-    .string "khai thác POKéMON khắp nơi!\p"
-    .string "Ta sẽ giàu sụ, yeahah!$"
+    .string "Nắm được SYLPHE, bọn ta sẽ khai\n"
+    .string "thác POKéMON khắp thế giới!\p"
+    .string "Bọn ta sẽ giàu nứt vách, yeah!$"
 
 SaffronCity_Text_YouBeatTeamRocket::
-    .string "Cậu hạ cả TEAM ROCKET ư?\n"
-    .string "Thật phi thường!$"
+    .string "Cậu một mình hạ cả TEAM\n"
+    .string "ROCKET ư? Đáng nể thật!$"
 
 SaffronCity_Text_SafeToGoOutAgain::
     .string "Tuyệt! TEAM ROCKET đi rồi!\n"
-    .string "Giờ ra ngoài an toàn rồi!$"
+    .string "Lại ra ngoài an toàn được rồi!$"
 
 SaffronCity_Text_PeopleComingBackToSaffron::
-    .string "Mọi người bỏ chạy hàng loạt\n"
-    .string "khi bọn ROCKET kéo đến.\p"
-    .string "Giờ chắc họ sẽ ùa về\n"
-    .string "SAFRANIA thôi.$"
+    .string "Bọn ROCKET kéo đến là người\n"
+    .string "ta bỏ chạy hàng loạt.\p"
+    .string "Giờ chắc họ sẽ lũ lượt kéo\n"
+    .string "về SAFRANIA thôi.$"
 
 SaffronCity_Text_FlewHereOnPidgeot::
-    .string "Đọc tin về SILPH, tôi liền\n"
+    .string "Đọc tin về SYLPHE, tôi liền\n"
     .string "cưỡi ROUCARNAGE bay đến.\p"
-    .string "Đã xong rồi sao?\n"
-    .string "Lỡ mất pha lên hình rồi…$"
+    .string "Xong hết rồi sao?\n"
+    .string "Tôi lỡ mất tin nóng rồi…$"
 
 SaffronCity_Text_Pidgeot::
     .string "ROUCARNAGE: Bi bibii!$"
 
 SaffronCity_Text_SawRocketBossEscaping::
-    .string "Tôi thấy ÔNG CHỦ ROCKET\n"
-    .string "tháo chạy khỏi tòa SILPH.$"
+    .string "Tôi thấy TRÙM ROCKET\n"
+    .string "tháo chạy khỏi tòa SYLPHE.$"
 
 SaffronCity_Text_ImASecurityGuard::
     .string "Tôi là bảo vệ.\p"
-    .string "Trẻ ranh khả nghi miễn vào!$"
+    .string "Trẻ con khả nghi cấm vào!$"
 
 SaffronCity_Text_HesTakingASnooze::
     .string "…\n"
     .string "Khò…\p"
-    .string "Hà! Anh ta đang ngủ gật!$"
+    .string "Ha! Ông ta đang ngủ gật kìa!$"
 
 SaffronCity_Text_CitySign::
     .string "SAFRANIA\n"
     .string "Miền Thương Mại Vàng Son$"
 
 SaffronCity_Text_FightingDojo::
-    .string "VÕ ĐƯỜNG ĐẤU$"
+    .string "VÕ ĐƯỜNG$"
 
 SaffronCity_Text_GymSign::
     .string "PHÒNG GYM SAFRANIA\n"
     .string "THỦ LĨNH: MORGANE\l"
-    .string "Trùm POKéMON hệ TÂM LINH!$"
+    .string "Bậc thầy POKéMON hệ SIÊU!$"
 
 SaffronCity_Text_FullHealCuresStatus::
-    .string "MẸO CHO HUẤN LUYỆN VIÊN\p"
-    .string "FULL HEAL chữa hết mọi tật:\n"
+    .string "MẸO HUẤN LUYỆN VIÊN\p"
+    .string "CHỮA TRỊ TOÀN chữa mọi chứng:\n"
     .string "bỏng, tê liệt, trúng độc,\l"
     .string "đóng băng và ngủ.\p"
-    .string "Hơi đắt hơn, nhưng tiện hơn\n"
-    .string "so với mua vật phẩm khác.$"
+    .string "Hơi đắt hơn một chút, nhưng\n"
+    .string "tiện hơn mua từng loại thuốc.$"
 
 SaffronCity_Text_GreatBallImprovedCatchRate::
-    .string "MẸO CHO HUẤN LUYỆN VIÊN\p"
-    .string "GREAT BALL mới có tỉ lệ bắt\n"
-    .string "được cải thiện.\p"
+    .string "MẸO HUẤN LUYỆN VIÊN\p"
+    .string "SUPER BALL mới giúp bắt\n"
+    .string "POKéMON dễ hơn.\p"
     .string "Hãy thử với những POKéMON\n"
-    .string "khó bắt.$"
+    .string "khó bắt nhé.$"
 
 SaffronCity_Text_SilphCoSign::
-    .string "TÒA VĂN PHÒNG SILPH SARL$"
+    .string "TÒA VĂN PHÒNG SYLPHE SARL$"
 
 SaffronCity_Text_MrPsychicsHouse::
-    .string "NHÀ CỦA MR. TÂM LINH$"
+    .string "NHÀ CỦA ÔNG PSY$"
 
 SaffronCity_Text_SilphsLatestProduct::
-    .string "Hàng mới nhất của SILPH!\n"
+    .string "Hàng mới nhất của SYLPHE!\n"
     .string "Ngày ra mắt chưa xác định…$"
 
 SaffronCity_Text_TrainerFanClubSign::
-    .string "FAN CLUB\n"
+    .string "CÂU LẠC BỘ FAN\n"
     .string "HUẤN LUYỆN VIÊN POKéMON\p"
-    .string "Nhiều HUẤN LUYỆN VIÊN ghi\n"
-    .string "tên mình lên tấm biển này.$"
+    .string "Nhiều HUẤN LUYỆN VIÊN đã viết\n"
+    .string "nguệch ngoạc tên lên biển này.$"
 
 SaffronCity_Text_HowCanClubNotRecognizeLance::
     .string "Cái FAN CLUB này…\n"
     .string "Chẳng ai ở đây biết gì cả!\p"
     .string "Sao họ lại không nhận ra\n"
-    .string "tài năng của PETER chứ?\p"
-    .string "Anh ấy chính là công lý!\n"
-    .string "Vừa ngầu vừa nhiệt huyết!\l"
-    .string "Anh ấy tuyệt nhất, PETER!$"
+    .string "sự xuất chúng của PETER chứ?\p"
+    .string "Anh ấy là hiện thân công lý!\n"
+    .string "Vừa lạnh lùng vừa nhiệt huyết!\l"
+    .string "PETER là số một!$"

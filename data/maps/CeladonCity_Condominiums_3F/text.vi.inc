@@ -30,8 +30,8 @@ CeladonCity_Condominiums_3F_Text_ItsTheGameProgram::
     .string "Đụng vào là game lỗi đó!$"
 
 CeladonCity_Condominiums_3F_Text_SomeonesPlayingGame::
-    .string "Có người chơi game thay vì\n"
-    .string "làm việc kìa!$"
+    .string "Có người đang chơi game\n"
+    .string "thay vì làm việc kìa!$"
 
 CeladonCity_Condominiums_3F_Text_ItsScriptBetterNotLookAtEnding::
     .string "Đây là kịch bản!\n"

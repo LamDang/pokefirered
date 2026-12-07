@@ -16,12 +16,12 @@ CeruleanCity_PokemonCenter_1F_Text_EveryoneCallsBillPokemaniac::
 
 CeruleanCity_PokemonCenter_1F_Text_BillCollectsRareMons::
     .string "LÉO có rất nhiều POKéMON!\n"
-    .string "Anh sưu tầm cả loại hiếm!$"
+    .string "Anh ấy còn sưu tầm cả loại hiếm!$"
 
 CeruleanCity_PokemonCenter_1F_Text_TryTradingUpstairs::
-    .string "Sao bạn không lên lầu\n"
-    .string "trao đổi POKéMON với bạn?\p"
+    .string "Sao bạn không lên lầu thử\n"
+    .string "trao đổi POKéMON với bạn bè?\p"
     .string "Trao đổi sẽ giúp bạn có\n"
-    .string "nhiều loại đa dạng hơn.\p"
+    .string "nhiều loài POKéMON hơn.\p"
     .string "POKéMON nhận qua trao đổi\n"
     .string "cũng lớn nhanh hơn nữa.$"

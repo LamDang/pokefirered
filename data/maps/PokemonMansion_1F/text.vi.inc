@@ -1,12 +1,12 @@
 PokemonMansion_1F_Text_TedIntro::
     .string "Cậu là ai vậy?\n"
-    .string "Ở đây đâu được có người.$"
+    .string "Ở đây lẽ ra không có ai cả.$"
 
 PokemonMansion_1F_Text_TedDefeat::
     .string "Á!$"
 
 PokemonMansion_1F_Text_TedPostBattle::
-    .string "Chìa khóa hả? Tớ chẳng hiểu\n"
+    .string "Chìa khóa hả? Tôi chẳng hiểu\n"
     .string "cậu đang nói gì cả.$"
 
 PokemonMansion_1F_Text_JohnsonIntro::

@@ -7,7 +7,7 @@ Route8_Text_AidanDefeat::
     .string "Tan chảy rồi!$"
 
 Route8_Text_AidanPostBattle::
-    .string "Ở trường mình giỏi hơn!$"
+    .string "Ở trường tôi giỏi hơn nhiều!$"
 
 Route8_Text_StanIntro::
     .string "Được rồi!\n"
@@ -32,7 +32,8 @@ Route8_Text_GlennPostBattle::
     .string "…rồi…sau đó…$"
 
 Route8_Text_PaigeIntro::
-    .string "Mê NIDORAN nên mình gom!$"
+    .string "Tớ thích NIDORAN nên tớ\n"
+    .string "sưu tầm chúng!$"
 
 Route8_Text_PaigeDefeat::
     .string "Tại sao?\n"
@@ -40,20 +41,21 @@ Route8_Text_PaigeDefeat::
 
 Route8_Text_PaigePostBattle::
     .string "POKéMON lớn lên là xấu đi!\n"
-    .string "Chúng đừng nên tiến hóa.$"
+    .string "Chúng đừng tiến hóa thì hơn.$"
 
 Route8_Text_LeslieIntro::
-    .string "Học vui, POKéMON cũng vui.$"
+    .string "Đi học vui, mà POKéMON\n"
+    .string "cũng vui.$"
 
 Route8_Text_LeslieDefeat::
-    .string "Cậu làm mình nhận ra mình\n"
-    .string "nên tập trung vào việc học.$"
+    .string "Cậu làm tôi nhận ra tôi\n"
+    .string "nên chuyên tâm học hành.$"
 
 Route8_Text_LesliePostBattle::
-    .string "Mình định ra ngoài hít thở\n"
+    .string "Tôi định ra ngoài hít thở\n"
     .string "khí trời cho thoáng, nhưng…\p"
-    .string "Bọn mình kẹt ở đây vì\n"
-    .string "cái cổng SAFRANIA.$"
+    .string "Bọn tôi kẹt ở đây vì\n"
+    .string "cổng vào SAFRANIA.$"
 
 Route8_Text_AndreaIntro::
     .string "MIAOUSS dễ thương quá, meo,\n"
@@ -77,11 +79,11 @@ Route8_Text_MeganDefeat::
 Route8_Text_MeganPostBattle::
     .string "Gác cổng SAFRANIA không cho\n"
     .string "bọn mình đi qua.\p"
-    .string "Biết ông ấy làm nhiệm vụ,\n"
-    .string "mà thấy khó tính ghê.$"
+    .string "Biết là ông ấy làm nhiệm vụ,\n"
+    .string "nhưng mình thấy khó chịu ghê.$"
 
 Route8_Text_RichIntro::
-    .string "Tớ là dân mê game lắm lời!$"
+    .string "Tôi là dân chơi game lang bạt!$"
 
 Route8_Text_RichDefeat::
     .string "Lỡ mất cơ hội lớn rồi!$"
@@ -96,16 +98,16 @@ Route8_Text_JuliaIntro::
 
 Route8_Text_JuliaDefeat::
     .string "Dừng lại!\p"
-    .string "Đừng ác với MÉLOFÉE mình!$"
+    .string "Đừng ác với MÉLOFÉE của mình!$"
 
 Route8_Text_JuliaPostBattle::
     .string "Nghe nói MÉLOFÉE tiến hóa\n"
     .string "khi chạm ĐÁ MẶT TRĂNG.\p"
-    .string "Đọc trong POKéMON JOURNAL.\n"
-    .string "Chẳng biết thật không nhỉ?$"
+    .string "Mình đọc trong JOURNAL POKéMON.\n"
+    .string "Không biết có thật không nhỉ?$"
 
 Route8_Text_UndergroundPathSign::
-    .string "ĐƯỜNG HẦM NGẦM\n"
+    .string "SOUTERRAIN\n"
     .string "CÉLADOPOLE - LAVANVILLE$"
 
 Route8_Text_EliIntro::
@@ -114,7 +116,8 @@ Route8_Text_EliIntro::
 
 Route8_Text_EliDefeat::
     .string "ELI: Nhưng mà…\n"
-    .string "Đã dùng sức mạnh đó rồi…$"
+    .string "Bọn mình đã dùng sức mạnh\l"
+    .string "song sinh rồi mà…$"
 
 Route8_Text_EliPostBattle::
     .string "ELI: Mình bắt POKéMON cùng\n"
@@ -138,26 +141,26 @@ Route8_Text_AnnePostBattle::
 
 Route8_Text_AnneNotEnoughMons::
     .string "ANNE: Chào, chào! Đấu nào!\n"
-    .string "Nhưng mang theo 2 POKéMON.$"
+    .string "Nhưng mang theo hai POKéMON nhé.$"
 
 Route8_Text_RicardoIntro::
-    .string "Xe đạp tớ giở chứng rồi.$"
+    .string "Xe tao giở chứng rồi, chán ghê.$"
 
 Route8_Text_RicardoDefeat::
     .string "Ôi trời.\n"
-    .string "Tớ chẳng hứng thú gì.$"
+    .string "Tao chẳng hứng thú gì.$"
 
 Route8_Text_RicardoPostBattle::
-    .string "Cỏ vướng vào nan hoa xe tớ\n"
-    .string "rồi, bạn ơi.$"
+    .string "Cỏ vướng vào nan hoa xe tao\n"
+    .string "rồi, chán thật.$"
 
 Route8_Text_JarenIntro::
-    .string "Tránh đường, kẻo tớ tông\n"
-    .string "bây giờ!$"
+    .string "Tránh đường, không tao tông\n"
+    .string "cho bây giờ!$"
 
 Route8_Text_JarenDefeat::
-    .string "Cậu thật sao, nhóc?$"
+    .string "Mày làm thật đấy à, nhóc?$"
 
 Route8_Text_JarenPostBattle::
-    .string "Đừng tưởng mình ngon chỉ\n"
-    .string "vì chuyện này.$"
+    .string "Đừng tưởng thắng vụ này là\n"
+    .string "mày ngon lắm nhé.$"

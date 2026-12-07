@@ -711,10 +711,29 @@ void HS_UpdateMenuScrollArrows(void)
     }
 }
 
+// Row pitch of the help-system list. Vietnamese glyphs are 16px tall (2 blank
+// top rows), which at the English pitch (max letter height + 1) pushes the 7th
+// row of a submenu past the 128px panel. Use the same 15px pitch as the start menu.
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#define HelpListRowPitch() 15
+#else
+#define HelpListRowPitch() (GetFontAttribute(FONT_NORMAL, FONTATTR_MAX_LETTER_HEIGHT) + 1)
+#endif
+
 void PrintListMenuItems(void)
 {
-    u8 glyphHeight = GetFontAttribute(FONT_NORMAL, FONTATTR_MAX_LETTER_HEIGHT) + 1;
+    u8 glyphHeight = HelpListRowPitch();
     s32 i;
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    // Rows overlap by 1px; draw bottom-up so a row's blank top line never
+    // erases the bottom line (dấu nặng) of the row above it.
+    for (i = gHelpSystemListMenu.sub.maxShowed - 1; i >= 0; i--)
+    {
+        u8 x = gHelpSystemListMenu.sub.left + 8;
+        u8 y = gHelpSystemListMenu.sub.top + glyphHeight * i;
+        HelpSystem_PrintTextAt(gHelpSystemListMenu.sub.items[gHelpSystemListMenu.itemsAbove + i].label, x, y);
+    }
+#else
     s32 r5 = gHelpSystemListMenu.itemsAbove;
 
     for (i = 0; i < gHelpSystemListMenu.sub.maxShowed; i++)
@@ -724,11 +743,12 @@ void PrintListMenuItems(void)
         HelpSystem_PrintTextAt(gHelpSystemListMenu.sub.items[r5].label, x, y);
         r5++;
     }
+#endif
 }
 
 void PlaceListMenuCursor(void)
 {
-    u8 glyphHeight = GetFontAttribute(FONT_NORMAL, FONTATTR_MAX_LETTER_HEIGHT) + 1;
+    u8 glyphHeight = HelpListRowPitch();
     u8 x = gHelpSystemListMenu.sub.left;
     u8 y = gHelpSystemListMenu.sub.top + glyphHeight * gHelpSystemListMenu.cursorPos;
     HelpSystem_PrintTextAt(gText_SelectorArrow2, x, y);
@@ -736,7 +756,7 @@ void PlaceListMenuCursor(void)
 
 void HS_RemoveSelectionCursorAt(u8 i)
 {
-    u8 glyphHeight = GetFontAttribute(FONT_NORMAL, FONTATTR_MAX_LETTER_HEIGHT) + 1;
+    u8 glyphHeight = HelpListRowPitch();
     u8 x = gHelpSystemListMenu.sub.left;
     u8 y = gHelpSystemListMenu.sub.top + i * glyphHeight;
     HelpSystem_PrintTextAt(gString_HelpSystem_ClearTo8, x, y);

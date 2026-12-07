@@ -1,39 +1,39 @@
 ViridianCity_Gym_Text_GiovanniIntro::
-    .string "Hahaha!\n"
-    .string "Mừng đến sào huyệt của ta!\p"
-    .string "Nơi này sẽ vậy cho tới khi\n"
-    .string "TEAM ROCKET trở lại\l"
-    .string "thời huy hoàng.\p"
+    .string "Fwahahaha!\n"
+    .string "Chào mừng đến sào huyệt của ta!\p"
+    .string "Ta sẽ ẩn mình ở đây cho tới\n"
+    .string "khi TEAM ROCKET lấy lại\l"
+    .string "vinh quang xưa.\p"
     .string "Nhưng ngươi lại tìm ra ta.\n"
     .string "Vậy thì được thôi.\l"
     .string "Lần này ta không nương tay!\p"
-    .string "Một lần nữa, ngươi đối đầu\n"
-    .string "GIOVANNI, HUẤN LUYỆN VIÊN\l"
+    .string "Một lần nữa, ngươi sẽ đối đầu\n"
+    .string "GIOVANNI, huấn luyện viên\l"
     .string "vĩ đại nhất!{PLAY_BGM}{MUS_ENCOUNTER_ROCKET}$"
 
 ViridianCity_Gym_Text_GiovanniDefeat::
     .string "Hà!\n"
     .string "Quả là trận chiến gay cấn.\l"
     .string "Ngươi đã thắng!\p"
-    .string "Đây, BADGE TERRE cho ngươi!\n"
+    .string "Đây, HUY HIỆU TERRE cho ngươi!\n"
     .string "{PAUSE_MUSIC}{PLAY_BGM}{MUS_OBTAIN_BADGE}{PAUSE 0xFE}{PAUSE 0x56}{RESUME_MUSIC}$"
 
 ViridianCity_Gym_Text_GiovanniPostBattle::
-    .string "Thua theo cách này, ta\n"
-    .string "không dám nhìn thuộc hạ.\l"
+    .string "Thua theo cách này, ta còn\n"
+    .string "mặt mũi nào nhìn thuộc hạ.\l"
     .string "Ta đã phụ lòng tin của họ.\p"
     .string "Kể từ hôm nay, TEAM ROCKET\n"
     .string "sẽ giải tán mãi mãi!\p"
     .string "Còn ta, ta sẽ dành cả đời\n"
     .string "để luyện tập lại từ đầu.\p"
     .string "Hẹn ngày tái ngộ!\n"
-    .string "Tạm biệt!$"
+    .string "Vĩnh biệt!$"
 
 ViridianCity_Gym_Text_ExplainEarthBadgeTakeThis::
-    .string "BADGE TERRE khiến POKéMON\n"
+    .string "HUY HIỆU TERRE khiến POKéMON\n"
     .string "mọi cấp nghe lời tuyệt đối.\p"
-    .string "Nó chứng tỏ tài năng ngươi\n"
-    .string "với vai trò HLV POKéMON.\p"
+    .string "Nó là bằng chứng ngươi đã là\n"
+    .string "huấn luyện viên POKéMON tài ba.\p"
     .string "Có nó, ngươi được phép\n"
     .string "thách đấu LIGUE POKéMON.\p"
     .string "Ngoài ra, cầm lấy TM này.\p"
@@ -48,15 +48,15 @@ ViridianCity_Gym_Text_ExplainTM26::
     .string "TM26 chứa ĐỘNG ĐẤT.\p"
     .string "Một đòn đánh mạnh, gây ra\n"
     .string "một cơn địa chấn dữ dội.\p"
-    .string "Ta tạo ra nó hồi quản GYM,\n"
-    .string "đã lâu lắm rồi… $"
+    .string "Ta tạo ra nó hồi còn quản GYM\n"
+    .string "này, đã lâu lắm rồi… $"
 
 ViridianCity_Gym_Text_YouDoNotHaveSpace::
     .string "Ngươi hết chỗ cho món này!$"
 
 ViridianCity_Gym_Text_YujiIntro::
     .string "Hề!\n"
-    .string "Chắc giờ ngươi đuối sức\l"
+    .string "Chắc giờ bạn đuối sức\l"
     .string "rồi đấy nhỉ!$"
 
 ViridianCity_Gym_Text_YujiDefeat::
@@ -81,7 +81,8 @@ ViridianCity_Gym_Text_JasonIntro::
     .string "tạo nên âm nhạc tuyệt vời!$"
 
 ViridianCity_Gym_Text_JasonDefeat::
-    .string "Bạn thật hài hòa hoàn hảo!$"
+    .string "Bạn và POKéMON hòa hợp\n"
+    .string "hoàn hảo!$"
 
 ViridianCity_Gym_Text_JasonPostBattle::
     .string "Bạn có biết THỦ LĨNH GYM\n"
@@ -151,10 +152,10 @@ ViridianCity_Gym_Text_GymGuyAdvice::
     .string "Đến tôi cũng chẳng biết\n"
     .string "THỦ LĨNH JADIELLE là ai.\p"
     .string "Nhưng có điều chắc chắn.\n"
-    .string "Đây là THỦ LĨNH GYM\l"
+    .string "Đây sẽ là THỦ LĨNH GYM\l"
     .string "khó nhằn nhất.\p"
-    .string "Ngoài ra, nghe nói các HLV\n"
-    .string "ở đây mê POKéMON hệ ĐẤT.$"
+    .string "Ngoài ra, nghe nói huấn luyện\n"
+    .string "viên ở đây mê POKéMON hệ ĐẤT.$"
 
 ViridianCity_Gym_Text_GymGuyPostVictory::
     .string "Trời ơi! GIOVANNI là\n"
@@ -163,11 +164,11 @@ ViridianCity_Gym_Text_GymGuyPostVictory::
 ViridianCity_Gym_Text_GymStatue::
     .string "PHÒNG GYM JADIELLE\n"
     .string "THỦ LĨNH: ?\p"
-    .string "HLV THẮNG CUỘC:\n"
+    .string "HUẤN LUYỆN VIÊN THẮNG:\n"
     .string "{RIVAL}$"
 
 ViridianCity_Gym_Text_GymStatuePlayerWon::
     .string "PHÒNG GYM JADIELLE\n"
     .string "THỦ LĨNH: GIOVANNI\p"
-    .string "HLV THẮNG CUỘC:\n"
+    .string "HUẤN LUYỆN VIÊN THẮNG:\n"
     .string "{RIVAL}, {PLAYER}$"

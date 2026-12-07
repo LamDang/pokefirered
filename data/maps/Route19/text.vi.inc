@@ -66,7 +66,7 @@ Route19_Text_TonyPostBattle::
     .string "chuyện không hay đã xảy ra!$"
 
 Route19_Text_AnyaIntro::
-    .string "Ồ, tôi mê chiếc xe của bạn!\n"
+    .string "Ồ, tôi mê con bạn cưỡi quá!\n"
     .string "Thắng thì cho tôi nhé?$"
 
 Route19_Text_AnyaDefeat::
@@ -89,7 +89,7 @@ Route19_Text_AlicePostBattle::
     .string "ÎLES ÉCUME.$"
 
 Route19_Text_AxleIntro::
-    .string "Ê này, ahoy!\n"
+    .string "Ahoy, chào nhé!\n"
     .string "Vùng nước này hiểm lắm!$"
 
 Route19_Text_AxleDefeat::
@@ -118,8 +118,8 @@ Route19_Text_RouteSign::
     .string "PARMANIE - ÎLES ÉCUME$"
 
 Route19_Text_LiaIntro::
-    .string "LIA: Tôi đang trông em trai\n"
-    .string "tôi. Nó vừa thành HLV đó.$"
+    .string "LIA: Tôi đang trông em trai.\n"
+    .string "Nó vừa mới làm HLV thôi.$"
 
 Route19_Text_LiaDefeat::
     .string "LIA: Đừng đối xử với em tôi\n"
@@ -134,21 +134,21 @@ Route19_Text_LiaPostBattle::
 Route19_Text_LiaNotEnoughMons::
     .string "LIA: Tôi muốn đấu cùng với\n"
     .string "em trai tôi.\p"
-    .string "Bạn không có 2 POKéMON sao?$"
+    .string "Bạn không có hai POKéMON sao?$"
 
 Route19_Text_LucIntro::
-    .string "LUC: Chị tôi dạy tôi bơi và\n"
-    .string "huấn luyện POKéMON.$"
+    .string "LUC: Chị tớ dạy tớ bơi và\n"
+    .string "huấn luyện POKéMON đấy.$"
 
 Route19_Text_LucDefeat::
     .string "LUC: Ồ, chà!\n"
-    .string "Mạnh hơn cả chị tôi luôn!$"
+    .string "Cậu còn mạnh hơn cả chị tớ!$"
 
 Route19_Text_LucPostBattle::
-    .string "LUC: Chị tôi vừa mạnh vừa\n"
-    .string "tốt bụng. Chị tuyệt vời lắm!$"
+    .string "LUC: Chị tớ vừa mạnh vừa\n"
+    .string "tốt bụng. Chị tuyệt lắm!$"
 
 Route19_Text_LucNotEnoughMons::
-    .string "LUC: Tôi không muốn đấu nếu\n"
-    .string "không có chị tôi cùng.\p"
-    .string "Bạn không có 2 POKéMON sao?$"
+    .string "LUC: Tớ không muốn đấu nếu\n"
+    .string "không có chị tớ cùng.\p"
+    .string "Cậu không có hai POKéMON sao?$"

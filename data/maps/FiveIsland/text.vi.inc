@@ -1,6 +1,6 @@
 FiveIsland_Text_IslandSign::
-    .string "ĐẢO SỐ 5 - Chrono Island\n"
-    .string "Nơi Thời Gian Trôi$"
+    .string "ÎLE 5\n"
+    .string "Đảo Chrono - Nơi Thời Gian Trôi$"
 
 FiveIsland_Text_WeirdBuildingInMeadow::
     .string "Chán quá. Tớ muốn ra ngoài\n"

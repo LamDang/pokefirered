@@ -6,9 +6,9 @@ CinnabarIsland_Gym_Text_PhotoOfBlaineAndFuji::
 
 CinnabarIsland_PokemonLab_Entrance_Text_StudyMonsExtensively::
     .string "Ngày nào chúng tôi cũng\n"
-    .string "nghiên cứu POKéMON kỹ.\p"
+    .string "nghiên cứu POKéMON thật kỹ.\p"
     .string "Người ta hay mang POKéMON\n"
-    .string "quý hiếm đến nhờ xem.$"
+    .string "quý hiếm đến nhờ xem xét.$"
 
 CinnabarIsland_PokemonLab_Entrance_Text_PhotoOfLabFounderDrFuji::
     .string "Ảnh người sáng lập VIỆN…\n"

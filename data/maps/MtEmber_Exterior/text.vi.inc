@@ -2,8 +2,8 @@ Text_ExplosionTeach::
     .string "Cậu tưởng tượng nổi không?\n"
     .string "Lỡ núi lửa này phun trào?\p"
     .string "Vụ nổ sẽ kết liễu tất cả\n"
-    .string "chúng ta. Đáng sợ chứ?\p"
-    .string "Đang sợ vầy, cậu có muốn\n"
+    .string "chúng ta. Đáng sợ chưa?\p"
+    .string "Nhân lúc đang sợ, cậu có muốn\n"
     .string "tôi dạy chiêu NỔ không?$"
 
 Text_ExplosionDeclined::
@@ -22,29 +22,29 @@ Text_ExplosionTaught::
 
 @ Below 4 are unused JP versions of the above texts
 Text_ExplosionTeachJP::
-    .string "こ　この　かざんが\n"
-    .string "もし　だいばくはつ　したら\l"
-    .string "お　おれら　ひとたまりも\l"
-    .string "ないなあ　‥ブルブル！\p"
-    .string "こ　こわい　ついでに\n"
-    .string "だいばくはつ　でも　おぼえてみる？$"
+    .string "N-nếu núi lửa này\n"
+    .string "mà phun trào thật\l"
+    .string "thì t-tụi mình tiêu đời\l"
+    .string "mất… Run cầm cập!\p"
+    .string "N-nhân tiện đang sợ,\n"
+    .string "cậu muốn học NỔ không?$"
 
 Text_ExplosionDeclinedJP::
-    .string "や　やっぱ　こわいもんな\n"
-    .string "ブルブル$"
+    .string "Đ-đúng là đáng sợ thật\n"
+    .string "Run cầm cập$"
 
 Text_ExplosionWhichMonJP::
-    .string "つ　つよきだね！\n"
-    .string "じゃあ　どの　ポケモンに　する？$"
+    .string "C-cậu gan thật đấy!\n"
+    .string "Vậy dạy cho POKéMON nào?$"
 
 Text_ExplosionTaughtJP::
-    .string "かざんで　だいばくはつを‥\n"
-    .string "す　すごい　スリル！$"
+    .string "NỔ trên núi lửa…\n"
+    .string "C-cảm giác mạnh ghê!$"
 
 MtEmber_Exterior_Text_WellTryDiggingHere::
     .string "Chỗ này.\n"
-    .string "Ta sẽ thử đào ở đây.\p"
-    .string "Cái kho báu mà các ADMIN cứ\n"
+    .string "Thử đào ở đây xem.\p"
+    .string "Cái kho báu mà mấy ADMIN cứ\n"
     .string "nhắc tới chắc là ở đây.$"
 
 MtEmber_Exterior_Text_YoureInTheWayGetLost::
@@ -70,11 +70,11 @@ MtEmber_Exterior_Text_FirstPasswordGoldeen::
 
 MtEmber_Exterior_Text_SnoopsBeenListeningIn::
     .string "Này!\n"
-    .string "Thằng tò mò này nghe lén!$"
+    .string "Đứa này nghe lén nãy giờ!$"
 
 MtEmber_Exterior_Text_Grunt1Intro::
-    .string "Mày nghe lén bọn tao đấy à,\n"
-    .string "phải không?$"
+    .string "Mày nghe lén bọn tao\n"
+    .string "đúng không?$"
 
 MtEmber_Exterior_Text_Grunt1Defeat::
     .string "Hả, gì cơ?$"
@@ -91,16 +91,16 @@ MtEmber_Exterior_Text_Grunt2Defeat::
     .string "Sao có thể chứ?$"
 
 MtEmber_Exterior_Text_Grunt2PostBattle::
-    .string "Hãy mắc chứng quên ngay và\n"
-    .string "xóa sạch những gì mày nghe!$"
+    .string "Mày liệu mà mất trí nhớ đi,\n"
+    .string "quên sạch những gì đã nghe!$"
 
 MtEmber_Exterior_Text_WellRegroupDontStepInsideThere::
-    .string "Thật là một bước lùi…\n"
-    .string "Bọn tao phải tập hợp lại.\p"
-    .string "Mày! Đừng có hòng nghĩ tới\n"
-    .string "chuyện bước vào trong này!\p"
-    .string "Nếu biết điều thì\n"
-    .string "đừng có nghĩ tới chuyện đó!$"
+    .string "Xui thật…\n"
+    .string "Bọn tao phải rút về tập hợp lại.\p"
+    .string "Mày! Đừng hòng bén mảng\n"
+    .string "vào trong này!\p"
+    .string "Biết điều thì đừng có\n"
+    .string "nghĩ tới chuyện đó!$"
 
 MtEmber_Exterior_Text_LoganIntro::
     .string "Núi lửa hoạt động là núi\n"
@@ -125,18 +125,18 @@ MtEmber_Exterior_Text_BethDefeat::
     .string "Cậu giỏi đến giật mình!$"
 
 MtEmber_Exterior_Text_BethPostBattle::
-    .string "Khi dung nham bề mặt magma\n"
-    .string "đông lại, magma bên trong\l"
-    .string "chảy ra, để lại các hang.$"
+    .string "Khi lớp dung nham bề mặt\n"
+    .string "đông cứng, còn magma bên trong\l"
+    .string "chảy ra ngoài, hang sẽ hình thành.$"
 
 MtEmber_Exterior_Text_JocelynIntro::
     .string "Tôi rèn luyện để hàn gắn\n"
     .string "trái tim tan vỡ của mình…\p"
-    .string "Ít ra nó cũng giúp tôi mạnh\n"
-    .string "mẽ hơn về thể chất! Hây-da!$"
+    .string "Ít ra nó cũng giúp tôi khỏe\n"
+    .string "hơn hẳn! Hây-da!$"
 
 MtEmber_Exterior_Text_JocelynDefeat::
-    .string "Hình như tôi đã quá sức…$"
+    .string "Hình như tôi hơi quá đà…$"
 
 MtEmber_Exterior_Text_JocelynPostBattle::
     .string "Lối đánh của cậu làm tôi\n"

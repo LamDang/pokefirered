@@ -31,4 +31,4 @@ FuchsiaCity_House3_Text_ComeAgainToForgetOtherMoves::
 
 FuchsiaCity_House3_Text_NoEggShouldKnowMoves::
     .string "Hả?\n"
-    .string "TRỨNG đâu biết chiêu nào.$"
+    .string "TRỨNG thì làm gì biết chiêu nào.$"

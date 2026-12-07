@@ -1,67 +1,68 @@
 FiveIsland_ResortGorgeous_House_Text_PleaseHearMyWish::
-    .string "SELPHY: Ồ?\n"
-    .string "Mình quen cậu ở đâu nhỉ?\p"
-    .string "Ồ, mà đâu có gì quan trọng.\p"
-    .string "Mình đang chán muốn chết.\n"
-    .string "Làm ơn, nghe ước của mình.$"
+    .string "THEMIS: Ồ?\n"
+    .string "Ta đã gặp nhau ở đâu chưa nhỉ?\p"
+    .string "À, mà chuyện đó đâu quan trọng.\p"
+    .string "Tôi đang chán vô cùng.\n"
+    .string "Xin hãy nghe ước nguyện của tôi.$"
 
 FiveIsland_ResortGorgeous_House_Text_WishToSeeMonPlease::
-    .string "Mình muốn ngắm một POKéMON.\n"
+    .string "Tôi muốn được ngắm một POKéMON.\n"
     .string "Một bé {STR_VAR_1} đáng yêu.\p"
-    .string "Mình muốn thấy nó ngay.\n"
-    .string "Hãy cho mình toại nguyện.$"
+    .string "Tôi muốn thấy nó ngay bây giờ.\n"
+    .string "Xin hãy giúp tôi toại nguyện.$"
 
 FiveIsland_ResortGorgeous_House_Text_OhImTiredOfWaiting::
-    .string "SELPHY: Ồ, chán quá đi.\n"
-    .string "Mình chán đợi cậu lắm rồi.\p"
-    .string "Lần này mình bỏ qua, nhưng\n"
-    .string "lần sau chớ làm mình buồn.$"
+    .string "THEMIS: Ôi, chán quá đi mất.\n"
+    .string "Tôi chờ bạn mỏi mòn rồi.\p"
+    .string "Lần này tôi bỏ qua, nhưng lần\n"
+    .string "sau xin đừng làm tôi thất vọng.$"
 
 FiveIsland_ResortGorgeous_House_Text_MonYouCaughtForMeThankYou::
-    .string "SELPHY: Ồ, chào cậu.\p"
-    .string "Ôi trời ơi. Chắc đó là con\n"
-    .string "{STR_VAR_1} cậu bắt cho mình.\p"
-    .string "Khúc khích…\n"
-    .string "Nó trông giống cậu đấy.\p"
-    .string "Cảm ơn cậu nhiều lắm.\p"
+    .string "THEMIS: Ồ, chào bạn.\p"
+    .string "Ôi chao. Hẳn đó là bé\n"
+    .string "{STR_VAR_1} bạn bắt cho tôi.\p"
+    .string "Hi hi…\n"
+    .string "Trông nó giống bạn ghê.\p"
+    .string "Cảm ơn bạn rất nhiều.\p"
     .string "… …  … …  … …\n"
     .string "Có chuyện gì sao?\p"
-    .string "Cậu có thể đi được rồi.\p"
+    .string "Bạn có thể đi được rồi.\p"
     .string "… …  … …  … …\n"
-    .string "Ồ, được rồi. Mình hiểu rồi.\p"
+    .string "À, được rồi. Giờ tôi hiểu rồi.\p"
     .string "SEBASTIAN!\n"
-    .string "Đến đây ngay lập tức!$"
+    .string "Lại đây ngay lập tức!$"
 
 FiveIsland_ResortGorgeous_House_Text_ButlerYesMyLady::
-    .string "Quản gia: Vâng, thưa cô.$"
+    .string "Quản gia: Vâng, thưa tiểu thư.$"
 
 FiveIsland_ResortGorgeous_House_Text_SelphyGiveTokenOfAppreciation::
-    .string "SELPHY: Trao cho người này\n"
-    .string "một phần quà tạ ơn.$"
+    .string "THEMIS: Hãy trao cho vị khách này\n"
+    .string "một món quà tạ ơn.$"
 
 FiveIsland_ResortGorgeous_House_Text_ButlerIShallDoAsYouBid::
     .string "Quản gia: Xin tuân lệnh,\n"
-    .string "thưa cô.$"
+    .string "thưa tiểu thư.$"
 
 FiveIsland_ResortGorgeous_House_Text_ButlerPleaseAcceptThisAsHerThanks::
-    .string "Quản gia: Cảm ơn cậu đã làm\n"
-    .string "cô SELPHY vui lòng.\p"
-    .string "Xin nhận lấy món quà này…$"
+    .string "Quản gia: Thành thật cảm ơn quý\n"
+    .string "khách đã làm tiểu thư vui lòng.\p"
+    .string "Xin nhận món quà này thay\n"
+    .string "lời cảm ơn của tiểu thư…$"
 
 FiveIsland_ResortGorgeous_House_Text_ButlerBagAppearsToBeFull::
-    .string "Quản gia: Tiếc thay, TÚI\n"
-    .string "của cậu có vẻ đã đầy rồi.$"
+    .string "Quản gia: Tiếc thay, TÚI của\n"
+    .string "quý khách có vẻ đã đầy rồi.$"
 
 FiveIsland_ResortGorgeous_House_Text_OhHowDisappointing::
     .string "Ồ…\n"
     .string "Thật đáng thất vọng.$"
 
 FiveIsland_ResortGorgeous_House_Text_SelphyWishYouBestOfLuck::
-    .string "SELPHY: Chúc cậu thật nhiều\n"
+    .string "THEMIS: Chúc bạn thật nhiều\n"
     .string "may mắn.$"
 
 FiveIsland_ResortGorgeous_House_Text_LadySelphySmileHasBrillianceOfSun::
-    .string "Quản gia: Nụ cười của cô\n"
-    .string "SELPHY rạng rỡ như nắng.\p"
-    .string "Tôi cầu xin cậu hãy mang\n"
-    .string "niềm vui đến cho cô SELPHY.$"
+    .string "Quản gia: Nụ cười của tiểu thư\n"
+    .string "THEMIS rạng rỡ như ánh mặt trời.\p"
+    .string "Tôi khẩn cầu quý khách hãy mang\n"
+    .string "niềm vui đến cho tiểu thư THEMIS.$"

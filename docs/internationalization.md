@@ -160,6 +160,12 @@ keep a margin (≤208 px). UI labels use a self-calibrating budget: the menu win
 already fits the English label, so any VI label no wider fits too — checked with
 [tools/loc/check_vs_english.py](../tools/loc/check_vs_english.py).
 
+**Pokédex categories** (`pokedex_entries_vi.h` `.categoryName`, ≤ 11 bytes) may
+contain spaces: the VI build copies them to EOS (the English rev-0 code stops at the
+first space) and prints them head-noun first, “POKéMON HẠT GIỐNG”
+([pokedex_screen.c](../src/pokedex_screen.c) `DexScreen_PrintMonCategory`). The whole
+line must fit the 104 px stats window in the small font.
+
 ## Hard rules
 
 Violating these breaks the build or corrupts text in-game. `make check_vi` catches

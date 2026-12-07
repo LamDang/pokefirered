@@ -14,8 +14,8 @@ VermilionCity_Text_SSAnneHasDepartedForYear::
     .string "quay lại CARMIN SUR MER.$"
 
 VermilionCity_Text_BuildingOnThisLand::
-    .string "Tôi đang xây nhà trên\n"
-    .string "mảnh đất này. Của tôi hết.\p"
+    .string "Tôi đang xây nhà trên mảnh\n"
+    .string "đất này. Đất này của tôi hết.\p"
     .string "POKéMON của tôi đang nện\n"
     .string "đất để làm móng nhà.$"
 
@@ -38,9 +38,9 @@ VermilionCity_Text_CitySign::
 
 VermilionCity_Text_SnorlaxBlockingRoute12::
     .string "CHÚ Ý!\p"
-    .string "Đường 12 có thể bị chặn bởi\n"
-    .string "một POKéMON đang ngủ.\p"
-    .string "Đi vòng qua TUNNEL ROCHEUX\n"
+    .string "Đường 12 có thể bị một POKéMON\n"
+    .string "đang ngủ chắn lối.\p"
+    .string "Hãy đi vòng qua GROTTE\n"
     .string "để tới LAVANVILLE.\p"
     .string "CẢNH SÁT CARMIN SUR MER$"
 
@@ -64,7 +64,7 @@ VermilionCity_Text_DoYouHaveATicket::
     .string "Xin lỗi, cậu có vé không?$"
 
 VermilionCity_Text_FlashedSSTicket::
-    .string "{FONT_NORMAL}{PLAYER} chìa ra VÉ S.S.!\p"
+    .string "{FONT_NORMAL}{PLAYER} chìa VÉ S.S. ra!\p"
     .string "{FONT_MALE}Tuyệt!\n"
     .string "Chào mừng đến tàu OCÉANE!$"
 
@@ -72,63 +72,63 @@ VermilionCity_Text_DontHaveNeededSSTicket::
     .string "{FONT_NORMAL}{PLAYER} không có VÉ S.S.\n"
     .string "cần thiết.\p"
     .string "{FONT_MALE}Xin lỗi!\p"
-    .string "Cần có vé mới lên tàu được.$"
+    .string "Phải có vé mới lên tàu được.$"
 
 VermilionCity_Text_TheShipSetSail::
     .string "Con tàu đã ra khơi.$"
 
 VermilionCity_Text_BoardSeagallopTriPass::
-    .string "À, cậu có TRI-PASS.\p"
+    .string "À, cậu có VÉ BA ĐẢO.\p"
     .string "Cậu có muốn lên phà\n"
-    .string "SEAGALLOP không?$"
+    .string "FLÈCHE DES MERS không?$"
 
 VermilionCity_Text_Seagallop7Departing::
     .string "Được rồi, mọi thứ đã ổn.\p"
-    .string "Phà SEAGALLOP TỐC HÀNH 7 sẽ\n"
+    .string "Phà FLÈCHE DES MERS 7 sẽ\n"
     .string "khởi hành ngay bây giờ.$"
 
 VermilionCity_Text_BoardSeagallopRainbowPass::
-    .string "À, cậu có RAINBOW PASS.\p"
+    .string "À, cậu có VÉ CẦU VỒNG.\p"
     .string "Cậu có muốn lên phà\n"
-    .string "SEAGALLOP không?$"
+    .string "FLÈCHE DES MERS không?$"
 
 VermilionCity_Text_OhMysticTicketTakeYouToNavelRock::
-    .string "Ồ! Đó là MYSTICTICKET!\n"
-    .string "Cái đó hiếm lắm đấy.\p"
+    .string "Ồ! Đó là VÉ BÍ ẨN!\n"
+    .string "Hiếm lắm đấy.\p"
     .string "Lúc nào cậu muốn tới\n"
-    .string "ROC NOMBRIL cũng được.$"
+    .string "ROC NOMBRI cũng được.$"
 
 VermilionCity_Text_OhAuroraTicketTakeYouToBirthIsland::
-    .string "Ồ! Đó là AURORATICKET!\n"
-    .string "Cái đó hiếm lắm đấy.\p"
+    .string "Ồ! Đó là VÉ BÌNH MINH!\n"
+    .string "Hiếm lắm đấy.\p"
     .string "Lúc nào cậu muốn tới\n"
-    .string "ÎLE NAISSANCE cũng được.$"
+    .string "ÎLE AURORE cũng được.$"
 
 VermilionCity_Text_BoardSeagallopFerry::
     .string "Cậu có muốn lên phà\n"
-    .string "SEAGALLOP không?$"
+    .string "FLÈCHE DES MERS không?$"
 
 VermilionCity_Text_Seagallop10Departing::
     .string "Được rồi, cậu đủ điều kiện\n"
     .string "lên chuyến phà đặc biệt.\p"
-    .string "Phà SEAGALLOP TỐC HÀNH 10\n"
+    .string "Phà FLÈCHE DES MERS 10\n"
     .string "sẽ khởi hành ngay bây giờ.$"
 
 VermilionCity_Text_Seagallop12Departing::
     .string "Được rồi, cậu đủ điều kiện\n"
     .string "lên chuyến phà đặc biệt.\p"
-    .string "Phà SEAGALLOP TỐC HÀNH 12\n"
+    .string "Phà FLÈCHE DES MERS 12\n"
     .string "sẽ khởi hành ngay bây giờ.$"
 
 VermilionCity_Text_Route2AideHasPackageForYou::
     .string "Ồ, chào {PLAYER}!\n"
     .string "Cậu khỏe không?\p"
     .string "Là tôi đây, một trợ lý của\n"
-    .string "PROF. CHEN.\p"
+    .string "GS. CHEN.\p"
     .string "Cậu đã gặp trợ lý kia chưa?\p"
     .string "Anh ấy có một gói hàng của\n"
-    .string "PROF. CHEN gửi cho cậu, {PLAYER}.\p"
+    .string "GS. CHEN gửi cho cậu, {PLAYER}.\p"
     .string "Anh ấy nói sẽ tìm cậu quanh\n"
-    .string "Đường 2, {PLAYER}.\p"
-    .string "Nếu cậu ở khu đường 2,\n"
+    .string "đường 2, {PLAYER}.\p"
+    .string "Nếu cậu ở gần đường 2,\n"
     .string "hãy tìm anh ấy nhé.$"

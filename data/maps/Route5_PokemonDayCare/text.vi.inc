@@ -1,5 +1,5 @@
 Route5_PokemonDayCare_Text_WantMeToRaiseMon::
-	.string "Tôi làm dịch vụ DAY-CARE.\p"
+	.string "Tôi trông NHÀ TRẺ POKéMON.\p"
 	.string "Cháu có muốn tôi nuôi giúp\n"
 	.string "một con POKéMON không?$"
 
@@ -35,7 +35,7 @@ Route5_PokemonDayCare_Text_ThankYouHeresMon::
 
 Route5_PokemonDayCare_Text_PlayerGotMonBack::
 	.string "{PLAYER} đã nhận lại {STR_VAR_1}\n"
-	.string "từ ông DAY-CARE.$"
+	.string "từ ông chủ NHÀ TRẺ.$"
 
 Route5_PokemonDayCare_Text_OnlyHaveOneMonWithYou::
 	.string "Ơ? Cháu chỉ mang theo một\n"

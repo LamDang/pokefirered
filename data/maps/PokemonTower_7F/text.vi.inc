@@ -23,27 +23,27 @@ PokemonTower_7F_Text_Grunt2Defeat::
 PokemonTower_7F_Text_Grunt2PostBattle::
     .string "POKéMON chỉ để kiếm tiền.\n"
     .string "Sao không lợi dụng chúng?\p"
-    .string "Đừng xen vào việc tụi tao!$"
+    .string "Đừng xía vào chuyện tụi tao!$"
 
 PokemonTower_7F_Text_Grunt3Intro::
-    .string "Nhóc cứu được ai chứ!$"
+    .string "Nhóc chẳng cứu được ai đâu!$"
 
 PokemonTower_7F_Text_Grunt3Defeat::
-    .string "Đừng chống lại tụi ROCKET!$"
+    .string "Đừng có gây sự với ROCKET!$"
 
 PokemonTower_7F_Text_Grunt3PostBattle::
-    .string "Mày đừng hòng thoát đâu!$"
+    .string "Mày sẽ phải trả giá vụ này!$"
 
 PokemonTower_7F_Text_MrFujiThankYouFollowMe::
-    .string "MR. FUJI: Hửm?\n"
+    .string "ÔNG FUJI: Hửm?\n"
     .string "Cháu đến cứu ta à?\p"
     .string "Cảm ơn cháu. Nhưng ta đến\n"
     .string "đây là do tự nguyện thôi.\p"
-    .string "Ta đến xoa dịu linh hồn mẹ\n"
-    .string "của OSSELAIT.\p"
+    .string "Ta đến để xoa dịu linh hồn\n"
+    .string "mẹ của OSSELAIT.\p"
     .string "Ta nghĩ linh hồn OSSATUEUR\n"
     .string "cuối cùng đã siêu thoát.\p"
-    .string "Ta phải cảm ơn cháu vì lòng\n"
-    .string "tốt của mình.\p"
-    .string "Hãy theo ta về NHÀ POKéMON,\n"
+    .string "Cảm ơn cháu đã lo lắng\n"
+    .string "cho ta.\p"
+    .string "Hãy theo ta về MAISON POKéMON,\n"
     .string "dưới chân ngọn tháp này.$"

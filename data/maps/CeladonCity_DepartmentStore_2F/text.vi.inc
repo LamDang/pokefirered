@@ -1,11 +1,12 @@
 CeladonCity_DepartmentStore_2F_Text_SuperRepelMorePowerfulRepel::
-    .string "SUPER REPEL xua POKéMON yếu\n"
-    .string "tránh xa…\p"
-    .string "Ừm, nó là REPEL mạnh hơn.$"
+    .string "XUA ĐUỔI SIÊU giúp tránh xa\n"
+    .string "POKéMON yếu…\p"
+    .string "Hừm, là loại XUA ĐUỔI\n"
+    .string "mạnh hơn đây mà.$"
 
 CeladonCity_DepartmentStore_2F_Text_BuyReviveForLongOutings::
     .string "Đi xa thì bạn nên mua thêm\n"
-    .string "REVIVE.$"
+    .string "PHỤC HỒI đấy.$"
 
 CeladonCity_DepartmentStore_2F_Text_FloorSign::
     .string "Hàng hảo hạng dành cho\n"
@@ -14,7 +15,8 @@ CeladonCity_DepartmentStore_2F_Text_FloorSign::
 
 CeladonCity_DepartmentStore_2F_Text_LanceComesToBuyCapes::
     .string "Có một khách quen tên PETER\n"
-    .string "thỉnh thoảng ghé qua.\p"
-    .string "Anh ấy luôn mua áo choàng.\p"
-    .string "Không biết ở nhà anh ấy có\n"
-    .string "nhiều áo giống hệt nhau?$"
+    .string "thỉnh thoảng lại ghé qua.\p"
+    .string "Lần nào anh ấy cũng mua\n"
+    .string "áo choàng.\p"
+    .string "Chẳng lẽ ở nhà anh ấy có cả\n"
+    .string "đống áo choàng y hệt nhau?$"

@@ -6,17 +6,17 @@ PokemonTower_4F_Text_PaulaDefeat::
     .string "Con ma đâu rồi?$"
 
 PokemonTower_4F_Text_PaulaPostBattle::
-    .string "Chắc mình mơ thật rồi…$"
+    .string "Chắc là mình nằm mơ…$"
 
 PokemonTower_4F_Text_LaurelIntro::
-    .string "Hãy bị nguyền cùng ta!\n"
+    .string "Hãy cùng ta chịu lời nguyền!\n"
     .string "Kwaaah!$"
 
 PokemonTower_4F_Text_LaurelDefeat::
     .string "Cái gì!$"
 
 PokemonTower_4F_Text_LaurelPostBattle::
-    .string "Bọn ta không thể biết được\n"
+    .string "Chúng tôi không thể biết được\n"
     .string "lũ ma đó là ai…$"
 
 PokemonTower_4F_Text_JodyIntro::

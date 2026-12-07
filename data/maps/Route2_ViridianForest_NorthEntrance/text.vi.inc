@@ -1,5 +1,5 @@
 Route2_ViridianForest_NorthEntrance_Text_ManyMonsOnlyInForests::
-    .string "Nhiều POKéMON chỉ ở trong\n"
+    .string "Nhiều POKéMON chỉ sống trong\n"
     .string "rừng và hang động.\p"
     .string "Phải kiên nhẫn tìm khắp nơi\n"
     .string "mới bắt được nhiều loài.$"

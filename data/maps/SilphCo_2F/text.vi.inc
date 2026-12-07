@@ -1,13 +1,13 @@
 SilphCo_2F_Text_ConnorIntro::
     .string "Cứu với!\n"
-    .string "Tôi là nhân viên SILPH.$"
+    .string "Tôi là nhân viên SYLPHE.$"
 
 SilphCo_2F_Text_ConnorDefeat::
-    .string "Sao cậu biết tôi\n"
-    .string "là người của ROCKET?$"
+    .string "Sao cậu biết tôi là\n"
+    .string "người của ROCKET?$"
 
 SilphCo_2F_Text_ConnorPostBattle::
-    .string "Tôi làm cho cả SILPH lẫn\n"
+    .string "Tôi làm cho cả SYLPHE lẫn\n"
     .string "TEAM ROCKET.$"
 
 SilphCo_2F_Text_JerryIntro::
@@ -18,31 +18,31 @@ SilphCo_2F_Text_JerryDefeat::
     .string "Cậu giỏi đấy.$"
 
 SilphCo_2F_Text_JerryPostBattle::
-    .string "Cậu giải nổi mê cung này?\n"
-    .string "Không dễ đâu, thật đấy!$"
+    .string "Cậu giải nổi mê cung này không?\n"
+    .string "Không dễ đâu, nói thật đấy!$"
 
 SilphCo_2F_Text_Grunt1Intro::
-    .string "Trẻ con không được vào!$"
+    .string "Trẻ con cấm vào đây!$"
 
 SilphCo_2F_Text_Grunt1Defeat::
     .string "Cứng cựa!$"
 
 SilphCo_2F_Text_Grunt1PostBattle::
-    .string "Ô gạch hình thoi là khối\n"
+    .string "Ô gạch hình thoi là ô\n"
     .string "dịch chuyển.\p"
-    .string "Chúng đưa người đi trong\n"
-    .string "tòa nhà công nghệ cao này.$"
+    .string "Chúng đưa người đi khắp tòa\n"
+    .string "nhà công nghệ cao này.$"
 
 SilphCo_2F_Text_Grunt2Intro::
     .string "Này, nhóc!\n"
     .string "Lang thang ở đây làm gì hả?$"
 
 SilphCo_2F_Text_Grunt2Defeat::
-    .string "Tôi sảy chân rồi!$"
+    .string "Tao hớ rồi!$"
 
 SilphCo_2F_Text_Grunt2PostBattle::
-    .string "SILPH SARL sẽ về tay\n"
-    .string "TEAM ROCKET!$"
+    .string "SYLPHE SARL rồi sẽ phải bắt\n"
+    .string "tay với TEAM ROCKET!$"
 
 Text_ThunderWaveTeach::
     .string "Á á á!\n"
@@ -50,7 +50,7 @@ Text_ThunderWaveTeach::
     .string "Ồ, cậu đâu phải ROCKET.\n"
     .string "Xin lỗi, tôi cứ tưởng…\p"
     .string "Tôi dạy cậu chiêu SÓNG ĐIỆN\n"
-    .string "để chuộc lỗi nhé?$"
+    .string "để chuộc lỗi được không?$"
 
 Text_ThunderWaveDeclined::
     .string "Ồ…\n"
@@ -64,10 +64,10 @@ Text_ThunderWaveTaught::
     .string "SÓNG ĐIỆN gây tê liệt cho\n"
     .string "POKéMON đối phương.\p"
     .string "POKéMON bị tê liệt có thể\n"
-    .string "không cử động khi đấu.\p"
+    .string "không cử động được khi đấu.\p"
     .string "Đây là chiêu hệ ĐIỆN, nên\n"
     .string "vô hiệu với vài POKéMON.$"
 
 SilphCo_2F_Text_FloorSign::
-    .string "TRỤ SỞ CHÍNH SILPH SARL\n"
-    .string "Tầng 2$"
+    .string "TRỤ SỞ CHÍNH SYLPHE SARL\n"
+    .string "TẦNG 2$"

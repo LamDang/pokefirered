@@ -1,6 +1,6 @@
 FiveIsland_ResortGorgeous_Text_DaisyIntro::
-    .string "Đôi tay này sẽ vẽ nên\n"
-    .string "chiến thắng cho ta!$"
+    .string "Bằng đôi tay này, tôi sẽ\n"
+    .string "vẽ nên chiến thắng!$"
 
 FiveIsland_ResortGorgeous_Text_DaisyDefeat::
     .string "Thật xấu hổ quá…\n"
@@ -12,8 +12,8 @@ FiveIsland_ResortGorgeous_Text_DaisyPostBattle::
 
 FiveIsland_ResortGorgeous_Text_CelinaIntro::
     .string "Xin lỗi nhé!\n"
-    .string "Tôi đang cố vẽ tranh đây.\l"
-    .string "Làm ơn đừng cản tầm nhìn!$"
+    .string "Tôi đang vẽ tranh đây.\l"
+    .string "Làm ơn tránh khỏi tầm mắt tôi!$"
 
 FiveIsland_ResortGorgeous_Text_CelinaDefeat::
     .string "Thất bại này…\n"
@@ -22,7 +22,7 @@ FiveIsland_ResortGorgeous_Text_CelinaDefeat::
 FiveIsland_ResortGorgeous_Text_CelinaPostBattle::
     .string "GILLIAN?\n"
     .string "Nghiêng đầu một chút nào…\l"
-    .string "Đó! Vẻ mặt tôi muốn đấy!$"
+    .string "Đó! Đúng vẻ mặt tôi cần!$"
 
 FiveIsland_ResortGorgeous_Text_RaynaIntro::
     .string "Hừm…\n"
@@ -39,15 +39,15 @@ FiveIsland_ResortGorgeous_Text_RaynaPostBattle::
     .string "thật khó lòng nắm bắt.$"
 
 FiveIsland_ResortGorgeous_Text_JackiIntro::
-    .string "Nếu cô muốn biết, tôi đến\n"
-    .string "thăm khu nghỉ của bạn tôi.$"
+    .string "Nếu bạn muốn biết thì tôi đến\n"
+    .string "thăm khu nghỉ dưỡng của bạn tôi.$"
 
 FiveIsland_ResortGorgeous_Text_JackiDefeat::
     .string "Ôi chao, mạnh thật.$"
 
 FiveIsland_ResortGorgeous_Text_JackiPostBattle::
-    .string "Thật thú vị khi thong dong\n"
-    .string "đấu giữa làn gió biển dịu.$"
+    .string "Thong thả thi đấu giữa làn gió\n"
+    .string "biển dịu nhẹ thật là thú vị.$"
 
 FiveIsland_ResortGorgeous_Text_GillianIntro::
     .string "Tôi đang tính làm một\n"
@@ -73,21 +73,21 @@ FiveIsland_ResortGorgeous_Text_DestinPostBattle::
     .string "như mình có thể bay được!$"
 
 FiveIsland_ResortGorgeous_Text_TobyIntro::
-    .string "Sinh vật biển ở khu nghỉ\n"
-    .string "này thật hợp với tôi.$"
+    .string "Phải nói là cuộc sống miền biển\n"
+    .string "ở khu nghỉ này thật hợp với tôi.$"
 
 FiveIsland_ResortGorgeous_Text_TobyDefeat::
     .string "Thật bất ngờ!\n"
-    .string "Cô đùa tôi chắc.$"
+    .string "Bạn đùa tôi chắc.$"
 
 FiveIsland_ResortGorgeous_Text_TobyPostBattle::
-    .string "Trầm trọng hóa chuyện này…\n"
-    .string "Thật vô lý hết sức.$"
+    .string "Nghiêm trọng hóa chuyện này…\n"
+    .string "Thật vô nghĩa hết sức.$"
 
 FiveIsland_ResortGorgeous_Text_SelphyThanksYouMayGoNow::
-    .string "SELPHY: Cảm ơn nhé.\p"
-    .string "Cô đi được rồi đấy.$"
+    .string "THEMIS: Cảm ơn nhé.\p"
+    .string "Bạn có thể đi được rồi.$"
 
 FiveIsland_ResortGorgeous_Text_SelphysHouse::
-    .string "NHÀ CỦA SELPHY$"
+    .string "NHÀ THEMIS$"
 

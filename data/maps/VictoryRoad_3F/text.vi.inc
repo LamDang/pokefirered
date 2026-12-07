@@ -45,14 +45,14 @@ VictoryRoad_3F_Text_AlexaPostBattle::
 
 VictoryRoad_3F_Text_CarolineIntro::
     .string "Để tôi cho cậu thấy cậu\n"
-    .string "giỏi đến đâu. Không hề!$"
+    .string "giỏi cỡ nào. Đùa đấy!$"
 
 VictoryRoad_3F_Text_CarolineDefeat::
     .string "Tôi tức điên lên được!$"
 
 VictoryRoad_3F_Text_CarolinePostBattle::
-    .string "Cậu cho tôi thấy tôi giỏi\n"
-    .string "đến đâu…$"
+    .string "Hóa ra cậu cho tôi thấy\n"
+    .string "tôi giỏi cỡ nào…$"
 
 VictoryRoad_3F_Text_ColbyIntro::
     .string "Chỉ người được chọn mới\n"
@@ -82,7 +82,7 @@ VictoryRoad_3F_Text_RayNotEnoughMons::
     .string "RAY: Hai chúng tôi đang\n"
     .string "phấn đấu tới đỉnh cao.\p"
     .string "Cậu cần mang hai POKéMON\n"
-    .string "vào trận cùng chúng tôi.$"
+    .string "ra đấu với chúng tôi.$"
 
 VictoryRoad_3F_Text_TyraIntro::
     .string "TYRA: Chúng tôi cùng nhau\n"
@@ -96,5 +96,5 @@ VictoryRoad_3F_Text_TyraPostBattle::
     .string "mạnh muôn hình vạn trạng.$"
 
 VictoryRoad_3F_Text_TyraNotEnoughMons::
-    .string "TYRA: Một POKéMON thì cậu\n"
-    .string "không đấu lại được đâu.$"
+    .string "TYRA: Cậu chỉ có một POKéMON\n"
+    .string "thì không đấu với bọn tôi được.$"

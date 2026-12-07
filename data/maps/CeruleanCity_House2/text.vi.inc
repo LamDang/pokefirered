@@ -1,17 +1,17 @@
 CeruleanCity_House2_Text_RocketsStoleTMForDig::
-    .string "Bọn ROCKET đáng ghét!\p"
+    .string "Lũ ROCKET khốn kiếp!\p"
     .string "Nhìn xem chúng làm gì với\n"
     .string "nhà tôi này!\p"
     .string "Chúng cướp TM dạy POKéMON\n"
     .string "cách ĐÀO hố!\p"
     .string "Tôi định dùng cho một con\n"
     .string "FÉROSINGE hay SABELETTE…\p"
-    .string "Nó tốn của tôi cả đống tiền!$"
+    .string "Tôi đã tốn bộn tiền vì nó đấy!$"
 
 CeruleanCity_House2_Text_TeachDiglettDigWithoutTM::
     .string "Mất thì coi như mất thôi.\p"
-    .string "Tôi sẽ tự dạy TAUPIQUEUR\n"
-    .string "cách ĐÀO mà không cần TM.$"
+    .string "Nên tôi quyết định tự dạy\n"
+    .string "TAUPIQUEUR ĐÀO mà không cần TM.$"
 
 CeruleanCity_House2_Text_TeamRocketTryingToDigIntoNoGood::
     .string "TEAM ROCKET chắc đang ĐÀO\n"

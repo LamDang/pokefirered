@@ -12,8 +12,8 @@ VictoryRoad_2F_Text_DawsonPostBattle::
 
 VictoryRoad_2F_Text_DaisukeIntro::
     .string "Đây là ROUTE VICTOIRE.\n"
-    .string "Thử thách cuối cho mọi\l"
-    .string "HUẤN LUYỆN VIÊN!$"
+    .string "Thử thách cuối cùng dành cho\l"
+    .string "huấn luyện viên!$"
 
 VictoryRoad_2F_Text_DaisukeDefeat::
     .string "Hắt xì!$"
@@ -50,10 +50,10 @@ VictoryRoad_2F_Text_GregoryDefeat::
     .string "Giỏi lắm!$"
 
 VictoryRoad_2F_Text_GregoryPostBattle::
-    .string "Nhiều HUẤN LUYỆN VIÊN bỏ\n"
+    .string "Nhiều huấn luyện viên bỏ\n"
     .string "cuộc ở đây rồi về nhà.$"
 
 @ Unused, old text for Moltres
 VictoryRoad_2F_Text_Gyaoo::
-    .string "ギヤーオ！$"
+    .string "Gyaaoo!$"
 

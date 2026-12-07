@@ -3,7 +3,7 @@ OneIsland_KindleRoad_Text_MariaIntro::
     .string "Hoàn hảo để đấu một trận!$"
 
 OneIsland_KindleRoad_Text_MariaDefeat::
-    .string "Aiyeeeeh!$"
+    .string "Á á á á!$"
 
 OneIsland_KindleRoad_Text_MariaPostBattle::
     .string "Đừng bắn nước vào mặt tôi!\n"
@@ -17,18 +17,18 @@ OneIsland_KindleRoad_Text_AbigailDefeat::
 
 OneIsland_KindleRoad_Text_AbigailPostBattle::
     .string "Tôi thích cái mũ của bạn.\n"
-    .string "Hay tôi cũng đội một cái…$"
+    .string "Hay là tôi cũng đội một cái nhỉ…$"
 
 OneIsland_KindleRoad_Text_FinnIntro::
     .string "Từ đây, MONT BRAISE vươn\n"
     .string "cao tận trời xanh.$"
 
 OneIsland_KindleRoad_Text_FinnDefeat::
-    .string "Chà, bạn lì thật đấy nhỉ?$"
+    .string "Chà, bạn mạnh thật đấy nhỉ?$"
 
 OneIsland_KindleRoad_Text_FinnPostBattle::
-    .string "Bầu trời vùng này thật mênh\n"
-    .string "mông.$"
+    .string "Bầu trời quanh đây\n"
+    .string "thật mênh mông.$"
 
 OneIsland_KindleRoad_Text_GarrettIntro::
     .string "Tôi đang nghỉ bơi một chút,\n"
@@ -75,8 +75,8 @@ OneIsland_KindleRoad_Text_TanyaPostBattle::
     .string "Từ giờ tôi sẽ tập chăm hơn!$"
 
 OneIsland_KindleRoad_Text_SheaIntro::
-    .string "Mỗi sáng, trước bữa sáng,\n"
-    .string "tôi bơi quanh đảo này.$"
+    .string "Sáng nào trước khi ăn sáng,\n"
+    .string "tôi cũng bơi quanh đảo này.$"
 
 OneIsland_KindleRoad_Text_SheaDefeat::
     .string "Hổn hển…\n"
@@ -105,23 +105,23 @@ OneIsland_KindleRoad_Text_BryceDefeat::
     .string "Ààà, tiêu rồi!$"
 
 OneIsland_KindleRoad_Text_BrycePostBattle::
-    .string "Nước ở vùng núi lửa ngon\n"
-    .string "tuyệt.$"
+    .string "Nước ở vùng núi lửa\n"
+    .string "ngon tuyệt.$"
 
 OneIsland_KindleRoad_Text_ClaireIntro::
-    .string "Ăn trưa no căng, đấu với\n"
-    .string "chúng tôi cho dãn gân nhé?$"
+    .string "Bữa trưa no căng bụng rồi, đấu\n"
+    .string "với bọn tôi cho tiêu cơm nhé?$"
 
 OneIsland_KindleRoad_Text_ClaireDefeat::
     .string "Trận đó làm tôi vã mồ hôi.$"
 
 OneIsland_KindleRoad_Text_ClairePostBattle::
-    .string "Tôi nên làm gì đây?\n"
-    .string "Lại thấy đói cồn cào rồi.$"
+    .string "Làm sao bây giờ?\n"
+    .string "Tôi lại thấy đói cồn cào rồi.$"
 
 OneIsland_KindleRoad_Text_KiaIntro::
-    .string "KIA: Anh trai tôi và tôi là\n"
-    .string "một bộ đôi tuyệt vời!$"
+    .string "KIA: Tôi với anh trai là\n"
+    .string "một bộ đôi siêu đỉnh!$"
 
 OneIsland_KindleRoad_Text_KiaDefeat::
     .string "KIA: Hả?!\n"
@@ -132,7 +132,7 @@ OneIsland_KindleRoad_Text_KiaPostBattle::
     .string "anh trai tôi cơ chứ?$"
 
 OneIsland_KindleRoad_Text_KiaNotEnoughMons::
-    .string "KIA: Muốn đấu với hai tôi,\n"
+    .string "KIA: Muốn đấu với hai anh em tôi,\n"
     .string "bạn phải mang theo ít nhất\l"
     .string "hai POKéMON.$"
 
@@ -155,9 +155,9 @@ OneIsland_KindleRoad_Text_MikNotEnoughMons::
     .string "POKéMON trở lên nhé.$"
 
 OneIsland_KindleRoad_Text_RouteSign::
-    .string "Đây là ROUTE FLAMME.\p"
-    .string "Đi thẳng tới MONT BRAISE.$"
+    .string "Đây là ROUTE TISON.\p"
+    .string "Đi thẳng là tới MONT BRAISE.$"
 
 OneIsland_KindleRoad_Text_EmberSpaSign::
     .string "Thắp Lửa Trong Tim Bạn!\n"
-    .string "SPA BRAISE$"
+    .string "SOURCE BRAISE$"

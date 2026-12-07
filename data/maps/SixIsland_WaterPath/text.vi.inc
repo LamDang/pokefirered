@@ -9,16 +9,16 @@ SixIsland_WaterPath_Text_RoseDefeat::
 SixIsland_WaterPath_Text_RosePostBattle::
     .string "Tớ muốn vào khu rừng kia,\n"
     .string "nhưng mà…\p"
-    .string "Ở đó nhiều POKéMON bọ lắm.\n"
-    .string "Tớ hơi sợ chúng.$"
+    .string "Ở đó nhiều POKéMON hệ SÂU\n"
+    .string "lắm. Tớ hơi sợ chúng.$"
 
 SixIsland_WaterPath_Text_EdwardIntro::
-    .string "Tôi luyện tập bí mật để\n"
+    .string "Tôi luyện tập lén lút để\n"
     .string "không ai thấy được.$"
 
 SixIsland_WaterPath_Text_EdwardDefeat::
     .string "Không ai thấy tôi thua\n"
-    .string "chứ, đúng không?$"
+    .string "đâu nhỉ?$"
 
 SixIsland_WaterPath_Text_EdwardPostBattle::
     .string "Là nghệ sĩ, tôi đâu muốn ai\n"
@@ -26,7 +26,7 @@ SixIsland_WaterPath_Text_EdwardPostBattle::
 
 SixIsland_WaterPath_Text_SamirIntro::
     .string "Gì cơ, cậu chán nhìn thấy\n"
-    .string "dân BƠI như tôi à?\p"
+    .string "dân BƠI LỘI như tôi rồi à?\p"
     .string "Ôi, đừng ghét bỏ mà!$"
 
 SixIsland_WaterPath_Text_SamirDefeat::
@@ -34,14 +34,14 @@ SixIsland_WaterPath_Text_SamirDefeat::
 
 SixIsland_WaterPath_Text_SamirPostBattle::
     .string "Tôi không gột nổi tiếng xấu\n"
-    .string "của một tay BƠI…$"
+    .string "của dân BƠI LỘI…$"
 
 SixIsland_WaterPath_Text_DeniseIntro::
     .string "Bạn trai tôi luôn bận rộn\n"
     .string "nên tôi đi bơi một mình.$"
 
 SixIsland_WaterPath_Text_DeniseDefeat::
-    .string "Hứ, tôi biết sẽ thế này mà!$"
+    .string "Ôi, biết ngay là thế mà!$"
 
 SixIsland_WaterPath_Text_DenisePostBattle::
     .string "Khi không ở bên bạn trai,\n"
@@ -81,22 +81,22 @@ SixIsland_WaterPath_Text_MiaIntro::
     .string "Đến giờ chiến đấu rồi!$"
 
 SixIsland_WaterPath_Text_MiaDefeat::
-    .string "MIA: Anh xấu tính quá!\n"
-    .string "Thắng vậy là hư đó!$"
+    .string "MIA: Cậu xấu tính quá!\n"
+    .string "Thắng như thế là hư lắm!$"
 
 SixIsland_WaterPath_Text_MiaPostBattle::
     .string "MIA: Ôi…\n"
     .string "Xin lỗi nhé, POKéMON ơi…$"
 
 SixIsland_WaterPath_Text_MiaNotEnoughMons::
-    .string "MIA: Ơ, anh chỉ có một con\n"
+    .string "MIA: Ơ, cậu chỉ có một con\n"
     .string "POKéMON thôi à?\p"
-    .string "Anh không thấy cô đơn sao?$"
+    .string "Cậu không thấy cô đơn sao?$"
 
 SixIsland_WaterPath_Text_WantedUltimateHorn::
     .string "Truy tìm!\n"
     .string "Chiếc Sừng Tối Thượng!$"
 
 SixIsland_WaterPath_Text_RouteSign::
-    .string "ĐƯỜNG NƯỚC\n"
-    .string "Tới THUNG LŨNG TÀN TÍCH$"
+    .string "AGUALCANAL\n"
+    .string "Dẫn tới VALLÉE RUINE$"

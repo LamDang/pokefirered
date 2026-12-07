@@ -8,7 +8,7 @@ LavenderTown_Text_SoThereAreBelievers::
 LavenderTown_Text_JustImaginingWhiteHand::
     .string "Haha, chắc là không rồi.\p"
     .string "Bàn tay trắng trên vai bạn…\n"
-    .string "Tôi chỉ tưởng tượng thôi.$"
+    .string "Chắc tôi tưởng tượng thôi.$"
 
 LavenderTown_Text_TownKnownAsMonGraveSite::
     .string "Thị trấn này nổi tiếng là\n"
@@ -17,8 +17,8 @@ LavenderTown_Text_TownKnownAsMonGraveSite::
     .string "tại TOUR POKéMON.$"
 
 LavenderTown_Text_GhostsAppearedInTower::
-    .string "Ma đã xuất hiện\n"
-    .string "ở TOUR POKéMON.\p"
+    .string "Có ma xuất hiện ở\n"
+    .string "TOUR POKéMON đấy.\p"
     .string "Tôi nghĩ đó là hồn POKéMON\n"
     .string "bị bọn ROCKET sát hại.$"
 
@@ -27,14 +27,14 @@ LavenderTown_Text_TownSign::
     .string "Thị Trấn Tím Cao Quý$"
 
 LavenderTown_Text_SilphScopeNotice::
-    .string "SILPH SCOPE mới!\n"
-    .string "Cho ta thấy điều vô hình!\p"
-    .string "SILPH SARL$"
+    .string "KÍNH SYLPHE mới!\n"
+    .string "Nhìn thấu cả điều vô hình!\p"
+    .string "SYLPHE SARL$"
 
 LavenderTown_Text_VolunteerPokemonHouse::
     .string "NHÀ TÌNH NGUYỆN POKéMON\n"
     .string "LAVANVILLE$"
 
 LavenderTown_Text_PokemonTowerSign::
-    .string "THÁP POKéMON\n"
+    .string "TOUR POKéMON\n"
     .string "Xoa Dịu Linh Hồn POKéMON$"

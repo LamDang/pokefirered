@@ -3,37 +3,37 @@ Route4_Text_TrippedOverGeodude::
     .string "đá, RACAILLOU!$"
 
 Route4_Text_CrissyIntro::
-    .string "Tôi đến MONT SÉLÉNITE tìm\n"
+    .string "Tớ đến MONT SÉLÉNITE tìm\n"
     .string "POKéMON dạng nấm.$"
 
 Route4_Text_CrissyDefeat::
-    .string "Bao công bắt chúng, vậy mà!$"
+    .string "Tớ đã vất vả bắt chúng thế mà!$"
 
 Route4_Text_CrissyPostBattle::
     .string "Chắc ở đây không còn\n"
     .string "cây nấm nào nữa.\p"
-    .string "Tôi nghĩ đã bắt hết rồi.$"
+    .string "Tớ nghĩ tớ bắt hết rồi.$"
 
 Route4_Text_MtMoonEntrance::
     .string "MONT SÉLÉNITE\n"
     .string "Lối Vào Đường Hầm$"
 
 Route4_Text_RouteSign::
-    .string "Đường 4\n"
+    .string "ĐƯỜNG 4\n"
     .string "MONT SÉLÉNITE - AZURIA$"
 
 Text_MegaPunchTeach::
     .string "Một cú đấm dữ dội như sấm!\p"
-    .string "Chứa đầy sức mạnh huỷ diệt!\p"
+    .string "Chứa đầy sức mạnh hủy diệt!\p"
     .string "Khi vào thế đường cùng,\n"
-    .string "ĐẤM ĐẠI là chiêu vô địch!\l"
+    .string "ĐẤM MẠNH là chiêu vô địch!\l"
     .string "Cậu đồng ý chứ?\p"
     .string "Nào!\n"
-    .string "Để tôi dạy cho POKéMON cậu!$"
+    .string "Để tôi dạy cho POKéMON của cậu!$"
 
 Text_MegaPunchDeclined::
     .string "Cậu sẽ quay lại khi hiểu\n"
-    .string "giá trị của ĐẤM ĐẠI.$"
+    .string "giá trị của ĐẤM MẠNH.$"
 
 Text_MegaPunchWhichMon::
     .string "Được!\n"
@@ -48,16 +48,16 @@ Text_MegaPunchTaught::
 
 Text_MegaKickTeach::
     .string "Một cú đá tàn bạo dữ dội!\p"
-    .string "Chứa đầy sức mạnh huỷ diệt!\p"
+    .string "Chứa đầy sức mạnh hủy diệt!\p"
     .string "Xét cho cùng thì,\n"
-    .string "ĐÁ ĐẠI là chiêu tối thượng!\l"
+    .string "ĐÁ MẠNH là chiêu tối thượng!\l"
     .string "Cậu không đồng ý sao?\p"
     .string "Được rồi!\n"
-    .string "Tôi sẽ dạy cho POKéMON cậu!$"
+    .string "Tôi sẽ dạy cho POKéMON của cậu!$"
 
 Text_MegaKickDeclined::
     .string "Cậu sẽ lết về khi nhận ra\n"
-    .string "giá trị của ĐÁ ĐẠI.$"
+    .string "giá trị của ĐÁ MẠNH.$"
 
 Text_MegaKickWhichMon::
     .string "Được rồi!\n"
@@ -71,9 +71,10 @@ Text_MegaKickTaught::
     .string "kẻ chỉ luyện đấm đơn giản.$"
 
 Route4_Text_PeopleLikeAndRespectBrock::
-    .string "Ồ, đó là BADGE ROCHE!\n"
-    .string "Lấy từ PIERRE phải không?\p"
-    .string "PIERRE ngầu lắm, đâu chỉ\n"
-    .string "mạnh. Ai cũng quý, nể anh.\p"
-    .string "Tôi muốn làm THỦ LĨNH GYM\n"
-    .string "như anh ấy.$"
+    .string "Ồ, chà, HUY HIỆU ROCHE kìa!\n"
+    .string "Cậu nhận từ PIERRE phải không?\p"
+    .string "PIERRE ngầu lắm, không chỉ\n"
+    .string "mạnh đâu. Ai cũng quý mến,\l"
+    .string "nể trọng anh ấy.\p"
+    .string "Tớ muốn làm THỦ LĨNH GYM\n"
+    .string "giống như anh ấy.$"

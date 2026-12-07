@@ -5,14 +5,15 @@ ViridianCity_PokemonCenter_1F_Text_FeelFreeToUsePC::
     .string "Cô ấy thật tốt bụng!$"
 
 ViridianCity_PokemonCenter_1F_Text_PokeCenterInEveryTown::
-    .string "Thị trấn nào ở phía trước\n"
+    .string "Đi tiếp thì thị trấn nào\n"
     .string "cũng có TRUNG TÂM POKéMON.\p"
     .string "Họ chữa miễn phí, cứ hồi\n"
     .string "phục POKéMON thoải mái nhé.$"
 
 ViridianCity_PokemonCenter_1F_Text_PokeCentersHealMons::
     .string "TRUNG TÂM POKéMON chữa cho\n"
-    .string "POKéMON mệt hay bị thương.\p"
+    .string "POKéMON mệt mỏi, bị thương\l"
+    .string "hay đã gục.\p"
     .string "Họ giúp mọi POKéMON hồi\n"
     .string "phục hoàn toàn.$"
 

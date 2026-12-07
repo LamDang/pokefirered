@@ -1,51 +1,51 @@
 CeruleanCity_Text_RivalIntro::
     .string "{RIVAL}: Yô! {PLAYER}!\p"
-    .string "Cậu vẫn còn lẹt đẹt mãi ở\n"
+    .string "Mày vẫn còn lẹt đẹt mãi ở\n"
     .string "đây à?\p"
-    .string "Tớ thì tuyệt lắm! Bắt được\n"
-    .string "cả đống POKéMON mạnh, khôn!\p"
-    .string "Nào, cho tớ xem cậu có gì,\n"
-    .string "{PLAYER}!$"
+    .string "Tao thì ngon lành! Bắt được cả\n"
+    .string "đống POKéMON vừa mạnh vừa khôn!\p"
+    .string "Nào, cho tao xem mày bắt\n"
+    .string "được gì nào, {PLAYER}!$"
 
 CeruleanCity_Text_RivalDefeat::
     .string "Ê!\n"
     .string "Nhẹ tay thôi!\l"
-    .string "Cậu thắng rồi mà!$"
+    .string "Mày thắng rồi còn gì!$"
 
 CeruleanCity_Text_RivalPostBattle::
     .string "{RIVAL}: Ê, đoán xem nào?\p"
-    .string "Tớ đến chỗ LÉO, nhờ ảnh\n"
+    .string "Tao đến chỗ LÉO, nhờ anh ta\n"
     .string "cho xem POKéMON hiếm.\p"
-    .string "Nhờ vậy POKéDEX của tớ thêm\n"
+    .string "Nhờ vậy POKéDEX của tao thêm\n"
     .string "được bao nhiêu là trang!\p"
-    .string "Dù sao LÉO cũng nổi tiếng\n"
-    .string "khắp nơi là POKéMANIAC mà.\p"
-    .string "Ảnh còn nghĩ ra Hệ thống\n"
-    .string "Lưu trữ POKéMON trên PC.\p"
-    .string "Cậu đang dùng hệ thống đó,\n"
-    .string "nên đi cảm ơn anh ấy đi.\p"
-    .string "Thôi, tớ phải đi đây!\n"
-    .string "Hẹn gặp lại nhé!$"
+    .string "Dù gì LÉO cũng là POKéMANIAC\n"
+    .string "nổi tiếng khắp thế giới mà.\p"
+    .string "Anh ta còn phát minh ra Hệ thống\n"
+    .string "Lưu trữ POKéMON trên PC nữa.\p"
+    .string "Mày đang dùng hệ thống đó,\n"
+    .string "thì đi mà cảm ơn anh ta đi.\p"
+    .string "Thôi, tao phải đi đây!\n"
+    .string "Bái bai!$"
 
 CeruleanCity_Text_OhRightLittlePresentAsFavor::
     .string "À, ừ, đúng rồi.\p"
-    .string "Tớ thấy tội cho cậu. Thiệt.\n"
-    .string "Cậu cứ lết mãi phía sau tớ.\p"
-    .string "Nên đây, tớ cho cậu món quà\n"
-    .string "nhỏ coi như giúp đỡ.$"
+    .string "Tao thấy tội cho mày. Thật đấy.\n"
+    .string "Mày cứ lẽo đẽo mãi sau tao.\p"
+    .string "Nên đây, tao cho mày chút quà,\n"
+    .string "coi như làm phúc.$"
 
 CeruleanCity_Text_ExplainFameCheckerSmellYa::
-    .string "Một kẻ lắm chuyện như cậu…\n"
-    .string "Thứ đó hợp lắm.\p"
-    .string "Tớ không cần nó vì tớ chẳng\n"
-    .string "quan tâm tới ai khác đâu.\p"
-    .string "Rồi, lần này tớ đi thật đó.\n"
-    .string "Hẹn gặp lại!$"
+    .string "Đồ nhiều chuyện như mày…\n"
+    .string "Thứ đó hợp quá rồi.\p"
+    .string "Tao chẳng cần nó vì tao đâu\n"
+    .string "thèm quan tâm đến ai khác.\p"
+    .string "Rồi, lần này tao đi thật đây.\n"
+    .string "Bái bai!$"
 
 @ RB translation: "Heh! You're no match for my genius!"
 CeruleanCity_Text_RivalVictory::
-    .string "Hề! Cậu đâu phải đối thủ\n"
-    .string "của thiên tài như tớ!$"
+    .string "Hề! Mày đâu phải đối thủ\n"
+    .string "của thiên tài như tao!$"
 
 CeruleanCity_Text_GruntIntro::
     .string "Ê! Tránh ra!\n"
@@ -61,7 +61,7 @@ CeruleanCity_Text_GruntDefeat::
 
 CeruleanCity_Text_OkayIllReturnStolenTM::
     .string "…Được rồi.\n"
-    .string "Tao sẽ trả lại cái TM đó.$"
+    .string "Tao trả lại cái TM đã trộm.$"
 
 CeruleanCity_Text_RecoveredTM28FromGrunt::
     .string "{PLAYER} đã thu hồi TM28 từ\n"
@@ -72,28 +72,27 @@ CeruleanCity_Text_BetterGetMovingBye::
     .string "Tạm biệt!$"
 
 CeruleanCity_Text_MakeRoomForThisCantRun::
-    .string "Tránh ra cho cái này!\n"
-    .string "Chưa đưa được thì chưa đi!$"
+    .string "Dọn chỗ mà nhận cái này đi!\n"
+    .string "Chưa đưa xong thì tao chưa chạy!$"
 
 CeruleanCity_Text_TrainerLifeIsToughIsntIt::
-    .string "Cậu cũng là HUẤN LUYỆN\n"
-    .string "VIÊN à?\p"
+    .string "Cậu cũng là huấn luyện viên à?\p"
     .string "Sưu tầm, chiến đấu…\n"
-    .string "Đời gian nan ghê, nhỉ?$"
+    .string "Đời vất vả ghê nhỉ?$"
 
 CeruleanCity_Text_YouCanCutDownSmallTrees::
-    .string "Cậu có biết là cây nhỏ thì\n"
-    .string "có thể CHẶT đổ không?\p"
+    .string "Cậu có biết là có thể dùng CẮT\n"
+    .string "để chặt đổ cây nhỏ không?\p"
     .string "Ngay cả cái cây nhỏ trước\n"
-    .string "cửa tiệm cũng CHẶT được.\p"
+    .string "cửa tiệm cũng chặt được.\p"
     .string "Mà tớ nghĩ chắc có đường\n"
     .string "vòng qua được.$"
 
 CeruleanCity_Text_IfSlowbroWasntThereCouldCutTree::
-    .string "Không có FLAGADOSS đó là\n"
-    .string "cậu CHẶT được cây nhỏ rồi.\p"
-    .string "Như vậy cậu có thể qua\n"
-    .string "phía bên kia.\p"
+    .string "Nếu FLAGADOSS không đứng đó,\n"
+    .string "cậu đã dùng CẮT chặt cây được.\p"
+    .string "Như thế là sang được\n"
+    .string "bên kia rồi.\p"
     .string "Mà tớ nghĩ chắc có đường\n"
     .string "vòng qua được.$"
 
@@ -102,7 +101,7 @@ CeruleanCity_Text_PokemonEncyclopediaAmusing::
     .string "về POKéMON à? Nghe hay đấy.$"
 
 CeruleanCity_Text_PeopleHereWereRobbed::
-    .string "Dân ở đây bị cướp rồi.\p"
+    .string "Nhà dân ở đây bị trộm rồi.\p"
     .string "Rõ là TEAM ROCKET đứng sau\n"
     .string "tội ác đê tiện này!\p"
     .string "Ngay cả CẢNH SÁT cũng khó\n"
@@ -123,25 +122,25 @@ CeruleanCity_Text_NoYouBlewItAgain::
     .string "Mày lại làm hỏng rồi!$"
 
 CeruleanCity_Text_SlowbroWithdraw::
-    .string "FLAGADOSS, RÚT VỀ!$"
+    .string "FLAGADOSS, RÚT VÀO!$"
 
 CeruleanCity_Text_HardToControlMonsObedience::
     .string "Không! Sai rồi!\n"
     .string "Điều khiển POKéMON khó ghê!\p"
-    .string "POKéMON nghe lời hay không\n"
-    .string "tùy tài huấn luyện của cậu.$"
+    .string "POKéMON có nghe lời hay không\n"
+    .string "là tùy tài huấn luyện của cậu.$"
 
 CeruleanCity_Text_SlowbroTookSnooze::
     .string "FLAGADOSS ngủ gật mất rồi…$"
 
 CeruleanCity_Text_SlowbroLoafingAround::
-    .string "FLAGADOSS đang lười nhác…$"
+    .string "FLAGADOSS đang lười biếng…$"
 
 CeruleanCity_Text_SlowbroTurnedAway::
     .string "FLAGADOSS quay mặt đi…$"
 
 CeruleanCity_Text_SlowbroIgnoredOrders::
-    .string "FLAGADOSS phớt lờ lệnh…$"
+    .string "FLAGADOSS phớt lờ mệnh lệnh…$"
 
 CeruleanCity_Text_WantBrightRedBicycle::
     .string "Tớ muốn một xe đạp đỏ tươi.\p"
@@ -149,14 +148,14 @@ CeruleanCity_Text_WantBrightRedBicycle::
     .string "khỏi bị dơ.$"
 
 CeruleanCity_Text_ThisIsCeruleanCave::
-    .string "Đây là GROTTE AZURÉE.\p"
+    .string "Đây là CAVERNE AZURÉE.\p"
     .string "POKéMON mạnh kinh khủng\n"
     .string "sống bên trong đó.\p"
     .string "Phải là huấn luyện viên rất\n"
     .string "đặc biệt mới được vào.\p"
     .string "Trước hết cậu phải đủ mạnh\n"
-    .string "để thành VÔ ĐỊCH LIGUE\l"
-    .string "POKéMON đã.\p"
+    .string "để thành NHÀ VÔ ĐỊCH\l"
+    .string "LIGUE POKéMON đã.\p"
     .string "Và cậu còn phải lập được\n"
     .string "một thành tích lớn nữa.$"
 
@@ -166,7 +165,7 @@ CeruleanCity_Text_CitySign::
     .string "Bao Quanh Nơi Này$"
 
 CeruleanCity_Text_TrainerTipsHeldItems::
-    .string "MẸO CHO HUẤN LUYỆN VIÊN\p"
+    .string "MẸO HUẤN LUYỆN\p"
     .string "Có thể cho POKéMON cầm\n"
     .string "một vật phẩm.\p"
     .string "Một số vật phẩm POKéMON còn\n"
@@ -178,5 +177,5 @@ CeruleanCity_Text_BikeShopSign::
 
 CeruleanCity_Text_GymSign::
     .string "PHÒNG GYM AZURIA\n"
-    .string "ĐỘI TRƯỞNG: ONDINE\l"
+    .string "THỦ LĨNH: ONDINE\l"
     .string "Nàng Tiên Cá Cá Tính!$"

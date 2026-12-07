@@ -9,22 +9,21 @@ CeladonCity_Condominiums_1F_Text_TryThisDrinkInstead::
 CeladonCity_Condominiums_1F_Text_NothingBeatsThirstLikeTea::
     .string "Không gì giải khát bằng\n"
     .string "một tách TRÀ nóng cả.\p"
-    .string "Nó thật sự là ngon nhất.$"
+    .string "Đúng là tuyệt nhất đấy.$"
 
 CeladonCity_Condominiums_1F_Text_MyDearMonsKeepMeCompany::
-    .string "POKéMON thân yêu bầu bạn\n"
-    .string "với ta.\p"
-    .string "MIAOUSS còn kiếm tiền về!$"
+    .string "Mấy bé POKéMON là bạn của ta.\n"
+    .string "MIAOUSS còn tha tiền về nữa!$"
 
 CeladonCity_Condominiums_1F_Text_DaisyComesToBuyTea::
     .string "Ồ, chào cháu yêu.\n"
     .string "TRÀ của ta ngon chứ cháu?\p"
-    .string "À này cháu. Cháu có tình cờ\n"
-    .string "từ BOURG PALETTE không?\p"
-    .string "Có cô bé tên AURORE ở đó,\n"
+    .string "À này cháu. Có phải cháu\n"
+    .string "đến từ BOURG PALETTE không?\p"
+    .string "Ở đó có cô bé tên NINA,\n"
     .string "ngày nào cũng uống TRÀ.\p"
     .string "Cô bé hay ghé GALERIE\n"
-    .string "CÉLADOPOLE mua TRÀ.$"
+    .string "CÉLADOPOLE để mua TRÀ đấy.$"
 
 CeladonCity_Condominiums_1F_Text_Clefairy::
     .string "MÉLOFÉE: Pi pippippi!$"

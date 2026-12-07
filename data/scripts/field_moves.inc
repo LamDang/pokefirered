@@ -46,9 +46,9 @@ EventScript_DontCutTree::
 
 #ifdef VIETNAMESE
 Text_CutTreeDown::
-	.string "Cái cây này trông có vẻ chặt\n"
-	.string "được đấy!\p"
-	.string "Bạn có muốn dùng CUT không?$"
+	.string "Cái cây này trông như có thể\n"
+	.string "CẮT được đấy!\p"
+	.string "Bạn có muốn dùng CẮT không?$"
 #else
 Text_CutTreeDown::
 	.string "This tree looks like it can be CUT\n"
@@ -66,8 +66,8 @@ Text_MonUsedMove::
 
 #ifdef VIETNAMESE
 Text_TreeCanBeCutDown::
-	.string "Cái cây này trông có vẻ chặt\n"
-	.string "được đấy!$"
+	.string "Cái cây này trông như có thể\n"
+	.string "CẮT được đấy!$"
 #else
 Text_TreeCanBeCutDown::
 	.string "This tree looks like it can be CUT\n"
@@ -128,8 +128,8 @@ EventScript_DontSmashRock::
 
 #ifdef VIETNAMESE
 Text_UseRockSmash::
-	.string "Tảng đá này đập vỡ được.\n"
-	.string "Dùng ROCK SMASH không?$"
+	.string "Tảng đá này có vẻ đập vỡ được.\n"
+	.string "Bạn có muốn dùng ĐẬP ĐÁ không?$"
 #else
 Text_UseRockSmash::
 	.string "This rock appears to be breakable.\n"
@@ -138,8 +138,8 @@ Text_UseRockSmash::
 
 #ifdef VIETNAMESE
 Text_MonMaySmashRock::
-	.string "Đá xù xì, nhưng một POKéMON\n"
-	.string "có thể đập vỡ được nó.$"
+	.string "Tảng đá này gồ ghề, nhưng một\n"
+	.string "POKéMON có thể đập vỡ được nó.$"
 #else
 Text_MonMaySmashRock::
 	.string "It's a rugged rock, but a POKéMON\n"
@@ -189,9 +189,9 @@ EventScript_DontUseStrength::
 
 #ifdef VIETNAMESE
 Text_UseStrength::
-	.string "Đá lớn, nhưng một POKéMON\n"
-	.string "có thể đẩy nó sang bên.\p"
-	.string "Dùng STRENGTH không?$"
+	.string "Một tảng đá lớn, nhưng một\n"
+	.string "POKéMON có thể đẩy nó sang bên.\p"
+	.string "Bạn có muốn dùng SỨC LỰC không?$"
 #else
 Text_UseStrength::
 	.string "It's a big boulder, but a POKéMON\n"
@@ -201,9 +201,9 @@ Text_UseStrength::
 
 #ifdef VIETNAMESE
 Text_MonUsedStrengthCanMoveBoulders::
-	.string "{STR_VAR_1} đã dùng STRENGTH!\p"
-	.string "STRENGTH của {STR_VAR_1} giúp\n"
-	.string "đẩy được các tảng đá rồi!$"
+	.string "{STR_VAR_1} đã dùng SỨC LỰC!\p"
+	.string "Nhờ SỨC LỰC của {STR_VAR_1},\n"
+	.string "giờ có thể đẩy các tảng đá rồi!$"
 #else
 Text_MonUsedStrengthCanMoveBoulders::
 	.string "{STR_VAR_1} used STRENGTH!\p"
@@ -213,8 +213,8 @@ Text_MonUsedStrengthCanMoveBoulders::
 
 #ifdef VIETNAMESE
 Text_MonMayPushBoulder::
-	.string "Đá lớn, nhưng một POKéMON\n"
-	.string "có thể đẩy nó sang bên.$"
+	.string "Một tảng đá lớn, nhưng một\n"
+	.string "POKéMON có thể đẩy nó sang bên.$"
 #else
 Text_MonMayPushBoulder::
 	.string "It's a big boulder, but a POKéMON\n"
@@ -223,7 +223,7 @@ Text_MonMayPushBoulder::
 
 #ifdef VIETNAMESE
 Text_StrengthMadeMovingBouldersPossible::
-	.string "STRENGTH giúp đẩy được\n"
+	.string "Nhờ SỨC LỰC, giờ có thể đẩy\n"
 	.string "các tảng đá rồi.$"
 #else
 Text_StrengthMadeMovingBouldersPossible::
@@ -265,7 +265,7 @@ Text_WallOfWaterCrashingDown::
 #ifdef VIETNAMESE
 Text_UseWaterfall::
 	.string "Một thác nước lớn.\n"
-	.string "Dùng WATERFALL không?$"
+	.string "Bạn có muốn dùng THÁC NƯỚC không?$"
 #else
 Text_UseWaterfall::
 	.string "It's a large waterfall.\n"
@@ -274,7 +274,7 @@ Text_UseWaterfall::
 
 #ifdef VIETNAMESE
 Text_MonUsedWaterfall::
-	.string "{STR_VAR_1} đã dùng WATERFALL.$"
+	.string "{STR_VAR_1} đã dùng THÁC NƯỚC.$"
 #else
 Text_MonUsedWaterfall::
 	.string "{STR_VAR_1} used WATERFALL.$"
@@ -340,7 +340,7 @@ Text_MonMayGoUnderwater::
 #ifdef VIETNAMESE
 Text_SeaIsDeepUseDive::
 	.string "Vùng biển này sâu.\n"
-	.string "Bạn có muốn dùng DIVE không?$"
+	.string "Bạn có muốn dùng LẶN không?$"
 #else
 Text_SeaIsDeepUseDive::
 	.string "The sea is deep here.\n"
@@ -349,7 +349,7 @@ Text_SeaIsDeepUseDive::
 
 #ifdef VIETNAMESE
 Text_MonUsedDive::
-	.string "{STR_VAR_1} đã dùng DIVE.$"
+	.string "{STR_VAR_1} đã dùng LẶN.$"
 #else
 Text_MonUsedDive::
 	.string "{STR_VAR_1} used DIVE.$"
@@ -357,7 +357,7 @@ Text_MonUsedDive::
 
 #ifdef VIETNAMESE
 Text_MonMaySurface::
-	.string "Ánh sáng lọc xuống từ trên.\n"
+	.string "Có ánh sáng rọi xuống từ trên.\n"
 	.string "Một POKéMON có thể nổi lên.$"
 #else
 Text_MonMaySurface::
@@ -367,8 +367,8 @@ Text_MonMaySurface::
 
 #ifdef VIETNAMESE
 Text_LightFilteringUseDive::
-	.string "Ánh sáng lọc xuống từ trên.\n"
-	.string "Bạn có muốn dùng DIVE không?$"
+	.string "Có ánh sáng rọi xuống từ trên.\n"
+	.string "Bạn có muốn dùng LẶN không?$"
 #else
 Text_LightFilteringUseDive::
 	.string "Light is filtering down from above.\n"
@@ -378,7 +378,7 @@ Text_LightFilteringUseDive::
 #ifdef VIETNAMESE
 Text_DiveCantBeUsedHere::
 	.string "Có vật cản ở phía trên.\n"
-	.string "Không thể dùng DIVE ở đây.$"
+	.string "Không thể dùng LẶN ở đây.$"
 #else
 Text_DiveCantBeUsedHere::
 	.string "There is an obstacle above.\n"

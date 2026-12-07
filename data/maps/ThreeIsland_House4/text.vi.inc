@@ -1,6 +1,6 @@
 ThreeIsland_House4_Text_GhostsInBerryForest::
-    .string "Con tuyệt đối không được tự\n"
-    .string "ý đến RỪNG QUẢ MỌNG đâu.\p"
+    .string "Con tuyệt đối không được\n"
+    .string "một mình đến BOIS BAIES đâu.\p"
     .string "Tại sao ư?\n"
     .string "Vì ở đó có ma đấy.$"
 

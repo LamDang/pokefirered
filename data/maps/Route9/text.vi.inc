@@ -1,6 +1,6 @@
 Route9_Text_AliciaIntro::
     .string "Cậu mang POKéMON theo này!\n"
-    .string "Cậu là của tôi!$"
+    .string "Cậu không thoát được đâu!$"
 
 Route9_Text_AliciaDefeat::
     .string "Cậu lừa tôi…$"
@@ -16,20 +16,20 @@ Route9_Text_ChrisIntro::
     .string "POKéMON đẹp mã kia thế?$"
 
 Route9_Text_ChrisDefeat::
-    .string "Tắt đèn luôn rồi!$"
+    .string "Tắt ngấm luôn rồi!$"
 
 Route9_Text_ChrisPostBattle::
     .string "Cứ đi tiếp đi!$"
 
 Route9_Text_DrewIntro::
-    .string "Tôi đi TUNNEL ROCHEUX để\n"
+    .string "Tôi đi GROTTE để\n"
     .string "tới LAVANVILLE…$"
 
 Route9_Text_DrewDefeat::
     .string "Không đọ nổi…$"
 
 Route9_Text_DrewPostBattle::
-    .string "Cậu đi TUNNEL ROCHEUX à?$"
+    .string "Cậu cũng đi GROTTE à?$"
 
 Route9_Text_CaitlinIntro::
     .string "Đừng có mà coi thường tôi!$"
@@ -57,7 +57,7 @@ Route9_Text_JeremyPostBattle::
 
 Route9_Text_BriceIntro::
     .string "Hahaha!\n"
-    .string "Cậu cũng cứng đầu phết!$"
+    .string "Nhóc cũng cứng cựa phết đấy!$"
 
 Route9_Text_BriceDefeat::
     .string "Cái gì thế?$"
@@ -67,15 +67,15 @@ Route9_Text_BricePostBattle::
     .string "Trẻ con phải cứng cỏi chứ!$"
 
 Route9_Text_BrentIntro::
-    .string "Ngày nào tôi cũng dậy sớm\n"
-    .string "ấp POKéMON từ kén lên đấy!$"
+    .string "Ngày nào tớ cũng dậy sớm\n"
+    .string "nuôi POKéMON từ lúc còn là kén!$"
 
 Route9_Text_BrentDefeat::
     .string "CÁI GÌ?\p"
     .string "Thật phí thời gian!$"
 
 Route9_Text_BrentPostBattle::
-    .string "Muốn mạnh hơn, tôi phải bắt\n"
+    .string "Muốn mạnh hơn, tớ phải bắt\n"
     .string "thêm thứ khác ngoài sâu bọ…$"
 
 Route9_Text_AlanIntro::
@@ -88,18 +88,19 @@ Route9_Text_AlanDefeat::
 
 Route9_Text_AlanPostBattle::
     .string "Hahahaha!\n"
-    .string "Vui tính thì hay cười thôi!$"
+    .string "Dân hảo sảng thì luôn cười!$"
 
 Route9_Text_ConnerIntro::
-    .string "Xông lên, lũ POKéMON BỌ!$"
+    .string "Xông lên, POKéMON hệ BỌ\n"
+    .string "siêu đẳng của tớ!$"
 
 Route9_Text_ConnerDefeat::
-    .string "Mấy con bọ của tôi…$"
+    .string "Mấy con bọ của tớ…$"
 
 Route9_Text_ConnerPostBattle::
-    .string "Nếu cậu ghét POKéMON BỌ,\n"
-    .string "thì cậu chọc tức tôi đấy!$"
+    .string "Nếu cậu ghét POKéMON hệ BỌ,\n"
+    .string "thì cậu làm tớ bực mình đấy!$"
 
 Route9_Text_RouteSign::
     .string "ĐƯỜNG 9\n"
-    .string "AZURIA - TUNNEL ROCHEUX$"
+    .string "AZURIA - GROTTE$"

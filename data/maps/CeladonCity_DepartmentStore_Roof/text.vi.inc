@@ -1,64 +1,64 @@
 CeladonCity_DepartmentStore_Roof_Text_ImThirstyGiveHerDrink::
-    .string "Con khát quá!\n"
-    .string "Con muốn uống gì đó!\p"
-    .string "{FONT_NORMAL}Cho bé một ly nước?$"
+    .string "Em khát quá!\n"
+    .string "Em muốn uống gì đó cơ!\p"
+    .string "{FONT_NORMAL}Cho cô bé đồ uống chứ?$"
 
 CeladonCity_DepartmentStore_Roof_Text_GiveWhichDrink::
-    .string "Cho bé uống ly nào?$"
+    .string "Cho cô bé uống gì đây?$"
 
 CeladonCity_DepartmentStore_Roof_Text_YayFreshWaterHaveThis::
-    .string "Yay!\p"
+    .string "Yeah!\p"
     .string "NƯỚC SUỐI!\p"
-    .string "Cảm ơn anh!\n"
-    .string "Cái này tặng anh nè!$"
+    .string "Em cảm ơn nha!\n"
+    .string "Cái này em tặng nè!$"
 
 Text_ReceivedItemFromLittleGirl::
     .string "{PLAYER} nhận được {STR_VAR_2}\n"
     .string "từ cô bé.$"
 
 CeladonCity_DepartmentStore_Roof_Text_ExplainTM16::
-    .string "TM16 chứa MÀN SÁNG.\p"
-    .string "Chiêu làm yếu đòn đặc biệt\n"
-    .string "của đối thủ.$"
+    .string "TM16 chứa chiêu MÀN SÁNG.\p"
+    .string "Chiêu này làm giảm sức mạnh\n"
+    .string "các đòn đặc biệt của đối thủ.$"
 
 CeladonCity_DepartmentStore_Roof_Text_YaySodaPopHaveThis::
-    .string "Yay!\p"
-    .string "SODA POP!\p"
-    .string "Cảm ơn anh!\n"
-    .string "Cái này tặng anh nè!$"
+    .string "Yeah!\p"
+    .string "NƯỚC SODA!\p"
+    .string "Em cảm ơn nha!\n"
+    .string "Cái này em tặng nè!$"
 
 CeladonCity_DepartmentStore_Roof_Text_ExplainTM20::
-    .string "TM20 chứa BẢO VỆ.\p"
-    .string "Chiêu ngăn các tình trạng\n"
-    .string "xấu cho POKéMON của bạn.$"
+    .string "TM20 chứa chiêu BẢO VỆ.\p"
+    .string "Chiêu này giúp POKéMON của bạn\n"
+    .string "không bị trạng thái xấu.$"
 
 CeladonCity_DepartmentStore_Roof_Text_YayLemonadeHaveThis::
-    .string "Yay!\p"
-    .string "LEMONADE!\p"
-    .string "Cảm ơn anh!\n"
-    .string "Cái này tặng anh nè!$"
+    .string "Yeah!\p"
+    .string "NƯỚC CHANH!\p"
+    .string "Em cảm ơn nha!\n"
+    .string "Cái này em tặng nè!$"
 
 CeladonCity_DepartmentStore_Roof_Text_ExplainTM33::
-    .string "TM33 chứa PHẢN XẠ.\p"
-    .string "Chiêu làm yếu đi đòn vật lý\n"
-    .string "của đối thủ.$"
+    .string "TM33 chứa chiêu PHẢN XẠ.\p"
+    .string "Chiêu này làm giảm sức mạnh\n"
+    .string "các đòn vật lý của đối thủ.$"
 
 CeladonCity_DepartmentStore_Roof_Text_DontHaveSpaceForThis::
-    .string "Bạn không còn chỗ chứa nữa!$"
+    .string "Bạn hết chỗ chứa cái này rồi!$"
 
 CeladonCity_DepartmentStore_Roof_Text_ImNotThirstyAfterAll::
-    .string "Thôi, cảm ơn anh!\n"
-    .string "Con hết khát rồi!$"
+    .string "Thôi, em cảm ơn!\n"
+    .string "Em hết khát rồi!$"
 
 CeladonCity_DepartmentStore_Roof_Text_MySisterIsImmature::
-    .string "Em gái tôi là HUẤN LUYỆN\n"
-    .string "VIÊN đó, tin nổi không.\p"
+    .string "Tin hay không thì tùy, em gái\n"
+    .string "tôi là huấn luyện viên đấy.\p"
     .string "Nhưng con bé trẻ con lắm,\n"
-    .string "làm tôi phát điên!$"
+    .string "làm tôi phát điên lên được!$"
 
 CeladonCity_DepartmentStore_Roof_Text_ImThirstyIWantDrink::
-    .string "Con khát quá!\n"
-    .string "Con muốn uống gì đó!$"
+    .string "Em khát quá!\n"
+    .string "Em muốn uống gì đó cơ!$"
 
 CeladonCity_DepartmentStore_Roof_Text_FloorSign::
     .string "QUẢNG TRƯỜNG SÂN THƯỢNG:\n"
@@ -66,7 +66,7 @@ CeladonCity_DepartmentStore_Roof_Text_FloorSign::
 
 CeladonCity_DepartmentStore_Roof_Text_VendingMachineWhatDoesItHave::
     .string "Một máy bán nước!\n"
-    .string "Có loại nào nhỉ?$"
+    .string "Có những gì nhỉ?$"
 
 CeladonCity_DepartmentStore_Roof_Text_NotEnoughMoney::
     .string "Ối, không đủ tiền rồi!$"

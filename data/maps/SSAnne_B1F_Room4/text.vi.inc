@@ -8,15 +8,15 @@ SSAnne_B1F_Room4_Text_LeonardDefeat::
 
 SSAnne_B1F_Room4_Text_LeonardPostBattle::
     .string "Hahaha!\n"
-    .string "Làm thủy thủ không, bạn?$"
+    .string "Muốn làm thủy thủ không, bạn?$"
 
 SSAnne_B1F_Room4_Text_DuncanIntro::
     .string "Vậy thì lại đây nào!\n"
-    .string "Danh dự thủy thủ lâm nguy!$"
+    .string "Danh dự thủy thủ đang bị thử thách!$"
 
 SSAnne_B1F_Room4_Text_DuncanDefeat::
-    .string "Khí thế của cậu hạ tớ rồi!$"
+    .string "Khí thế của cậu đánh chìm tôi!$"
 
 SSAnne_B1F_Room4_Text_DuncanPostBattle::
-    .string "Cậu đã gặp CAO THỦ CÂU CÁ ở\n"
+    .string "Cậu đã gặp BẬC THẦY CÂU CÁ ở\n"
     .string "CARMIN SUR MER chưa?$"

@@ -1,6 +1,6 @@
 SSAnne_CaptainsOffice_Text_CaptainIFeelSeasick::
     .string "THUYỀN TRƯỞNG: Ọe…\n"
-    .string "Tôi thấy khủng khiếp quá…\l"
+    .string "Tôi thấy kinh khủng quá…\l"
     .string "Ợ! Say sóng rồi…$"
 
 SSAnne_CaptainsOffice_Text_RubbedCaptainsBack::
@@ -12,21 +12,21 @@ SSAnne_CaptainsOffice_Text_RubbedCaptainsBack::
 SSAnne_CaptainsOffice_Text_ThankYouHaveHMForCut::
     .string "THUYỀN TRƯỞNG: Phù! Cảm ơn\n"
     .string "cậu! Tôi đỡ hơn nhiều rồi.\p"
-    .string "Cậu muốn xem chiêu CHẶT\n"
+    .string "Cậu muốn xem chiêu CẮT\n"
     .string "bí truyền của tôi không?\p"
-    .string "Tôi sẽ cho cậu xem CHẶT\n"
+    .string "Tôi sẽ cho cậu xem CẮT\n"
     .string "nếu không bị say sóng…\p"
     .string "À phải rồi! Cầm cái này đi!\n"
-    .string "Đây là HIDDEN MACHINE!\p"
-    .string "Dạy CHẶT cho POKéMON,\n"
-    .string "rồi xem nó CHẶT mọi lúc!$"
+    .string "Đây là MÁY BÍ TRUYỀN!\p"
+    .string "Dạy CẮT cho POKéMON, rồi\n"
+    .string "cậu xem nó CẮT lúc nào cũng được!$"
 
 SSAnne_CaptainsOffice_Text_ObtainedHM01FromCaptain::
     .string "{PLAYER} nhận được HM01\n"
     .string "từ THUYỀN TRƯỞNG!$"
 
 SSAnne_CaptainsOffice_Text_ExplainCut::
-    .string "Dùng CHẶT, cậu có thể đốn\n"
+    .string "Dùng CẮT, cậu có thể đốn\n"
     .string "những cây nhỏ.\p"
     .string "Sao không thử với mấy cây\n"
     .string "quanh CARMIN SUR MER nhỉ?$"

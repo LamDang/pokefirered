@@ -1,18 +1,19 @@
 FuchsiaCity_House2_Text_DoYouLikeToFish::
     .string "Tôi là anh của GURU CÂU CÁ\n"
     .string "đấy.\p"
-    .string "Tôi mê câu cá lắm luôn!\n"
-    .string "Không thể thiếu nó được.\p"
-    .string "Này, cậu có thích câu cá?$"
+    .string "Tôi mê câu cá lắm lắm luôn!\n"
+    .string "Thiếu nó là tôi chịu không nổi.\p"
+    .string "Này, cậu có thích câu cá không?$"
 
 FuchsiaCity_House2_Text_LikeYourStyleTakeThis::
-    .string "Tuyệt! Tôi thích kiểu cậu.\n"
-    .string "Ta làm bạn được đấy.\p"
-    .string "Cầm lấy mà câu cá, bạn nhé!$"
+    .string "Tuyệt! Tôi hợp tính cậu đấy.\n"
+    .string "Chúng ta làm bạn được rồi.\p"
+    .string "Cầm lấy cái này mà đi câu nhé,\n"
+    .string "bạn trẻ!$"
 
 FuchsiaCity_House2_Text_ReceivedGoodRod::
-    .string "{PLAYER} nhận được CẦN CÂU TỐT từ\n"
-    .string "anh của GURU CÂU CÁ.$"
+    .string "{PLAYER} nhận được CẦN CÂU TỐT\n"
+    .string "từ anh của GURU CÂU CÁ.$"
 
 FuchsiaCity_House2_Text_GoodRodCanCatchBetterMons::
     .string "Câu cá là một lối sống đấy!\n"

@@ -5,13 +5,13 @@ SootopolisCity_Text_PleaseShowMeBigMon::
     .string "to lớn đấy!\p"
     .string "Hả? Cháu có {STR_VAR_1} à?\n"
     .string "Khoan, khoan, khoan đã···\l"
-    .string "Cho chú xem với nào!$"
+    .string "Cho ta xem với nào!$"
 
 SootopolisCity_Text_GrandMonThanksForShowingMe::
     .string "Ồ! Con này to thật!\n"
     .string "Một {STR_VAR_1} tuyệt vời quá!\p"
-    .string "Cảm ơn cháu đã cho xem nhé\n"
-    .string "Đáp lễ, cầm cái này đi nào$"
+    .string "Cảm ơn cháu đã cho ta xem.\n"
+    .string "Cầm lấy cái này làm quà nhé!$"
 
 SootopolisCity_Text_ReceivedOneItem::
     .string "{PLAYER} đã\n"
@@ -19,7 +19,7 @@ SootopolisCity_Text_ReceivedOneItem::
 
 SootopolisCity_Text_HuhBagIsCrammedFull::
     .string "Ơ kìa?\n"
-    .string "Túi đồ của cháu đầy rồi này$"
+    .string "Túi đồ của cháu đầy rồi này.$"
 
 SootopolisCity_Text_IveSeenBiggerMonThanThisOne::
     .string "Hừm, ta từng thấy con {STR_VAR_1}\n"
@@ -32,7 +32,7 @@ SootopolisCity_Text_QuiteSomethingButNotMon::
 SootopolisCity_Text_TooBadDontHaveBigMon::
     .string "Cháu không có {STR_VAR_1} to à?\l"
     .string "Thật đáng tiếc···\n"
-    .string "Lần sau cho xem {STR_VAR_1} to nhé$"
+    .string "Lần sau cho ta xem con to nhé.$"
 
 SootopolisCity_Text_BiggestMonPlayersXCmColossus::
     .string "{STR_VAR_1} lớn nhất lịch sử!\n"

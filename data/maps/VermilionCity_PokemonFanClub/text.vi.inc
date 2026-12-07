@@ -1,21 +1,21 @@
 VermilionCity_PokemonFanClub_Text_AdmirePikachusTail::
-    .string "Cậu muốn ngắm cái đuôi dễ\n"
-    .string "thương của PIKACHU tớ chứ?$"
+    .string "Cậu ngắm cái đuôi dễ thương\n"
+    .string "của PIKACHU tớ đi chứ?$"
 
 VermilionCity_PokemonFanClub_Text_PikachuTwiceAsCute::
     .string "Hừm!\p"
-    .string "PIKACHU tớ dễ thương gấp\n"
-    .string "đôi con đó cơ!$"
+    .string "PIKACHU của tớ dễ thương\n"
+    .string "gấp đôi con đó cơ!$"
 
 VermilionCity_PokemonFanClub_Text_AdoreMySeel::
     .string "Tớ cưng con OTARIA lắm!\n"
-    .string "Nó dễ thương lắm!\p"
+    .string "Nó đáng yêu cực kỳ!\p"
     .string "Nó kêu “Kyuuuh” mỗi khi tớ\n"
     .string "ôm nó đấy!$"
 
 VermilionCity_PokemonFanClub_Text_SeelFarMoreAttractive::
     .string "Ôi trời ơi!\p"
-    .string "OTARIA tớ còn cuốn hút hơn\n"
+    .string "OTARIA của tớ cuốn hút hơn\n"
     .string "nhiều. Phải gấp đôi ấy chứ.$"
 
 VermilionCity_PokemonFanClub_Text_Pikachu::
@@ -25,8 +25,8 @@ VermilionCity_PokemonFanClub_Text_Seel::
     .string "OTARIA: Kyuoo!$"
 
 VermilionCity_PokemonFanClub_Text_DidYouComeToHearAboutMyMons::
-    .string "Tôi là chủ tịch CLB POKéMON\n"
-    .string "này đấy!\p"
+    .string "Tôi là chủ tịch FAN CLUB\n"
+    .string "POKéMON này đấy!\p"
     .string "Tôi nuôi hơn một trăm con\n"
     .string "POKéMON cơ!\p"
     .string "Tôi rất kỹ tính khi nói đến\n"
@@ -80,19 +80,19 @@ VermilionCity_PokemonFanClub_Text_MakeRoomForThis::
     .string "Dọn chỗ cho cái này nào!$"
 
 VermilionCity_PokemonFanClub_Text_ChairmanVeryVocalAboutPokemon::
-    .string "CHỦ TỊCH chúng tôi nói rất\n"
-    .string "nhiều về POKéMON.$"
+    .string "CHỦ TỊCH bọn tôi hễ nói về\n"
+    .string "POKéMON là thao thao bất tuyệt.$"
 
 VermilionCity_PokemonFanClub_Text_ListenPolitelyToOtherTrainers::
     .string "Cùng lịch sự lắng nghe các\n"
-    .string "HUẤN LUYỆN VIÊN khác nào!$"
+    .string "huấn luyện viên khác nào!$"
 
 VermilionCity_PokemonFanClub_Text_SomeoneBragsBragBack::
-    .string "Ai khoe khoang thì\n"
-    .string "khoe lại liền!$"
+    .string "Ai khoe thì mình khoe lại\n"
+    .string "ngay!$"
 
 VermilionCity_PokemonFanClub_Text_ChairmanReallyAdoresHisMons::
     .string "CHỦ TỊCH của chúng tôi rất\n"
     .string "mê POKéMON của ông ấy.\p"
-    .string "Nhưng POKéMON yêu nhất\n"
-    .string "có lẽ là AURORE đấy.$"
+    .string "Nhưng người được POKéMON quý\n"
+    .string "nhất, chắc là NINA đấy.$"

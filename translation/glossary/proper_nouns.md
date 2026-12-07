@@ -11,7 +11,7 @@ mainly covers **character names**, which are hardcoded throughout dialogue.
 
 | English | French | Notes |
 |---|---|---|
-| OAK / PROF. OAK | CHEN / PROF. CHEN | Professeur Chen |
+| OAK / PROF. OAK | CHEN / GS. CHEN | Professeur Chen; the title is a concept word → Vietnamese GS. |
 | BROCK | PIERRE | Pewter gym leader |
 | MISTY | ONDINE | Cerulean |
 | LT. SURGE | MAJOR BOB | Vermilion |
@@ -24,10 +24,36 @@ mainly covers **character names**, which are hardcoded throughout dialogue.
 | BRUNO | ALDO | Elite Four |
 | AGATHA | AGATHA | Elite Four |
 | LANCE | PETER | Elite Four |
-| BILL | LÉO | PC inventor — **verify** |
-| DAISY | AURORE | Oak's granddaughter — **verify** (used by wave-2 dialogue) |
+| BILL | LÉO | PC inventor (verified, Poképédia) |
+| DAISY | NINA | Oak's granddaughter, Nina Chen (verified; *not* Aurore) |
+| MR. FUJI | ÔNG FUJI | French "M. Fuji"; the title is a concept word → Vietnamese ÔNG |
+| MR. PSYCHIC | ÔNG PSY | French "M. Psy" |
+| COPYCAT | COPIEUSE | |
+| CELIO | CILÉO | |
+| LOSTELLE | LOSTELLE | unchanged |
+| GIDEON | GÉDÉON | |
+| SELPHY | THEMIS | (butler SEBASTIAN unchanged) |
+| BRAWLY | BASTIEN | Hoenn, mentioned in berry/Eon text |
+| STEVEN | PIERRE ROCHARD | |
+| LANETTE | ANNETTE | |
 | GARY / rival | (player-named) | `{RIVAL}` is set by the player; do not hardcode |
 | TEAM ROCKET | TEAM ROCKET | unchanged |
+
+Default naming-screen choices use the French FRLG lists (RED/GREEN/LEAF/FIRE,
+rival YAN/MAËL/DAVY or DANNY/GURVAN/GONTRAN, etc.) — see `data/text/new_game_intro.vi.inc`.
+
+## Badges, berries, organisations (official French)
+
+- Badges: **HUY HIỆU** + French name — ROCHE, CASCADE, FOUDRE, PRISME, ÂME, MARAIS, VOLCAN, TERRE.
+- Berries: **QUẢ** + French name — CERIZ, MARON, PÊCHA, FRAIVE, WILLIA, MEPO, ORAN, KIKA, PRINE,
+  SITRUS, FIGUY, WIKI, MAGO, GOWAV, PAPAYA, FRAMBY, REMU, NANAB, REPOI, NANANA, GRENA, ALGA,
+  QUALOT, LONME, RÉSIN, TAMATO, SIAM, MANGOU, RABUTA, TRONCI, KIWAN, PALMA, STEKPA, DURIN, MYRTE,
+  LICHII, LINGAN, SAILAK, PITAYE, ABRIKO, LANSAT, FRISTA, ENIGMA.
+- SILPH CO. → SYLPHE SARL (SILPH SCOPE → KÍNH SYLPHE); DEVON CORP. → DEVON SARL;
+  SEAGALLOP → FLÈCHE DES MERS; POKéMON JOURNAL → JOURNAL POKéMON; Mr. Fuji's
+  POKéMON HOUSE → MAISON POKéMON.
+
+Sources: Poképédia (pokepedia.fr) pages for each name, checked 2026-12.
 
 ## Poké Ball types (official French FireRed)
 

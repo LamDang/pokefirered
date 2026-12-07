@@ -8,15 +8,15 @@ SixIsland_RuinValley_Text_IFoundThisPlace::
     .string "Đừng có ghen tị thế chứ!$"
 
 SixIsland_RuinValley_Text_CheckDoorMoreThoroughly::
-    .string "Cánh cửa không hề động đậy.\n"
-    .string "Kiểm tra kĩ hơn nhé?$"
+    .string "Cánh cửa không hề nhúc nhích.\n"
+    .string "Kiểm tra kỹ hơn chứ?$"
 
 SixIsland_RuinValley_Text_LeftDoorAlone::
     .string "{PLAYER} để mặc cánh cửa.$"
 
 SixIsland_RuinValley_Text_SeveralDotsOnTheDoor::
-    .string "Nhìn kĩ thì có vài chấm nhỏ\n"
-    .string "trên cánh cửa…$"
+    .string "Nhìn kỹ thì thấy trên cánh\n"
+    .string "cửa có vài chấm nhỏ…$"
 
 SixIsland_RuinValley_Text_DoorIsOpen::
     .string "Cánh cửa đã mở ra.$"
@@ -62,7 +62,8 @@ SixIsland_RuinValley_Text_LarryPostBattle::
     .string "nào để vào trong cả.$"
 
 SixIsland_RuinValley_Text_DarylIntro::
-    .string "Đấu với cậu, trên cao này!$"
+    .string "Đấu với cậu ở trên cao\n"
+    .string "thế này, tuyệt thật!$"
 
 SixIsland_RuinValley_Text_DarylDefeat::
     .string "Ôi, đau lòng quá khi thua\n"

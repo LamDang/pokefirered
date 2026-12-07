@@ -1,11 +1,11 @@
 CinnabarIsland_PokemonCenter_1F_Text_CinnabarGymLocked::
-    .string "Tôi đến PHÒNG GYM\n"
-    .string "CRAMOIS’ÎLE mà cửa khóa.\p"
+    .string "Tôi đến thăm PHÒNG GYM\n"
+    .string "CRAMOIS’ÎLE mà cửa khóa chặt.\p"
     .string "Chắc phải có chìa khóa\n"
     .string "ở đâu đó thôi.\p"
     .string "Hay là nó ở trong căn biệt\n"
     .string "thự cháy rụi kia nhỉ?\p"
-    .string "Nghe nói bạn của THỦ LĨNH\n"
+    .string "Nghe nói bạn của THỦ LĨNH GYM\n"
     .string "từng sống ở đó.$"
 
 CinnabarIsland_PokemonCenter_1F_Text_VisitUnionRoom::
@@ -27,11 +27,11 @@ CinnabarIsland_PokemonCenter_1F_Text_EvolutionCanWaitForNewMoves::
 
 CinnabarIsland_PokemonCenter_1F_Text_ReadyToSailToOneIsland::
     .string "LÉO: Này, để tôi chờ mãi!\n"
-    .string "Sẵn sàng ra đảo 1 chưa?$"
+    .string "Sẵn sàng ra ÎLE 1 chưa?$"
 
 CinnabarIsland_PokemonCenter_1F_Text_OhNotDoneYet::
     .string "Ồ, cậu vẫn chưa xong à?$"
 
 CinnabarIsland_PokemonCenter_1F_Text_LetsGo::
-    .string "Được rồi, vậy là xong.\n"
+    .string "Vậy là xong.\n"
     .string "Đi thôi!$"

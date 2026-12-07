@@ -1,6 +1,6 @@
 CeladonCity_Hotel_Text_ThisHotelIsForPeople::
     .string "POKéMON à?\n"
-    .string "Không, khách sạn cho người.\p"
+    .string "Không, đây là khách sạn cho người.\p"
     .string "Tiếc là hết phòng mất rồi.$"
 
 CeladonCity_Hotel_Text_OnVacationWithBrotherAndBoyfriend::
@@ -14,4 +14,4 @@ CeladonCity_Hotel_Text_WhyDidSheBringBrother::
 
 CeladonCity_Hotel_Text_SisBroughtMeOnVacation::
     .string "Yeah! Được đi nghỉ rồi!\n"
-    .string "Chị dẫn theo! Tuyệt quá!$"
+    .string "Chị tớ dẫn đi cùng! Tuyệt quá!$"

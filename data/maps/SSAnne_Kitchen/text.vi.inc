@@ -4,12 +4,12 @@ SSAnne_Kitchen_Text_BusyOutOfTheWay::
     .string "Tránh ra nào!$"
 
 SSAnne_Kitchen_Text_SawOddBerryInTrash::
-    .string "Thấy BERRY lạ trong rác.\n"
-    .string "Không biết đó là gì nhỉ?$"
+    .string "Tôi thấy một quả BERRY lạ\n"
+    .string "trong thùng rác. Là gì nhỉ?$"
 
 SSAnne_Kitchen_Text_SoBusyImDizzy::
     .string "Bận tới mức chóng cả mặt!\n"
-    .string "Cậu nhường chỗ cho tôi chứ!$"
+    .string "Chừa chỗ cho tôi làm với chứ!$"
 
 SSAnne_Kitchen_Text_PeelSpudsEveryDay::
     .string "Hum-đề-hum-đề-hô…\p"
@@ -17,14 +17,14 @@ SSAnne_Kitchen_Text_PeelSpudsEveryDay::
     .string "Hum-hum…$"
 
 SSAnne_Kitchen_Text_HearAboutSnorlaxItsAGlutton::
-    .string "Cậu nghe về RONFLEX chưa?\n"
-    .string "Nó là kẻ phàm ăn.\p"
-    .string "Không POKéMON nào ăn và ngủ\n"
-    .string "được như RONFLEX cả!$"
+    .string "Cậu nghe nói về RONFLEX chưa?\n"
+    .string "Nó tham ăn lắm đấy.\p"
+    .string "Không POKéMON nào ăn khỏe\n"
+    .string "ngủ say được như RONFLEX cả!$"
 
 SSAnne_Kitchen_Text_OnlyGetToPeelOnions::
     .string "Hức… Sụt sịt…\p"
-    .string "Tôi chỉ được gọt hành thôi.\n"
+    .string "Tôi chỉ được gọt hành thôi…\n"
     .string "Hức…$"
 
 SSAnne_Kitchen_Text_IAmLeChefMainCourseIs::
@@ -33,15 +33,16 @@ SSAnne_Kitchen_Text_IAmLeChefMainCourseIs::
     .string "Le món chính là$"
 
 SSAnne_Kitchen_Text_SalmonDuSalad::
-    .string "Salmon du Salad!\p"
-    .string "Dù les khách than cá nữa,\n"
-    .string "thì cũng mặc!$"
+    .string "Salade du Cá Hồi!\p"
+    .string "Có điều les khách lại sẽ\n"
+    .string "cằn nhằn vì toàn là cá!$"
 
 SSAnne_Kitchen_Text_EelsAuBarbecue::
-    .string "Eels au Barbecue!\p"
-    .string "Tôi e les khách nổi loạn.$"
+    .string "Lươn au Barbecue!\p"
+    .string "Tôi e là les khách sẽ\n"
+    .string "nổi loạn mất.$"
 
 SSAnne_Kitchen_Text_PrimeBeefsteak::
-    .string "Bít-tết Hảo Hạng!\p"
+    .string "Bít-tết Thượng Hạng!\p"
     .string "Mà tôi có đủ fillets du\n"
-    .string "beef không?$"
+    .string "bò không đây?$"

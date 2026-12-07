@@ -7,8 +7,8 @@ RocketHideout_B3F_Text_Grunt1Defeat::
     .string "Bị hạ rồi!$"
 
 RocketHideout_B3F_Text_Grunt1PostBattle::
-    .string "SILPH SCOPE à?\n"
-    .string "À, cái máy mà BOSS đã trộm.\p"
+    .string "KÍNH SYLPHE à?\n"
+    .string "À, cái máy mà TRÙM đã trộm.\p"
     .string "Nó ở đâu đó quanh đây.$"
 
 RocketHideout_B3F_Text_Grunt2Intro::
@@ -21,5 +21,5 @@ RocketHideout_B3F_Text_Grunt2Defeat::
 
 RocketHideout_B3F_Text_Grunt2PostBattle::
     .string "Cứ đi đi!\p"
-    .string "Nhưng không có LIFT KEY thì\n"
-    .string "thang máy chẳng chạy đâu.$"
+    .string "Nhưng không có CHÌA THANG\n"
+    .string "thì thang máy chẳng chạy đâu.$"

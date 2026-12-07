@@ -14,8 +14,8 @@ SSAnne_2F_Room4_Text_DawnIntro::
     .string "buổi tiệc nhỉ?$"
 
 SSAnne_2F_Room4_Text_DawnDefeat::
-    .string "Cứ thong thả nhé!$"
+    .string "Nhẹ tay thôi chứ!$"
 
 SSAnne_2F_Room4_Text_DawnPostBattle::
-    .string "Ôi, POKéMON cậu mạnh thật!\n"
+    .string "Ôi, POKéMON của cậu mạnh thật!\n"
     .string "Tôi ghen tị với cậu quá!$"

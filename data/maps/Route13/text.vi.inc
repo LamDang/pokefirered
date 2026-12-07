@@ -19,19 +19,19 @@ Route13_Text_SusieDefeat::
     .string "Tôi thua rồi!$"
 
 Route13_Text_SusiePostBattle::
-    .string "Tôi muốn thành HLV giỏi.\n"
-    .string "Cứ chờ tôi tập luyện xem!$"
+    .string "Tôi muốn thành HUẤN LUYỆN VIÊN\n"
+    .string "giỏi. Tôi sẽ khổ luyện, cứ xem!$"
 
 Route13_Text_ValerieIntro::
     .string "Ồ!\n"
-    .string "Huy hiệu của cậu ngầu quá!$"
+    .string "HUY HIỆU của cậu ngầu quá!$"
 
 Route13_Text_ValerieDefeat::
     .string "Chưa đủ đâu!$"
 
 Route13_Text_ValeriePostBattle::
-    .string "Cậu lấy đống huy hiệu đó từ\n"
-    .string "các GYM LEADER chứ gì!$"
+    .string "Cậu lấy đống HUY HIỆU đó từ\n"
+    .string "các THỦ LĨNH GYM chứ gì!$"
 
 Route13_Text_GwenIntro::
     .string "Lũ POKéMON đáng yêu của tôi\n"
@@ -39,7 +39,7 @@ Route13_Text_GwenIntro::
 
 Route13_Text_GwenDefeat::
     .string "Giỏi lắm!\n"
-    .string "Cậu thắng hoàn toàn!$"
+    .string "Cậu thắng đậm luôn!$"
 
 Route13_Text_GwenPostBattle::
     .string "Phải cho POKéMON ra trận\n"
@@ -58,8 +58,8 @@ Route13_Text_AlmaPostBattle::
     .string "POKéMON của tôi.$"
 
 Route13_Text_PerryIntro::
-    .string "Tôi sẽ không thua đâu.\n"
-    .string "Khi gió còn thuận chiều!$"
+    .string "Gió đang thuận chiều tôi,\n"
+    .string "không đời nào tôi thua đâu!$"
 
 Route13_Text_PerryDefeat::
     .string "Gió đổi chiều rồi!$"
@@ -74,7 +74,7 @@ Route13_Text_LolaIntro::
 
 Route13_Text_LolaDefeat::
     .string "Ôi!\n"
-    .string "Cái nhóc này!$"
+    .string "Nhóc ranh này!$"
 
 Route13_Text_LolaPostBattle::
     .string "Không biết POKéMON đực hay\n"
@@ -105,7 +105,7 @@ Route13_Text_JaredPostBattle::
 
 Route13_Text_RobertIntro::
     .string "Tôi luôn dùng POKéMON chim.\n"
-    .string "Tôi đã dốc lòng vì chúng.$"
+    .string "Tôi dồn cả tâm huyết cho chúng.$"
 
 Route13_Text_RobertDefeat::
     .string "Hết sức rồi!$"
@@ -115,15 +115,15 @@ Route13_Text_RobertPostBattle::
     .string "ROUCOOL và ROUCOUPS…$"
 
 Route13_Text_LookToLeftOfThatPost::
-    .string "MẸO CHO huấn luyện viên\p"
+    .string "MẸO HUẤN LUYỆN VIÊN\p"
     .string "Nhìn này, nhìn này!\n"
     .string "Nhìn bên trái cột đó kìa!$"
 
 Route13_Text_SelectToSwitchItems::
-    .string "MẸO CHO huấn luyện viên\p"
-    .string "Dùng SELECT để đổi vật\n"
-    .string "phẩm trong cửa sổ ITEMS.$"
+    .string "MẸO HUẤN LUYỆN VIÊN\p"
+    .string "Dùng SELECT để đổi chỗ vật\n"
+    .string "phẩm trong cửa sổ VẬT PHẨM.$"
 
 Route13_Text_RouteSign::
-    .string "Đường 13\n"
-    .string "Bắc tới SILENCE BRIDGE$"
+    .string "ĐƯỜNG 13\n"
+    .string "Bắc tới PONT SILENCE$"

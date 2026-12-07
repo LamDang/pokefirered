@@ -3,13 +3,13 @@ Route16_NorthEntrance_1F_Text_NoPedestriansOnCyclingRoad::
     .string "ĐƯỜNG XE ĐẠP!$"
 
 Route16_NorthEntrance_1F_Text_CyclingRoadIsDownhillCourse::
-    .string "ĐƯỜNG XE ĐẠP là dốc đổ\n"
-    .string "ven biển. Đạp rất đã.$"
+    .string "ĐƯỜNG XE ĐẠP là con dốc dài\n"
+    .string "ven biển. Đạp đã lắm đấy.$"
 
 Route16_NorthEntrance_1F_Text_ExcuseMeWaitUp::
     .string "Xin lỗi!\n"
     .string "Làm ơn dừng lại đã!$"
 
 Route16_NorthEntrance_1F_Text_HowdYouGetInGoodEffort::
-    .string "Bạn vào bằng cách nào vậy?\n"
-    .string "Cố gắng lắm!$"
+    .string "Bạn vào đây bằng cách nào thế?\n"
+    .string "Cũng giỏi đấy!$"

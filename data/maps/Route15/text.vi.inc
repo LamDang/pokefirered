@@ -6,10 +6,10 @@ Route15_Text_KindraDefeat::
     .string "Vẫn chưa đủ giỏi!$"
 
 Route15_Text_KindraPostBattle::
-    .string "Cậu không đổi được tên\n"
-    .string "POKéMON nhận qua đổi đâu.\p"
-    .string "Chỉ HLV gốc mới đổi được\n"
-    .string "tên thôi.$"
+    .string "Cậu không đổi được biệt danh\n"
+    .string "của POKéMON nhận qua trao đổi.\p"
+    .string "Chỉ HUẤN LUYỆN VIÊN gốc mới\n"
+    .string "đổi được biệt danh thôi.$"
 
 Route15_Text_BeckyIntro::
     .string "Cậu trông hiền, nên tớ nghĩ\n"
@@ -20,11 +20,11 @@ Route15_Text_BeckyDefeat::
     .string "Không, sai rồi!$"
 
 Route15_Text_BeckyPostBattle::
-    .string "Tớ sợ mấy tay BIKER lắm. Họ\n"
+    .string "Tớ sợ mấy tay QUÁI XẾ lắm. Họ\n"
     .string "trông vừa xấu vừa dữ tợn!$"
 
 Route15_Text_EdwinIntro::
-    .string "Tớ huýt sáo là gọi được\n"
+    .string "Tôi huýt sáo là gọi được\n"
     .string "POKéMON chim đến.$"
 
 Route15_Text_EdwinDefeat::
@@ -32,20 +32,20 @@ Route15_Text_EdwinDefeat::
     .string "Thật bi thảm!$"
 
 Route15_Text_EdwinPostBattle::
-    .string "Chắc tớ không hợp đấu.\n"
-    .string "Không đúng kiểu của tớ rồi.$"
+    .string "Chắc tôi không hợp đấu đá.\n"
+    .string "Không đúng “hệ” của tôi rồi.$"
 
 Route15_Text_ChesterIntro::
-    .string "Hửm? Chim của tớ run rẩy!\n"
+    .string "Hửm? Chim của tôi run rẩy kìa!\n"
     .string "Cậu giỏi lắm phải không?$"
 
 Route15_Text_ChesterDefeat::
-    .string "Đúng như tớ nghĩ!$"
+    .string "Đúng như tôi nghĩ!$"
 
 Route15_Text_ChesterPostBattle::
     .string "Điều này hiển nhiên, lẽ ra\n"
     .string "cậu phải biết, nhưng…\p"
-    .string "Đòn ĐẤT RUNG và NỨT ĐẤT\n"
+    .string "Chiêu ĐỘNG ĐẤT và NỨT ĐẤT\n"
     .string "vô dụng với POKéMON chim.$"
 
 Route15_Text_GraceIntro::
@@ -56,33 +56,33 @@ Route15_Text_GraceDefeat::
     .string "Cậu trông dễ thương vậy mà!$"
 
 Route15_Text_GracePostBattle::
-    .string "Tớ tha thứ cho cậu.\n"
-    .string "Tớ chịu được mà.\l"
-    .string "Tớ là cô gái lớn rồi.$"
+    .string "Tôi tha thứ cho cậu.\n"
+    .string "Tôi chịu được mà.\l"
+    .string "Tôi lớn rồi mà.$"
 
 Route15_Text_OliviaIntro::
-    .string "Tớ nuôi POKéMON để tự vệ\n"
-    .string "vì tớ sống một mình.$"
+    .string "Tôi nuôi POKéMON để tự vệ\n"
+    .string "vì tôi sống một mình.$"
 
 Route15_Text_OliviaDefeat::
-    .string "Với tớ, POKéMON không phải\n"
+    .string "Với tôi, POKéMON không phải\n"
     .string "chuyện thắng hay thua.$"
 
 Route15_Text_OliviaPostBattle::
-    .string "Tớ thích được POKéMON đón\n"
+    .string "Tôi thích được POKéMON đón\n"
     .string "mỗi khi về nhà.\p"
     .string "Cảm giác thật an tâm.$"
 
 Route15_Text_ErnestIntro::
     .string "Này, nhóc! Lại đây!\n"
-    .string "Tớ vừa cướp từ kẻ thua đấy!$"
+    .string "Tao vừa cuỗm chúng từ thằng thua!$"
 
 Route15_Text_ErnestDefeat::
     .string "Sao lại không chứ?$"
 
 Route15_Text_ErnestPostBattle::
     .string "Đời ngắn lắm.\n"
-    .string "Sống ngoài luật ngầu mà.\l"
+    .string "Sống ngoài vòng pháp luật mới ngầu.\l"
     .string "TEAM ROCKET MUÔN NĂM!$"
 
 Route15_Text_AlexIntro::
@@ -97,7 +97,7 @@ Route15_Text_AlexPostBattle::
     .string "Đừng tưởng thật nhé.$"
 
 Route15_Text_CeliaIntro::
-    .string "Cái gì ngầu và hot nào?\n"
+    .string "Trò gì đang hot nhất nào?\n"
     .string "Trao đổi POKéMON!$"
 
 Route15_Text_CeliaDefeat::
@@ -108,7 +108,7 @@ Route15_Text_CeliaPostBattle::
     .string "suốt ấy chứ.$"
 
 Route15_Text_YazminIntro::
-    .string "Chơi với POKéMON tớ nhé?$"
+    .string "Chơi với POKéMON của tớ nhé?$"
 
 Route15_Text_YazminDefeat::
     .string "Tớ nóng vội quá!$"
@@ -118,8 +118,8 @@ Route15_Text_YazminPostBattle::
     .string "người yếu hơn.$"
 
 Route15_Text_RouteSign::
-    .string "Đường 15\n"
-    .string "Phía tây đến PARMANIE$"
+    .string "ĐƯỜNG 15\n"
+    .string "Hướng Tây: PARMANIE$"
 
 Route15_Text_MyaIntro::
     .string "MYA: Cậu hoàn hảo đấy.\n"
@@ -130,8 +130,8 @@ Route15_Text_MyaDefeat::
     .string "Chú tâm việc đang làm đi!$"
 
 Route15_Text_MyaPostBattle::
-    .string "MYA: Được, ta tăng độ khó.\n"
-    .string "Tớ sẽ thêm vào lịch luyện!$"
+    .string "MYA: Được, tăng độ khó lên thôi.\n"
+    .string "Tớ sẽ thêm bài vào lịch tập!$"
 
 Route15_Text_MyaNotEnoughMons::
     .string "MYA: Cậu muốn đấu bọn tớ?\n"
@@ -146,8 +146,8 @@ Route15_Text_RonDefeat::
     .string "Chị ơi, em xin lỗi!$"
 
 Route15_Text_RonPostBattle::
-    .string "RON: Ôi, ghê quá…\n"
-    .string "Ước gì tớ có bà chị tốt…$"
+    .string "RON: Ôi, chán quá…\n"
+    .string "Ước gì tớ có bà chị hiền…$"
 
 Route15_Text_RonNotEnoughMons::
     .string "RON: Cậu muốn đối chiến với\n"

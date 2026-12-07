@@ -5,5 +5,6 @@ ThreeIsland_House1_Text_YoureAlwaysSoCool::
     .string "trưa cho cậu, {PLAYER}.$"
 
 ThreeIsland_House1_Text_RareRocksGemsDisplayed::
-    .string "Trưng bày đá quý hiếm.$"
+    .string "Có trưng bày đá hiếm và\n"
+    .string "đá quý.$"
 

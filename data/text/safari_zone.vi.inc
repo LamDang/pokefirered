@@ -1,18 +1,18 @@
 @ The text here is a copy/paste from Hoenn's Safari Zone, and any unused text was left untranslated
 
 SafariZone_Text_WouldYouLikeToExit::
-	.string "Bạn có muốn rời khỏi SAFARI\n"
-	.string "ZONE ngay bây giờ không?$"
+	.string "Bạn có muốn rời khỏi\n"
+	.string "PARC SAFARI ngay bây giờ không?$"
 
 SafariZone_Text_TimesUp::
-	.string "PA: Ding-dong!\p"
+	.string "LOA: Ding-dong!\p"
 	.string "Hết giờ rồi!\p"
-	.string "PA: SAFARI GAME kết thúc!$"
+	.string "LOA: Trò SAFARI đã kết thúc!$"
 
 SafariZone_Text_OutOfBalls::
-	.string "PA: Ding-dong!\p"
+	.string "LOA: Ding-dong!\p"
 	.string "Bạn đã hết SAFARI BALL rồi!\p"
-	.string "PA: SAFARI GAME kết thúc!$"
+	.string "LOA: Trò SAFARI đã kết thúc!$"
 
 SafariZone_Text_WelcomeToSafariZone::
 	.string "サファリゾーンへ　ようこそ！\p"

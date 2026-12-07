@@ -16,7 +16,7 @@ SilphCo_5F_Text_Grunt1Defeat::
 
 SilphCo_5F_Text_Grunt1PostBattle::
     .string "Gây sự với TEAM ROCKET là\n"
-    .string "không khôn ngoan đâu!$"
+    .string "dại dột đấy!$"
 
 SilphCo_5F_Text_BeauIntro::
     .string "Tầng này bọn tôi nghiên cứu\n"
@@ -27,8 +27,8 @@ SilphCo_5F_Text_BeauDefeat::
     .string "Khốn kiếp!$"
 
 SilphCo_5F_Text_BeauPostBattle::
-    .string "Bọn tôi chế tạo POKéBALL\n"
-    .string "tối thượng, bắt được tất.$"
+    .string "Bọn tôi đang chế tạo POKéBALL\n"
+    .string "tối thượng, bắt được mọi thứ.$"
 
 SilphCo_5F_Text_DaltonIntro::
     .string "Cááái gì?\p"
@@ -39,11 +39,11 @@ SilphCo_5F_Text_DaltonDefeat::
     .string "Ôi, trời ơi!$"
 
 SilphCo_5F_Text_DaltonPostBattle::
-    .string "Cậu mới chỉ ở tầng 5 thôi.\n"
-    .string "Còn xa mới tới BOSS đấy!$"
+    .string "Mày mới chỉ ở tầng 5 thôi.\n"
+    .string "Còn lâu mới tới chỗ SẾP!$"
 
 SilphCo_5F_Text_Grunt2Intro::
-    .string "Tôn trọng TEAM ROCKET đi!$"
+    .string "Tôn trọng TEAM ROCKET chút đi!$"
 
 SilphCo_5F_Text_Grunt2Defeat::
     .string "Khụ…\n"
@@ -56,8 +56,9 @@ SilphCo_5F_Text_Grunt2PostBattle::
 
 SilphCo_5F_Text_PorygonFirstVRMon::
     .string "Một BÁO CÁO POKéMON!\p"
-    .string "POKéMON LAB tạo ra PORYGON,\n"
-    .string "POKéMON ảo đầu tiên.$"
+    .string "PHÒNG THÍ NGHIỆM POKéMON\n"
+    .string "đã tạo ra PORYGON, POKéMON\l"
+    .string "thực tế ảo đầu tiên.$"
 
 SilphCo_5F_Text_Over350TechniquesConfirmed::
     .string "Một BÁO CÁO POKéMON!\p"
@@ -66,17 +67,17 @@ SilphCo_5F_Text_Over350TechniquesConfirmed::
 
 SilphCo_5F_Text_SomeMonsEvolveWhenTraded::
     .string "Một BÁO CÁO POKéMON!\p"
-    .string "Một số POKéMON được xác\n"
-    .string "nhận tiến hóa khi trao đổi.$"
+    .string "Đã xác nhận có POKéMON\n"
+    .string "tiến hóa khi được trao đổi.$"
 
 SilphCo_5F_Text_FloorSign::
-    .string "TRỤ SỞ CHÍNH SILPH SARL\n"
-    .string "Tầng 5$"
+    .string "TRỤ SỞ CHÍNH SYLPHE SARL\n"
+    .string "TẦNG 5$"
 
 SilphCo_5F_Text_RocketBossLookingForStrongMons::
     .string "Lũ côn đồ chiếm tòa nhà của\n"
     .string "chúng tôi…\p"
-    .string "BOSS của chúng nói hắn đang\n"
+    .string "TRÙM của chúng nói hắn đang\n"
     .string "tìm POKéMON mạnh.\p"
     .string "Mong CHỦ TỊCH của bọn tôi\n"
     .string "tránh được rắc rối…$"

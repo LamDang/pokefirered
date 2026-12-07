@@ -1,36 +1,36 @@
 SilphCo_11F_Text_ThanksForSavingMeDearBoy::
-    .string "CHỦ TỊCH: Ôi, chàng trai!\n"
-    .string "Cảm ơn cháu đã cứu SILPH.\p"
-    .string "Ta sẽ nhớ ơn cháu đã cứu\n"
-    .string "chúng ta lúc nguy nan.\p"
+    .string "CHỦ TỊCH: Ôi, cậu bé!\n"
+    .string "Cảm ơn cháu đã cứu SYLPHE.\p"
+    .string "Ta sẽ không bao giờ quên cháu\n"
+    .string "đã cứu bọn ta lúc nguy nan.\p"
     .string "Ta phải đền ơn cháu mới\n"
     .string "yên lòng được.\p"
-    .string "Ta giàu, nên cho cháu\n"
-    .string "thứ gì cũng được.\p"
-    .string "Đây, thứ này chắc được đấy.$"
+    .string "Ta giàu có, nên cháu muốn\n"
+    .string "gì ta cũng cho được.\p"
+    .string "Đây, có lẽ thứ này là hợp nhất.$"
 
 SilphCo_11F_Text_ThanksForSavingMeDearGirl::
     .string "CHỦ TỊCH: Ôi, cô bé!\n"
-    .string "Cảm ơn cháu đã cứu SILPH.\p"
-    .string "Ta sẽ nhớ ơn cháu đã cứu\n"
-    .string "chúng ta lúc nguy nan.\p"
+    .string "Cảm ơn cháu đã cứu SYLPHE.\p"
+    .string "Ta sẽ không bao giờ quên cháu\n"
+    .string "đã cứu bọn ta lúc nguy nan.\p"
     .string "Ta phải đền ơn cháu mới\n"
     .string "yên lòng được.\p"
-    .string "Ta giàu, nên cho cháu\n"
-    .string "thứ gì cũng được.\p"
-    .string "Đây, thứ này chắc được đấy.$"
+    .string "Ta giàu có, nên cháu muốn\n"
+    .string "gì ta cũng cho được.\p"
+    .string "Đây, có lẽ thứ này là hợp nhất.$"
 
 SilphCo_11F_Text_ObtainedMasterBallFromPresident::
     .string "{PLAYER} nhận được MASTER BALL\n"
     .string "từ CHỦ TỊCH!$"
 
 SilphCo_11F_Text_ThatsOurSecretPrototype::
-    .string "CHỦ TỊCH: Cháu chẳng mua\n"
-    .string "được thứ đó ở đâu đâu.\p"
+    .string "CHỦ TỊCH: Thứ đó cháu không\n"
+    .string "mua được ở đâu đâu.\p"
     .string "Đó là MASTER BALL mẫu thử\n"
-    .string "tuyệt mật của ta.\p"
+    .string "tuyệt mật của bọn ta.\p"
     .string "Nó bắt được mọi POKéMON mà\n"
-    .string "không hề thất bại!\p"
+    .string "không bao giờ trượt!\p"
     .string "Nhưng nhớ kín tiếng khi\n"
     .string "dùng nó nhé.$"
 
@@ -47,7 +47,7 @@ SilphCo_11F_Text_GiovanniIntro::
     .string "À, {PLAYER}!\n"
     .string "Lại gặp nhau rồi!\p"
     .string "CHỦ TỊCH và ta đang bàn một\n"
-    .string "thương vụ rất quan trọng.\p"
+    .string "thương vụ hệ trọng.\p"
     .string "Đừng chõ mũi vào chuyện\n"
     .string "người lớn…\p"
     .string "Không thì nếm mùi đau đớn!$"
@@ -58,12 +58,13 @@ SilphCo_11F_Text_GiovanniDefeat::
 
 SilphCo_11F_Text_GiovanniPostBattle::
     .string "Khốn kiếp!\n"
-    .string "Mày phá kế hoạch SILPH rồi!\p"
+    .string "Ngươi phá hỏng kế hoạch SYLPHE!\p"
     .string "Nhưng TEAM ROCKET sẽ chẳng\n"
     .string "bao giờ sụp đổ!\p"
-    .string "{PLAYER}! Đừng quên mọi POKéMON\n"
-    .string "sinh ra vì TEAM ROCKET!\p"
-    .string "Ta đi đây, rồi sẽ trở lại!$"
+    .string "{PLAYER}! Đừng quên rằng mọi\n"
+    .string "POKéMON tồn tại vì TEAM ROCKET!\p"
+    .string "Ta phải đi, nhưng ta sẽ\n"
+    .string "quay lại!$"
 
 SilphCo_11F_Text_Grunt2Intro::
     .string "Đứng ngay đó!\n"
@@ -74,7 +75,7 @@ SilphCo_11F_Text_Grunt2Defeat::
     .string "Làm ơn!$"
 
 SilphCo_11F_Text_Grunt2PostBattle::
-    .string "Vậy mày muốn gặp SẾP tao?$"
+    .string "Vậy mày muốn gặp SẾP tao à?$"
 
 SilphCo_11F_Text_Grunt1Intro::
     .string "Dừng lại! Mày có hẹn với\n"
@@ -86,11 +87,11 @@ SilphCo_11F_Text_Grunt1Defeat::
 
 SilphCo_11F_Text_Grunt1PostBattle::
     .string "Cẩn thận đấy…\n"
-    .string "SẾP tao thích POKéMON mạnh!$"
+    .string "SẾP tao thích POKéMON cứng cựa!$"
 
 SilphCo_11F_Text_MonitorHasMonsOnIt::
-    .string "Màn hình hiển thị POKéMON!$"
+    .string "Màn hình đang hiện POKéMON!$"
 
 SilphCo_11F_Text_FloorSign::
-    .string "TRỤ SỞ CHÍNH SILPH SARL\n"
+    .string "TRỤ SỞ CHÍNH SYLPHE SARL\n"
     .string "TẦNG 11$"

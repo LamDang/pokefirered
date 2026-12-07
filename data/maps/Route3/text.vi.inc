@@ -1,23 +1,23 @@
 Route3_Text_TunnelFromCeruleanTiring::
     .string "Phù… Mình nên nghỉ chút…\n"
     .string "Mệt quá…\p"
-    .string "Hầm từ AZURIA làm mình\n"
-    .string "kiệt sức luôn!$"
+    .string "Đường hầm từ AZURIA làm\n"
+    .string "mình kiệt sức luôn!$"
 
 Route3_Text_ColtonIntro::
-    .string "Này! Tôi thấy bạn ở\n"
+    .string "Này! Tớ thấy cậu ở\n"
     .string "FORÊT DE JADE rồi!$"
 
 Route3_Text_ColtonDefeat::
-    .string "Bạn lại thắng tôi rồi!$"
+    .string "Cậu lại thắng tớ rồi!$"
 
 Route3_Text_ColtonPostBattle::
-    .string "Còn nhiều loại POKéMON khác\n"
-    .string "ngoài các loài trong rừng.$"
+    .string "Ngoài rừng ra, còn nhiều loài\n"
+    .string "POKéMON khác nữa đấy.$"
 
 Route3_Text_BenIntro::
     .string "Chào!\n"
-    .string "Tôi thích quần đùi!\p"
+    .string "Tớ thích quần đùi!\p"
     .string "Chúng vừa thoải mái lại\n"
     .string "vừa dễ mặc!$"
 
@@ -25,28 +25,28 @@ Route3_Text_BenDefeat::
     .string "Không thể tin được!$"
 
 Route3_Text_BenPostBattle::
-    .string "Bạn có dùng PC ở TRUNG TÂM\n"
-    .string "POKéMON để cất thú không?\p"
+    .string "Cậu có dùng PC ở TRUNG TÂM\n"
+    .string "POKéMON để cất POKéMON không?\p"
     .string "Mỗi HỘP chứa được tối đa\n"
     .string "30 POKéMON.$"
 
 Route3_Text_JaniceIntro::
-    .string "Xin lỗi nhé!\n"
-    .string "Bạn vừa nhìn tôi à?$"
+    .string "Này!\n"
+    .string "Cậu vừa nhìn tớ, phải không?$"
 
 Route3_Text_JaniceDefeat::
-    .string "Bạn xấu tính quá!$"
+    .string "Cậu xấu tính quá!$"
 
 Route3_Text_JanicePostBattle::
-    .string "Đừng nhìn chằm chằm nếu\n"
-    .string "bạn không muốn đấu!$"
+    .string "Không muốn đấu thì đừng\n"
+    .string "có nhìn chằm chằm chứ!$"
 
 Route3_Text_GregIntro::
-    .string "Bạn là HUẤN LUYỆN VIÊN à?\n"
+    .string "Cậu là HUẤN LUYỆN VIÊN à?\n"
     .string "Vậy đấu ngay thôi nào!$"
 
 Route3_Text_GregDefeat::
-    .string "Nếu có POKéMON mới, tôi đã\n"
+    .string "Nếu có POKéMON mới, tớ đã\n"
     .string "thắng rồi!$"
 
 Route3_Text_GregPostBattle::
@@ -54,7 +54,7 @@ Route3_Text_GregPostBattle::
     .string "chỉ cần đổi sang HỘP khác.$"
 
 Route3_Text_SallyIntro::
-    .string "Ánh mắt bạn nhìn tôi…\n"
+    .string "Ánh mắt cậu nhìn tớ…\n"
     .string "Thật là cuốn hút!$"
 
 Route3_Text_SallyDefeat::
@@ -65,31 +65,31 @@ Route3_Text_SallyPostBattle::
     .string "thấy thì sẽ không phải đấu.$"
 
 Route3_Text_CalvinIntro::
-    .string "Ơ! Bạn không mặc quần đùi!\n"
-    .string "Bạn bị làm sao vậy?$"
+    .string "Ơ! Cậu không mặc quần đùi!\n"
+    .string "Cậu bị làm sao vậy?$"
 
 Route3_Text_CalvinDefeat::
     .string "Thua rồi!\n"
     .string "Thua! Thua rồi!$"
 
 Route3_Text_CalvinPostBattle::
-    .string "Tôi luôn mặc quần đùi, kể\n"
+    .string "Tớ luôn mặc quần đùi, kể\n"
     .string "cả mùa đông. Nguyên tắc mà.$"
 
 Route3_Text_JamesIntro::
-    .string "Tôi sẽ đấu với bạn bằng\n"
-    .string "POKéMON tôi vừa bắt được.$"
+    .string "Tớ sẽ đấu với cậu bằng\n"
+    .string "POKéMON tớ vừa bắt được.$"
 
 Route3_Text_JamesDefeat::
     .string "Toi đời rồi!$"
 
 Route3_Text_JamesPostBattle::
     .string "POKéMON được huấn luyện\n"
-    .string "mạnh hơn loài hoang dã.$"
+    .string "mạnh hơn POKéMON hoang dã.$"
 
 Route3_Text_RobinIntro::
     .string "Ối!\n"
-    .string "Bạn vừa chạm vào tôi à?$"
+    .string "Cậu vừa chạm vào tớ à?$"
 
 Route3_Text_RobinDefeat::
     .string "Chỉ có thế thôi à?$"
@@ -99,6 +99,6 @@ Route3_Text_RobinPostBattle::
     .string "MONT SÉLÉNITE.$"
 
 Route3_Text_RouteSign::
-    .string "Đường 3\n"
-    .string "MONT SÉLÉNITE PHÍA TRƯỚC$"
+    .string "ĐƯỜNG 3\n"
+    .string "PHÍA TRƯỚC: MONT SÉLÉNITE$"
 

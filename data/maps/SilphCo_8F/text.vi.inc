@@ -1,18 +1,19 @@
 SilphCo_8F_Text_WonderIfSilphIsFinished::
-    .string "SILPH xong xuôi chưa nhỉ…$"
+    .string "Không biết SYLPHE có tiêu đời\n"
+    .string "luôn không nhỉ…$"
 
 SilphCo_8F_Text_ThanksForSavingUs::
     .string "Cảm ơn cậu đã cứu bọn tôi!$"
 
 SilphCo_8F_Text_Grunt1Intro::
-    .string "Cậu chỉ tới được đây thôi!$"
+    .string "Mày chỉ tới được đây thôi!$"
 
 SilphCo_8F_Text_Grunt1Defeat::
     .string "Còn non lắm!$"
 
 SilphCo_8F_Text_Grunt1PostBattle::
-    .string "Nếu cậu không quay lại…\n"
-    .string "Tôi sẽ gọi viện binh!$"
+    .string "Nếu mày không quay lại…\n"
+    .string "Tao sẽ gọi viện binh!$"
 
 SilphCo_8F_Text_ParkerIntro::
     .string "Cậu đang gây rắc rối đấy!$"
@@ -23,10 +24,10 @@ SilphCo_8F_Text_ParkerDefeat::
 
 SilphCo_8F_Text_ParkerPostBattle::
     .string "Vậy cậu nghĩ gì về mê cung\n"
-    .string "của TÒA NHÀ SILPH?$"
+    .string "của TÒA NHÀ SYLPHE?$"
 
 SilphCo_8F_Text_Grunt2Intro::
-    .string "Tôi là một trong bốn ANH EM\n"
+    .string "Tao là một trong bốn ANH EM\n"
     .string "ROCKET!$"
 
 SilphCo_8F_Text_Grunt2Defeat::
@@ -34,16 +35,16 @@ SilphCo_8F_Text_Grunt2Defeat::
     .string "Ôi, các anh em ơi!$"
 
 SilphCo_8F_Text_Grunt2PostBattle::
-    .string "Để các anh em tôi xử cậu.$"
+    .string "Để các anh em tao xử mày.$"
 
 SilphCo_8F_Text_FloorSign::
-    .string "TRỤ SỞ CHÍNH SILPH SARL\n"
-    .string "Tầng 8$"
+    .string "TRỤ SỞ CHÍNH SYLPHE SARL\n"
+    .string "TẦNG 8$"
 
 SilphCo_8F_Text_ToRocketBossMonsAreTools::
-    .string "BOSS của TEAM ROCKET cực\n"
-    .string "kỳ tàn nhẫn!\p"
+    .string "TRÙM TEAM ROCKET tàn nhẫn\n"
+    .string "kinh khủng!\p"
     .string "Với hắn, POKéMON chỉ là\n"
     .string "công cụ để lợi dụng.\p"
-    .string "Sẽ ra sao nếu tên bạo chúa\n"
-    .string "đó chiếm công ty của ta…$"
+    .string "Nếu tên bạo chúa đó chiếm\n"
+    .string "công ty chúng tôi thì sao đây…$"

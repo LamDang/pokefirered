@@ -24,16 +24,16 @@ CeruleanCity_BikeShop_Text_ThankYouComeAgain::
 
 CeruleanCity_BikeShop_Text_HowDoYouLikeNewBicycle::
     .string "XE ĐẠP mới chạy thế nào?\n"
-    .string "Có thích không bạn?\p"
-    .string "Bạn đạp nó trên ĐƯỜNG ĐUA,\n"
-    .string "kể cả khi vào hang nữa!$"
+    .string "Bạn thấy thích không?\p"
+    .string "Bạn có thể đạp nó trên ĐƯỜNG\n"
+    .string "XE ĐẠP, thậm chí vào cả hang!$"
 
 CeruleanCity_BikeShop_Text_MakeRoomForBicycle::
     .string "Bạn nên dọn chỗ cho chiếc\n"
     .string "XE ĐẠP của mình đi!$"
 
 CeruleanCity_BikeShop_Text_CityBikeGoodEnoughForMe::
-    .string "Một chiếc xe đạp phố thường\n"
+    .string "Một chiếc xe đạp thường\n"
     .string "là đủ với tôi rồi.\p"
     .string "Vì xe địa hình thì đâu gắn\n"
     .string "được giỏ đi chợ.$"

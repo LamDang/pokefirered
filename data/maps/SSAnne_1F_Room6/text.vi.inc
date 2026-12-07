@@ -7,9 +7,9 @@ SSAnne_1F_Room6_Text_GladEveryoneIsRefreshed::
     .string "khỏe khoắn và vui vẻ.$"
 
 SSAnne_1F_Room6_Text_SorryYouLookLikeMyBrother::
-    .string "Ồ, xin lỗi đã làm phiền.\n"
+    .string "Ồ, xin lỗi vì cứ quấn lấy bạn.\n"
     .string "Bạn giống em trai tôi quá…$"
 
 SSAnne_1F_Room6_Text_SorryYouLookLikeMySister::
-    .string "Ồ, xin lỗi đã làm phiền.\n"
+    .string "Ồ, xin lỗi vì cứ quấn lấy bạn.\n"
     .string "Bạn giống em gái tôi quá…$"

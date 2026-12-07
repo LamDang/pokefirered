@@ -1,5 +1,5 @@
 Route25_Text_JoeyIntro::
-    .string "Huấn luyện viên quanh đây\n"
+    .string "HUẤN LUYỆN VIÊN quanh đây\n"
     .string "hay tới chỗ này luyện tập.$"
 
 Route25_Text_JoeyDefeat::
@@ -12,15 +12,15 @@ Route25_Text_JoeyPostBattle::
     .string "khác nhau là hay nhất.$"
 
 Route25_Text_DanIntro::
-    .string "Bố dẫn tôi dự tiệc trên tàu\n"
+    .string "Bố dẫn tớ dự tiệc trên tàu\n"
     .string "OCÉANE ở CARMIN SUR MER.$"
 
 Route25_Text_DanDefeat::
-    .string "Tôi không giận đâu!$"
+    .string "Tớ không giận đâu!$"
 
 Route25_Text_DanPostBattle::
-    .string "Tàu OCÉANE có Huấn luyện\n"
-    .string "viên từ khắp thế giới.$"
+    .string "Trên tàu OCÉANE, tớ đã gặp\n"
+    .string "HUẤN LUYỆN VIÊN khắp thế giới.$"
 
 Route25_Text_FlintIntro::
     .string "Tôi là dân ngầu đấy.\n"
@@ -45,11 +45,11 @@ Route25_Text_KelseyPostBattle::
     .string "như cậu.$"
 
 Route25_Text_ChadIntro::
-    .string "Tôi có linh cảm…\n"
-    .string "Tôi biết phải đấu với cậu!$"
+    .string "Tớ có linh cảm…\n"
+    .string "Tớ biết phải đấu với cậu!$"
 
 Route25_Text_ChadDefeat::
-    .string "Tôi cũng biết mình sẽ thua!$"
+    .string "Tớ cũng biết mình sẽ thua!$"
 
 Route25_Text_ChadPostBattle::
     .string "Nếu POKéMON bị rối loạn,\n"
@@ -57,15 +57,15 @@ Route25_Text_ChadPostBattle::
     .string "Đó là chiến thuật hay đấy.$"
 
 Route25_Text_HaleyIntro::
-    .string "Bạn tôi có nhiều POKéMON\n"
-    .string "dễ thương, tôi ghen tị quá!$"
+    .string "Bạn tớ có nhiều POKéMON\n"
+    .string "dễ thương, tớ ghen tị quá!$"
 
 Route25_Text_HaleyDefeat::
-    .string "Tôi hết ghen tị rồi!$"
+    .string "Tớ hết ghen tị rồi!$"
 
 Route25_Text_HaleyPostBattle::
     .string "Cậu từ MONT SÉLÉNITE tới à?\n"
-    .string "Cho tôi con MÉLOFÉE nhé?$"
+    .string "Cho tớ một con MÉLOFÉE nhé?$"
 
 Route25_Text_FranklinIntro::
     .string "Tôi vừa từ MONT SÉLÉNITE\n"
@@ -79,17 +79,17 @@ Route25_Text_FranklinPostBattle::
     .string "cắn tôi trong hang lúc nãy.$"
 
 Route25_Text_NobIntro::
-    .string "Tôi đi xem bộ sưu tập của\n"
-    .string "một POKéMANIAC ở mũi đất.$"
+    .string "Tôi đi xem bộ sưu tập của một\n"
+    .string "tay MÊ POKéMON ở mũi đất.$"
 
 Route25_Text_NobDefeat::
-    .string "Cậu hạ tôi rồi, mà còn\n"
-    .string "đẹp nữa chứ!$"
+    .string "Cậu hạ tôi rồi, mà còn hạ\n"
+    .string "ngọt xớt nữa chứ!$"
 
 Route25_Text_NobPostBattle::
-    .string "Tay POKéMANIAC đó đúng là\n"
+    .string "Tay MÊ POKéMON đó đúng là\n"
     .string "danh bất hư truyền.\p"
-    .string "Bộ sưu tập của hắn có nhiều\n"
+    .string "Bộ sưu tập của anh ta có nhiều\n"
     .string "loài POKéMON hiếm.$"
 
 Route25_Text_WayneIntro::
@@ -115,5 +115,5 @@ Route25_Text_MistyHighHopesAboutThisPlace::
 
 Route25_Text_AreYouHereAlone::
     .string "Chào, cậu đi một mình à?\p"
-    .string "Nếu ra mũi đất AZURIA…\n"
-    .string "thì nên đi theo cặp chứ.$"
+    .string "Đã ra MŨI AZURIA thì…\n"
+    .string "phải đi theo cặp mới phải.$"

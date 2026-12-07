@@ -1,17 +1,17 @@
 CeladonCity_Condominiums_RoofRoom_Text_TheresNothingIDontKnow::
-    .string "Không gì mà tôi không biết,\n"
-    .string "như tôi đã viết trên bảng.\p"
-    .string "Tôi rành thế giới POKéMON\n"
-    .string "trong GAME BOY ADVANCE đó!\p"
-    .string "Hãy tụ họp cùng bạn bè và\n"
-    .string "vui trao đổi POKéMON nhé!$"
+    .string "Như tôi viết trên bảng đấy,\n"
+    .string "không có gì tôi không biết.\p"
+    .string "Tôi rành thế giới POKéMON trong\n"
+    .string "GAME BOY ADVANCE của bạn!\p"
+    .string "Hãy tụ tập bạn bè và cùng\n"
+    .string "vui vẻ trao đổi POKéMON nhé!$"
 
 CeladonCity_Condominiums_RoofRoom_Text_ObtainedAnEevee::
     .string "{PLAYER} đã nhận được một ÉVOLI!$"
 
 CeladonCity_Condominiums_RoofRoom_Text_BoxIsFull::
-    .string "POKéMON đã đầy rồi\n"
-    .string "Hãy đi đổi HỘP đi$"
+    .string "POKéMON đã đầy rồi.\n"
+    .string "Hãy đổi sang HỘP khác đi.$"
 
 CeladonCity_Condominiums_RoofRoom_Text_WirelessAdapterLecture::
     .string "Bài giảng POKéMON\p"
@@ -21,31 +21,31 @@ CeladonCity_Condominiums_RoofRoom_Text_ReadWhichHeading::
     .string "Bạn muốn đọc mục nào?$"
 
 CeladonCity_Condominiums_RoofRoom_Text_ExplainWirelessClub::
-    .string "POKéMON WIRELESS CLUB nằm\n"
-    .string "ở tầng trên mỗi TRUNG TÂM.\p"
-    .string "Ghé qua để kết nối bạn bè\n"
+    .string "CLB KHÔNG DÂY POKéMON nằm ở\n"
+    .string "tầng trên mọi TRUNG TÂM POKéMON.\p"
+    .string "Hãy ghé đó để kết nối với bạn bè\n"
     .string "bằng Wireless Adapter nhé.$"
 
 CeladonCity_Condominiums_RoofRoom_Text_ExplainDirectCorner::
-    .string "Để chỉ kết nối với một bạn,\n"
-    .string "hãy đến DIRECT CORNER.\p"
-    .string "Đó là quầy bên phải tại\n"
-    .string "POKéMON WIRELESS CLUB.\p"
-    .string "Vào TRADE CORNER hoặc\n"
-    .string "COLOSSEUM cùng bạn của bạn.$"
+    .string "Muốn kết nối riêng với bạn mình\n"
+    .string "thì hãy đến DIRECT CORNER.\p"
+    .string "Đó là quầy bên phải của\n"
+    .string "CLB KHÔNG DÂY POKéMON.\p"
+    .string "Rồi cùng bạn ấy vào\n"
+    .string "TRADE CORNER hoặc COLOSSEUM.$"
 
 CeladonCity_Condominiums_RoofRoom_Text_ExplainUnionRoom::
-    .string "Để kết nối, trò chuyện với\n"
-    .string "bất kỳ ai, đến UNION ROOM.\p"
-    .string "Đó là quầy bên trái tại\n"
-    .string "POKéMON WIRELESS CLUB.\p"
-    .string "Hãy đến UNION ROOM để vui\n"
-    .string "gặp gỡ các huấn luyện viên.$"
+    .string "Muốn kết nối, trò chuyện với\n"
+    .string "bất kỳ ai thì hãy đến UNION ROOM.\p"
+    .string "Đó là quầy bên trái của\n"
+    .string "CLB KHÔNG DÂY POKéMON.\p"
+    .string "Hãy đến UNION ROOM để vui vẻ\n"
+    .string "gặp gỡ các huấn luyện viên khác!$"
 
 CeladonCity_Condominiums_RoofRoom_Text_PamphletOnTMs::
     .string "Đây là tờ rơi về TM.\p"
     .string "… …\p"
     .string "Có tổng cộng năm mươi TM.\p"
-    .string "Cũng có bảy HM có thể\n"
-    .string "dùng đi dùng lại nhiều lần.\p"
-    .string "SILPH SARL$"
+    .string "Ngoài ra còn có bảy HM\n"
+    .string "dùng được nhiều lần.\p"
+    .string "SYLPHE SARL$"

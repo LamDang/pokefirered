@@ -4,49 +4,50 @@ CeladonCity_Gym_Text_ErikaIntro::
     .string "Thật dễ chịu…\p"
     .string "…Ôi trời…\n"
     .string "Tôi ngủ quên mất. Chào bạn.\p"
-    .string "Tên tôi là ERIKA.\n"
-    .string "THỦ LĨNH GYM CÉLADOPOLE.\p"
-    .string "Tôi là người học nghệ thuật\n"
-    .string "cắm hoa.\p"
+    .string "Tên tôi là ERIKA, THỦ LĨNH\n"
+    .string "PHÒNG GYM CÉLADOPOLE.\p"
+    .string "Tôi đang theo học\n"
+    .string "nghệ thuật cắm hoa.\p"
     .string "POKéMON của tôi toàn thuộc\n"
     .string "hệ CỎ.\p"
     .string "…Ôi, xin lỗi, tôi đâu biết\n"
     .string "bạn muốn thách đấu tôi.\p"
-    .string "Được, nhưng tôi sẽ thắng.{PLAY_BGM MUS_ENCOUNTER_GYM_LEADER}$"
+    .string "Được thôi, nhưng tôi sẽ\n"
+    .string "không thua đâu.{PLAY_BGM MUS_ENCOUNTER_GYM_LEADER}$"
 
 CeladonCity_Gym_Text_ErikaDefeat::
     .string "Ôi!\n"
-    .string "Tôi nhận thua.\l"
+    .string "Tôi xin nhận thua.\l"
     .string "Bạn mạnh thật đáng nể.\p"
-    .string "Tôi phải trao cho bạn\n"
-    .string "HUY HIỆU CẦU VỒNG.$"
+    .string "Tôi xin trao cho bạn\n"
+    .string "HUY HIỆU PRISME.$"
 
 CeladonCity_Gym_Text_ErikaPostBattle::
-    .string "Bạn đang sưu tầm POKéMON à?\n"
+    .string "Bạn đang lập danh mục POKéMON à?\n"
     .string "Tôi thấy rất ấn tượng đấy.\p"
-    .string "Tôi chẳng bao giờ nuôi\n"
+    .string "Tôi thì chẳng bao giờ sưu tầm\n"
     .string "POKéMON xấu xí đâu.$"
 
 CeladonCity_Gym_Text_ExplainRainbowBadgeTakeThis::
-    .string "HUY HIỆU CẦU VỒNG khiến\n"
-    .string "POKéMON tới Lv 50 nghe lời.\p"
-    .string "Nó cũng cho POKéMON dùng\n"
-    .string "SỨC LỰC trong và ngoài đấu.\p"
-    .string "Bạn cũng hãy nhận thứ này.$"
+    .string "HUY HIỆU PRISME khiến POKéMON\n"
+    .string "tới Lv. 50 nghe lời bạn.\p"
+    .string "Nó cũng cho POKéMON dùng SỨC LỰC\n"
+    .string "cả trong lẫn ngoài trận đấu.\p"
+    .string "Bạn hãy nhận cả thứ này nữa.$"
 
 CeladonCity_Gym_Text_ReceivedTM19FromErika::
     .string "{PLAYER} đã nhận TM19\n"
     .string "từ ERIKA.$"
 
 CeladonCity_Gym_Text_ExplainTM19::
-    .string "TM19 chứa HÚT CỰC ĐẠI.\p"
-    .string "Một nửa sát thương nó gây\n"
-    .string "sẽ hồi máu cho POKéMON.\p"
-    .string "Bạn không thấy đây là chiêu\n"
-    .string "tuyệt vời sao?$"
+    .string "TM19 chứa chiêu HÚT CỰC ĐẠI.\p"
+    .string "Một nửa sát thương gây ra\n"
+    .string "sẽ được hút để hồi máu.\p"
+    .string "Bạn không thấy đây là một\n"
+    .string "chiêu tuyệt vời sao?$"
 
 CeladonCity_Gym_Text_ShouldMakeRoomForThis::
-    .string "Bạn nên dọn chỗ cho nó.$"
+    .string "Bạn nên dọn chỗ trong túi đã.$"
 
 CeladonCity_Gym_Text_KayIntro::
     .string "Để tôi kể về PHÒNG GYM này.\p"
@@ -74,29 +75,29 @@ CeladonCity_Gym_Text_BridgetPostBattle::
     .string "POKéMON hệ ĐÁ và ĐẤT.$"
 
 CeladonCity_Gym_Text_TinaIntro::
-    .string "…Lúc nãy bạn không nhòm vào\n"
-    .string "đây à?$"
+    .string "…Lúc nãy có phải bạn\n"
+    .string "nhìn trộm vào đây không?$"
 
 CeladonCity_Gym_Text_TinaDefeat::
     .string "Bạn làm tôi sáng mắt ra!$"
 
 CeladonCity_Gym_Text_TinaPostBattle::
-    .string "À, bạn đang ngắm ERIKA…\n"
-    .string "Bạn đâu có ngắm tôi…$"
+    .string "À, hóa ra bạn ngắm ERIKA…\n"
+    .string "Chứ đâu phải ngắm tôi…$"
 
 CeladonCity_Gym_Text_TamiaIntro::
     .string "Nhìn này, nhìn này!\n"
     .string "Xem POKéMON của tôi nè!\p"
-    .string "Tôi thích hệ CỎ.\n"
-    .string "Vì chúng dễ nuôi.$"
+    .string "Tôi thích hệ CỎ lắm.\n"
+    .string "Vì chúng dễ nuôi mà.$"
 
 CeladonCity_Gym_Text_TamiaDefeat::
     .string "Không!$"
 
 CeladonCity_Gym_Text_TamiaPostBattle::
-    .string "Phòng GYM chúng tôi chỉ\n"
-    .string "dùng POKéMON hệ CỎ.\p"
-    .string "Tại sao? Vì chúng tôi còn\n"
+    .string "PHÒNG GYM chúng tôi chỉ\n"
+    .string "dùng POKéMON hệ CỎ thôi.\p"
+    .string "Tại sao à? Vì chúng tôi còn\n"
     .string "dùng chúng để cắm hoa nữa!$"
 
 CeladonCity_Gym_Text_LisaIntro::
@@ -109,20 +110,20 @@ CeladonCity_Gym_Text_LisaDefeat::
     .string "Bạn!$"
 
 CeladonCity_Gym_Text_LisaPostBattle::
-    .string "CHỦ PHÒNG ERIKA tuy trầm,\n"
-    .string "nhưng nổi tiếng ở vùng này.$"
+    .string "THỦ LĨNH ERIKA tuy ít nói,\n"
+    .string "nhưng nổi tiếng khắp vùng này.$"
 
 CeladonCity_Gym_Text_LoriIntro::
     .string "Rất vui được gặp bạn.\n"
-    .string "Tôi mê luyện POKéMON.$"
+    .string "Sở thích của tôi là luyện POKéMON.$"
 
 CeladonCity_Gym_Text_LoriDefeat::
     .string "Ôi!\n"
     .string "Tuyệt vời!$"
 
 CeladonCity_Gym_Text_LoriPostBattle::
-    .string "Tôi sắp có buổi xem mặt.\n"
-    .string "Tôi phải học cách lịch sự,\l"
+    .string "Tôi sắp đi xem mặt rồi.\n"
+    .string "Tôi phải học cách cư xử lịch sự,\l"
     .string "nhất là khi phải thi đấu.$"
 
 CeladonCity_Gym_Text_MaryIntro::
@@ -141,12 +142,12 @@ CeladonCity_Gym_Text_MaryPostBattle::
 
 CeladonCity_Gym_Text_GymStatue::
     .string "PHÒNG GYM CÉLADOPOLE\n"
-    .string "CHỦ PHÒNG: ERIKA\p"
+    .string "THỦ LĨNH: ERIKA\p"
     .string "NGƯỜI THẮNG CUỘC:\n"
     .string "{RIVAL}$"
 
 CeladonCity_Gym_Text_GymStatuePlayerWon::
     .string "PHÒNG GYM CÉLADOPOLE\n"
-    .string "CHỦ PHÒNG: ERIKA\p"
+    .string "THỦ LĨNH: ERIKA\p"
     .string "NGƯỜI THẮNG CUỘC:\n"
     .string "{RIVAL}, {PLAYER}$"

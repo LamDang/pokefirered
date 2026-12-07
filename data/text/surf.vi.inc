@@ -1,6 +1,6 @@
 Text_WantToSurf::
 	.string "Mặt nước xanh thẫm…\n"
-	.string "Dùng SÓNG chứ?$"
+	.string "Bạn có muốn dùng SÓNG không?$"
 
 Text_UsedSurf::
 	.string "{STR_VAR_1} đã dùng SÓNG!$"

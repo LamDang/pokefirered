@@ -1,5 +1,5 @@
 DiglettsCave_SouthEntrance_Text_DiglettDugThisTunnel::
     .string "Ồ, thật là bất ngờ!\n"
-    .string "TAUPIQUEUR đào hầm này đó!\p"
+    .string "Chính TAUPIQUEUR đào hầm dài này!\p"
     .string "Nghe nói nó dẫn thẳng tới\n"
-    .string "JADIELLE đó.$"
+    .string "JADIELLE đấy.$"

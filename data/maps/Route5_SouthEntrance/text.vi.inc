@@ -8,7 +8,7 @@ Route5_SouthEntrance_Text_ThatTeaLooksTasty::
     .string "Trông ngon ghê…$"
 
 Route5_SouthEntrance_Text_ThanksIllShareTeaWithGuards::
-    .string "Hả? Tôi uống được à?\n"
+    .string "Hả? Tôi uống được sao?\n"
     .string "Chà, cảm ơn nhé!\l"
     .string "… …\l"
     .string "Ực, ực…\l"

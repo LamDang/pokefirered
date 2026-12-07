@@ -1,13 +1,13 @@
 PewterCity_Museum_1F_Text_Its50YForChildsTicket::
     .string "Vâng, vâng.\n"
     .string "Vé trẻ em là ¥50.\p"
-    .string "Cháu muốn vào xem không?$"
+    .string "Cháu có muốn vào xem không?$"
 
 PewterCity_Museum_1F_Text_ComeAgain::
     .string "Hẹn gặp lại!$"
 
 PewterCity_Museum_1F_Text_Right50YThankYou::
-    .string "Được, ¥50!\n"
+    .string "Vậy là ¥50 nhé!\n"
     .string "Cảm ơn cháu!$"
 
 PewterCity_Museum_1F_Text_DontHaveEnoughMoney::
@@ -17,22 +17,23 @@ PewterCity_Museum_1F_Text_PleaseEnjoyYourself::
     .string "Chúc cháu xem vui vẻ.$"
 
 PewterCity_Museum_1F_Text_DoYouKnowWhatAmberIs::
-    .string "Cấm lẻn vào lối sau nhé!\n"
-    .string "Thử cũng được, mà không.\p"
-    .string "Ồ, thôi kệ vậy!\n"
-    .string "Cháu biết HỔ PHÁCH là gì?$"
+    .string "Không được lẻn vào lối sau!\n"
+    .string "Khôn đấy nhóc, nhưng không được.\p"
+    .string "Ôi, thôi kệ!\n"
+    .string "Cháu có biết HỔ PHÁCH là gì không?$"
 
 PewterCity_Museum_1F_Text_AmberContainsGeneticMatter::
     .string "HỔ PHÁCH chứa vật chất\n"
     .string "di truyền của POKéMON xưa.\p"
-    .string "Đâu đó có PHÒNG LAB đang cố\n"
-    .string "hồi sinh POKéMON từ nó.$"
+    .string "Ở đâu đó có một PHÒNG THÍ\n"
+    .string "NGHIỆM đang cố hồi sinh\l"
+    .string "POKéMON từ HỔ PHÁCH.$"
 
 PewterCity_Museum_1F_Text_AmberIsFossilizedSap::
     .string "HỔ PHÁCH thật ra là nhựa,\n"
     .string "thứ dịch dẻo rỉ ra từ cây.\p"
-    .string "Nhựa cổ xưa hóa thạch theo\n"
-    .string "thời gian, cứng như đá.$"
+    .string "Nhựa cây cổ xưa hóa thạch dần\n"
+    .string "thành HỔ PHÁCH cứng như đá.$"
 
 @ Unused
 PewterCity_Museum_1F_Text_PleaseGoAround::
@@ -55,24 +56,24 @@ PewterCity_Museum_1F_Text_WantYouToGetAmberExamined::
     .string "Nhưng đồng nghiệp cứ phớt\n"
     .string "lờ điều tôi nói.\p"
     .string "Nên tôi có việc muốn nhờ!\p"
-    .string "Tôi muốn cháu mang nó đi\n"
-    .string "kiểm tra tại POKéMON LAB\l"
-    .string "nào đó.$"
+    .string "Cháu hãy mang nó đến PHÒNG\n"
+    .string "THÍ NGHIỆM POKéMON nào đó\l"
+    .string "để kiểm tra giúp tôi.$"
 
 PewterCity_Museum_1F_Text_ReceivedOldAmberFromMan::
-    .string "{PLAYER} nhận được OLD AMBER\n"
+    .string "{PLAYER} nhận được HỔ PHÁCH CỔ\n"
     .string "từ người đàn ông.$"
 
 PewterCity_Museum_1F_Text_GetOldAmberChecked::
     .string "Suỵt!\n"
-    .string "Đem OLD AMBER đi kiểm tra!$"
+    .string "Đem HỔ PHÁCH CỔ đi kiểm tra nhé!$"
 
 PewterCity_Museum_1F_Text_DontHaveSpaceForThis::
-    .string "Cháu không còn chỗ chứa nó.$"
+    .string "Cháu hết chỗ chứa cái này rồi.$"
 
 PewterCity_Museum_1F_Text_WeHaveTwoFossilsOnExhibit::
     .string "Chúng tôi trưng bày hai hóa\n"
-    .string "thạch POKéMON tiền sử quý.$"
+    .string "thạch POKéMON tiền sử quý hiếm.$"
 
 PewterCity_Museum_1F_Text_BeautifulPieceOfAmber::
     .string "Một khối HỔ PHÁCH tuyệt đẹp\n"
@@ -80,8 +81,8 @@ PewterCity_Museum_1F_Text_BeautifulPieceOfAmber::
 
 PewterCity_Museum_1F_Text_AerodactylFossil::
     .string "Hóa thạch PTÉRA\n"
-    .string "POKéMON nguyên thủy, quý.$"
+    .string "POKéMON cổ đại quý hiếm.$"
 
 PewterCity_Museum_1F_Text_KabutopsFossil::
     .string "Hóa thạch KABUTOPS\n"
-    .string "POKéMON nguyên thủy, quý.$"
+    .string "POKéMON cổ đại quý hiếm.$"

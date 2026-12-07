@@ -2,27 +2,27 @@
 
 DayCare_Text_ImDaycareManSpeakToMyWife::
 	.string "Tôi là ÔNG GIỮ TRẺ POKéMON.\p"
-	.string "Tôi chăm POKéMON quý giá\n"
-	.string "của HUẤN LUYỆN VIÊN.\p"
-	.string "Muốn tôi nuôi POKéMON thì\n"
-	.string "hãy nói với vợ tôi nhé.$"
+	.string "Tôi giúp chăm sóc những POKéMON\n"
+	.string "quý giá của các huấn luyện viên.\p"
+	.string "Nếu muốn tôi nuôi POKéMON giúp,\n"
+	.string "cứ nói với bà nhà tôi nhé.$"
 
 DayCare_Text_DoYouWantEgg::
-	.string "À, là cậu đây mà!\p"
-	.string "Tôi nuôi POKéMON cậu gửi,\n"
-	.string "ôi, bất ngờ làm sao!\p"
+	.string "À, cậu đây rồi!\p"
+	.string "Bọn tôi đang nuôi POKéMON của cậu\n"
+	.string "thì, trời đất ơi, bất ngờ chưa!\p"
 	.string "POKéMON của cậu có một quả\n"
 	.string "TRỨNG đấy!\p"
-	.string "Bọn tôi chẳng rõ nó từ đâu,\n"
-	.string "mà POKéMON của cậu có nó.\p"
-	.string "Cậu muốn lấy nó chứ, hả?$"
+	.string "Bọn tôi chẳng rõ nó từ đâu ra,\n"
+	.string "nhưng POKéMON của cậu có nó thật.\p"
+	.string "Cậu muốn nhận nó chứ hả?$"
 
 DayCare_Text_YourMonIsDoingFine::
-	.string "À, là cậu! Mừng gặp cậu.\n"
-	.string "{STR_VAR_1} của cậu vẫn khỏe.$"
+	.string "À, cậu đấy à! Gặp cậu vui quá.\n"
+	.string "{STR_VAR_1} của cậu vẫn khỏe lắm.$"
 
 DayCare_Text_IllKeepIt::
-	.string "Vậy thì, tôi sẽ giữ nó.\n"
+	.string "Vậy thì tôi giữ nó nhé.\n"
 	.string "Cảm ơn cậu!$"
 
 DayCare_Text_YouHaveNoRoomForIt::
@@ -41,17 +41,17 @@ DayCare_Text_SeeWifeIfYouWantToPickUpMon::
 	.string "hãy nói với bà ấy nhé.$"
 
 DayCare_Text_YourMonsAreDoingFine::
-	.string "À, là cậu! {STR_VAR_1} và\n"
-	.string "{STR_VAR_2} của cậu đều khỏe.$"
+	.string "À, cậu đấy à! {STR_VAR_1} và\n"
+	.string "{STR_VAR_2} của cậu đều khỏe lắm.$"
 
 DayCare_Text_IWillKeepDoYouWantIt::
-	.string "Tôi sẽ thật sự giữ nó đấy.\n"
-	.string "Cậu muốn lấy chứ, hả?$"
+	.string "Tôi giữ nó thật đấy nhé.\n"
+	.string "Cậu muốn nhận mà, phải không?$"
 
 DayCare_Text_WouldYouLikeUsToRaiseMon::
 	.string "Tôi là BÀ GIỮ TRẺ POKéMON.\p"
-	.string "Tôi nuôi POKéMON hộ cậu.\p"
-	.string "Cậu muốn nuôi một con chứ?$"
+	.string "Bọn tôi có thể nuôi POKéMON hộ cậu.\p"
+	.string "Cậu có muốn gửi một con không?$"
 
 DayCare_Text_WhichMonShouldWeRaise::
 	.string "Cậu muốn bọn tôi nuôi\n"
@@ -63,16 +63,16 @@ DayCare_Text_WellRaiseYourMon::
 	.string "Hãy quay lại đón sau nhé.$"
 
 DayCare_Text_WeCanRaiseOneMore::
-	.string "Bọn tôi nuôi được hai con.\p"
-	.string "Cậu muốn bọn tôi nuôi thêm\n"
+	.string "Bọn tôi nuôi được hai con POKéMON.\p"
+	.string "Cậu muốn gửi thêm\n"
 	.string "một con nữa không?$"
 
 DayCare_Text_HusbandWasLookingForYou::
 	.string "Chồng tôi đang tìm cậu đấy.$"
 
 DayCare_Text_FineThenComeAgain::
-	.string "Ồ, được thôi vậy.\n"
-	.string "Hãy quay lại nhé.$"
+	.string "Ồ, thế thì thôi vậy.\n"
+	.string "Lần sau lại ghé nhé.$"
 
 DayCare_Text_NotEnoughMoney::
 	.string "Cậu không có đủ tiền…$"
@@ -82,14 +82,14 @@ DayCare_Text_TakeOtherOneBackToo::
 	.string "về luôn không?$"
 
 DayCare_Text_ComeAgain::
-	.string "Được thôi.\n"
-	.string "Hãy quay lại nhé.$"
+	.string "Vậy thôi.\n"
+	.string "Lần sau lại ghé nhé.$"
 
 DayCare_Text_GoodToSeeYou::
-	.string "À, là cậu!\n"
-	.string "Vui được gặp cậu.\p"
-	.string "POKéMON của cậu chỉ có khỏe\n"
-	.string "lên thôi!$"
+	.string "À, cậu đấy à!\n"
+	.string "Gặp cậu vui quá.\p"
+	.string "POKéMON của cậu chắc chắn\n"
+	.string "đang khỏe re!$"
 
 DayCare_Text_YourMonHasGrownXLevels::
 	.string "{STR_VAR_1} của cậu đã lên\n"
@@ -104,7 +104,7 @@ DayCare_Text_TakeBackWhichMon::
 
 DayCare_Text_ItWillCostX::
 	.string "Nếu muốn đón {STR_VAR_1} về,\n"
-	.string "cậu sẽ tốn ¥{STR_VAR_2}.$"
+	.string "thì phí là ¥{STR_VAR_2}.$"
 
 DayCare_Text_HeresYourMon::
 	.string "Tuyệt!\n"
@@ -120,7 +120,7 @@ DayCare_Text_YouHaveJustOneMon::
 	.string "Hãy quay lại lúc khác nhé.$"
 
 DayCare_Text_TakeYourMonBack::
-	.string "Cậu muốn đón POKéMON về?$"
+	.string "Cậu muốn đón POKéMON về không?$"
 
 DayCare_Text_WhatWillYouBattleWith::
 	.string "Nếu để con POKéMON đó lại,\n"

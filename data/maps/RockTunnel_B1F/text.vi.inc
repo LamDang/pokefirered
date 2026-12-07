@@ -13,14 +13,14 @@ RockTunnel_B1F_Text_SofiaPostBattle::
 
 RockTunnel_B1F_Text_DudleyIntro::
     .string "Hahaha!\n"
-    .string "Cậu hạ nổi sức mạnh tôi à?$"
+    .string "Cậu địch nổi sức mạnh tôi không?$"
 
 RockTunnel_B1F_Text_DudleyDefeat::
     .string "Ối!\n"
-    .string "Bị lấn lướt rồi!$"
+    .string "Thua cả về cơ bắp!$"
 
 RockTunnel_B1F_Text_DudleyPostBattle::
-    .string "Tôi chọn sức mạnh vì lười\n"
+    .string "Tôi chuộng sức mạnh vì ghét\n"
     .string "phải suy nghĩ.$"
 
 RockTunnel_B1F_Text_CooperIntro::
@@ -28,7 +28,7 @@ RockTunnel_B1F_Text_CooperIntro::
     .string "Tôi cũng muốn có một cái.$"
 
 RockTunnel_B1F_Text_CooperDefeat::
-    .string "Trời ơi!\n"
+    .string "Chậc!\n"
     .string "Tôi ghen tị quá đi!$"
 
 RockTunnel_B1F_Text_CooperPostBattle::
@@ -61,7 +61,7 @@ RockTunnel_B1F_Text_AllenPostBattle::
 
 RockTunnel_B1F_Text_MarthaIntro::
     .string "Tôi ít khi đến đây, nhưng\n"
-    .string "sẽ đấu với cậu.$"
+    .string "tôi sẽ đấu với cậu.$"
 
 RockTunnel_B1F_Text_MarthaDefeat::
     .string "Ồ!\n"
@@ -75,11 +75,11 @@ RockTunnel_B1F_Text_EricIntro::
     .string "Cứ ra đòn mạnh nhất đi!$"
 
 RockTunnel_B1F_Text_EricDefeat::
-    .string "Bắn hết rồi!$"
+    .string "Hết đạn rồi!$"
 
 RockTunnel_B1F_Text_EricPostBattle::
     .string "Tôi sẽ rèn POKéMON để hạ\n"
-    .string "lũ của cậu, nhóc à.$"
+    .string "POKéMON của cậu, nhóc à.$"
 
 RockTunnel_B1F_Text_WinstonIntro::
     .string "Lúc ở nhà tôi hay vẽ tranh\n"
@@ -90,5 +90,5 @@ RockTunnel_B1F_Text_WinstonDefeat::
     .string "Tôi kiệt sức rồi…$"
 
 RockTunnel_B1F_Text_WinstonPostBattle::
-    .string "Họa sĩ chứ đâu phải lính.\n"
-    .string "Tôi sẽ về nhà để vẽ.$"
+    .string "Tôi là họa sĩ, đâu phải đấu sĩ.\n"
+    .string "Tôi về nhà vẽ tiếp đây.$"

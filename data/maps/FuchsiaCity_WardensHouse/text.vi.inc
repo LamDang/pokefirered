@@ -1,5 +1,5 @@
 FuchsiaCity_WardensHouse_Text_HifFuffHefifoo::
-    .string "NGƯỜI GÁC: Hì fùf hêfìfu!\p"
+    .string "QUẢN LÝ: Hì fùf hêfìfu!\p"
     .string "Ha lof ha fif i hafahi ho.\n"
     .string "Hêf hi fwi!$"
 
@@ -13,13 +13,13 @@ FuchsiaCity_WardensHouse_Text_HeOhayHeHaHoo::
 
 FuchsiaCity_WardensHouse_Text_GaveGoldTeethToWarden::
     .string "{PLAYER} đã đưa RĂNG VÀNG\n"
-    .string "cho NGƯỜI GÁC.$"
+    .string "cho ông QUẢN LÝ.$"
 
 FuchsiaCity_WardensHouse_Text_WardenPoppedInHisTeeth::
-    .string "NGƯỜI GÁC đã lắp răng vào!$"
+    .string "Ông QUẢN LÝ đã lắp răng vào!$"
 
 FuchsiaCity_WardensHouse_Text_ThanksSonGiveYouSomething::
-    .string "NGƯỜI GÁC: Cảm ơn cậu bé!\n"
+    .string "QUẢN LÝ: Cảm ơn cậu bé!\n"
     .string "Cháu đúng là vị cứu tinh!\p"
     .string "Không ai hiểu nổi một chữ\n"
     .string "ta nói, không một ai cả!\p"
@@ -29,7 +29,7 @@ FuchsiaCity_WardensHouse_Text_ThanksSonGiveYouSomething::
     .string "vì đã giúp ta nhé.$"
 
 FuchsiaCity_WardensHouse_Text_ThanksLassieGiveYouSomething::
-    .string "NGƯỜI GÁC: Cảm ơn cô bé!\n"
+    .string "QUẢN LÝ: Cảm ơn cô bé!\n"
     .string "Cháu đúng là vị cứu tinh!\p"
     .string "Không ai hiểu nổi một chữ\n"
     .string "ta nói, không một ai cả!\p"
@@ -40,10 +40,10 @@ FuchsiaCity_WardensHouse_Text_ThanksLassieGiveYouSomething::
 
 FuchsiaCity_WardensHouse_Text_ReceivedHM04FromWarden::
     .string "{PLAYER} đã nhận HM04\n"
-    .string "từ NGƯỜI GÁC.$"
+    .string "từ ông QUẢN LÝ.$"
 
 FuchsiaCity_WardensHouse_Text_ExplainStrength::
-    .string "NGƯỜI GÁC: Trong HM04 có\n"
+    .string "QUẢN LÝ: Trong HM04 có\n"
     .string "chiêu SỨC LỰC.\p"
     .string "Nó cho POKéMON đẩy tảng đá\n"
     .string "khi cháu ở ngoài trận đấu.\p"
@@ -52,13 +52,13 @@ FuchsiaCity_WardensHouse_Text_ExplainStrength::
 
 @ Unused
 FuchsiaCity_WardensHouse_Text_YouHaveTooMuchStuff::
-    .string "なんや　にもつ\n"
-    .string "いっぱいやんけ！$"
+    .string "Ơ kìa, đồ đạc của cháu\n"
+    .string "đầy ắp rồi kìa!$"
 
 FuchsiaCity_WardensHouse_Text_MonPhotosFossilsOnDisplay::
     .string "Ảnh POKéMON và hóa thạch\n"
-    .string "trưng bày.$"
+    .string "được trưng bày ở đây.$"
 
 FuchsiaCity_WardensHouse_Text_OldMonMerchandiseOnDisplay::
-    .string "Hàng POKéMON cũ được\n"
-    .string "trưng bày.$"
+    .string "Đồ lưu niệm POKéMON cũ\n"
+    .string "được trưng bày ở đây.$"

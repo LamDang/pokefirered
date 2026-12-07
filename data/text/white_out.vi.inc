@@ -1,49 +1,49 @@
 Text_FirstShouldRestoreMonsHealth::
 	.string "Trước tiên, hãy hồi phục\n"
-	.string "POKéMON đầy đủ sức khỏe.$"
+	.string "cho POKéMON khỏe hẳn đã.$"
 
 Text_MonsHealedShouldBuyPotions::
 	.string "POKéMON của bạn đã được\n"
 	.string "hồi phục hoàn toàn.\p"
-	.string "Khi POKéMON hết MÁU,\n"
-	.string "hãy đến gặp chúng tôi nhé.\p"
+	.string "Khi sức lực của POKéMON, tức MÁU,\n"
+	.string "bị giảm, hãy đến gặp chúng tôi.\p"
 	.string "Nếu định đi xa ngoài đồng,\n"
-	.string "bạn nên mua vài POTION\l"
+	.string "bạn nên mua sẵn vài POTION\l"
 	.string "ở CỬA HÀNG POKéMON.\p"
-	.string "Chúc bạn xuất sắc nhé!$"
+	.string "Chúc bạn luôn thành công!$"
 
 Text_MonsHealed::
 	.string "POKéMON của bạn đã được\n"
 	.string "hồi phục hoàn toàn.\p"
-	.string "Chúc bạn xuất sắc nhé!$"
+	.string "Chúc bạn luôn thành công!$"
 
 Text_HadQuiteAnExperienceTakeRest::
 	.string "MẸ: {PLAYER}!\n"
 	.string "Mừng con về nhà.\p"
-	.string "Nghe nói con đã trải qua\n"
-	.string "một chuyến phiêu lưu hay.\p"
-	.string "Có lẽ con nên nghỉ ngơi\n"
-	.string "một chút.$"
+	.string "Nghe chừng con vừa trải qua\n"
+	.string "chuyện gì vất vả lắm nhỉ.\p"
+	.string "Con nghỉ ngơi một chút\n"
+	.string "đi nhé.$"
 
 Text_MomExplainHPGetPotions::
 	.string "MẸ: Ôi, tốt quá! Con và\n"
 	.string "POKéMON trông tuyệt lắm.\p"
-	.string "Mẹ vừa nghe từ PROF. CHEN.\p"
-	.string "Ông nói sức lực của POKéMON\n"
+	.string "Mẹ vừa nói chuyện với GS. CHEN.\p"
+	.string "Ông bảo sức lực của POKéMON\n"
 	.string "được đo bằng MÁU.\p"
-	.string "Nếu POKéMON mất hết MÁU,\n"
+	.string "Nếu POKéMON bị mất MÁU,\n"
 	.string "con có thể hồi phục chúng ở\l"
-	.string "bất kỳ TRUNG TÂM POKéMON.\p"
+	.string "bất kỳ TRUNG TÂM POKéMON nào.\p"
 	.string "Nếu đi xa, huấn luyện viên\n"
 	.string "thông minh luôn dự trữ sẵn\l"
 	.string "POTION ở CỬA HÀNG POKéMON.\p"
-	.string "Hãy làm mẹ tự hào, con yêu!\p"
-	.string "Giữ gìn sức khỏe nhé!$"
+	.string "Cố lên cho mẹ tự hào nhé, con yêu!\p"
+	.string "Đi cẩn thận nhé!$"
 
 Text_WhitedOutLostMoney::
 	.string "{PLAYER} không còn POKéMON\n"
 	.string "nào dùng được!\p"
-	.string "{PLAYER} hoảng loạn và mất ¥{STR_VAR_1}…\p"
+	.string "{PLAYER} hoảng hốt đánh rơi ¥{STR_VAR_1}…\p"
 	.string "… … … …\p"
 	.string "{PLAYER} đã ngất xỉu!$"
 

@@ -5,5 +5,5 @@ FiveIsland_PokemonCenter_1F_Text_OnMyWayToPrepareMeal::
 FiveIsland_PokemonCenter_1F_Text_YoureOnQuestToCatchEveryMon::
     .string "Cậu đang muốn bắt hết\n"
     .string "mọi loài POKéMON sao?\p"
-    .string "…Thật phi thường. Báo tôi\n"
-    .string "nếu bắt được con mạnh nhé!$"
+    .string "…Thật phi thường. Nếu bắt được\n"
+    .string "con nào mạnh thì kể tôi nghe nhé!$"

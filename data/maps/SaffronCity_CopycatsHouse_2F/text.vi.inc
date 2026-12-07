@@ -4,34 +4,34 @@ SaffronCity_CopycatsHouse_2F_Text_MimickingFavoriteHobbyMale::
     .string "{PLAYER}: Ơ, không, tớ hỏi cậu mà.\p"
     .string "{PLAYER}: Hả?\n"
     .string "Cậu kỳ quá đi!\p"
-    .string "BẮT CHƯỚC: Hử? Thôi đi?\n"
-    .string "Mà đó là sở thích của tớ!$"
+    .string "COPIEUSE: Hử? Đừng nhại nữa?\n"
+    .string "Nhưng đó là sở thích của tớ mà!$"
 
 SaffronCity_CopycatsHouse_2F_Text_MimickingFavoriteHobbyFemale::
     .string "{PLAYER}: Chào.\n"
-    .string "Chắc cậu thích POKéMON.\p"
+    .string "Cậu thích POKéMON lắm nhỉ.\p"
     .string "{PLAYER}: Không, không phải tớ.\n"
     .string "Tớ hỏi cậu mà.\p"
     .string "{PLAYER}: Sao cơ?\n"
     .string "Cậu kỳ thật đấy!\l"
     .string " \l"
-    .string "BẮT CHƯỚC: Hử? Thôi đi?\l"
-    .string "Mà đó là sở thích của tớ!$"
+    .string "COPIEUSE: Hử? Đừng nhại nữa?\l"
+    .string "Nhưng đó là sở thích của tớ mà!$"
 
 Text_MimicTeach::
-    .string "Ồ tuyệt vời!\n"
-    .string "Một POKé DOLL!\p"
+    .string "Ôi chao!\n"
+    .string "BÚP BÊ POKé này!\p"
     .string "Cho tớ á?\n"
     .string "Cảm ơn nhé!\p"
-    .string "Cậu biết gì không?\n"
-    .string "Tớ dạy chiêu BẮT CHƯỚC.$"
+    .string "Cậu biết không? Tớ có thể\n"
+    .string "dạy chiêu BẮT CHƯỚC đấy.$"
 
 Text_MimicDeclined::
-    .string "Cậu chê chiêu BẮT CHƯỚC à?$"
+    .string "Cậu không thích BẮT CHƯỚC à?$"
 
 Text_MimicWhichMon::
-    .string "Tớ rất thích BẮT CHƯỚC!\n"
-    .string "Ai sẽ học chiêu đó nào?$"
+    .string "Tớ mê BẮT CHƯỚC lắm!\n"
+    .string "Ai sẽ học chiêu này nào?$"
 
 Text_MimicTaughtMale::
     .string "{PLAYER}: Chào!\n"
@@ -39,16 +39,16 @@ Text_MimicTaughtMale::
     .string "{PLAYER}: Sao cơ?\p"
     .string "{PLAYER}: Nhại mọi động tác của tớ\n"
     .string "vui đến vậy à?\p"
-    .string "BẮT CHƯỚC: Chuẩn luôn!\n"
+    .string "COPIEUSE: Chuẩn luôn!\n"
     .string "Vui muốn xỉu!$"
 
 Text_MimicTaughtFemale::
     .string "{PLAYER}: Chào!\n"
-    .string "Cảm ơn điều cậu đã làm nhé.\p"
+    .string "Cảm ơn cậu đã giúp bọn tớ.\p"
     .string "{PLAYER}: Sao cơ?\p"
     .string "{PLAYER}: Bắt chước lời nói và hành\n"
     .string "động của tớ vui đến vậy à?\p"
-    .string "BẮT CHƯỚC: Chuẩn luôn!\n"
+    .string "COPIEUSE: Chuẩn luôn!\n"
     .string "Vui muốn xỉu!$"
 
 SaffronCity_CopycatsHouse_2F_Text_TooMuchInBag::
@@ -80,16 +80,16 @@ SaffronCity_CopycatsHouse_2F_Text_MimickingFavoriteHobbyFemaleJP::
 
 SaffronCity_CopycatsHouse_2F_Text_Doduo::
     .string "DODUO: Giiih!\p"
-    .string "GƯƠNG ĐẸP ƠI NHÌN TỚ ĐI,\n"
-    .string "TỚ ĐẸP ĐẾN NHƯỜNG NÀO?$"
+    .string "GƯƠNG ƠI GƯƠNG HỠI NHÌN TA,\n"
+    .string "XEM TA XINH ĐẸP NHƯ HOA THẾ NÀO?$"
 
 SaffronCity_CopycatsHouse_2F_Text_RareMonOnlyDoll::
     .string "Đây là POKéMON hiếm!\n"
     .string "Hả? Chỉ là búp bê thôi mà!$"
 
 SaffronCity_CopycatsHouse_2F_Text_MarioWearingABucket::
-    .string "Một game MARIO đội cái xô\n"
-    .string "trên đầu!$"
+    .string "Trò chơi có MARIO đội\n"
+    .string "cái xô trên đầu!$"
 
 SaffronCity_CopycatsHouse_2F_Text_MySecrets::
     .string "…\p"

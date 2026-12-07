@@ -8,9 +8,9 @@ VermilionCity_House2_Text_ThatsTooBad::
 	.string "Tiếc thật.$"
 
 VermilionCity_House2_Text_ThisIsNoMon::
-	.string "…Đây không phải {STR_VAR_1}.\p"
-	.string "Nếu có một con, hãy đổi\n"
-	.string "cho tớ nhé!$"
+    .string "…Đây không phải {STR_VAR_1}.\p"
+    .string "Nếu có được một con thì\n"
+    .string "đổi cho tớ nhé!$"
 
 VermilionCity_House2_Text_ThankYou::
 	.string "Cảm ơn cậu!$"

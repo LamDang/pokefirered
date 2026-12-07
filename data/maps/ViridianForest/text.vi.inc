@@ -1,6 +1,6 @@
 ViridianForest_Text_FriendsItchingToBattle::
     .string "Tôi với lũ bạn tới đây\n"
-    .string "để bắt POKéMON CÔN TRÙNG!\p"
+    .string "để bắt POKéMON hệ SÂU!\p"
     .string "Ai cũng nóng lòng muốn lao\n"
     .string "vào vài trận POKéMON đấy!$"
 
@@ -10,16 +10,17 @@ ViridianForest_Text_RickIntro::
     .string "Đấu một trận đi!$"
 
 ViridianForest_Text_RickDefeat::
-    .string "Không!\nCHENIPAN không trụ nổi!$"
+    .string "Không!\n"
+    .string "CHENIPAN không trụ nổi!$"
 
 ViridianForest_Text_RickPostBattle::
-    .string "Suỵt! Dọa lũ bọ chạy mất.\n"
+    .string "Suỵt! Lũ bọ chạy mất bây giờ.\n"
     .string "Để lần khác nhé?$"
 
 ViridianForest_Text_DougIntro::
     .string "Ê!\n"
-    .string "Bạn không được lười nếu là\l"
-    .string "HUẤN LUYỆN VIÊN POKéMON!$"
+    .string "Đã là huấn luyện viên\l"
+    .string "POKéMON thì cấm bỏ chạy!$"
 
 ViridianForest_Text_DougDefeat::
     .string "Hả?\n"
@@ -55,14 +56,15 @@ ViridianForest_Text_AnthonyPostBattle::
     .string "Mất bớt tiền tiêu vặt rồi…$"
 
 ViridianForest_Text_CharlieIntro::
-    .string "Bạn biết POKéMON tiến hóa\nchứ?$"
+    .string "Bạn biết POKéMON tiến hóa\n"
+    .string "được chứ?$"
 
 ViridianForest_Text_CharlieDefeat::
     .string "Ôi!\n"
     .string "Tôi thua rồi!$"
 
 ViridianForest_Text_CharliePostBattle::
-    .string "POKéMON CÔN TRÙNG tiến hóa\n"
+    .string "POKéMON hệ SÂU tiến hóa\n"
     .string "rất nhanh. Chúng vui lắm!$"
 
 ViridianForest_Text_RanOutOfPokeBalls::
@@ -73,17 +75,17 @@ ViridianForest_Text_RanOutOfPokeBalls::
 
 ViridianForest_Text_AvoidGrassyAreasWhenWeak::
     .string "MẸO HUẤN LUYỆN VIÊN\p"
-    .string "Nếu POKéMON của bạn yếu và\n"
-    .string "muốn né đấu, hãy tránh xa\l"
-    .string "các vùng cỏ rậm!$"
+    .string "Nếu POKéMON của bạn còn yếu\n"
+    .string "và bạn muốn tránh giao đấu,\l"
+    .string "hãy tránh xa các bãi cỏ!$"
 
 ViridianForest_Text_UseAntidoteForPoison::
-    .string "Bị độc thì dùng THUỐC GIẢI!\n"
+    .string "Bị độc thì dùng GIẢI ĐỘC!\n"
     .string "Mua tại CỬA HÀNG POKéMON!$"
 
 ViridianForest_Text_ContactOakViaPCToRatePokedex::
     .string "MẸO HUẤN LUYỆN VIÊN\p"
-    .string "Liên hệ PROF. CHEN qua PC\n"
+    .string "Liên hệ GS. CHEN qua PC\n"
     .string "để được đánh giá POKéDEX!$"
 
 ViridianForest_Text_CantCatchOwnedMons::
@@ -91,13 +93,14 @@ ViridianForest_Text_CantCatchOwnedMons::
     .string "Bạn không thể bắt POKéMON\n"
     .string "thuộc về người khác.\p"
     .string "Chỉ ném POKéBALL vào\n"
-    .string "POKéMON hoang dã để bắt!$"
+    .string "POKéMON hoang dã thôi nhé!$"
 
 ViridianForest_Text_WeakenMonsBeforeCapture::
     .string "MẸO HUẤN LUYỆN VIÊN\p"
     .string "Làm POKéMON yếu đi rồi\n"
     .string "hẵng ra tay bắt!\p"
-    .string "Còn khỏe, chúng có thể trốn!$"
+    .string "Khi còn khỏe, chúng có thể\n"
+    .string "thoát mất!$"
 
 ViridianForest_Text_LeavingViridianForest::
     .string "RỜI FORÊT DE JADE\n"

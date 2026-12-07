@@ -1,19 +1,19 @@
 SaffronCity_PokemonCenter_1F_Text_GrowthRatesDifferBySpecies::
-    .string "Tốc độ lớn lên của POKéMON\n"
+    .string "Tốc độ phát triển của POKéMON\n"
     .string "khác nhau tùy theo loài.$"
 
 SaffronCity_PokemonCenter_1F_Text_SilphCoVictimOfFame::
-    .string "SILPH SARL ai cũng biết.\p"
-    .string "Nhưng danh tiếng hại nó -\n"
-    .string "nó thu hút TEAM ROCKET.$"
+    .string "SYLPHE SARL thì ai cũng biết.\p"
+    .string "Nhưng chính danh tiếng ấy lại\n"
+    .string "rước TEAM ROCKET tới.$"
 
 SaffronCity_PokemonCenter_1F_Text_GreatIfEliteFourCameBeatRockets::
     .string "Haizzz…\n"
-    .string "Sẽ tuyệt biết bao nhỉ?\p"
-    .string "Nếu ELITE FOUR đến và\n"
-    .string "đập tan TEAM ROCKET?$"
+    .string "Thế thì tuyệt biết bao nhỉ?\p"
+    .string "Nếu TỨ THIÊN VƯƠNG tới đây\n"
+    .string "đập tan TEAM ROCKET ấy?$"
 
 SaffronCity_PokemonCenter_1F_Text_TeamRocketTookOff::
-    .string "TEAM ROCKET đã rút lui rồi!\n"
-    .string "Ta ra ngoài an toàn rồi!\l"
-    .string "Thật tuyệt!$"
+    .string "TEAM ROCKET rút lui rồi!\n"
+    .string "Lại ra ngoài an toàn được rồi!\l"
+    .string "Tuyệt quá!$"

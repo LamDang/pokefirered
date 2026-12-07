@@ -1,7 +1,7 @@
 FuchsiaCity_House1_Text_WardenIsOldHasFalseTeeth::
-    .string "QUẢN LÝ PARC SAFARI đã già,\n"
-    .string "mà vẫn rất năng động.\p"
-    .string "Mỗi tội ông toàn răng giả.$"
+    .string "QUẢN LÝ PARC SAFARI đã già\n"
+    .string "nhưng vẫn rất năng nổ.\p"
+    .string "Mỗi tội ông ấy toàn răng giả.$"
 
 FuchsiaCity_House1_Text_BillIsMyGrandson::
     .string "Hửm?\n"

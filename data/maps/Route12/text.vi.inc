@@ -12,14 +12,14 @@ Text_SnorlaxReturnedToMountains::
     .string "Rồi quay trở về núi.$"
 
 Text_WantToUsePokeFlute::
-    .string "Dùng POKé FLÛTE chứ?$"
+    .string "Dùng SÁO POKé không?$"
 
 Text_PlayedPokeFlute::
-    .string "{PLAYER} đã thổi POKé FLÛTE.$"
+    .string "{PLAYER} đã thổi SÁO POKé.$"
 
 Route12_Text_NedIntro::
-    .string "Tuyệt!\n"
-    .string "Có con cá cắn câu rồi!$"
+    .string "Ồ!\n"
+    .string "Có cá cắn câu rồi!$"
 
 Route12_Text_NedDefeat::
     .string "Chậc!\n"
@@ -41,16 +41,16 @@ Route12_Text_ChipPostBattle::
     .string "câu được POKéMON ngon hơn…$"
 
 Route12_Text_JustinIntro::
-    .string "Tôi đang tìm PIERRE LUNE.\n"
-    .string "Cậu thấy cái nào chưa?$"
+    .string "Tôi đang tìm ĐÁ MẶT TRĂNG.\n"
+    .string "Cậu thấy viên nào chưa?$"
 
 Route12_Text_JustinDefeat::
     .string "Á!$"
 
 Route12_Text_JustinPostBattle::
-    .string "Lẽ ra tôi đã có thể tiến hóa\n"
-    .string "POKéMON bằng PIERRE LUNE.\p"
-    .string "Chắc tôi đã thắng rồi đấy.$"
+    .string "Lẽ ra tôi đã có thể cho POKéMON\n"
+    .string "tiến hóa bằng ĐÁ MẶT TRĂNG.\p"
+    .string "Lúc đó chắc tôi thắng rồi.$"
 
 Route12_Text_LucaIntro::
     .string "Điện là sở trường của tôi.\p"
@@ -61,21 +61,21 @@ Route12_Text_LucaDefeat::
     .string "Rút phích cắm rồi!$"
 
 Route12_Text_LucaPostBattle::
-    .string "Nước dẫn điện, nên cậu nên\n"
-    .string "giật điện POKéMON biển.$"
+    .string "Nước dẫn điện, nên hãy dùng\n"
+    .string "điện mà giật POKéMON biển.$"
 
 Route12_Text_HankIntro::
-    .string "TAY CÂU CỪ đấu với CẬU BÉ\n"
+    .string "TAY CÂU CỪ đấu với NHÓC\n"
     .string "POKéMON!$"
 
 Route12_Text_HankDefeat::
     .string "Lợi hại quá đi!$"
 
 Route12_Text_HankPostBattle::
-    .string "Chắc ta giỏi cái mà mình\n"
-    .string "yêu thích thôi.\p"
-    .string "Cậu thắng tôi ở POKéMON,\n"
-    .string "nhưng câu cá thì thua tôi.$"
+    .string "Chắc là thích cái gì thì\n"
+    .string "sẽ giỏi cái đó.\p"
+    .string "Cậu thắng tôi về POKéMON,\n"
+    .string "nhưng câu cá thì đừng hòng.$"
 
 Route12_Text_ElliotIntro::
     .string "Tôi mê câu cá, thật đấy.\p"
@@ -87,7 +87,7 @@ Route12_Text_ElliotDefeat::
 
 Route12_Text_ElliotPostBattle::
     .string "Không sao đâu.\n"
-    .string "Giờ thua tôi chẳng bận tâm.$"
+    .string "Giờ thua tôi cũng chẳng bận tâm.$"
 
 Route12_Text_AndrewIntro::
     .string "Câu được gì không?\p"
@@ -103,8 +103,8 @@ Route12_Text_AndrewPostBattle::
     .string "Nhưng trời, chúng yếu xìu.$"
 
 Route12_Text_RouteSign::
-    .string "Đường 12 \n"
-    .string "Hướng Bắc đến LAVANVILLE$"
+    .string "ĐƯỜNG 12 \n"
+    .string "Hướng Bắc: LAVANVILLE$"
 
 Route12_Text_SportfishingArea::
     .string "KHU CÂU CÁ THỂ THAO$"
@@ -118,7 +118,7 @@ Route12_Text_JesDefeat::
     .string "để cho bọn tớ thắng vậy?$"
 
 Route12_Text_JesPostBattle::
-    .string "JES: Ôi GIA, tha cho anh,\n"
+    .string "JES: Ôi GIA, tha thứ cho anh,\n"
     .string "tình yêu của anh!$"
 
 Route12_Text_JesNotEnoughMons::

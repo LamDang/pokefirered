@@ -4,11 +4,11 @@ PalletTown_Text_OakDontGoOut::
 
 PalletTown_Text_OakGrassUnsafeNeedMon::
     .string "CHEN: Nguy hiểm lắm!\n"
-    .string "POKéMON hoang sống ở cỏ!\p"
+    .string "POKéMON hoang dã sống trong cỏ cao!\p"
     .string "Cháu cần POKéMON riêng để\n"
     .string "tự bảo vệ mình.\p"
-    .string "Ta biết rồi!\n"
-    .string "Đây, đi theo ta nào!$"
+    .string "À, phải rồi!\n"
+    .string "Nào, đi theo ta!$"
 
 PalletTown_Text_RaisingMonsToo::
     .string "Tôi cũng đang nuôi POKéMON.\p"
@@ -17,9 +17,9 @@ PalletTown_Text_RaisingMonsToo::
 
 PalletTown_Text_CanStoreItemsAndMonsInPC::
     .string "Công nghệ thật tuyệt vời!\p"
-    .string "Giờ bạn có thể lưu, lấy đồ,\n"
-    .string "cả POKéMON, dạng dữ liệu\l"
-    .string "thông qua PC.$"
+    .string "Giờ có thể lưu trữ và lấy ra\n"
+    .string "đồ vật lẫn POKéMON dưới dạng\l"
+    .string "dữ liệu qua PC đấy.$"
 
 PalletTown_Text_OakPokemonResearchLab::
     .string "PHÒNG NGHIÊN CỨU POKéMON\n"
@@ -38,8 +38,8 @@ PalletTown_Text_TownSign::
 PalletTown_Text_OakLetMeSeePokedex::
     .string "CHEN: À, {PLAYER}!\n"
     .string "Cháu về rồi đấy à?\p"
-    .string "Cháu điền POKéDEX được bao\n"
-    .string "nhiêu rồi?\p"
+    .string "POKéDEX của cháu đã điền\n"
+    .string "được bao nhiêu rồi?\p"
     .string "Cho ta xem được không?\p"
     .string "Để xem nào…$"
 
@@ -60,10 +60,10 @@ PalletTown_Text_CaughtXImpressiveFollowMe::
 
 PalletTown_Text_OakYouEnjoyingTraveling::
     .string "CHEN: À, {PLAYER}!\n"
-    .string "Cháu thích ngao du nhỉ.\p"
-    .string "Hiểu cháu mà, {PLAYER}, ta dễ\n"
-    .string "hình dung cháu đến nơi\l"
-    .string "còn xa lạ hơn nữa.\p"
+    .string "Có vẻ cháu đi đây đi đó vui lắm.\p"
+    .string "Biết tính cháu, {PLAYER}, ta dễ\n"
+    .string "hình dung cháu sẽ còn tới những\l"
+    .string "vùng đất xa lạ hơn nữa.\p"
     .string "Tốt lắm, tốt lắm.\n"
     .string "Hô hô hô.$"
 

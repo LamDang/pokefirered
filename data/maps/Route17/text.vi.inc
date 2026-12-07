@@ -12,27 +12,27 @@ Route17_Text_RaulPostBattle::
     .string "kiếm được khá tiền đấy.$"
 
 Route17_Text_IsaiahIntro::
-    .string "Tao tự hào về cơ bắp lắm.\n"
-    .string "Lại đây, nhóc!$"
+    .string "Tao tự hào về thân hình này\n"
+    .string "lắm, nhóc. Lại đây!$"
 
 Route17_Text_IsaiahDefeat::
     .string "Whoo!$"
 
 Route17_Text_IsaiahPostBattle::
-    .string "Tao húc một phát là mày\n"
-    .string "văng khỏi đây luôn!$"
+    .string "Tao lấy bụng hích một phát là\n"
+    .string "mày văng khỏi đây!$"
 
 Route17_Text_VirgilIntro::
     .string "Mày đang đến PARMANIE à?$"
 
 Route17_Text_VirgilDefeat::
-    .string "Đâm sầm rồi cháy!$"
+    .string "Tông xe nát bét rồi!$"
 
 Route17_Text_VirgilPostBattle::
     .string "Tao mê đổ dốc lắm!$"
 
 Route17_Text_BillyIntro::
-    .string "Tụi tao là BIKER!\n"
+    .string "Tụi tao là QUÁI XẾ!\n"
     .string "Tụi tao làm chủ đường này!$"
 
 Route17_Text_BillyDefeat::
@@ -59,8 +59,8 @@ Route17_Text_ZeekDefeat::
     .string "Sao mày dám!$"
 
 Route17_Text_ZeekPostBattle::
-    .string "Chắc vài POKéMON cần ĐÁ\n"
-    .string "nguyên tố để tiến hóa.$"
+    .string "Chắc có POKéMON cần ĐÁ\n"
+    .string "nguyên tố mới tiến hóa được.$"
 
 Route17_Text_JamalIntro::
     .string "Tao cần tập thể dục chút!$"
@@ -90,7 +90,7 @@ Route17_Text_JaxonDefeat::
     .string "Chết tiệt!$"
 
 Route17_Text_JaxonPostBattle::
-    .string "Dốc làm khó lái lắm.$"
+    .string "Dốc thế này khó lái lắm.$"
 
 Route17_Text_WilliamIntro::
     .string "Biến đi, nhóc!\n"
@@ -107,24 +107,24 @@ Route17_Text_WatchOutForDiscardedItems::
     .string "Coi chừng đồ vứt bừa bãi.$"
 
 Route17_Text_SameSpeciesGrowDifferentRates::
-    .string "MẸO CHO HUẤN LUYỆN VIÊN\p"
+    .string "MẸO HUẤN LUYỆN VIÊN\p"
     .string "Mỗi POKéMON đều độc nhất.\p"
-    .string "Cùng loài, cùng cấp, chúng\n"
-    .string "vẫn lớn nhanh chậm khác.$"
+    .string "Dù cùng loài, cùng cấp, mỗi\n"
+    .string "con vẫn lớn nhanh chậm khác.$"
 
 Route17_Text_PressBToStayInPlace::
-    .string "MẸO CHO HUẤN LUYỆN VIÊN\p"
-    .string "Nhấn nút B để đứng yên\n"
+    .string "MẸO HUẤN LUYỆN VIÊN\p"
+    .string "Nhấn Nút B để đứng yên\n"
     .string "khi đang ở trên dốc.$"
 
 Route17_Text_RouteSign::
     .string "ĐƯỜNG 17\n"
-    .string "Céladopole - Parmanie$"
+    .string "CÉLADOPOLE - PARMANIE$"
 
 Route17_Text_DontThrowGameThrowBalls::
     .string "Đây là bảng thông báo!\p"
-    .string "Đừng bỏ cuộc, hãy ném POKé\n"
-    .string "BALL thay vào đó!$"
+    .string "Đừng ném chiến thắng qua cửa\n"
+    .string "sổ, hãy ném POKéBALL ấy!$"
 
 Route17_Text_CyclingRoadSign::
     .string "ĐƯỜNG XE ĐẠP\n"

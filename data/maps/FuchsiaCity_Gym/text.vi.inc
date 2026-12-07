@@ -1,31 +1,31 @@
 FuchsiaCity_Gym_Text_KogaIntro::
-    .string "KOGA: Hahaha!\p"
+    .string "KOGA: Phwahahaha!\p"
     .string "Một đứa trẻ như ngươi dám\n"
     .string "thách đấu với ta sao?\p"
     .string "Cái ý nghĩ đó khiến ta\n"
     .string "run lên vì buồn cười!\p"
-    .string "Ta sẽ cho ngươi thấy nỗi\n"
-    .string "khiếp sợ thật sự của ninja.\p"
-    .string "Độc gây diệt vong từ từ.\n"
-    .string "Ngủ khiến địch bất lực.\p"
-    .string "Hãy run sợ trước nỗi kinh\n"
-    .string "hoàng của POKéMON hệ ĐỘC!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+    .string "Được lắm, ta sẽ cho ngươi thấy\n"
+    .string "nỗi kinh hoàng của bậc thầy ninja.\p"
+    .string "Độc dần dần dẫn tới diệt vong.\n"
+    .string "Giấc ngủ khiến địch bất lực.\p"
+    .string "Hãy tuyệt vọng trước nỗi kinh\n"
+    .string "hoàng len lỏi của POKéMON hệ ĐỘC!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
 FuchsiaCity_Gym_Text_KogaDefeat::
     .string "Hừm!\n"
     .string "Ngươi đã chứng tỏ bản lĩnh!\p"
     .string "Đây!\n"
-    .string "Hãy nhận lấy BADGE ÂME!$"
+    .string "Hãy nhận lấy HUY HIỆU ÂME!$"
 
 FuchsiaCity_Gym_Text_KogaPostBattle::
-    .string "Khi trúng ĐỘC, POKéMON sẽ\n"
-    .string "ngày càng khổ sở hơn.\p"
+    .string "Khi trúng chiêu ĐỘC, POKéMON\n"
+    .string "sẽ ngày càng khổ sở hơn.\p"
     .string "Nó chịu sát thương tăng dần\n"
     .string "khi trận đấu kéo dài!\p"
-    .string "Chắc chắn khiến địch sợ!$"
+    .string "Kẻ địch chắc chắn sẽ khiếp vía!$"
 
 FuchsiaCity_Gym_Text_KogaExplainSoulBadge::
-    .string "Có BADGE ÂME rồi, PHÒNG THỦ\n"
+    .string "Có HUY HIỆU ÂME rồi, chỉ số THỦ\n"
     .string "của POKéMON ngươi sẽ tăng.\p"
     .string "Nó còn cho phép dùng SÓNG\n"
     .string "ngoài trận đấu.\p"
@@ -38,7 +38,7 @@ FuchsiaCity_Gym_Text_ReceivedTM06FromKoga::
 
 FuchsiaCity_Gym_Text_KogaExplainTM06::
     .string "Ẩn bên trong TM06 đó\n"
-    .string "chính là ĐỘC!\p"
+    .string "chính là chiêu ĐỘC!\p"
     .string "Đây là tuyệt kỹ bí truyền\n"
     .string "từ bốn trăm năm trước.$"
 
@@ -48,7 +48,7 @@ FuchsiaCity_Gym_Text_MakeSpaceForThis::
 FuchsiaCity_Gym_Text_KaydenIntro::
     .string "Sức mạnh không phải tất cả\n"
     .string "với POKéMON, cậu hiểu chứ?\p"
-    .string "POKéMON là về chiến thuật!\p"
+    .string "POKéMON là cuộc đấu chiến thuật!\p"
     .string "Tôi sẽ cho cậu thấy mưu trí\n"
     .string "thắng sức mạnh thô ra sao.$"
 
@@ -57,15 +57,15 @@ FuchsiaCity_Gym_Text_KaydenDefeat::
     .string "Phi thường!$"
 
 FuchsiaCity_Gym_Text_KaydenPostBattle::
-    .string "Cậu kết hợp sức và trí?\n"
+    .string "Cậu kết hợp cả sức lẫn trí à?\n"
     .string "Chiến thuật hay đấy!\p"
-    .string "Thật đáng nể với một HUẤN\n"
-    .string "LUYỆN VIÊN nhỏ tuổi.$"
+    .string "Thật đáng nể đối với một\n"
+    .string "huấn luyện viên nhỏ tuổi.$"
 
 FuchsiaCity_Gym_Text_KirkIntro::
     .string "Xưa kia tôi là ảo thuật gia.\p"
     .string "Nhưng tôi mơ thành ninja,\n"
-    .string "nên gia nhập GYM này.$"
+    .string "nên đã gia nhập PHÒNG GYM này.$"
 
 FuchsiaCity_Gym_Text_KirkDefeat::
     .string "Tôi tiêu rồi!$"
@@ -83,17 +83,17 @@ FuchsiaCity_Gym_Text_NateDefeat::
     .string "Cậu đã lừa được tôi!$"
 
 FuchsiaCity_Gym_Text_NatePostBattle::
-    .string "Tôi thích đòn độc và ngủ,\n"
-    .string "vì còn dai dẳng sau trận!$"
+    .string "Tôi thích chiêu gây độc và ngủ,\n"
+    .string "vì chúng còn dai dẳng sau trận!$"
 
 FuchsiaCity_Gym_Text_PhilIntro::
     .string "Đứng yên đó!\p"
-    .string "Tường vô hình của GYM\n"
-    .string "PARMANIE làm cậu bực hả?$"
+    .string "Bị tường vô hình lừng danh của\n"
+    .string "PHÒNG GYM PARMANIE làm bực hả?$"
 
 FuchsiaCity_Gym_Text_PhilDefeat::
-    .string "Ối!\n"
-    .string "Cậu hiểu ra rồi!$"
+    .string "Chà!\n"
+    .string "Cậu giỏi đấy!$"
 
 FuchsiaCity_Gym_Text_PhilPostBattle::
     .string "Cậu làm tôi ấn tượng!\n"
@@ -131,25 +131,25 @@ FuchsiaCity_Gym_Text_ShawnPostBattle::
 FuchsiaCity_Gym_Text_GymGuyAdvice::
     .string "Này!\n"
     .string "Nhà vô địch tương lai!\p"
-    .string "GYM PARMANIE đầy mưu mẹo.\n"
-    .string "Đầy rẫy tường vô hình!\p"
-    .string "KOGA trông có vẻ gần, nhưng\n"
-    .string "lại bị chặn lại đấy.\p"
+    .string "PHÒNG GYM PARMANIE lắm cạm bẫy.\n"
+    .string "Đâu đâu cũng là tường vô hình!\p"
+    .string "KOGA trông thì gần, nhưng\n"
+    .string "đường tới đó bị chặn hết.\p"
     .string "Cậu phải tìm khe hở trên\n"
     .string "tường để đến chỗ ông ấy.$"
 
 FuchsiaCity_Gym_Text_GymGuyPostVictory::
-    .string "Thật kinh ngạc khi ninja\n"
-    .string "vẫn khiến người ta sợ!$"
+    .string "Đến tận bây giờ ninja vẫn\n"
+    .string "đáng sợ thật đấy!$"
 
 FuchsiaCity_Gym_Text_GymStatue::
     .string "PHÒNG GYM PARMANIE\n"
     .string "THỦ LĨNH: KOGA\p"
-    .string "HLV THẮNG CUỘC:\n"
+    .string "NGƯỜI THẮNG CUỘC:\n"
     .string "{RIVAL}$"
 
 FuchsiaCity_Gym_Text_GymStatuePlayerWon::
     .string "PHÒNG GYM PARMANIE\n"
     .string "THỦ LĨNH: KOGA\p"
-    .string "HLV THẮNG CUỘC:\n"
+    .string "NGƯỜI THẮNG CUỘC:\n"
     .string "{RIVAL}, {PLAYER}$"

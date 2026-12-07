@@ -9,21 +9,22 @@ Route1_Text_WorkAtPokeMartTakeSample::
     .string "Của bạn đây!$"
 
 Route1_Text_ComeSeeUsIfYouNeedPokeBalls::
-    .string "Hãy ghé nếu bạn cần\n"
-    .string "POKéBALL để bắt POKéMON.$"
+    .string "Hãy ghé chỗ chúng tôi nếu cần\n"
+    .string "POKéBALL để bắt POKéMON nhé.$"
 
 Route1_Text_PutPotionAway::
-    .string "{PLAYER} đã cất POTION vào\n"
+    .string "{PLAYER} đã cất THUỐC vào\n"
     .string "NGĂN VẬT PHẨM của TÚI.$"
 
 Route1_Text_CanJumpFromLedges::
-    .string "Thấy mấy bờ dốc bên đường?\p"
+    .string "Bạn thấy mấy mỏm đất dọc\n"
+    .string "đường không?\p"
     .string "Hơi đáng sợ, nhưng bạn\n"
     .string "có thể nhảy xuống từ đó.\p"
     .string "Đi vậy về BOURG PALETTE\n"
     .string "nhanh hơn đấy.$"
 
 Route1_Text_RouteSign::
-    .string "Đường 1\n"
+    .string "ĐƯỜNG 1\n"
     .string "BOURG PALETTE - JADIELLE$"
 

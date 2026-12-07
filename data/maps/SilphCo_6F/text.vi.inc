@@ -3,7 +3,7 @@ SilphCo_6F_Text_RocketsTookOverBuilding::
     .string "lấy tòa nhà này!$"
 
 SilphCo_6F_Text_BetterGetBackToWork::
-    .string "Thôi, quay lại làm việc đi.$"
+    .string "Thôi, quay lại làm việc thôi.$"
 
 SilphCo_6F_Text_HelpMePlease::
     .string "Ôi trời, ôi trời.\n"
@@ -14,8 +14,8 @@ SilphCo_6F_Text_WeGotEngaged::
     .string "Hêhê!$"
 
 SilphCo_6F_Text_ThatManIsSuchACoward::
-    .string "Gã đàn ông bên cạnh tôi…\n"
-    .string "Anh ấy nhát gan lắm!$"
+    .string "Cái anh bên cạnh tôi ấy…\n"
+    .string "Nhát gan hết chỗ nói!$"
 
 SilphCo_6F_Text_NeedsMeToLookAfterHim::
     .string "Anh ấy vụng về đến mức cần\n"
@@ -30,37 +30,37 @@ SilphCo_6F_Text_RocketsRanAwayBecauseOfYou::
     .string "là nhờ có cậu đấy!$"
 
 SilphCo_6F_Text_TargetedSilphForOurMonProducts::
-    .string "Chắc chúng nhắm SILPH vì\n"
-    .string "sản phẩm POKéMON của ta.$"
+    .string "Chắc chúng nhắm vào SYLPHE vì\n"
+    .string "sản phẩm POKéMON của công ty.$"
 
 SilphCo_6F_Text_ComeWorkForSilphWhenYoureOlder::
-    .string "Lớn lên hãy đến làm cho\n"
-    .string "SILPH nhé.$"
+    .string "Lớn lên hãy đến làm việc\n"
+    .string "cho SYLPHE nhé.$"
 
 SilphCo_6F_Text_Grunt1Intro::
     .string "Ta là một trong bốn ANH EM\n"
     .string "ROCKET!$"
 
 SilphCo_6F_Text_Grunt1Defeat::
-    .string "Tàn lửa rồi!$"
+    .string "Tắt lửa rồi!$"
 
 SilphCo_6F_Text_Grunt1PostBattle::
     .string "Không sao!\n"
     .string "Anh em ta sẽ báo thù cho ta!$"
 
 SilphCo_6F_Text_TaylorIntro::
-    .string "Lão CHỦ TỊCH thối nát!\p"
+    .string "Lão CHỦ TỊCH đáng ghét!\p"
     .string "Đáng đời lão vì đã tống tôi\n"
     .string "đi CHI NHÁNH TIKSI!\p"
-    .string "Chính vì thế mà TEAM ROCKET\n"
-    .string "săn lùng bọn tôi, chắc đó!$"
+    .string "Chắc chắn vì thế mà TEAM\n"
+    .string "ROCKET mới nhắm vào bọn tôi!$"
 
 SilphCo_6F_Text_TaylorDefeat::
     .string "Trời ạ!$"
 
 SilphCo_6F_Text_TaylorPostBattle::
     .string "CHI NHÁNH TIKSI à?\n"
-    .string "Nó ở vùng đất hoang Nga!$"
+    .string "Nó ở tận vùng hoang vu nước Nga!$"
 
 SilphCo_6F_Text_Grunt2Intro::
     .string "Mày dám phản TEAM ROCKET?$"
@@ -70,8 +70,8 @@ SilphCo_6F_Text_Grunt2Defeat::
 
 SilphCo_6F_Text_Grunt2PostBattle::
     .string "Mày theo công lý, tức là\n"
-    .string "phản bội bọn xấu chúng tao!$"
+    .string "phản bội bọn xấu tụi tao!$"
 
 SilphCo_6F_Text_FloorSign::
-    .string "TRỤ SỞ CHÍNH SILPH SARL\n"
-    .string "Tầng 6$"
+    .string "TRỤ SỞ CHÍNH SYLPHE SARL\n"
+    .string "TẦNG 6$"

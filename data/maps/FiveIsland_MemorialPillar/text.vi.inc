@@ -21,8 +21,8 @@ FiveIsland_MemorialPillar_Text_ChazDefeat::
     .string "Vỗ, vỗ!$"
 
 FiveIsland_MemorialPillar_Text_ChazPostBattle::
-    .string "Có một gã rất buồn bã\n"
-    .string "ở phía đằng kia.$"
+    .string "Đằng kia có một người\n"
+    .string "trông buồn rầu lắm.$"
 
 FiveIsland_MemorialPillar_Text_HaroldIntro::
     .string "Tớ là con út của ANH EM\n"
@@ -35,11 +35,11 @@ FiveIsland_MemorialPillar_Text_HaroldDefeat::
     .string "Khiến tớ buồn ngủ…$"
 
 FiveIsland_MemorialPillar_Text_HaroldPostBattle::
-    .string "Tớ thấy hạnh phúc khi chim\n"
-    .string "POKéMON nũng nịu vui đùa…$"
+    .string "Được POKéMON chim nũng nịu\n"
+    .string "đòi chơi là tớ thấy vui lắm…$"
 
 FiveIsland_MemorialPillar_Text_ScrubScrub::
-    .string "Chà, chà…$"
+    .string "Kỳ cọ… kỳ cọ…$"
 
 FiveIsland_MemorialPillar_Text_YourMonsLookHealthy::
     .string "Xin chào…\n"
@@ -52,15 +52,15 @@ FiveIsland_MemorialPillar_Text_ThisIsWhereIBuriedMyOnix::
 FiveIsland_MemorialPillar_Text_HereLiesTectonixLemonadeOffering::
     .string "“TECTONIX an nghỉ nơi đây”\n"
     .string "được khắc trên một tảng đá.\p"
-    .string "Một lon LEMONADE được đặt\n"
+    .string "Một lon NƯỚC CHANH được đặt\n"
     .string "làm lễ vật trước ngôi mộ.$"
 
 FiveIsland_MemorialPillar_Text_LeaveAnotherLemonadeOffering::
     .string "Cậu muốn dâng thêm một lon\n"
-    .string "LEMONADE làm lễ vật chứ?$"
+    .string "NƯỚC CHANH làm lễ vật chứ?$"
 
 FiveIsland_MemorialPillar_Text_PlacedCanOfLemonade::
-    .string "{PLAYER} đã đặt một lon LEMONADE\n"
+    .string "{PLAYER} đã đặt một lon NƯỚC CHANH\n"
     .string "trước ngôi mộ.$"
 
 FiveIsland_MemorialPillar_Text_ThankYouPleaseTakeThis::
@@ -79,15 +79,15 @@ FiveIsland_MemorialPillar_Text_BeGoodToYourMonsToo::
 
 FiveIsland_MemorialPillar_Text_DontHaveRoomForIt::
     .string "Nếu cậu không còn chỗ chứa,\n"
-    .string "tôi sẽ giữ giúp lần sau.$"
+    .string "tôi sẽ giữ giúp đến lần sau.$"
 
 FiveIsland_MemorialPillar_Text_StillHaveThingAsMyThanks::
     .string "Ồ, là cậu lần trước…\p"
-    .string "Tôi vẫn giữ thứ muốn tặng\n"
+    .string "Tôi vẫn giữ món quà muốn tặng\n"
     .string "cậu để cảm ơn đây.$"
 
 FiveIsland_MemorialPillar_Text_ScrubScrubTectonix::
-    .string "Chà, chà…\p"
+    .string "Kỳ cọ… kỳ cọ…\p"
     .string "… … …\n"
     .string "TECTONIX…$"
 

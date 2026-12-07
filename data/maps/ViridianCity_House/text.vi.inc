@@ -5,7 +5,7 @@ ViridianCity_House_Text_NicknamingIsFun::
     .string "đơn giản thì dễ nhớ hơn.$"
 
 ViridianCity_House_Text_MyDaddyLovesMonsToo::
-    .string "Ba con cũng mê POKéMON lắm.$"
+    .string "Ba tớ cũng mê POKéMON lắm.$"
 
 ViridianCity_House_Text_Speary::
     .string "SPEARY: Chíp chíp!$"

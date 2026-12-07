@@ -68,5 +68,5 @@ Route6_Text_ElijahPostBattle::
     .string "Cậu nghĩ là sao?$"
 
 Route6_Text_UndergroundPathSign::
-    .string "ĐƯỜNG HẦM NGẦM\n"
+    .string "SOUTERRAIN\n"
     .string "AZURIA - CARMIN SUR MER$"

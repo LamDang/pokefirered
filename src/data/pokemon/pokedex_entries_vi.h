@@ -2,7 +2,7 @@ const struct PokedexEntry gPokedexEntries[] =
 {
     [NATIONAL_DEX_NONE] =
     {
-        .categoryName = _("KHÔNG XÁC"),
+        .categoryName = _("CHƯA RÕ"),
         .height = 0,
         .weight = 0,
         .description = gDummyPokedexText,
@@ -119,7 +119,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_BLASTOISE] =
     {
-        .categoryName = _("VỎ SÒ"),
+        .categoryName = _("GIÁP XÁC"),
         .height = 16,
         .weight = 855,
         .description = gBlastoisePokedexText,
@@ -132,7 +132,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_CATERPIE] =
     {
-        .categoryName = _("SÂUBỌ"),
+        .categoryName = _("SÂU"),
         .height = 3,
         .weight = 29,
         .description = gCaterpiePokedexText,
@@ -158,7 +158,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_BUTTERFREE] =
     {
-        .categoryName = _("BƯỚMẮT"),
+        .categoryName = _("BƯỚM"),
         .height = 11,
         .weight = 320,
         .description = gButterfreePokedexText,
@@ -171,7 +171,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_WEEDLE] =
     {
-        .categoryName = _("BỌ LÔNG"),
+        .categoryName = _("SÂU LÔNG"),
         .height = 3,
         .weight = 32,
         .description = gWeedlePokedexText,
@@ -197,7 +197,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_BEEDRILL] =
     {
-        .categoryName = _("ONGNỌC"),
+        .categoryName = _("ONG ĐỘC"),
         .height = 10,
         .weight = 295,
         .description = gBeedrillPokedexText,
@@ -288,7 +288,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_FEAROW] =
     {
-        .categoryName = _("Mỏ"),
+        .categoryName = _("MỎ"),
         .height = 12,
         .weight = 380,
         .description = gFearowPokedexText,
@@ -314,7 +314,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_ARBOK] =
     {
-        .categoryName = _("COBRA"),
+        .categoryName = _("RẮN HỔ MANG"),
         .height = 35,
         .weight = 650,
         .description = gArbokPokedexText,
@@ -405,7 +405,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_NIDOQUEEN] =
     {
-        .categoryName = _("KHOAN"),
+        .categoryName = _("MŨI KHOAN"),
         .height = 13,
         .weight = 600,
         .description = gNidoqueenPokedexText,
@@ -444,7 +444,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_NIDOKING] =
     {
-        .categoryName = _("KHOAN"),
+        .categoryName = _("MŨI KHOAN"),
         .height = 14,
         .weight = 620,
         .description = gNidokingPokedexText,
@@ -483,7 +483,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_VULPIX] =
     {
-        .categoryName = _("CỬA"),
+        .categoryName = _("CÁO"),
         .height = 6,
         .weight = 99,
         .description = gVulpixPokedexText,
@@ -496,7 +496,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_NINETALES] =
     {
-        .categoryName = _("CỬA"),
+        .categoryName = _("CÁO"),
         .height = 11,
         .weight = 199,
         .description = gNinetalesPokedexText,
@@ -509,7 +509,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_JIGGLYPUFF] =
     {
-        .categoryName = _("BÓNGAY"),
+        .categoryName = _("BÓNG BAY"),
         .height = 5,
         .weight = 55,
         .description = gJigglypuffPokedexText,
@@ -522,7 +522,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_WIGGLYTUFF] =
     {
-        .categoryName = _("BÓNGAY"),
+        .categoryName = _("BÓNG BAY"),
         .height = 10,
         .weight = 120,
         .description = gWigglytuffPokedexText,
@@ -561,7 +561,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_ODDISH] =
     {
-        .categoryName = _("CỎ DỪ"),
+        .categoryName = _("CỎ DẠI"),
         .height = 5,
         .weight = 54,
         .description = gOddishPokedexText,
@@ -574,7 +574,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_GLOOM] =
     {
-        .categoryName = _("CỎ DỪ"),
+        .categoryName = _("CỎ DẠI"),
         .height = 8,
         .weight = 86,
         .description = gGloomPokedexText,
@@ -626,7 +626,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_VENONAT] =
     {
-        .categoryName = _("CÔNSÂU"),
+        .categoryName = _("CÔN TRÙNG"),
         .height = 10,
         .weight = 300,
         .description = gVenonatPokedexText,
@@ -639,7 +639,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_VENOMOTH] =
     {
-        .categoryName = _("BƯỚMĐỘC"),
+        .categoryName = _("NGÀI ĐỘC"),
         .height = 15,
         .weight = 125,
         .description = gVenomothPokedexText,
@@ -652,7 +652,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_DIGLETT] =
     {
-        .categoryName = _("CHUỘT XENH"),
+        .categoryName = _("CHUỘT CHŨI"),
         .height = 2,
         .weight = 8,
         .description = gDiglettPokedexText,
@@ -665,7 +665,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_DUGTRIO] =
     {
-        .categoryName = _("CHUỘT XENH"),
+        .categoryName = _("CHUỘT CHŨI"),
         .height = 7,
         .weight = 333,
         .description = gDugtrioPokedexText,
@@ -678,7 +678,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MEOWTH] =
     {
-        .categoryName = _("MÈO CƯỚC"),
+        .categoryName = _("MÈO CÀO"),
         .height = 4,
         .weight = 42,
         .description = gMeowthPokedexText,
@@ -691,7 +691,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_PERSIAN] =
     {
-        .categoryName = _("MÈOLỊCH"),
+        .categoryName = _("MÈO QUÝ TỘC"),
         .height = 10,
         .weight = 320,
         .description = gPersianPokedexText,
@@ -756,7 +756,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_GROWLITHE] =
     {
-        .categoryName = _("CHỐ NHỎ"),
+        .categoryName = _("CHÓ CON"),
         .height = 7,
         .weight = 190,
         .description = gGrowlithePokedexText,
@@ -782,7 +782,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_POLIWAG] =
     {
-        .categoryName = _("NHÁY"),
+        .categoryName = _("NÒNG NỌC"),
         .height = 6,
         .weight = 124,
         .description = gPoliwagPokedexText,
@@ -795,7 +795,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_POLIWHIRL] =
     {
-        .categoryName = _("NHÁY"),
+        .categoryName = _("NÒNG NỌC"),
         .height = 10,
         .weight = 200,
         .description = gPoliwhirlPokedexText,
@@ -808,7 +808,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_POLIWRATH] =
     {
-        .categoryName = _("NHÁY"),
+        .categoryName = _("NÒNG NỌC"),
         .height = 13,
         .weight = 540,
         .description = gPoliwrathPokedexText,
@@ -821,7 +821,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_ABRA] =
     {
-        .categoryName = _("TÂM LỰC"),
+        .categoryName = _("TÂM LINH"),
         .height = 9,
         .weight = 195,
         .description = gAbraPokedexText,
@@ -834,7 +834,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_KADABRA] =
     {
-        .categoryName = _("TÂM LỰC"),
+        .categoryName = _("TÂM LINH"),
         .height = 13,
         .weight = 565,
         .description = gKadabraPokedexText,
@@ -847,7 +847,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_ALAKAZAM] =
     {
-        .categoryName = _("TÂM LỰC"),
+        .categoryName = _("TÂM LINH"),
         .height = 15,
         .weight = 480,
         .description = gAlakazamPokedexText,
@@ -912,7 +912,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_WEEPINBELL] =
     {
-        .categoryName = _("BẪY RUỒI"),
+        .categoryName = _("BẮT RUỒI"),
         .height = 10,
         .weight = 64,
         .description = gWeepinbellPokedexText,
@@ -925,7 +925,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_VICTREEBEL] =
     {
-        .categoryName = _("BẪY RUỒI"),
+        .categoryName = _("BẮT RUỒI"),
         .height = 17,
         .weight = 155,
         .description = gVictreebelPokedexText,
@@ -938,7 +938,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_TENTACOOL] =
     {
-        .categoryName = _("SỨCDƯƠI"),
+        .categoryName = _("SỨA"),
         .height = 9,
         .weight = 455,
         .description = gTentacoolPokedexText,
@@ -951,7 +951,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_TENTACRUEL] =
     {
-        .categoryName = _("SỨCDƯƠI"),
+        .categoryName = _("SỨA"),
         .height = 16,
         .weight = 550,
         .description = gTentacruelPokedexText,
@@ -1003,7 +1003,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_PONYTA] =
     {
-        .categoryName = _("NGỰALỬA"),
+        .categoryName = _("NGỰA LỬA"),
         .height = 10,
         .weight = 300,
         .description = gPonytaPokedexText,
@@ -1016,7 +1016,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_RAPIDASH] =
     {
-        .categoryName = _("NGỰALỬA"),
+        .categoryName = _("NGỰA LỬA"),
         .height = 17,
         .weight = 950,
         .description = gRapidashPokedexText,
@@ -1029,7 +1029,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SLOWPOKE] =
     {
-        .categoryName = _("NHU NGỐC"),
+        .categoryName = _("KHỜ KHẠO"),
         .height = 12,
         .weight = 360,
         .description = gSlowpokePokedexText,
@@ -1042,7 +1042,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SLOWBRO] =
     {
-        .categoryName = _("CUA DẺ"),
+        .categoryName = _("ỐC MƯỢN HỒN"),
         .height = 16,
         .weight = 785,
         .description = gSlowbroPokedexText,
@@ -1055,7 +1055,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MAGNEMITE] =
     {
-        .categoryName = _("Nam CHỈ"),
+        .categoryName = _("NAM CHÂM"),
         .height = 3,
         .weight = 60,
         .description = gMagnemitePokedexText,
@@ -1068,7 +1068,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MAGNETON] =
     {
-        .categoryName = _("Nam CHỈ"),
+        .categoryName = _("NAM CHÂM"),
         .height = 10,
         .weight = 600,
         .description = gMagnetonPokedexText,
@@ -1081,7 +1081,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_FARFETCHD] =
     {
-        .categoryName = _("VỊTNGOÀI"),
+        .categoryName = _("VỊT TRỜI"),
         .height = 8,
         .weight = 150,
         .description = gFarfetchdPokedexText,
@@ -1094,7 +1094,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_DODUO] =
     {
-        .categoryName = _("CHIMĐÔI"),
+        .categoryName = _("CHIM ĐÔI"),
         .height = 14,
         .weight = 392,
         .description = gDoduoPokedexText,
@@ -1107,7 +1107,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_DODRIO] =
     {
-        .categoryName = _("CHIMBA"),
+        .categoryName = _("CHIM BA ĐẦU"),
         .height = 18,
         .weight = 852,
         .description = gDodrioPokedexText,
@@ -1120,7 +1120,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SEEL] =
     {
-        .categoryName = _("SƯ BIỂN"),
+        .categoryName = _("SƯ TỬ BIỂN"),
         .height = 11,
         .weight = 900,
         .description = gSeelPokedexText,
@@ -1133,7 +1133,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_DEWGONG] =
     {
-        .categoryName = _("SƯ BIỂN"),
+        .categoryName = _("SƯ TỬ BIỂN"),
         .height = 17,
         .weight = 1200,
         .description = gDewgongPokedexText,
@@ -1146,7 +1146,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_GRIMER] =
     {
-        .categoryName = _("BÙNTHẢI"),
+        .categoryName = _("BÙN THẢI"),
         .height = 9,
         .weight = 300,
         .description = gGrimerPokedexText,
@@ -1159,7 +1159,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MUK] =
     {
-        .categoryName = _("BÙNTHẢI"),
+        .categoryName = _("BÙN THẢI"),
         .height = 12,
         .weight = 300,
         .description = gMukPokedexText,
@@ -1172,7 +1172,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SHELLDER] =
     {
-        .categoryName = _("HAI VỎ"),
+        .categoryName = _("HAI MẢNH VỎ"),
         .height = 3,
         .weight = 40,
         .description = gShellderPokedexText,
@@ -1185,7 +1185,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_CLOYSTER] =
     {
-        .categoryName = _("HAI VỎ"),
+        .categoryName = _("HAI MẢNH VỎ"),
         .height = 15,
         .weight = 1325,
         .description = gCloysterPokedexText,
@@ -1224,7 +1224,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_GENGAR] =
     {
-        .categoryName = _("BÓNGMA"),
+        .categoryName = _("BÓNG MA"),
         .height = 15,
         .weight = 405,
         .description = gGengarPokedexText,
@@ -1237,7 +1237,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_ONIX] =
     {
-        .categoryName = _("RẮNĐÁ"),
+        .categoryName = _("RẮN ĐÁ"),
         .height = 88,
         .weight = 2100,
         .description = gOnixPokedexText,
@@ -1250,7 +1250,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_DROWZEE] =
     {
-        .categoryName = _("NGỦĐÔNG"),
+        .categoryName = _("THÔI MIÊN"),
         .height = 10,
         .weight = 324,
         .description = gDrowzeePokedexText,
@@ -1263,7 +1263,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_HYPNO] =
     {
-        .categoryName = _("VĂN ĐÔI"),
+        .categoryName = _("THÔI MIÊN"),
         .height = 16,
         .weight = 756,
         .description = gHypnoPokedexText,
@@ -1289,7 +1289,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_KINGLER] =
     {
-        .categoryName = _("CẠP"),
+        .categoryName = _("CÀNG KẸP"),
         .height = 13,
         .weight = 600,
         .description = gKinglerPokedexText,
@@ -1354,7 +1354,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_CUBONE] =
     {
-        .categoryName = _("ĐƠN ĐỘC"),
+        .categoryName = _("CÔ ĐƠN"),
         .height = 4,
         .weight = 65,
         .description = gCubonePokedexText,
@@ -1367,7 +1367,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MAROWAK] =
     {
-        .categoryName = _("HỌC XƯƠNG"),
+        .categoryName = _("GIỮ XƯƠNG"),
         .height = 10,
         .weight = 450,
         .description = gMarowakPokedexText,
@@ -1380,7 +1380,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_HITMONLEE] =
     {
-        .categoryName = _("ĐÁ"),
+        .categoryName = _("VÕ CƯỚC"),
         .height = 15,
         .weight = 498,
         .description = gHitmonleePokedexText,
@@ -1393,7 +1393,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_HITMONCHAN] =
     {
-        .categoryName = _("ĐẤM"),
+        .categoryName = _("QUYỀN ANH"),
         .height = 14,
         .weight = 502,
         .description = gHitmonchanPokedexText,
@@ -1445,7 +1445,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_RHYHORN] =
     {
-        .categoryName = _("GẰM"),
+        .categoryName = _("GAI NHỌN"),
         .height = 10,
         .weight = 1150,
         .description = gRhyhornPokedexText,
@@ -1458,7 +1458,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_RHYDON] =
     {
-        .categoryName = _("KHOAN"),
+        .categoryName = _("MŨI KHOAN"),
         .height = 19,
         .weight = 1200,
         .description = gRhydonPokedexText,
@@ -1484,7 +1484,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_TANGELA] =
     {
-        .categoryName = _("DÂY"),
+        .categoryName = _("DÂY LEO"),
         .height = 10,
         .weight = 350,
         .description = gTangelaPokedexText,
@@ -1497,7 +1497,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_KANGASKHAN] =
     {
-        .categoryName = _("MẸ"),
+        .categoryName = _("MẸ CON"),
         .height = 22,
         .weight = 800,
         .description = gKangaskhanPokedexText,
@@ -1562,7 +1562,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_STARYU] =
     {
-        .categoryName = _("SAO"),
+        .categoryName = _("HÌNH SAO"),
         .height = 8,
         .weight = 345,
         .description = gStaryuPokedexText,
@@ -1575,7 +1575,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_STARMIE] =
     {
-        .categoryName = _("KỲ BÍ"),
+        .categoryName = _("BÍ ẨN"),
         .height = 11,
         .weight = 800,
         .description = gStarmiePokedexText,
@@ -1588,7 +1588,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MR_MIME] =
     {
-        .categoryName = _("RÀO"),
+        .categoryName = _("RÀO CHẮN"),
         .height = 13,
         .weight = 545,
         .description = gMrmimePokedexText,
@@ -1601,7 +1601,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SCYTHER] =
     {
-        .categoryName = _("SAU"),
+        .categoryName = _("BỌ NGỰA"),
         .height = 15,
         .weight = 560,
         .description = gScytherPokedexText,
@@ -1614,7 +1614,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_JYNX] =
     {
-        .categoryName = _("NGƯỜI"),
+        .categoryName = _("HÌNH NGƯỜI"),
         .height = 14,
         .weight = 406,
         .description = gJynxPokedexText,
@@ -1640,7 +1640,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MAGMAR] =
     {
-        .categoryName = _("LỬA"),
+        .categoryName = _("PHUN LỬA"),
         .height = 13,
         .weight = 445,
         .description = gMagmarPokedexText,
@@ -1653,7 +1653,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_PINSIR] =
     {
-        .categoryName = _("BỌCÓC"),
+        .categoryName = _("BỌ KÌM"),
         .height = 15,
         .weight = 550,
         .description = gPinsirPokedexText,
@@ -1666,7 +1666,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_TAUROS] =
     {
-        .categoryName = _("BẦUBÒ"),
+        .categoryName = _("BÒ RỪNG"),
         .height = 14,
         .weight = 884,
         .description = gTaurosPokedexText,
@@ -1692,7 +1692,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_GYARADOS] =
     {
-        .categoryName = _("KHỦNG"),
+        .categoryName = _("HUNG BẠO"),
         .height = 65,
         .weight = 2350,
         .description = gGyaradosPokedexText,
@@ -1705,7 +1705,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_LAPRAS] =
     {
-        .categoryName = _("VẬN"),
+        .categoryName = _("VẬN CHUYỂN"),
         .height = 25,
         .weight = 2200,
         .description = gLaprasPokedexText,
@@ -1718,7 +1718,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_DITTO] =
     {
-        .categoryName = _("ĐỔI"),
+        .categoryName = _("BIẾN HÌNH"),
         .height = 3,
         .weight = 40,
         .description = gDittoPokedexText,
@@ -1731,7 +1731,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_EEVEE] =
     {
-        .categoryName = _("TIẾN"),
+        .categoryName = _("TIẾN HÓA"),
         .height = 3,
         .weight = 65,
         .description = gEeveePokedexText,
@@ -1744,7 +1744,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_VAPOREON] =
     {
-        .categoryName = _("BONG NƯỚC"),
+        .categoryName = _("PHUN BỌT"),
         .height = 10,
         .weight = 290,
         .description = gVaporeonPokedexText,
@@ -1757,7 +1757,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_JOLTEON] =
     {
-        .categoryName = _("Sét"),
+        .categoryName = _("TIA CHỚP"),
         .height = 8,
         .weight = 245,
         .description = gJolteonPokedexText,
@@ -1770,7 +1770,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_FLAREON] =
     {
-        .categoryName = _("NGỌN"),
+        .categoryName = _("NGỌN LỬA"),
         .height = 9,
         .weight = 250,
         .description = gFlareonPokedexText,
@@ -1796,7 +1796,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_OMANYTE] =
     {
-        .categoryName = _("VỎ"),
+        .categoryName = _("XOẮN ỐC"),
         .height = 4,
         .weight = 75,
         .description = gOmanytePokedexText,
@@ -1809,7 +1809,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_OMASTAR] =
     {
-        .categoryName = _("VỎ"),
+        .categoryName = _("XOẮN ỐC"),
         .height = 10,
         .weight = 350,
         .description = gOmastarPokedexText,
@@ -1822,7 +1822,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_KABUTO] =
     {
-        .categoryName = _("TÔMBÒ"),
+        .categoryName = _("GIÁP XÁC"),
         .height = 5,
         .weight = 115,
         .description = gKabutoPokedexText,
@@ -1835,7 +1835,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_KABUTOPS] =
     {
-        .categoryName = _("TÔMBÒ"),
+        .categoryName = _("GIÁP XÁC"),
         .height = 13,
         .weight = 405,
         .description = gKabutopsPokedexText,
@@ -1848,7 +1848,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_AERODACTYL] =
     {
-        .categoryName = _("HOA ĐỐI"),
+        .categoryName = _("HÓA THẠCH"),
         .height = 18,
         .weight = 590,
         .description = gAerodactylPokedexText,
@@ -1861,7 +1861,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SNORLAX] =
     {
-        .categoryName = _("NGỦ"),
+        .categoryName = _("NGỦ SAY"),
         .height = 21,
         .weight = 4600,
         .description = gSnorlaxPokedexText,
@@ -1874,7 +1874,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_ARTICUNO] =
     {
-        .categoryName = _("ĐÁ"),
+        .categoryName = _("BĂNG GIÁ"),
         .height = 17,
         .weight = 554,
         .description = gArticunoPokedexText,
@@ -1900,7 +1900,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MOLTRES] =
     {
-        .categoryName = _("NGỌN"),
+        .categoryName = _("NGỌN LỬA"),
         .height = 20,
         .weight = 600,
         .description = gMoltresPokedexText,
@@ -1952,7 +1952,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MEWTWO] =
     {
-        .categoryName = _("DÀN"),
+        .categoryName = _("DI TRUYỀN"),
         .height = 20,
         .weight = 1220,
         .description = gMewtwoPokedexText,
@@ -1978,7 +1978,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_CHIKORITA] =
     {
-        .categoryName = _("LÁ"),
+        .categoryName = _("LÁ CÂY"),
         .height = 9,
         .weight = 64,
         .description = gChikoritaPokedexText,
@@ -1991,7 +1991,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_BAYLEEF] =
     {
-        .categoryName = _("LÁ"),
+        .categoryName = _("LÁ CÂY"),
         .height = 12,
         .weight = 158,
         .description = gBayleefPokedexText,
@@ -2004,7 +2004,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MEGANIUM] =
     {
-        .categoryName = _("CỎ"),
+        .categoryName = _("THẢO MỘC"),
         .height = 18,
         .weight = 1005,
         .description = gMeganiumPokedexText,
@@ -2030,7 +2030,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_QUILAVA] =
     {
-        .categoryName = _("PHUN"),
+        .categoryName = _("NÚI LỬA"),
         .height = 9,
         .weight = 190,
         .description = gQuilavaPokedexText,
@@ -2043,7 +2043,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_TYPHLOSION] =
     {
-        .categoryName = _("PHUN"),
+        .categoryName = _("NÚI LỬA"),
         .height = 17,
         .weight = 795,
         .description = gTyphlosionPokedexText,
@@ -2095,7 +2095,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SENTRET] =
     {
-        .categoryName = _("SPY"),
+        .categoryName = _("TRINH SÁT"),
         .height = 8,
         .weight = 60,
         .description = gSentretPokedexText,
@@ -2121,7 +2121,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_HOOTHOOT] =
     {
-        .categoryName = _("CÚ"),
+        .categoryName = _("CÚ MÈO"),
         .height = 7,
         .weight = 212,
         .description = gHoothootPokedexText,
@@ -2134,7 +2134,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_NOCTOWL] =
     {
-        .categoryName = _("CÚ"),
+        .categoryName = _("CÚ MÈO"),
         .height = 16,
         .weight = 408,
         .description = gNoctowlPokedexText,
@@ -2173,7 +2173,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SPINARAK] =
     {
-        .categoryName = _("TỐI"),
+        .categoryName = _("NHẢ TƠ"),
         .height = 5,
         .weight = 85,
         .description = gSpinarakPokedexText,
@@ -2212,7 +2212,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_CHINCHOU] =
     {
-        .categoryName = _("CẦN CẦU"),
+        .categoryName = _("CÁ CẦN CÂU"),
         .height = 5,
         .weight = 120,
         .description = gChinchouPokedexText,
@@ -2225,7 +2225,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_LANTURN] =
     {
-        .categoryName = _("ÁNH"),
+        .categoryName = _("ÁNH SÁNG"),
         .height = 12,
         .weight = 225,
         .description = gLanturnPokedexText,
@@ -2251,7 +2251,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_CLEFFA] =
     {
-        .categoryName = _("SAO"),
+        .categoryName = _("HÌNH SAO"),
         .height = 3,
         .weight = 30,
         .description = gCleffaPokedexText,
@@ -2264,7 +2264,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_IGGLYBUFF] =
     {
-        .categoryName = _("BÓP"),
+        .categoryName = _("BÓNG BAY"),
         .height = 3,
         .weight = 10,
         .description = gIgglybuffPokedexText,
@@ -2277,7 +2277,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_TOGEPI] =
     {
-        .categoryName = _("GẮM"),
+        .categoryName = _("BÓNG GAI"),
         .height = 3,
         .weight = 15,
         .description = gTogepiPokedexText,
@@ -2290,7 +2290,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_TOGETIC] =
     {
-        .categoryName = _("VẰNG"),
+        .categoryName = _("HẠNH PHÚC"),
         .height = 6,
         .weight = 32,
         .description = gTogeticPokedexText,
@@ -2316,7 +2316,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_XATU] =
     {
-        .categoryName = _("THẦN"),
+        .categoryName = _("HUYỀN BÍ"),
         .height = 15,
         .weight = 150,
         .description = gXatuPokedexText,
@@ -2329,7 +2329,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MAREEP] =
     {
-        .categoryName = _("LÔI"),
+        .categoryName = _("LÔNG CỪU"),
         .height = 6,
         .weight = 78,
         .description = gMareepPokedexText,
@@ -2342,7 +2342,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_FLAAFFY] =
     {
-        .categoryName = _("LÔI"),
+        .categoryName = _("LÔNG CỪU"),
         .height = 8,
         .weight = 133,
         .description = gFlaaffyPokedexText,
@@ -2355,7 +2355,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_AMPHAROS] =
     {
-        .categoryName = _("ÁNH"),
+        .categoryName = _("ÁNH SÁNG"),
         .height = 14,
         .weight = 615,
         .description = gAmpharosPokedexText,
@@ -2381,7 +2381,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MARILL] =
     {
-        .categoryName = _("CHUỘT"),
+        .categoryName = _("CHUỘT NƯỚC"),
         .height = 4,
         .weight = 85,
         .description = gMarillPokedexText,
@@ -2394,7 +2394,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_AZUMARILL] =
     {
-        .categoryName = _("THỎ"),
+        .categoryName = _("THỎ NƯỚC"),
         .height = 8,
         .weight = 285,
         .description = gAzumarillPokedexText,
@@ -2407,7 +2407,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SUDOWOODO] =
     {
-        .categoryName = _("GIA"),
+        .categoryName = _("BẮT CHƯỚC"),
         .height = 12,
         .weight = 380,
         .description = gSudowoodoPokedexText,
@@ -2433,7 +2433,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_HOPPIP] =
     {
-        .categoryName = _("BÔNG"),
+        .categoryName = _("CỎ BÔNG"),
         .height = 4,
         .weight = 5,
         .description = gHoppipPokedexText,
@@ -2446,7 +2446,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SKIPLOOM] =
     {
-        .categoryName = _("BÔNG"),
+        .categoryName = _("CỎ BÔNG"),
         .height = 6,
         .weight = 10,
         .description = gSkiploomPokedexText,
@@ -2459,7 +2459,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_JUMPLUFF] =
     {
-        .categoryName = _("BÔNG"),
+        .categoryName = _("CỎ BÔNG"),
         .height = 8,
         .weight = 30,
         .description = gJumpluffPokedexText,
@@ -2472,7 +2472,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_AIPOM] =
     {
-        .categoryName = _("ĐUÔI"),
+        .categoryName = _("ĐUÔI DÀI"),
         .height = 8,
         .weight = 115,
         .description = gAipomPokedexText,
@@ -2485,7 +2485,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SUNKERN] =
     {
-        .categoryName = _("HẠT"),
+        .categoryName = _("HẠT GIỐNG"),
         .height = 3,
         .weight = 18,
         .description = gSunkernPokedexText,
@@ -2511,7 +2511,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_YANMA] =
     {
-        .categoryName = _("CÁNH"),
+        .categoryName = _("CÁNH TRONG"),
         .height = 12,
         .weight = 380,
         .description = gYanmaPokedexText,
@@ -2576,7 +2576,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MURKROW] =
     {
-        .categoryName = _("BỨC TỐI"),
+        .categoryName = _("BÓNG TỐI"),
         .height = 5,
         .weight = 21,
         .description = gMurkrowPokedexText,
@@ -2602,7 +2602,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MISDREAVUS] =
     {
-        .categoryName = _("KỀU THÉT"),
+        .categoryName = _("TIẾNG RÍT"),
         .height = 7,
         .weight = 10,
         .description = gMisdreavusPokedexText,
@@ -2628,7 +2628,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_WOBBUFFET] =
     {
-        .categoryName = _("KIÊN NHẪN"),
+        .categoryName = _("NHẪN NẠI"),
         .height = 13,
         .weight = 285,
         .description = gWobbuffetPokedexText,
@@ -2641,7 +2641,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_GIRAFARIG] =
     {
-        .categoryName = _("CỔNG DÀI"),
+        .categoryName = _("CỔ DÀI"),
         .height = 15,
         .weight = 415,
         .description = gGirafarigPokedexText,
@@ -2654,7 +2654,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_PINECO] =
     {
-        .categoryName = _("QUẤY VỎ"),
+        .categoryName = _("SÂU KÈN"),
         .height = 6,
         .weight = 72,
         .description = gPinecoPokedexText,
@@ -2667,7 +2667,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_FORRETRESS] =
     {
-        .categoryName = _("QUẤY VỎ"),
+        .categoryName = _("SÂU KÈN"),
         .height = 12,
         .weight = 1258,
         .description = gForretressPokedexText,
@@ -2693,7 +2693,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_GLIGAR] =
     {
-        .categoryName = _("BỌ BAY"),
+        .categoryName = _("BỌ CẠP BAY"),
         .height = 11,
         .weight = 648,
         .description = gGligarPokedexText,
@@ -2745,7 +2745,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_QWILFISH] =
     {
-        .categoryName = _("BÓng BAY"),
+        .categoryName = _("BÓNG BAY"),
         .height = 5,
         .weight = 39,
         .description = gQwilfishPokedexText,
@@ -2758,7 +2758,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SCIZOR] =
     {
-        .categoryName = _("KÌM"),
+        .categoryName = _("CÀNG KẸP"),
         .height = 18,
         .weight = 1180,
         .description = gScizorPokedexText,
@@ -2784,7 +2784,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_HERACROSS] =
     {
-        .categoryName = _("MỘT SÓC"),
+        .categoryName = _("MỘT SỪNG"),
         .height = 15,
         .weight = 540,
         .description = gHeracrossPokedexText,
@@ -2810,7 +2810,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_TEDDIURSA] =
     {
-        .categoryName = _("GẤU NHỎ"),
+        .categoryName = _("GẤU CON"),
         .height = 6,
         .weight = 88,
         .description = gTeddiursaPokedexText,
@@ -2823,7 +2823,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_URSARING] =
     {
-        .categoryName = _("HỖ TRỢ"),
+        .categoryName = _("NGỦ ĐÔNG"),
         .height = 18,
         .weight = 1258,
         .description = gUrsaringPokedexText,
@@ -2862,7 +2862,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SWINUB] =
     {
-        .categoryName = _("NHỎ HEO"),
+        .categoryName = _("HEO"),
         .height = 4,
         .weight = 65,
         .description = gSwinubPokedexText,
@@ -2875,7 +2875,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_PILOSWINE] =
     {
-        .categoryName = _("HEO"),
+        .categoryName = _("HEO RỪNG"),
         .height = 11,
         .weight = 558,
         .description = gPiloswinePokedexText,
@@ -2901,7 +2901,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_REMORAID] =
     {
-        .categoryName = _("TIA NƯỚC"),
+        .categoryName = _("VÒI PHUN"),
         .height = 6,
         .weight = 120,
         .description = gRemoraidPokedexText,
@@ -2914,7 +2914,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_OCTILLERY] =
     {
-        .categoryName = _("TIA NƯỚC"),
+        .categoryName = _("VÒI PHUN"),
         .height = 9,
         .weight = 285,
         .description = gOctilleryPokedexText,
@@ -2927,7 +2927,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_DELIBIRD] =
     {
-        .categoryName = _("GIAO VẬN"),
+        .categoryName = _("GIAO HÀNG"),
         .height = 9,
         .weight = 160,
         .description = gDelibirdPokedexText,
@@ -2940,7 +2940,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MANTINE] =
     {
-        .categoryName = _("DIỀU"),
+        .categoryName = _("CÁNH DIỀU"),
         .height = 21,
         .weight = 2200,
         .description = gMantinePokedexText,
@@ -2966,7 +2966,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_HOUNDOUR] =
     {
-        .categoryName = _("TỐI"),
+        .categoryName = _("BÓNG ĐÊM"),
         .height = 6,
         .weight = 108,
         .description = gHoundourPokedexText,
@@ -2979,7 +2979,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_HOUNDOOM] =
     {
-        .categoryName = _("TỐI"),
+        .categoryName = _("BÓNG ĐÊM"),
         .height = 14,
         .weight = 350,
         .description = gHoundoomPokedexText,
@@ -3018,7 +3018,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_DONPHAN] =
     {
-        .categoryName = _("GIÁP"),
+        .categoryName = _("ÁO GIÁP"),
         .height = 11,
         .weight = 1200,
         .description = gDonphanPokedexText,
@@ -3044,7 +3044,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_STANTLER] =
     {
-        .categoryName = _("SÓC LỚN"),
+        .categoryName = _("SỪNG LỚN"),
         .height = 14,
         .weight = 712,
         .description = gStantlerPokedexText,
@@ -3070,7 +3070,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_TYROGUE] =
     {
-        .categoryName = _("ĐÁNH NHAU"),
+        .categoryName = _("ẨU ĐẢ"),
         .height = 7,
         .weight = 210,
         .description = gTyroguePokedexText,
@@ -3083,7 +3083,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_HITMONTOP] =
     {
-        .categoryName = _("LẬT ĐẦU"),
+        .categoryName = _("LỘN NGƯỢC"),
         .height = 14,
         .weight = 480,
         .description = gHitmontopPokedexText,
@@ -3096,7 +3096,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SMOOCHUM] =
     {
-        .categoryName = _("HÔN"),
+        .categoryName = _("NỤ HÔN"),
         .height = 4,
         .weight = 60,
         .description = gSmoochumPokedexText,
@@ -3122,7 +3122,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MAGBY] =
     {
-        .categoryName = _("THAN NÓNG"),
+        .categoryName = _("THAN HỒNG"),
         .height = 7,
         .weight = 214,
         .description = gMagbyPokedexText,
@@ -3161,7 +3161,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_RAIKOU] =
     {
-        .categoryName = _("CHAP NHOÁNG"),
+        .categoryName = _("SẤM SÉT"),
         .height = 19,
         .weight = 1780,
         .description = gRaikouPokedexText,
@@ -3187,7 +3187,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SUICUNE] =
     {
-        .categoryName = _("BÌNH MINH"),
+        .categoryName = _("CỰC QUANG"),
         .height = 20,
         .weight = 1870,
         .description = gSuicunePokedexText,
@@ -3226,7 +3226,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_TYRANITAR] =
     {
-        .categoryName = _("GIÁP"),
+        .categoryName = _("ÁO GIÁP"),
         .height = 20,
         .weight = 2020,
         .description = gTyranitarPokedexText,
@@ -3239,7 +3239,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_LUGIA] =
     {
-        .categoryName = _("LẶN"),
+        .categoryName = _("LẶN BIỂN"),
         .height = 52,
         .weight = 2160,
         .description = gLugiaPokedexText,
@@ -3265,7 +3265,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_CELEBI] =
     {
-        .categoryName = _("DU HÀNH"),
+        .categoryName = _("XUYÊN KHÔNG"),
         .height = 6,
         .weight = 50,
         .description = gCelebiPokedexText,
@@ -3278,7 +3278,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_TREECKO] =
     {
-        .categoryName = _("GỐM GỖ"),
+        .categoryName = _("TẮC KÈ GỖ"),
         .height = 5,
         .weight = 50,
         .description = gTreeckoPokedexText,
@@ -3291,7 +3291,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_GROVYLE] =
     {
-        .categoryName = _("GỐM GỖ"),
+        .categoryName = _("TẮC KÈ GỖ"),
         .height = 9,
         .weight = 216,
         .description = gGrovylePokedexText,
@@ -3304,7 +3304,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SCEPTILE] =
     {
-        .categoryName = _("RỪNG"),
+        .categoryName = _("RỪNG RẬM"),
         .height = 17,
         .weight = 522,
         .description = gSceptilePokedexText,
@@ -3330,7 +3330,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_COMBUSKEN] =
     {
-        .categoryName = _("GÀ TRẺ"),
+        .categoryName = _("GÀ TƠ"),
         .height = 9,
         .weight = 195,
         .description = gCombuskenPokedexText,
@@ -3343,7 +3343,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_BLAZIKEN] =
     {
-        .categoryName = _("LỬA"),
+        .categoryName = _("RỰC LỬA"),
         .height = 19,
         .weight = 520,
         .description = gBlazikenPokedexText,
@@ -3356,7 +3356,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MUDKIP] =
     {
-        .categoryName = _("CÁ BÙNL"),
+        .categoryName = _("CÁ BÙN"),
         .height = 4,
         .weight = 76,
         .description = gMudkipPokedexText,
@@ -3369,7 +3369,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MARSHTOMP] =
     {
-        .categoryName = _("CÁ BÙNL"),
+        .categoryName = _("CÁ BÙN"),
         .height = 7,
         .weight = 280,
         .description = gMarshtompPokedexText,
@@ -3382,7 +3382,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SWAMPERT] =
     {
-        .categoryName = _("CÁ BÙNL"),
+        .categoryName = _("CÁ BÙN"),
         .height = 15,
         .weight = 819,
         .description = gSwampertPokedexText,
@@ -3395,7 +3395,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_POOCHYENA] =
     {
-        .categoryName = _("CắN"),
+        .categoryName = _("CẮN XÉ"),
         .height = 5,
         .weight = 136,
         .description = gPoochyenaPokedexText,
@@ -3408,7 +3408,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MIGHTYENA] =
     {
-        .categoryName = _("CắN"),
+        .categoryName = _("CẮN XÉ"),
         .height = 10,
         .weight = 370,
         .description = gMightyenaPokedexText,
@@ -3421,7 +3421,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_ZIGZAGOON] =
     {
-        .categoryName = _("LÙN"),
+        .categoryName = _("GẤU MÈO NHỎ"),
         .height = 4,
         .weight = 175,
         .description = gZigzagoonPokedexText,
@@ -3434,7 +3434,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_LINOONE] =
     {
-        .categoryName = _("CHẠY"),
+        .categoryName = _("LAO NHANH"),
         .height = 5,
         .weight = 325,
         .description = gLinoonePokedexText,
@@ -3447,7 +3447,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_WURMPLE] =
     {
-        .categoryName = _("GIUN"),
+        .categoryName = _("SÂU"),
         .height = 3,
         .weight = 36,
         .description = gWurmplePokedexText,
@@ -3460,7 +3460,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SILCOON] =
     {
-        .categoryName = _("KHOCON"),
+        .categoryName = _("KÉN"),
         .height = 6,
         .weight = 100,
         .description = gSilcoonPokedexText,
@@ -3473,7 +3473,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_BEAUTIFLY] =
     {
-        .categoryName = _("BỚM"),
+        .categoryName = _("BƯỚM"),
         .height = 10,
         .weight = 284,
         .description = gBeautiflyPokedexText,
@@ -3486,7 +3486,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_CASCOON] =
     {
-        .categoryName = _("KHOCON"),
+        .categoryName = _("KÉN"),
         .height = 7,
         .weight = 115,
         .description = gCascoonPokedexText,
@@ -3499,7 +3499,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_DUSTOX] =
     {
-        .categoryName = _("BỒ VŨNG"),
+        .categoryName = _("NGÀI ĐỘC"),
         .height = 12,
         .weight = 316,
         .description = gDustoxPokedexText,
@@ -3512,7 +3512,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_LOTAD] =
     {
-        .categoryName = _("CỎ NƯỚC"),
+        .categoryName = _("RONG NƯỚC"),
         .height = 5,
         .weight = 26,
         .description = gLotadPokedexText,
@@ -3525,7 +3525,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_LOMBRE] =
     {
-        .categoryName = _("VUI"),
+        .categoryName = _("VUI TÍNH"),
         .height = 12,
         .weight = 325,
         .description = gLombrePokedexText,
@@ -3538,7 +3538,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_LUDICOLO] =
     {
-        .categoryName = _("TỰ DO"),
+        .categoryName = _("VÔ TƯ"),
         .height = 15,
         .weight = 550,
         .description = gLudicoloPokedexText,
@@ -3551,7 +3551,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SEEDOT] =
     {
-        .categoryName = _("HẠTDẺ"),
+        .categoryName = _("HẠT SỒI"),
         .height = 5,
         .weight = 40,
         .description = gSeedotPokedexText,
@@ -3564,7 +3564,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_NUZLEAF] =
     {
-        .categoryName = _("RANH"),
+        .categoryName = _("RANH MÃNH"),
         .height = 10,
         .weight = 280,
         .description = gNuzleafPokedexText,
@@ -3577,7 +3577,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SHIFTRY] =
     {
-        .categoryName = _("XẢOCHẾ"),
+        .categoryName = _("GIAN ÁC"),
         .height = 13,
         .weight = 596,
         .description = gShiftryPokedexText,
@@ -3590,7 +3590,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_TAILLOW] =
     {
-        .categoryName = _("LASTONNHO"),
+        .categoryName = _("ÉN NHỎ"),
         .height = 3,
         .weight = 23,
         .description = gTaillowPokedexText,
@@ -3603,7 +3603,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SWELLOW] =
     {
-        .categoryName = _("LASTƠN"),
+        .categoryName = _("CHIM ÉN"),
         .height = 7,
         .weight = 198,
         .description = gSwellowPokedexText,
@@ -3616,7 +3616,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_WINGULL] =
     {
-        .categoryName = _("MỏNHÀ"),
+        .categoryName = _("HẢI ÂU"),
         .height = 6,
         .weight = 95,
         .description = gWingullPokedexText,
@@ -3642,7 +3642,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_RALTS] =
     {
-        .categoryName = _("CẢM"),
+        .categoryName = _("CẢM NHẬN"),
         .height = 4,
         .weight = 66,
         .description = gRaltsPokedexText,
@@ -3668,7 +3668,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_GARDEVOIR] =
     {
-        .categoryName = _("ÔMSẠCH"),
+        .categoryName = _("ÔM ẤP"),
         .height = 16,
         .weight = 484,
         .description = gGardevoirPokedexText,
@@ -3681,7 +3681,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SURSKIT] =
     {
-        .categoryName = _("TRƯỢT HỒ"),
+        .categoryName = _("NHỆN NƯỚC"),
         .height = 5,
         .weight = 17,
         .description = gSurskitPokedexText,
@@ -3694,7 +3694,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MASQUERAIN] =
     {
-        .categoryName = _("MẮTCẦU"),
+        .categoryName = _("NHÃN CẦU"),
         .height = 8,
         .weight = 36,
         .description = gMasquerainPokedexText,
@@ -3733,7 +3733,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SLAKOTH] =
     {
-        .categoryName = _("LƯỜI"),
+        .categoryName = _("LƯỜI NHÁC"),
         .height = 8,
         .weight = 240,
         .description = gSlakothPokedexText,
@@ -3746,7 +3746,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_VIGOROTH] =
     {
-        .categoryName = _("KHỈHOANG"),
+        .categoryName = _("KHỈ HOANG"),
         .height = 14,
         .weight = 465,
         .description = gVigorothPokedexText,
@@ -3759,7 +3759,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SLAKING] =
     {
-        .categoryName = _("BAN"),
+        .categoryName = _("LƯỜI BIẾNG"),
         .height = 20,
         .weight = 1305,
         .description = gSlakingPokedexText,
@@ -3772,7 +3772,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_NINCADA] =
     {
-        .categoryName = _("TÂNBINH"),
+        .categoryName = _("TẬP SỰ"),
         .height = 5,
         .weight = 55,
         .description = gNincadaPokedexText,
@@ -3798,7 +3798,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SHEDINJA] =
     {
-        .categoryName = _("VỎ"),
+        .categoryName = _("XÁC LỘT"),
         .height = 8,
         .weight = 12,
         .description = gShedinjaPokedexText,
@@ -3811,7 +3811,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_WHISMUR] =
     {
-        .categoryName = _("TÁT TÁ"),
+        .categoryName = _("THÌ THẦM"),
         .height = 6,
         .weight = 163,
         .description = gWhismurPokedexText,
@@ -3824,7 +3824,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_LOUDRED] =
     {
-        .categoryName = _("TIẾNG LỚN"),
+        .categoryName = _("TO TIẾNG"),
         .height = 10,
         .weight = 405,
         .description = gLoudredPokedexText,
@@ -3837,7 +3837,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_EXPLOUD] =
     {
-        .categoryName = _("TIẾNG DỰA"),
+        .categoryName = _("ỒN ÀO"),
         .height = 15,
         .weight = 840,
         .description = gExploudPokedexText,
@@ -3850,7 +3850,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MAKUHITA] =
     {
-        .categoryName = _("CÓ DŨNG"),
+        .categoryName = _("GAN LÌ"),
         .height = 10,
         .weight = 864,
         .description = gMakuhitaPokedexText,
@@ -3863,7 +3863,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_HARIYAMA] =
     {
-        .categoryName = _("CÚ THÚC"),
+        .categoryName = _("ĐẨY TAY"),
         .height = 23,
         .weight = 2538,
         .description = gHariyamaPokedexText,
@@ -3876,7 +3876,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_AZURILL] =
     {
-        .categoryName = _("CHẤM VÀO"),
+        .categoryName = _("CHẤM BI"),
         .height = 2,
         .weight = 20,
         .description = gAzurillPokedexText,
@@ -3889,7 +3889,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_NOSEPASS] =
     {
-        .categoryName = _("LA BAN"),
+        .categoryName = _("LA BÀN"),
         .height = 10,
         .weight = 970,
         .description = gNosepassPokedexText,
@@ -3915,7 +3915,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_DELCATTY] =
     {
-        .categoryName = _("TINH TẬP"),
+        .categoryName = _("KIÊU KỲ"),
         .height = 11,
         .weight = 326,
         .description = gDelcattyPokedexText,
@@ -3941,7 +3941,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MAWILE] =
     {
-        .categoryName = _("GẠT GỬ"),
+        .categoryName = _("LỪA ĐẢO"),
         .height = 6,
         .weight = 115,
         .description = gMawilePokedexText,
@@ -3993,7 +3993,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MEDITITE] =
     {
-        .categoryName = _("THIỀN"),
+        .categoryName = _("THIỀN ĐỊNH"),
         .height = 6,
         .weight = 112,
         .description = gMedititePokedexText,
@@ -4006,7 +4006,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MEDICHAM] =
     {
-        .categoryName = _("THIỀN"),
+        .categoryName = _("THIỀN ĐỊNH"),
         .height = 13,
         .weight = 315,
         .description = gMedichamPokedexText,
@@ -4019,7 +4019,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_ELECTRIKE] =
     {
-        .categoryName = _("SÉT"),
+        .categoryName = _("TIA CHỚP"),
         .height = 6,
         .weight = 152,
         .description = gElectrikePokedexText,
@@ -4032,7 +4032,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MANECTRIC] =
     {
-        .categoryName = _("TIA ĐIỆN"),
+        .categoryName = _("PHÓNG ĐIỆN"),
         .height = 15,
         .weight = 402,
         .description = gManectricPokedexText,
@@ -4045,7 +4045,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_PLUSLE] =
     {
-        .categoryName = _("CỔ VỨ"),
+        .categoryName = _("CỔ VŨ"),
         .height = 4,
         .weight = 42,
         .description = gPluslePokedexText,
@@ -4058,7 +4058,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MINUN] =
     {
-        .categoryName = _("CỔ VỨ"),
+        .categoryName = _("CỔ VŨ"),
         .height = 4,
         .weight = 42,
         .description = gMinunPokedexText,
@@ -4071,7 +4071,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_VOLBEAT] =
     {
-        .categoryName = _("ĐUÔI QUANH"),
+        .categoryName = _("ĐOM ĐÓM"),
         .height = 7,
         .weight = 177,
         .description = gVolbeatPokedexText,
@@ -4084,7 +4084,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_ILLUMISE] =
     {
-        .categoryName = _("ĐUÔI QUANH"),
+        .categoryName = _("ĐOM ĐÓM"),
         .height = 6,
         .weight = 177,
         .description = gIllumisePokedexText,
@@ -4097,7 +4097,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_ROSELIA] =
     {
-        .categoryName = _("GÁIOCS"),
+        .categoryName = _("GAI"),
         .height = 3,
         .weight = 20,
         .description = gRoseliaPokedexText,
@@ -4110,7 +4110,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_GULPIN] =
     {
-        .categoryName = _("DẠCH"),
+        .categoryName = _("DẠ DÀY"),
         .height = 4,
         .weight = 103,
         .description = gGulpinPokedexText,
@@ -4123,7 +4123,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SWALOT] =
     {
-        .categoryName = _("TÚIĐỘC"),
+        .categoryName = _("TÚI ĐỘC"),
         .height = 17,
         .weight = 800,
         .description = gSwalotPokedexText,
@@ -4136,7 +4136,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_CARVANHA] =
     {
-        .categoryName = _("DỮ DỰA"),
+        .categoryName = _("HUNG TỢN"),
         .height = 8,
         .weight = 208,
         .description = gCarvanhaPokedexText,
@@ -4149,7 +4149,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SHARPEDO] =
     {
-        .categoryName = _("TÀN ÁC"),
+        .categoryName = _("TÀN BẠO"),
         .height = 18,
         .weight = 888,
         .description = gSharpedoPokedexText,
@@ -4162,7 +4162,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_WAILMER] =
     {
-        .categoryName = _("CÁ CẦU"),
+        .categoryName = _("CÁ VOI CẦU"),
         .height = 20,
         .weight = 1300,
         .description = gWailmerPokedexText,
@@ -4175,7 +4175,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_WAILORD] =
     {
-        .categoryName = _("CÁ NỔI"),
+        .categoryName = _("CÁ VOI NỔI"),
         .height = 145,
         .weight = 3980,
         .description = gWailordPokedexText,
@@ -4188,7 +4188,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_NUMEL] =
     {
-        .categoryName = _("ĐỞI"),
+        .categoryName = _("TÊ DẠI"),
         .height = 7,
         .weight = 240,
         .description = gNumelPokedexText,
@@ -4201,7 +4201,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_CAMERUPT] =
     {
-        .categoryName = _("NÚNG LỬA"),
+        .categoryName = _("PHUN TRÀO"),
         .height = 19,
         .weight = 2200,
         .description = gCameruptPokedexText,
@@ -4227,7 +4227,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SPOINK] =
     {
-        .categoryName = _("NẢY CAY"),
+        .categoryName = _("NẢY TƯNG"),
         .height = 7,
         .weight = 306,
         .description = gSpoinkPokedexText,
@@ -4240,7 +4240,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_GRUMPIG] =
     {
-        .categoryName = _("ĐIỀU KHIỂN"),
+        .categoryName = _("THAO TÚNG"),
         .height = 9,
         .weight = 715,
         .description = gGrumpigPokedexText,
@@ -4253,7 +4253,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SPINDA] =
     {
-        .categoryName = _("GẤU CHẤM"),
+        .categoryName = _("GẤU ĐỐM"),
         .height = 11,
         .weight = 50,
         .description = gSpindaPokedexText,
@@ -4266,7 +4266,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_TRAPINCH] =
     {
-        .categoryName = _("LỖ KIẾN"),
+        .categoryName = _("HỐ KIẾN"),
         .height = 7,
         .weight = 150,
         .description = gTrapinchPokedexText,
@@ -4292,7 +4292,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_FLYGON] =
     {
-        .categoryName = _("BÍ ẦN"),
+        .categoryName = _("HUYỀN BÍ"),
         .height = 20,
         .weight = 820,
         .description = gFlygonPokedexText,
@@ -4305,7 +4305,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_CACNEA] =
     {
-        .categoryName = _("XƯƠNG RANG"),
+        .categoryName = _("XƯƠNG RỒNG"),
         .height = 4,
         .weight = 513,
         .description = gCacneaPokedexText,
@@ -4318,7 +4318,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_CACTURNE] =
     {
-        .categoryName = _("BÙ CỎ"),
+        .categoryName = _("BÙ NHÌN"),
         .height = 13,
         .weight = 774,
         .description = gCacturnePokedexText,
@@ -4344,7 +4344,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_ALTARIA] =
     {
-        .categoryName = _("LÊN XƯƠNG"),
+        .categoryName = _("NGÂN NGA"),
         .height = 11,
         .weight = 206,
         .description = gAltariaPokedexText,
@@ -4357,7 +4357,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_ZANGOOSE] =
     {
-        .categoryName = _("MÈO THỎ"),
+        .categoryName = _("MÈO CHỒN"),
         .height = 13,
         .weight = 403,
         .description = gZangoosePokedexText,
@@ -4409,7 +4409,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_BARBOACH] =
     {
-        .categoryName = _("CÁI DÂY"),
+        .categoryName = _("RÂU RIA"),
         .height = 4,
         .weight = 19,
         .description = gBarboachPokedexText,
@@ -4422,7 +4422,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_WHISCASH] =
     {
-        .categoryName = _("CÁI DÂY"),
+        .categoryName = _("RÂU RIA"),
         .height = 9,
         .weight = 236,
         .description = gWhiscashPokedexText,
@@ -4435,7 +4435,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_CORPHISH] =
     {
-        .categoryName = _("CÔPA MỒM"),
+        .categoryName = _("DU CÔN"),
         .height = 6,
         .weight = 115,
         .description = gCorphishPokedexText,
@@ -4448,7 +4448,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_CRAWDAUNT] =
     {
-        .categoryName = _("KỴ SĨ"),
+        .categoryName = _("LƯU MANH"),
         .height = 11,
         .weight = 328,
         .description = gCrawdauntPokedexText,
@@ -4461,7 +4461,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_BALTOY] =
     {
-        .categoryName = _("TƯỢNG ĐẤT"),
+        .categoryName = _("BÚP BÊ ĐẤT"),
         .height = 5,
         .weight = 215,
         .description = gBaltoyPokedexText,
@@ -4474,7 +4474,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_CLAYDOL] =
     {
-        .categoryName = _("TƯỢNG ĐẤT"),
+        .categoryName = _("BÚP BÊ ĐẤT"),
         .height = 15,
         .weight = 1080,
         .description = gClaydolPokedexText,
@@ -4487,7 +4487,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_LILEEP] =
     {
-        .categoryName = _("LY BIỂN"),
+        .categoryName = _("HUỆ BIỂN"),
         .height = 10,
         .weight = 238,
         .description = gLileepPokedexText,
@@ -4500,7 +4500,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_CRADILY] =
     {
-        .categoryName = _("SÒ DỮA"),
+        .categoryName = _("CON HÀ"),
         .height = 15,
         .weight = 604,
         .description = gCradilyPokedexText,
@@ -4513,7 +4513,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_ANORITH] =
     {
-        .categoryName = _("TÔM CỮ"),
+        .categoryName = _("TÔM CỔ"),
         .height = 7,
         .weight = 125,
         .description = gAnorithPokedexText,
@@ -4526,7 +4526,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_ARMALDO] =
     {
-        .categoryName = _("TẤM ĐẤT"),
+        .categoryName = _("TẤM GIÁP"),
         .height = 15,
         .weight = 682,
         .description = gArmaldoPokedexText,
@@ -4552,7 +4552,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MILOTIC] =
     {
-        .categoryName = _("MỀM MẠI"),
+        .categoryName = _("DỊU DÀNG"),
         .height = 62,
         .weight = 1620,
         .description = gMiloticPokedexText,
@@ -4591,7 +4591,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SHUPPET] =
     {
-        .categoryName = _("BỤC KA"),
+        .categoryName = _("CON RỐI"),
         .height = 6,
         .weight = 23,
         .description = gShuppetPokedexText,
@@ -4604,7 +4604,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_BANETTE] =
     {
-        .categoryName = _("RỐI BUÔNG"),
+        .categoryName = _("RỐI DÂY"),
         .height = 11,
         .weight = 125,
         .description = gBanettePokedexText,
@@ -4617,7 +4617,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_DUSKULL] =
     {
-        .categoryName = _("ĐIẾU VĂN"),
+        .categoryName = _("CẦU HỒN"),
         .height = 8,
         .weight = 150,
         .description = gDuskullPokedexText,
@@ -4630,7 +4630,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_DUSCLOPS] =
     {
-        .categoryName = _("MỜI GỌI"),
+        .categoryName = _("VẪY GỌI"),
         .height = 16,
         .weight = 306,
         .description = gDusclopsPokedexText,
@@ -4643,7 +4643,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_TROPIUS] =
     {
-        .categoryName = _("QUẢ TRÁI"),
+        .categoryName = _("TRÁI CÂY"),
         .height = 20,
         .weight = 1000,
         .description = gTropiusPokedexText,
@@ -4669,7 +4669,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_ABSOL] =
     {
-        .categoryName = _("THẢM HỌA"),
+        .categoryName = _("TAI HỌA"),
         .height = 12,
         .weight = 470,
         .description = gAbsolPokedexText,
@@ -4682,7 +4682,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_WYNAUT] =
     {
-        .categoryName = _("SÁNG"),
+        .categoryName = _("TƯƠI SÁNG"),
         .height = 6,
         .weight = 140,
         .description = gWynautPokedexText,
@@ -4734,7 +4734,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SEALEO] =
     {
-        .categoryName = _("CẦU LĂN"),
+        .categoryName = _("LĂN TRÒN"),
         .height = 11,
         .weight = 876,
         .description = gSealeoPokedexText,
@@ -4747,7 +4747,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_WALREIN] =
     {
-        .categoryName = _("ĐÔI LỬA"),
+        .categoryName = _("PHÁ BĂNG"),
         .height = 14,
         .weight = 1506,
         .description = gWalreinPokedexText,
@@ -4760,7 +4760,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_CLAMPERL] =
     {
-        .categoryName = _("VỎ HAI"),
+        .categoryName = _("HAI MẢNH VỎ"),
         .height = 4,
         .weight = 525,
         .description = gClamperlPokedexText,
@@ -4773,7 +4773,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_HUNTAIL] =
     {
-        .categoryName = _("VÙNG SÂU"),
+        .categoryName = _("BIỂN SÂU"),
         .height = 17,
         .weight = 270,
         .description = gHuntailPokedexText,
@@ -4799,7 +4799,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_RELICANTH] =
     {
-        .categoryName = _("SỐNG DÀI"),
+        .categoryName = _("TRƯỜNG THỌ"),
         .height = 10,
         .weight = 234,
         .description = gRelicanthPokedexText,
@@ -4825,7 +4825,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_BAGON] =
     {
-        .categoryName = _("ĐẠO ĐẦU"),
+        .categoryName = _("ĐẦU ĐÁ"),
         .height = 6,
         .weight = 421,
         .description = gBagonPokedexText,
@@ -4838,7 +4838,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SHELGON] =
     {
-        .categoryName = _("CHỊU ĐỰNG"),
+        .categoryName = _("BỀN BỈ"),
         .height = 11,
         .weight = 1105,
         .description = gShelgonPokedexText,
@@ -4916,7 +4916,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_REGICE] =
     {
-        .categoryName = _("TẢNG NỔI"),
+        .categoryName = _("BĂNG TRÔI"),
         .height = 18,
         .weight = 1750,
         .description = gRegicePokedexText,
@@ -4942,7 +4942,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_LATIAS] =
     {
-        .categoryName = _("TUẦN VÕ"),
+        .categoryName = _("VĨNH HẰNG"),
         .height = 14,
         .weight = 400,
         .description = gLatiasPokedexText,
@@ -4955,7 +4955,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_LATIOS] =
     {
-        .categoryName = _("TUẦN VÕ"),
+        .categoryName = _("VĨNH HẰNG"),
         .height = 20,
         .weight = 600,
         .description = gLatiosPokedexText,
@@ -4968,7 +4968,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_KYOGRE] =
     {
-        .categoryName = _("VỊNH BIỂN"),
+        .categoryName = _("LÒNG BIỂN"),
         .height = 45,
         .weight = 3520,
         .description = gKyogrePokedexText,
@@ -5007,7 +5007,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_JIRACHI] =
     {
-        .categoryName = _("NGUYỆN"),
+        .categoryName = _("ƯỚC NGUYỆN"),
         .height = 3,
         .weight = 11,
         .description = gJirachiPokedexText,

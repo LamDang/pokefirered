@@ -10,12 +10,12 @@ Route11_EastEntrance_1F_Text_ManInLavenderRatesNames::
     .string "cả một đống?\p"
     .string "Ở LAVANVILLE có một người\n"
     .string "chuyên đánh giá biệt danh\l"
-    .string "cho POKéMON đấy.\p"
+    .string "của POKéMON.\p"
     .string "Ông ấy còn giúp bạn đổi tên\n"
     .string "POKéMON nữa đấy.$"
 
 Route11_EastEntrance_1F_Text_RockTunnelToReachLavender::
     .string "Muốn đến LAVANVILLE,\n"
-    .string "hãy đi qua TUNNEL ROCHEUX.\p"
-    .string "Có thể vào TUNNEL ROCHEUX\n"
-    .string "từ AZURIA.$"
+    .string "hãy đi qua GROTTE.\p"
+    .string "Từ AZURIA, bạn có thể đi\n"
+    .string "đến GROTTE.$"

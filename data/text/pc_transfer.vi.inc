@@ -1,18 +1,18 @@
 Text_MonSentToBoxInSomeonesPC::
     .string "{STR_VAR_2} đã được chuyển tới\n"
-    .string "PC của một người.\p"
-    .string "Nó được đặt vào \n"
+    .string "PC của AI ĐÓ.\p"
+    .string "Nó được đưa vào \n"
     .string "HỘP “{STR_VAR_1}.”$"
 
 Text_MonSentToBoxInBillsPC::
     .string "{STR_VAR_2} đã được chuyển tới\n"
     .string "PC của LÉO.\p"
-    .string "Nó được đặt vào \n"
+    .string "Nó được đưa vào \n"
     .string "HỘP “{STR_VAR_1}.”$"
 
 Text_MonSentToBoxSomeonesBoxFull::
     .string "HỘP “{STR_VAR_3}” trên\n"
-    .string "PC của một người đã đầy.\p"
+    .string "PC của AI ĐÓ đã đầy.\p"
     .string "{STR_VAR_2} đã được chuyển tới\n"
     .string "HỘP “{STR_VAR_1}.”$"
 

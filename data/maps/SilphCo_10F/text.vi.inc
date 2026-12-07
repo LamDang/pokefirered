@@ -1,22 +1,22 @@
 SilphCo_10F_Text_GruntIntro::
     .string "Chào mừng đến tầng 10!\n"
-    .string "Mừng vì cậu đã ghé chơi!$"
+    .string "Quý hóa quá, mày ghé chơi à!$"
 
 SilphCo_10F_Text_GruntDefeat::
-    .string "Choáng quá đi!$"
+    .string "Choáng váng luôn!$"
 
 SilphCo_10F_Text_GruntPostBattle::
-    .string "Cố lắm, nhưng phòng họp còn\n"
-    .string "ở trên một tầng nữa.$"
+    .string "Khá lắm, nhưng phòng họp còn\n"
+    .string "ở tầng trên nữa cơ.$"
 
 SilphCo_10F_Text_TravisIntro::
-    .string "Thôi đủ trò ngớ ngẩn rồi!$"
+    .string "Đủ trò ngớ ngẩn rồi đấy!$"
 
 SilphCo_10F_Text_TravisDefeat::
     .string "Hết lượt chơi lại rồi!$"
 
 SilphCo_10F_Text_TravisPostBattle::
-    .string "Hài lòng vì thắng tôi chưa?\n"
+    .string "Thắng tôi rồi, hài lòng chưa?\n"
     .string "Vậy thì về nhà đi!$"
 
 SilphCo_10F_Text_WaaaImScared::
@@ -28,5 +28,5 @@ SilphCo_10F_Text_KeepMeCryingASecret::
     .string "Làm ơn giữ bí mật giùm.$"
 
 SilphCo_10F_Text_FloorSign::
-    .string "TRỤ SỞ SILPH SARL\n"
+    .string "TRỤ SỞ CHÍNH SYLPHE SARL\n"
     .string "TẦNG 10$"

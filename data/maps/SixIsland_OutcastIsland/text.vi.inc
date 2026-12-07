@@ -1,15 +1,15 @@
 SixIsland_OutcastIsland_Text_RocketIntro::
     .string "Quanh đây chẳng có POKéMON\n"
     .string "hiếm nào! Không một con!\p"
-    .string "Bực cả mình, anh bạn ạ.\n"
+    .string "Tức điên lên được ấy chứ.\n"
     .string "Tao trút giận lên mày đây!$"
 
 SixIsland_OutcastIsland_Text_RocketDefeat::
     .string "…Hả?$"
 
 SixIsland_OutcastIsland_Text_RocketPostBattle::
-    .string "Nghe này, mày chưa thấy con\n"
-    .string "POKéMON hiếm nào à?$"
+    .string "Mà này, mày có thấy con\n"
+    .string "POKéMON hiếm nào không?$"
 
 SixIsland_OutcastIsland_Text_TylorIntro::
     .string "Tớ chẳng gặp may chút nào.\n"
@@ -25,7 +25,7 @@ SixIsland_OutcastIsland_Text_TylorPostBattle::
 SixIsland_OutcastIsland_Text_MymoIntro::
     .string "Hổn… Hổn…\p"
     .string "Tớ bơi một mạch từ CẢNG\n"
-    .string "ĐẢO SÁU tới đây.$"
+    .string "ÎLE 6 tới đây.$"
 
 SixIsland_OutcastIsland_Text_MymoDefeat::
     .string "Hổn…\n"
@@ -37,11 +37,11 @@ SixIsland_OutcastIsland_Text_MymoPostBattle::
 
 SixIsland_OutcastIsland_Text_NicoleIntro::
     .string "Vừa bơi vừa cho POKéMON ra\n"
-    .string "không dễ chút nào đâu nhé?$"
+    .string "đâu có dễ, cậu biết không?$"
 
 SixIsland_OutcastIsland_Text_NicoleDefeat::
-    .string "Tớ đâu thua cậu về bơi lội.\n"
-    .string "Chuyện này chẳng sao cả.$"
+    .string "Tớ đâu có thua cậu khoản\n"
+    .string "bơi. Nên chẳng sao cả.$"
 
 SixIsland_OutcastIsland_Text_NicolePostBattle::
     .string "Cậu định lên hòn đảo phía\n"
@@ -80,7 +80,7 @@ SixIsland_OutcastIsland_Text_GebPostBattle::
     .string "không chạm tới đáy được.$"
 
 SixIsland_OutcastIsland_Text_GebNotEnoughMons::
-    .string "GEB: Hãy đấu với em và\n"
-    .string "chị em đi!\p"
+    .string "GEB: Đấu với em và chị\n"
+    .string "của em đi mà!\p"
     .string "…Ồ, cậu chưa đủ hai\n"
     .string "POKéMON ư?$"

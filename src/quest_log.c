@@ -171,7 +171,13 @@ static const u8 sTextColors[3] = {TEXT_DYNAMIC_COLOR_6, TEXT_COLOR_WHITE, TEXT_D
 
 static const u16 sDescriptionWindow_Gfx[] = INCBIN_U16("graphics/quest_log/description_window.4bpp");
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+// 3 lines of 16px VI glyphs fill the 48px window exactly only from y=0 (the VI
+// printer trims 2px off y), otherwise the bottom row of line 3 is clipped.
+static const u8 sQuestLogTextLineYCoords[] = {17, 10, 2};
+#else
 static const u8 sQuestLogTextLineYCoords[] = {17, 10, 3};
+#endif
 
 void QL_AddASLROffset(void *oldSaveBlockPtr)
 {

@@ -1,8 +1,8 @@
 CeruleanCity_House4_Text_NothingEntertaining::
     .string "Haizz…\n"
-    .string "Rảnh quá mà chẳng có gì…\p"
-    .string "Chẳng lẽ không có gì thú vị\n"
-    .string "xảy ra ở đâu đó sao?$"
+    .string "Rảnh quá mà chẳng có gì làm…\p"
+    .string "Chẳng lẽ chẳng có chuyện gì\n"
+    .string "thú vị xảy ra ở đâu cả sao?$"
 
 CeruleanCity_House4_Text_NewNewsInformativeHaveThis::
     .string "À!\n"
@@ -23,14 +23,14 @@ CeruleanCity_House4_Text_IncredibleNewsHaveBerries::
     .string "Một tin thật phi thường!\p"
     .string "Lâu lắm rồi tôi mới thấy\n"
     .string "một tin kinh ngạc thế này!\p"
-    .string "Cảm ơn đã chia sẻ tin hay.\n"
-    .string "Nhận lấy một mớ QUẢ nhé!$"
+    .string "Cảm ơn cháu đã kể tin hay này.\n"
+    .string "Cho cháu một mớ QUẢ đây!$"
 
 CeruleanCity_House4_Text_WishCouldShareNewsWithOthers::
     .string "Thật phí nếu không kể tin\n"
     .string "này cho mọi người…\p"
-    .string "Ước gì tôi kể được cho ai…\n"
-    .string "Cho mọi người biết tin này…$"
+    .string "Ước gì tôi kể được cho ai đó…\n"
+    .string "Cho mọi người cùng biết…$"
 
 CeruleanCity_House4_Text_ThanksForSpreadingNewsTakeThis::
     .string "À, cháu lan tin giúp tôi à?\p"
@@ -51,11 +51,10 @@ CeruleanCity_House4_Text_MagnificentNewsSpreadHaveBerries::
     .string "hơn thường lệ.$"
 
 CeruleanCity_House4_Text_EnjoyingMyselfWithAllSortsOfNews::
-    .string "Tôi đang tận hưởng đủ\n"
-    .string "loại tin tức.\p"
-    .string "Đúng, tôi mãn nguyện rồi!\p"
-    .string "Tôi sẽ không chán\n"
-    .string "trong một thời gian dài.$"
+    .string "Tôi đang say sưa với đủ\n"
+    .string "loại tin tức đây.\p"
+    .string "Phải, tôi mãn nguyện lắm!\n"
+    .string "Chắc lâu nữa mới thấy chán.$"
 
 CeruleanCity_House4_Text_YourBerryPouchIsFull::
     .string "Hử? TÚI QUẢ cháu đầy rồi.\n"

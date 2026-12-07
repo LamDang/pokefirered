@@ -2,7 +2,7 @@
 
 PalletTown_Text_HmmIsThatRight::
 	.string "Hừm…\n"
-	.string "Có đúng vậy không…$"
+	.string "Thật vậy sao…$"
 
 PalletTown_Text_OhLookLook::
 	.string "Ồ!\n"
@@ -17,12 +17,12 @@ PalletTown_Text_PressStartToOpenMenu::
 	.string "Nhấn START để mở MENU!$"
 
 PalletTown_Text_SignsAreUsefulArentThey::
-	.string "Bảng chỉ dẫn hữu ích nhỉ?$"
+	.string "Bảng chỉ dẫn có ích ghê nhỉ?$"
 
 PalletTown_Text_LookCopiedTrainerTipsSign::
 	.string "Nhìn này, nhìn này!\p"
-	.string "Tớ chép lại lời ghi trên\n"
-	.string "bảng MẸO HUẤN LUYỆN VIÊN!$"
+	.string "Tớ đã chép lại lời ghi trên\n"
+	.string "một tấm bảng MẸO HUẤN LUYỆN VIÊN!$"
 
 @ Used by NPC
 PalletTown_Text_PressStartToOpenMenuCopy::

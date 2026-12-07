@@ -4,7 +4,7 @@ EventScript_RepelWoreOff::
 
 #ifdef VIETNAMESE
 Text_RepelWoreOff::
-	.string "Hiệu lực Xua Đuổi đã hết…$"
+	.string "XUA ĐUỔI đã hết tác dụng…$"
 #else
 Text_RepelWoreOff::
 	.string "REPEL's effect wore off…$"

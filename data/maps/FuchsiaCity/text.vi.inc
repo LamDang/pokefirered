@@ -11,7 +11,7 @@ FuchsiaCity_Text_SafariZoneZooInFront::
 
 FuchsiaCity_Text_WheresSara::
     .string "ERIK: SARA đâu rồi?\n"
-    .string "Tớ hẹn gặp cô ấy ở đây mà.$"
+    .string "Tôi hẹn gặp cô ấy ở đây mà.$"
 
 FuchsiaCity_Text_ItemBallInThere::
     .string "Quả bóng vật phẩm kia…\n"
@@ -33,7 +33,7 @@ FuchsiaCity_Text_SafariGameSign::
 
 FuchsiaCity_Text_WardensHomeSign::
     .string "PARC SAFARI\n"
-    .string "NHÀ CỦA QUẢN LÝ$"
+    .string "NHÀ NGƯỜI QUẢN LÝ$"
 
 FuchsiaCity_Text_SafariZoneOfficeSign::
     .string "THIÊN ĐƯỜNG POKéMON!\n"
@@ -60,7 +60,7 @@ FuchsiaCity_Text_KangaskhanSign::
 
 FuchsiaCity_Text_SlowpokeSign::
     .string "Tên: RAMOLOSS\n"
-    .string "Thân thiện và rất chậm.$"
+    .string "Thân thiện và cực kỳ chậm chạp.$"
 
 FuchsiaCity_Text_LaprasSign::
     .string "Tên: LOKHLASS\n"
@@ -83,7 +83,7 @@ FuchsiaCity_Text_Ellipsis::
 Text_SubstituteTeach::
     .string "Ôi, ước gì tớ là một bé\n"
     .string "KANGOUREX.\p"
-    .string "Tớ rất muốn làm bản sao của\n"
+    .string "Tớ muốn được thế chỗ cho\n"
     .string "bé đó…\p"
     .string "Và rúc vào túi trên bụng\n"
     .string "của mẹ KANGOUREX.\p"
@@ -94,7 +94,7 @@ Text_SubstituteTeach::
 
 Text_SubstituteDeclined::
     .string "Ồ, thật à?\n"
-    .string "BÙ NHÌN có vẻ vui lắm…$"
+    .string "BÙ NHÌN có vẻ vui lắm mà…$"
 
 Text_SubstituteWhichMon::
     .string "POKéMON nào muốn học\n"
@@ -106,6 +106,6 @@ Text_SubstituteTaught::
 
 FuchsiaCity_Text_MyFatherIsGymLeader::
     .string "Cha tôi là THỦ LĨNH GYM của\n"
-    .string "thị trấn này.\p"
-    .string "Tôi đang luyện POKéMON ĐỘC\n"
-    .string "giỏi như cha vậy.$"
+    .string "thành phố này.\p"
+    .string "Tôi đang tập dùng POKéMON hệ ĐỘC\n"
+    .string "để giỏi được như cha.$"

@@ -5,44 +5,44 @@ CeladonCity_Text_GotMyKoffingInCinnabar::
     .string "giận thì phun độc.$"
 
 CeladonCity_Text_GymIsGreatFullOfWomen::
-    .string "Hề hề! GYM này tuyệt lắm!\n"
-    .string "Toàn là phụ nữ!$"
+    .string "Hề hề! PHÒNG GYM này tuyệt lắm!\n"
+    .string "Toàn là phụ nữ thôi!$"
 
 CeladonCity_Text_GameCornerIsBadForCitysImage::
-    .string "CÉLADOPOLE tự hào về nỗ lực\n"
-    .string "giữ thành phố thật đẹp.\p"
-    .string "Vì vậy CASINO mới làm\n"
-    .string "xấu hình ảnh thành phố.$"
+    .string "CÉLADOPOLE luôn tự hào vì đã\n"
+    .string "giữ cho thành phố xanh đẹp.\p"
+    .string "Thế nên cái CASINO mới mở kia\n"
+    .string "làm xấu hình ảnh thành phố quá.$"
 
 CeladonCity_Text_BlewItAllAtSlots::
     .string "Hu hu…\n"
-    .string "Tôi nướng sạch vào slot!\p"
-    .string "Lẽ ra tôi nên đổi XU\n"
-    .string "lấy phần thưởng mới phải!$"
+    .string "Tôi nướng sạch tiền vào máy xèng!\p"
+    .string "Biết thế đổi XU lấy\n"
+    .string "phần thưởng cho rồi!$"
 
 CeladonCity_Text_MyTrustedPalPoliwrath::
-    .string "TARTARD là bạn thân tôi.\p"
+    .string "Đây là TARTARD, bạn thân của tôi.\p"
     .string "Nó tiến hóa từ TÊTARTE khi\n"
-    .string "tôi dùng ĐÁ NƯỚC.$"
+    .string "tôi dùng ĐÁ NƯỚC đấy.$"
 
 CeladonCity_Text_Poliwrath::
     .string "TARTARD: Ộp ộp ộp!$"
 
 CeladonCity_Text_GetLostOrIllPunchYou::
-    .string "Nhìn cái gì đấy?\n"
-    .string "Biến đi, không tôi đấm cho.$"
+    .string "Nhìn cái gì hả?\n"
+    .string "Biến đi, không tao đấm cho!$"
 
 CeladonCity_Text_KeepOutOfTeamRocketsWay::
-    .string "Tránh đường TEAM ROCKET!$"
+    .string "Đừng có cản đường TEAM ROCKET!$"
 
 CeladonCity_Text_ExplainXAccuracyDireHit::
     .string "MẸO HUẤN LUYỆN\p"
-    .string "X ACCURACY tăng độ chính\n"
-    .string "xác cho đòn đánh.\p"
-    .string "DIRE HIT tăng khả năng\n"
-    .string "tung đòn chí mạng.\p"
+    .string "X CHÍNH XÁC tăng độ chính\n"
+    .string "xác cho các chiêu thức.\p"
+    .string "ĐÒN CHÍ MẠNG giúp dễ tung\n"
+    .string "đòn chí mạng hơn.\p"
     .string "Mua vật phẩm tại\n"
-    .string "GALERIE CÉLAD.!$"
+    .string "GALERIE CÉLADOPOLE nhé!$"
 
 CeladonCity_Text_CitySign::
     .string "CÉLADOPOLE\n"
@@ -57,16 +57,16 @@ CeladonCity_Text_MansionSign::
     .string "BIỆT THỰ CÉLADOPOLE$"
 
 CeladonCity_Text_DeptStoreSign::
-    .string "Tìm thứ bạn cần tại\n"
-    .string "GALERIE CÉLAD.!$"
+    .string "Cần gì cứ ghé\n"
+    .string "GALERIE CÉLADOPOLE!$"
 
 CeladonCity_Text_GuardSpecProtectsFromStatus::
     .string "MẸO HUẤN LUYỆN\p"
-    .string "GUARD SPEC. bảo vệ POKéMON\n"
-    .string "khỏi đòn giảm chỉ số khi\l"
-    .string "chiến đấu.\p"
+    .string "BẢO VỆ giúp POKéMON tránh các\n"
+    .string "chiêu làm giảm chỉ số\l"
+    .string "trong trận đấu.\p"
     .string "Mua vật phẩm tại\n"
-    .string "GALERIE CÉLAD.!$"
+    .string "GALERIE CÉLADOPOLE nhé!$"
 
 CeladonCity_Text_PrizeExchangeSign::
     .string "Đổi XU lấy phần thưởng!\n"
@@ -77,29 +77,28 @@ CeladonCity_Text_GameCornerSign::
     .string "Sân chơi cho người lớn!$"
 
 CeladonCity_Text_ScaldedTongueOnTea::
-    .string "Á á á, ui…\n"
-    .string "Tôi bị phỏng lưỡi rồi!\p"
-    .string "Bà cụ tử tế trong BIỆT THỰ\n"
+    .string "Á á á, ui da…\n"
+    .string "Tôi bị bỏng lưỡi rồi!\p"
+    .string "Bà cụ tốt bụng trong BIỆT THỰ\n"
     .string "cho tôi ít TRÀ.\p"
-    .string "Nhưng nó nóng bỏng!\n"
-    .string "Để nguội mới uống được.$"
+    .string "Nhưng nó nóng bỏng miệng!\n"
+    .string "Phải để nguội mới uống được.$"
 
 Text_SoftboiledTeach::
     .string "Chào cháu!\p"
-    .string "Bác thấy cháu quanh đây mà\n"
-    .string "chưa có dịp trò chuyện.\p"
-    .string "Chắc là may mắn đã đưa\n"
-    .string "chúng ta gặp nhau rồi.\p"
+    .string "Bác thấy cháu quanh đây suốt\n"
+    .string "mà chưa có dịp trò chuyện.\p"
+    .string "Cuối cùng cũng gặp nhau,\n"
+    .string "hẳn là nhờ may mắn đấy.\p"
     .string "Để ăn mừng, bác sẽ dạy cháu\n"
     .string "chiêu HỒI MÁU.$"
 
 Text_SoftboiledDeclined::
-    .string "Bác sẽ luôn để mắt\n"
-    .string "đến cháu.\p"
-    .string "Mong ta lại trò chuyện nhé.$"
+    .string "Bác sẽ luôn dõi theo cháu.\p"
+    .string "Mong lại có dịp trò chuyện nhé.$"
 
 Text_SoftboiledWhichMon::
-    .string "Vậy, POKéMON nào sẽ được\n"
+    .string "Vậy POKéMON nào sẽ được\n"
     .string "học HỒI MÁU đây?$"
 
 Text_SoftboiledTaught::
@@ -107,8 +106,9 @@ Text_SoftboiledTaught::
 
 CeladonCity_Text_SomeoneStoleSilphScope::
     .string "Ôi, tôi phải làm sao đây…\p"
-    .string "Có kẻ trộm mất SILPH SCOPE.\p"
+    .string "Có kẻ đã lấy trộm KÍNH SYLPHE\n"
+    .string "của chúng tôi.\p"
     .string "Tên trộm chạy về hướng này,\n"
     .string "tôi chắc chắn đấy.\p"
     .string "Nhưng tôi mất dấu hắn rồi!\n"
-    .string "Hắn đi đâu nhỉ?$"
+    .string "Hắn đi đâu được nhỉ?$"

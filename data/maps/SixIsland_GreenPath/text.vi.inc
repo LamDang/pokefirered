@@ -1,6 +1,6 @@
 SixIsland_GreenPath_Text_JaclynIntro::
     .string "…Hả?\p"
-    .string "Định DỊCH CHUYỂN về nhà,\n"
+    .string "Mình định DỊCH CHUYỂN về nhà,\n"
     .string "sao lại ra chỗ này?$"
 
 SixIsland_GreenPath_Text_JaclynDefeat::
@@ -9,11 +9,11 @@ SixIsland_GreenPath_Text_JaclynDefeat::
 SixIsland_GreenPath_Text_JaclynPostBattle::
     .string "Mình đãng trí quá đi!\p"
     .string "Phải tập trung mới\n"
-    .string "DỊCH CHUYỂN đúng về nhà!$"
+    .string "DỊCH CHUYỂN về nhà đúng được!$"
 
 SixIsland_GreenPath_Text_LeftRouteSign::
     .string "CHEMIN VERT\n"
-    .string "BOIS DESSIN PHÍA TRƯỚC$"
+    .string "FORBUISSONS PHÍA TRƯỚC$"
 
 SixIsland_GreenPath_Text_RightRouteSign::
     .string "CHEMIN VERT\n"

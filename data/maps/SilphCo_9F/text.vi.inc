@@ -1,6 +1,6 @@
 SilphCo_9F_Text_YouShouldTakeQuickNap::
-    .string "Cậu trông mệt mỏi lắm.\n"
-    .string "Nên chợp mắt một chút đi.$"
+    .string "Trông cậu mệt mỏi quá.\n"
+    .string "Chợp mắt một chút đi.$"
 
 SilphCo_9F_Text_DontGiveUp::
     .string "Đừng bỏ cuộc nhé!$"
@@ -9,15 +9,15 @@ SilphCo_9F_Text_ThankYouSoMuch::
     .string "Cảm ơn cậu rất nhiều.$"
 
 SilphCo_9F_Text_Grunt1Intro::
-    .string "POKéMON có vẻ rất mến\n"
-    .string "nhóc đấy!$"
+    .string "POKéMON có vẻ quý mày lắm\n"
+    .string "đấy, nhóc!$"
 
 SilphCo_9F_Text_Grunt1Defeat::
     .string "Ghaaah!$"
 
 SilphCo_9F_Text_Grunt1PostBattle::
-    .string "Giá mà hồi tuổi mày tao đã\n"
-    .string "làm HUẤN LUYỆN VIÊN…$"
+    .string "Giá mà tao bắt đầu làm huấn\n"
+    .string "luyện viên từ tuổi mày…$"
 
 SilphCo_9F_Text_EdIntro::
     .string "POKéMON của mày có chỗ yếu!\n"
@@ -27,7 +27,7 @@ SilphCo_9F_Text_EdDefeat::
     .string "Mày nện tao tơi tả!$"
 
 SilphCo_9F_Text_EdPostBattle::
-    .string "Đánh vào chỗ yếu rất lợi.\n"
+    .string "Đánh vào điểm yếu là hiệu quả.\n"
     .string "Hãy để ý tương khắc hệ.$"
 
 SilphCo_9F_Text_Grunt2Intro::
@@ -42,5 +42,5 @@ SilphCo_9F_Text_Grunt2PostBattle::
     .string "Anh em tao sẽ báo thù!$"
 
 SilphCo_9F_Text_FloorSign::
-    .string "TRỤ SỞ CHÍNH SILPH SARL\n"
-    .string "Tầng 9$"
+    .string "TRỤ SỞ CHÍNH SYLPHE SARL\n"
+    .string "TẦNG 9$"

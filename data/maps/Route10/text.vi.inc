@@ -1,6 +1,6 @@
 Route10_Text_MarkIntro::
     .string "Chà, cậu tới tận đây cơ à?\n"
-    .string "Cậu cũng mê POKéMON chứ?\l"
+    .string "Cậu cũng là dân mê POKéMON à?\l"
     .string "Xem bộ sưu tập của tôi nhé?$"
 
 Route10_Text_MarkDefeat::
@@ -16,7 +16,7 @@ Route10_Text_ClarkIntro::
 Route10_Text_ClarkDefeat::
     .string "Ha-haha!\n"
     .string "Không phải cười đâu!\l"
-    .string "Ha-cảm sốt! Haha-ha-hắt xì!$"
+    .string "Ha-dị ứng phấn hoa! Ha-hắt xì!$"
 
 Route10_Text_ClarkPostBattle::
     .string "Haha-ha-hắt xì!\n"
@@ -36,7 +36,7 @@ Route10_Text_HermanPostBattle::
     .string "Tôi ghét kẻ giỏi hơn mình!$"
 
 Route10_Text_HeidiIntro::
-    .string "Tôi đã tới GYM POKéMON\n"
+    .string "Tôi đã tới PHÒNG GYM POKéMON\n"
     .string "vài lần rồi.\p"
     .string "…Nhưng lúc nào cũng thua.$"
 
@@ -51,14 +51,15 @@ Route10_Text_HeidiPostBattle::
     .string "Lên tận vùng núi này à?$"
 
 Route10_Text_TrentIntro::
-    .string "Ah!\n"
-    .string "Không khí núi tuyệt thật!$"
+    .string "A!\n"
+    .string "Không khí núi ngon lành thật!$"
 
 Route10_Text_TrentDefeat::
     .string "Đầu óc tôi sảng khoái hẳn!$"
 
 Route10_Text_TrentPostBattle::
-    .string "No căng không khí núi rồi!$"
+    .string "Hít không khí núi no căng\n"
+    .string "cả bụng rồi!$"
 
 Route10_Text_CarolIntro::
     .string "Tôi thấy hơi xây xẩm.\n"
@@ -75,11 +76,11 @@ Route10_Text_CarolPostBattle::
     .string "với họa tiết hoa lá!$"
 
 Route10_Text_RockTunnelDetourToLavender::
-    .string "TUNNEL ROCHEUX\n"
+    .string "GROTTE\n"
     .string "Đường vòng tới LAVANVILLE$"
 
 Route10_Text_RockTunnel::
-    .string "TUNNEL ROCHEUX$"
+    .string "GROTTE$"
 
 Route10_Text_PowerPlant::
     .string "CENTRALE$"

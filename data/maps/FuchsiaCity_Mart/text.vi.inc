@@ -6,5 +6,5 @@ FuchsiaCity_Mart_Text_DontTheyHaveSafariZonePennants::
 
 FuchsiaCity_Mart_Text_DidYouTryXSpeed::
     .string "Bạn đã thử X TỐC ĐỘ chưa?\n"
-    .string "Tăng tốc POKéMON khi đấu.$"
+    .string "Nó giúp POKéMON nhanh hơn khi đấu.$"
 

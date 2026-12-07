@@ -8,12 +8,12 @@ SaffronCity_House_Text_Pidgey::
     .string "ROUCOOL: Kurukkoo!$"
 
 SaffronCity_House_Text_GettingCopycatPokeDoll::
-    .string "COPYCAT dễ thương quá!\n"
-    .string "Tớ sẽ tặng cô ấy POKé DOLL.$"
+    .string "COPIEUSE dễ thương quá!\n"
+    .string "Tớ sẽ tặng bạn ấy BÚP BÊ POKé.$"
 
 SaffronCity_House_Text_ExplainPPUp::
-    .string "Tôi được tặng một PP UP.\p"
-    .string "Nó dùng để tăng PP cho\n"
-    .string "chiêu thức của POKéMON.\p"
-    .string "Nên dùng cho chiêu mạnh mà\n"
-    .string "chỉ có ít PP.$"
+    .string "Tôi được tặng một TĂNG LỰC.\p"
+    .string "Nó dùng để tăng LỰC cho một\n"
+    .string "chiêu của POKéMON.\p"
+    .string "Nên dùng nó cho chiêu mạnh\n"
+    .string "mà chỉ có ít LỰC.$"

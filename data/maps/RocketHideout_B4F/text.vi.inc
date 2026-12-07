@@ -26,7 +26,7 @@ RocketHideout_B4F_Text_Grunt2Intro::
     .string "kế hoạch ở MONT SÉLÉNITE!$"
 
 RocketHideout_B4F_Text_Grunt2Defeat::
-    .string "Lại thua nữa rồi!$"
+    .string "Lại bị hạ nữa rồi!$"
 
 RocketHideout_B4F_Text_Grunt2PostBattle::
     .string "Ngươi có thù oán gì với\n"
@@ -40,16 +40,16 @@ RocketHideout_B4F_Text_Grunt3Defeat::
     .string "Á á á!$"
 
 RocketHideout_B4F_Text_Grunt3PostBattle::
-    .string "THỦ LĨNH!\n"
-    .string "Em xin lỗi vì đã thất bại!$"
+    .string "TRÙM ơi!\n"
+    .string "Em xin lỗi đã làm hỏng việc!$"
 
 RocketHideout_B4F_Text_Grunt1Intro::
     .string "Thang máy không chạy à?\n"
-    .string "CHÌA KHÓA THANG MÁY ở đâu?$"
+    .string "CHÌA THANG ở đâu?$"
 
 RocketHideout_B4F_Text_Grunt1Defeat::
     .string "Không!$"
 
 RocketHideout_B4F_Text_Grunt1PostBattle::
-    .string "Ôi, không! Tôi làm rơi\n"
-    .string "CHÌA KHÓA THANG MÁY rồi!$"
+    .string "Ôi, không! Tao làm rơi\n"
+    .string "CHÌA THANG rồi!$"

@@ -1,95 +1,95 @@
 
-static const u8 sBerryDescriptionPart1_Cheri[] = _("Những bông hoa rất xinh đẹp nở ra.");
-static const u8 sBerryDescriptionPart2_Cheri[] = _("Quả đỏ tươi rất cay.");
-static const u8 sBerryDescriptionPart1_Chesto[] = _("Vỏ ngoài, bên trong mọi thứ đều");
-static const u8 sBerryDescriptionPart2_Chesto[] = _("cứng. Ăn chỗ nào cũng đắng.");
+static const u8 sBerryDescriptionPart1_Cheri[] = _("Nở ra những bông hoa rất xinh.");
+static const u8 sBerryDescriptionPart2_Cheri[] = _("Quả đỏ tươi, cay xé lưỡi.");
+static const u8 sBerryDescriptionPart1_Chesto[] = _("Cả vỏ ngoài lẫn ruột đều rất");
+static const u8 sBerryDescriptionPart2_Chesto[] = _("cứng. Ăn chỗ nào cũng chát.");
 static const u8 sBerryDescriptionPart1_Pecha[] = _("Rất ngọt và ngon.");
-static const u8 sBerryDescriptionPart2_Pecha[] = _("Vì mềm mại nên cần cẩn thận khi vận chuyển.");
-static const u8 sBerryDescriptionPart1_Rawst[] = _("Khi phần lá dài và cong tròn thì");
-static const u8 sBerryDescriptionPart2_Rawst[] = _("quả có vẻ rất đắng.");
-static const u8 sBerryDescriptionPart1_Aspear[] = _("Bên trong quả cứng có rất nhiều");
-static const u8 sBerryDescriptionPart2_Aspear[] = _("chất lỏng. Khá chua.");
-static const u8 sBerryDescriptionPart1_Leppa[] = _("So với Cheri v.v. thì mọi thứ mọc lên");
-static const u8 sBerryDescriptionPart2_Leppa[] = _("chậm hơn. Quả càng nhỏ càng ngon.");
-static const u8 sBerryDescriptionPart1_Oran[] = _("Quả kỳ lạ với nhiều hương vị trộn lẫn.");
-static const u8 sBerryDescriptionPart2_Oran[] = _("Mất nửa ngày để mọc quả.");
-static const u8 sBerryDescriptionPart1_Persim[] = _("Rất thích mặt trời. Khi được ánh nắng");
-static const u8 sBerryDescriptionPart2_Persim[] = _("màu sắc dần trở nên sáng đẹp.");
-static const u8 sBerryDescriptionPart1_Lum[] = _("Mất thời gian để mọc nhưng nếu chăm sóc");
-static const u8 sBerryDescriptionPart2_Lum[] = _("tốt thì có thể tạo ra 2 quả.");
-static const u8 sBerryDescriptionPart1_Sitrus[] = _("Giống như anh chị em của Oran.");
-static const u8 sBerryDescriptionPart2_Sitrus[] = _("To và hương vị rất cân bằng.");
-static const u8 sBerryDescriptionPart1_Figy[] = _("Hình dáng như bị cắn dở, bên trong");
+static const u8 sBerryDescriptionPart2_Pecha[] = _("Quả mềm nên cần cẩn thận khi mang.");
+static const u8 sBerryDescriptionPart1_Rawst[] = _("Nghe nói khi lá dài và cuộn tròn");
+static const u8 sBerryDescriptionPart2_Rawst[] = _("thì quả sẽ rất đắng.");
+static const u8 sBerryDescriptionPart1_Aspear[] = _("Bên trong quả cứng chứa rất nhiều");
+static const u8 sBerryDescriptionPart2_Aspear[] = _("nước. Khá chua.");
+static const u8 sBerryDescriptionPart1_Leppa[] = _("Mọc chậm hơn CHERI một chút.");
+static const u8 sBerryDescriptionPart2_Leppa[] = _("Quả càng nhỏ càng ngon.");
+static const u8 sBerryDescriptionPart1_Oran[] = _("Quả lạ pha trộn đủ mọi hương vị.");
+static const u8 sBerryDescriptionPart2_Oran[] = _("Mất nửa ngày mới ra quả.");
+static const u8 sBerryDescriptionPart1_Persim[] = _("Rất thích ánh nắng. Càng phơi nắng,");
+static const u8 sBerryDescriptionPart2_Persim[] = _("màu sắc càng tươi đẹp.");
+static const u8 sBerryDescriptionPart1_Lum[] = _("Lâu lớn, nhưng nếu chăm sóc kỹ");
+static const u8 sBerryDescriptionPart2_Lum[] = _("có khi cho ra tận 2 quả.");
+static const u8 sBerryDescriptionPart1_Sitrus[] = _("Giống như anh em ruột của ORAN.");
+static const u8 sBerryDescriptionPart2_Sitrus[] = _("Quả to, hương vị hài hòa.");
+static const u8 sBerryDescriptionPart1_Figy[] = _("Trông như bị cắn dở, bên trong");
 static const u8 sBerryDescriptionPart2_Figy[] = _("chứa đầy chất cay.");
-static const u8 sBerryDescriptionPart1_Wiki[] = _("Những gai xung quanh được tạo ra để");
-static const u8 sBerryDescriptionPart2_Wiki[] = _("POKéMON dễ cầm nắm.");
-static const u8 sBerryDescriptionPart1_Mago[] = _("Càng to thì quả càng cong.");
+static const u8 sBerryDescriptionPart1_Wiki[] = _("Nghe nói các nốt sần quanh quả");
+static const u8 sBerryDescriptionPart2_Wiki[] = _("giúp POKéMON dễ cầm hơn.");
+static const u8 sBerryDescriptionPart1_Mago[] = _("Càng lớn quả càng cong.");
 static const u8 sBerryDescriptionPart2_Mago[] = _("Càng cong càng ngọt và ngon.");
-static const u8 sBerryDescriptionPart1_Aguav[] = _("Bông hoa kích thước nhỏ và không cần");
-static const u8 sBerryDescriptionPart2_Aguav[] = _("ánh sáng. Quả rất hiếm.");
+static const u8 sBerryDescriptionPart1_Aguav[] = _("Hoa nhỏ và không cần ánh sáng.");
+static const u8 sBerryDescriptionPart2_Aguav[] = _("Một loại quả rất hiếm.");
 static const u8 sBerryDescriptionPart1_Iapapa[] = _("Quả rất to và chua.");
-static const u8 sBerryDescriptionPart2_Iapapa[] = _("Trồng cái này mất ít nhất 1 ngày.");
-static const u8 sBerryDescriptionPart1_Razz[] = _("Quả đỏ ăn có chút cay.");
-static const u8 sBerryDescriptionPart2_Razz[] = _("Mọc nhanh, chỉ 4 giờ là có quả");
-static const u8 sBerryDescriptionPart1_Bluk[] = _("Vỏ ngoài màu xanh nhưng khi ăn");
-static const u8 sBerryDescriptionPart2_Bluk[] = _("miệng sẽ đen thui.");
-static const u8 sBerryDescriptionPart1_Nanab[] = _("Được phát hiện thứ 7 trên thế giới nên");
-static const u8 sBerryDescriptionPart2_Nanab[] = _("có thuyết gọi là Nana. Ngọt.");
-static const u8 sBerryDescriptionPart1_Wepear[] = _("Những bông hoa trắng nhỏ nở ra. Đắng");
-static const u8 sBerryDescriptionPart2_Wepear[] = _("và chua pha lẫn nhau tạo vị tinh tế.");
-static const u8 sBerryDescriptionPart1_Pinap[] = _("Yếu trước gió và lạnh.");
-static const u8 sBerryDescriptionPart2_Pinap[] = _("Bên trong cay, vỏ ngoài chua.");
-static const u8 sBerryDescriptionPart1_Pomeg[] = _("Cho nước bao nhiêu cũng chỉ");
-static const u8 sBerryDescriptionPart2_Pomeg[] = _("tạo được 6 quả dù có chất dinh dưỡng.");
-static const u8 sBerryDescriptionPart1_Kelpsy[] = _("Loài hiếm có hình dáng như rễ");
-static const u8 sBerryDescriptionPart2_Kelpsy[] = _("cây. Nở những bông hoa rất to.");
-static const u8 sBerryDescriptionPart1_Qualot[] = _("Rất thích nước. Thậm chí ở nơi mưa");
-static const u8 sBerryDescriptionPart2_Qualot[] = _("liên tục cũng mọc tốt.");
-static const u8 sBerryDescriptionPart1_Hondew[] = _("Rất hiếm, không dễ thấy được");
-static const u8 sBerryDescriptionPart2_Hondew[] = _("quả này. Rất ngon.");
-static const u8 sBerryDescriptionPart1_Grepa[] = _("Từ độ mềm mại và hình dáng tròn không");
-static const u8 sBerryDescriptionPart2_Grepa[] = _("ai tưởng được nó chua đến thế.");
-static const u8 sBerryDescriptionPart1_Tamato[] = _("Cay đến mức môi bị bẻ cong.");
-static const u8 sBerryDescriptionPart2_Tamato[] = _("Trồng cái này cũng mất thời gian.");
-static const u8 sBerryDescriptionPart1_Cornn[] = _("Từ xưa nay đã mọc. Cần phải");
-static const u8 sBerryDescriptionPart2_Cornn[] = _("trồng nhiều mới có quả được.");
-static const u8 sBerryDescriptionPart1_Magost[] = _("Rất nổi tiếng với");
-static const u8 sBerryDescriptionPart2_Magost[] = _("cân bằng hương vị tuyệt vời.");
-static const u8 sBerryDescriptionPart1_Rabuta[] = _("Loài hiếm với nhiều lông mọc");
-static const u8 sBerryDescriptionPart2_Rabuta[] = _("trên. Khá đắng.");
-static const u8 sBerryDescriptionPart1_Nomel[] = _("Khá chua. Ăn một miếng thì");
-static const u8 sBerryDescriptionPart2_Nomel[] = _("3 ngày không thấy vị khác.");
-static const u8 sBerryDescriptionPart1_Spelon[] = _("Quả khi đỏ thẫm rất cay.");
-static const u8 sBerryDescriptionPart2_Spelon[] = _("Thành phần cay cũng tiết ra từ gai.");
-static const u8 sBerryDescriptionPart1_Pamtre[] = _("Trôi dạt từ biển không rõ từ đâu.");
-static const u8 sBerryDescriptionPart2_Pamtre[] = _("Có vẻ được trồng ở nơi nào đó trên thế giới.");
-static const u8 sBerryDescriptionPart1_Watmel[] = _("Rất to, có cái vượt quá 50cm được");
-static const u8 sBerryDescriptionPart2_Watmel[] = _("phát hiện. Ngọt lắm.");
-static const u8 sBerryDescriptionPart1_Durin[] = _("Chỉ cần nhìn đã thấy đắng. Đắng quá");
-static const u8 sBerryDescriptionPart2_Durin[] = _("nên không ai ăn sống cả.");
-static const u8 sBerryDescriptionPart1_Belue[] = _("Trơn bóng trông ngon nhưng lại chua");
-static const u8 sBerryDescriptionPart2_Belue[] = _("lắm. Trồng cũng mất thời gian.");
-static const u8 sBerryDescriptionPart1_Liechi[] = _("Hạt bí ẩn. Có tin đồn rằng Liechi");
-static const u8 sBerryDescriptionPart2_Liechi[] = _("chứa sức mạnh của biển cả.");
-static const u8 sBerryDescriptionPart1_Ganlon[] = _("Hạt bí ẩn. Có tin đồn rằng Ganlon");
-static const u8 sBerryDescriptionPart2_Ganlon[] = _("chứa sức mạnh của đất liền.");
-static const u8 sBerryDescriptionPart1_Salac[] = _("Hạt bí ẩn. Có tin đồn rằng Salac");
-static const u8 sBerryDescriptionPart2_Salac[] = _("chứa sức mạnh của bầu trời.");
-static const u8 sBerryDescriptionPart1_Petaya[] = _("Hạt bí ẩn. Petaya được cho là chứa");
+static const u8 sBerryDescriptionPart2_Iapapa[] = _("Phải mất ít nhất 1 ngày mới lớn.");
+static const u8 sBerryDescriptionPart1_Razz[] = _("Quả đỏ, ăn hơi cay.");
+static const u8 sBerryDescriptionPart2_Razz[] = _("Lớn nhanh, chỉ 4 giờ là ra quả.");
+static const u8 sBerryDescriptionPart1_Bluk[] = _("Vỏ ngoài màu xanh, nhưng ăn vào");
+static const u8 sBerryDescriptionPart2_Bluk[] = _("thì miệng sẽ đen sì.");
+static const u8 sBerryDescriptionPart1_Nanab[] = _("Được phát hiện thứ 7 trên thế giới");
+static const u8 sBerryDescriptionPart2_Nanab[] = _("nên mới gọi là NANA. Vị ngọt.");
+static const u8 sBerryDescriptionPart1_Wepear[] = _("Nở những bông hoa trắng nhỏ. Vị đắng");
+static const u8 sBerryDescriptionPart2_Wepear[] = _("và chua hòa quyện tinh tế.");
+static const u8 sBerryDescriptionPart1_Pinap[] = _("Chịu gió và lạnh rất kém.");
+static const u8 sBerryDescriptionPart2_Pinap[] = _("Ruột thì cay, vỏ ngoài thì chua.");
+static const u8 sBerryDescriptionPart1_Pomeg[] = _("Tưới nước hay bón phân bao nhiêu");
+static const u8 sBerryDescriptionPart2_Pomeg[] = _("cũng chỉ ra đúng 6 quả.");
+static const u8 sBerryDescriptionPart1_Kelpsy[] = _("Loài hiếm có hình dạng như rễ cây.");
+static const u8 sBerryDescriptionPart2_Kelpsy[] = _("Nở hoa rất to.");
+static const u8 sBerryDescriptionPart1_Qualot[] = _("Rất thích nước. Dù ở nơi mưa");
+static const u8 sBerryDescriptionPart2_Qualot[] = _("suốt ngày vẫn lớn tốt.");
+static const u8 sBerryDescriptionPart1_Hondew[] = _("Rất đắt, hiếm khi thấy được.");
+static const u8 sBerryDescriptionPart2_Hondew[] = _("Ngon tuyệt.");
+static const u8 sBerryDescriptionPart1_Grepa[] = _("Mềm mại, tròn trịa, khó ai ngờ");
+static const u8 sBerryDescriptionPart2_Grepa[] = _("được nó lại chua đến thế.");
+static const u8 sBerryDescriptionPart1_Tamato[] = _("Cay đến méo cả môi.");
+static const u8 sBerryDescriptionPart2_Tamato[] = _("Trồng cũng mất nhiều thời gian.");
+static const u8 sBerryDescriptionPart1_Cornn[] = _("Đã mọc từ thời xa xưa. Đôi khi");
+static const u8 sBerryDescriptionPart2_Cornn[] = _("phải trồng nhiều mới ra quả.");
+static const u8 sBerryDescriptionPart1_Magost[] = _("Loại quả nổi tiếng với");
+static const u8 sBerryDescriptionPart2_Magost[] = _("hương vị cân bằng tuyệt vời.");
+static const u8 sBerryDescriptionPart1_Rabuta[] = _("Loài hiếm mọc rất nhiều lông.");
+static const u8 sBerryDescriptionPart2_Rabuta[] = _("Khá đắng.");
+static const u8 sBerryDescriptionPart1_Nomel[] = _("Rất chua. Ăn một miếng thì suốt");
+static const u8 sBerryDescriptionPart2_Nomel[] = _("3 ngày chẳng nếm ra vị gì khác.");
+static const u8 sBerryDescriptionPart1_Spelon[] = _("Quả chín đỏ thì cay khủng khiếp.");
+static const u8 sBerryDescriptionPart2_Spelon[] = _("Chất cay còn tiết ra từ các nốt sần.");
+static const u8 sBerryDescriptionPart1_Pamtre[] = _("Trôi dạt trên biển từ nơi nào đó.");
+static const u8 sBerryDescriptionPart2_Pamtre[] = _("Hình như mọc ở đâu đó trên thế giới.");
+static const u8 sBerryDescriptionPart1_Watmel[] = _("Rất to, có quả được phát hiện");
+static const u8 sBerryDescriptionPart2_Watmel[] = _("dài hơn 50 cm. Ngọt lịm.");
+static const u8 sBerryDescriptionPart1_Durin[] = _("Nhìn thôi đã thấy đắng. Đắng đến mức");
+static const u8 sBerryDescriptionPart2_Durin[] = _("chưa ai dám ăn sống cả.");
+static const u8 sBerryDescriptionPart1_Belue[] = _("Bóng láng trông ngon, nhưng chua");
+static const u8 sBerryDescriptionPart2_Belue[] = _("khủng khiếp. Trồng cũng lâu.");
+static const u8 sBerryDescriptionPart1_Liechi[] = _("Hạt bí ẩn. Đồn rằng LIECHI chứa");
+static const u8 sBerryDescriptionPart2_Liechi[] = _("sức mạnh của biển cả.");
+static const u8 sBerryDescriptionPart1_Ganlon[] = _("Hạt bí ẩn. Đồn rằng GANLON chứa");
+static const u8 sBerryDescriptionPart2_Ganlon[] = _("sức mạnh của đất liền.");
+static const u8 sBerryDescriptionPart1_Salac[] = _("Hạt bí ẩn. Đồn rằng SALAC chứa");
+static const u8 sBerryDescriptionPart2_Salac[] = _("sức mạnh của bầu trời.");
+static const u8 sBerryDescriptionPart1_Petaya[] = _("Hạt bí ẩn. Nghe nói PETAYA chứa");
 static const u8 sBerryDescriptionPart2_Petaya[] = _("sức mạnh của mọi sinh vật.");
-static const u8 sBerryDescriptionPart1_Apicot[] = _("Quả kỳ bí kỳ lạ. Không rõ");
-static const u8 sBerryDescriptionPart2_Apicot[] = _("sẽ xảy ra gì hay có thể làm gì.");
-static const u8 sBerryDescriptionPart1_Lansat[] = _("Được gọi là quả huyền thoại. Nếu");
-static const u8 sBerryDescriptionPart2_Lansat[] = _("sở hữu nó thì được nói là rất hạnh phúc.");
-static const u8 sBerryDescriptionPart1_Starf[] = _("Vì có sức mạnh quá mạnh");
-static const u8 sBerryDescriptionPart2_Starf[] = _("nên được vứt bỏ ở tận cùng thế giới.");
-static const u8 sBerryDescriptionPart1_Enigma[] = _("Quả có nguồn gốc bí ẩn.");
-static const u8 sBerryDescriptionPart2_Enigma[] = _("Được nói là sở hữu sức mạnh của sao.");
+static const u8 sBerryDescriptionPart1_Apicot[] = _("Quả vô cùng bí ẩn. Không ai biết");
+static const u8 sBerryDescriptionPart2_Apicot[] = _("nó sẽ gây ra chuyện gì.");
+static const u8 sBerryDescriptionPart1_Lansat[] = _("Được gọi là quả huyền thoại. Ai có");
+static const u8 sBerryDescriptionPart2_Lansat[] = _("nó sẽ gặp nhiều hạnh phúc.");
+static const u8 sBerryDescriptionPart1_Starf[] = _("Quả huyền ảo bị vứt ra tận cùng");
+static const u8 sBerryDescriptionPart2_Starf[] = _("thế giới vì sức mạnh quá lớn.");
+static const u8 sBerryDescriptionPart1_Enigma[] = _("Quả không rõ nguồn gốc. Nghe nói");
+static const u8 sBerryDescriptionPart2_Enigma[] = _("mang sức mạnh của các vì sao.");
 
 const struct Berry gBerries[] = {
     [ITEM_CHERI_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("CHERI"),
+            .name = _("CERIZ"),
             .firmness = BERRY_FIRMNESS_SOFT,
             .size = 20,
             .maxYield = 3,
@@ -107,7 +107,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_CHESTO_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("CHESTO"),
+            .name = _("MARON"),
             .firmness = BERRY_FIRMNESS_SUPER_HARD,
             .size = 80,
             .maxYield = 3,
@@ -125,7 +125,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_PECHA_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("PECHA"),
+            .name = _("PÊCHA"),
             .firmness = BERRY_FIRMNESS_VERY_SOFT,
             .size = 40,
             .maxYield = 3,
@@ -143,7 +143,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_RAWST_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("RAWST"),
+            .name = _("FRAIVE"),
             .firmness = BERRY_FIRMNESS_HARD,
             .size = 32,
             .maxYield = 3,
@@ -161,7 +161,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_ASPEAR_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("ASPEAR"),
+            .name = _("WILLIA"),
             .firmness = BERRY_FIRMNESS_SUPER_HARD,
             .size = 50,
             .maxYield = 3,
@@ -179,7 +179,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_LEPPA_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("LEPPA"),
+            .name = _("MEPO"),
             .firmness = BERRY_FIRMNESS_VERY_HARD,
             .size = 28,
             .maxYield = 3,
@@ -215,7 +215,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_PERSIM_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("PERSIM"),
+            .name = _("KIKA"),
             .firmness = BERRY_FIRMNESS_HARD,
             .size = 47,
             .maxYield = 3,
@@ -233,7 +233,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_LUM_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("LUM"),
+            .name = _("PRINE"),
             .firmness = BERRY_FIRMNESS_SUPER_HARD,
             .size = 34,
             .maxYield = 2,
@@ -269,7 +269,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_FIGY_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("FIGY"),
+            .name = _("FIGUY"),
             .firmness = BERRY_FIRMNESS_SOFT,
             .size = 100,
             .maxYield = 3,
@@ -323,7 +323,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_AGUAV_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("AGUAV"),
+            .name = _("GOWAV"),
             .firmness = BERRY_FIRMNESS_SUPER_HARD,
             .size = 64,
             .maxYield = 3,
@@ -341,7 +341,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_IAPAPA_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("IAPAPA"),
+            .name = _("PAPAYA"),
             .firmness = BERRY_FIRMNESS_SOFT,
             .size = 223,
             .maxYield = 3,
@@ -359,7 +359,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_RAZZ_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("RAZZ"),
+            .name = _("FRAMBY"),
             .firmness = BERRY_FIRMNESS_VERY_HARD,
             .size = 120,
             .maxYield = 6,
@@ -377,7 +377,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_BLUK_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("BLUK"),
+            .name = _("REMU"),
             .firmness = BERRY_FIRMNESS_SOFT,
             .size = 108,
             .maxYield = 6,
@@ -413,7 +413,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_WEPEAR_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("WEPEAR"),
+            .name = _("REPOI"),
             .firmness = BERRY_FIRMNESS_SUPER_HARD,
             .size = 74,
             .maxYield = 6,
@@ -431,7 +431,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_PINAP_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("PINAP"),
+            .name = _("NANANA"),
             .firmness = BERRY_FIRMNESS_HARD,
             .size = 80,
             .maxYield = 6,
@@ -449,7 +449,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_POMEG_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("POMEG"),
+            .name = _("GRENA"),
             .firmness = BERRY_FIRMNESS_VERY_HARD,
             .size = 135,
             .maxYield = 6,
@@ -467,7 +467,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_KELPSY_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("KELPSY"),
+            .name = _("ALGA"),
             .firmness = BERRY_FIRMNESS_HARD,
             .size = 150,
             .maxYield = 6,
@@ -503,7 +503,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_HONDEW_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("HONDEW"),
+            .name = _("LONME"),
             .firmness = BERRY_FIRMNESS_HARD,
             .size = 162,
             .maxYield = 6,
@@ -521,7 +521,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_GREPA_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("GREPA"),
+            .name = _("RÉSIN"),
             .firmness = BERRY_FIRMNESS_SOFT,
             .size = 149,
             .maxYield = 6,
@@ -557,7 +557,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_CORNN_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("CORNN"),
+            .name = _("SIAM"),
             .firmness = BERRY_FIRMNESS_HARD,
             .size = 75,
             .maxYield = 4,
@@ -575,7 +575,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_MAGOST_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("MAGOST"),
+            .name = _("MANGOU"),
             .firmness = BERRY_FIRMNESS_HARD,
             .size = 140,
             .maxYield = 4,
@@ -611,7 +611,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_NOMEL_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("NOMEL"),
+            .name = _("TRONCI"),
             .firmness = BERRY_FIRMNESS_SUPER_HARD,
             .size = 285,
             .maxYield = 4,
@@ -629,7 +629,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_SPELON_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("SPELON"),
+            .name = _("KIWAN"),
             .firmness = BERRY_FIRMNESS_SOFT,
             .size = 133,
             .maxYield = 2,
@@ -647,7 +647,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_PAMTRE_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("PAMTRE"),
+            .name = _("PALMA"),
             .firmness = BERRY_FIRMNESS_VERY_SOFT,
             .size = 244,
             .maxYield = 2,
@@ -665,7 +665,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_WATMEL_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("WATMEL"),
+            .name = _("STEKPA"),
             .firmness = BERRY_FIRMNESS_SOFT,
             .size = 250,
             .maxYield = 2,
@@ -701,7 +701,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_BELUE_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("BELUE"),
+            .name = _("MYRTE"),
             .firmness = BERRY_FIRMNESS_VERY_SOFT,
             .size = 300,
             .maxYield = 2,
@@ -719,7 +719,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_LIECHI_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("LIECHI"),
+            .name = _("LICHII"),
             .firmness = BERRY_FIRMNESS_VERY_HARD,
             .size = 111,
             .maxYield = 2,
@@ -737,7 +737,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_GANLON_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("GANLON"),
+            .name = _("LINGAN"),
             .firmness = BERRY_FIRMNESS_VERY_HARD,
             .size = 33,
             .maxYield = 2,
@@ -755,7 +755,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_SALAC_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("SALAC"),
+            .name = _("SAILAK"),
             .firmness = BERRY_FIRMNESS_VERY_HARD,
             .size = 95,
             .maxYield = 2,
@@ -773,7 +773,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_PETAYA_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("PETAYA"),
+            .name = _("PITAYE"),
             .firmness = BERRY_FIRMNESS_VERY_HARD,
             .size = 237,
             .maxYield = 2,
@@ -791,7 +791,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_APICOT_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("APICOT"),
+            .name = _("ABRIKO"),
             .firmness = BERRY_FIRMNESS_HARD,
             .size = 75,
             .maxYield = 2,
@@ -827,7 +827,7 @@ const struct Berry gBerries[] = {
 
     [ITEM_STARF_BERRY - FIRST_BERRY_INDEX] =
         {
-            .name = _("STARF"),
+            .name = _("FRISTA"),
             .firmness = BERRY_FIRMNESS_SUPER_HARD,
             .size = 153,
             .maxYield = 2,

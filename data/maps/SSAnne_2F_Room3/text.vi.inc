@@ -1,11 +1,11 @@
 SSAnne_2F_Room3_Text_SeenMonsFerryPeople::
-    .string "À, đúng đó, tôi từng thấy\n"
-    .string "POKéMON chở khách qua sông!$"
+    .string "À, phải, tôi từng thấy POKéMON\n"
+    .string "chở người vượt qua mặt nước!$"
 
 SSAnne_2F_Room3_Text_SomeTreesCanBeCutDown::
-    .string "Cây nhỏ có thể bị đốn ngã\n"
-    .string "bằng chiêu CẮT.\p"
+    .string "Có thể chặt cây nhỏ bằng\n"
+    .string "chiêu CẮT.\p"
     .string "Nhưng hãy nhớ điều này!\n"
-    .string "CẮT là một kỹ năng HM.\p"
+    .string "CẮT là một chiêu HM.\p"
     .string "Một khi đã học, không dễ gì\n"
     .string "mà bỏ được đâu.$"

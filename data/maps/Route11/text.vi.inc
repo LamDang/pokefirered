@@ -11,10 +11,10 @@ Route11_Text_HugoPostBattle::
 
 Route11_Text_JasperIntro::
     .string "Thi đấu!\n"
-    .string "Mình mê không dứt ra được!$"
+    .string "Tôi mê không dứt ra được!$"
 
 Route11_Text_JasperDefeat::
-    .string "Mình từng có cơ hội!$"
+    .string "Tôi đã có cơ hội mà!$"
 
 Route11_Text_JasperPostBattle::
     .string "Trong thế giới POKéMON,\n"
@@ -33,7 +33,7 @@ Route11_Text_EddiePostBattle::
 
 Route11_Text_BraxtonIntro::
     .string "Cẩn thận!\n"
-    .string "Tớ đang đi dây cáp đấy!$"
+    .string "Tôi đang đi dây cáp đấy!$"
 
 Route11_Text_BraxtonDefeat::
     .string "Sốc thật đấy!$"
@@ -43,9 +43,8 @@ Route11_Text_BraxtonPostBattle::
     .string "kiệm điện nhé!$"
 
 Route11_Text_DillonIntro::
-    .string "Tớ vừa thành HUẤN LUYỆN\n"
-    .string "VIÊN.\l"
-    .string "Nhưng tớ tin mình thắng.$"
+    .string "Tớ mới thành HUẤN LUYỆN VIÊN.\n"
+    .string "Nhưng tớ nghĩ tớ thắng được.$"
 
 Route11_Text_DillonDefeat::
     .string "POKéMON của tớ thua mất…\n"
@@ -57,30 +56,30 @@ Route11_Text_DillonPostBattle::
 
 Route11_Text_DirkIntro::
     .string "Hwahaha!\n"
-    .string "Tớ chưa từng thua!$"
+    .string "Tôi chưa từng thua!$"
 
 Route11_Text_DirkDefeat::
-    .string "Lần thua đầu tiên!$"
+    .string "Lần thua đầu tiên của tôi!$"
 
 Route11_Text_DirkPostBattle::
     .string "Cậu chỉ may mắn thôi mà.$"
 
 Route11_Text_DarianIntro::
-    .string "Tớ chưa thắng bao giờ…$"
+    .string "Tôi chưa thắng bao giờ…$"
 
 Route11_Text_DarianDefeat::
-    .string "Tớ biết trước mà…$"
+    .string "Tôi biết trước mà…$"
 
 Route11_Text_DarianPostBattle::
-    .string "Tớ xui xẻo, như thường lệ.$"
+    .string "Tôi xui xẻo, như mọi khi.$"
 
 Route11_Text_YasuIntro::
     .string "Tớ giỏi nhất lớp đấy.\n"
     .string "Tớ luyện tập mỗi sáng.$"
 
 Route11_Text_YasuDefeat::
-    .string "Chết tiệt!\n"
-    .string "POKéMON của tớ yếu quá!$"
+    .string "Chán thật!\n"
+    .string "POKéMON của tớ phải mạnh hơn!$"
 
 Route11_Text_YasuPostBattle::
     .string "Có một POKéMON mập ú hay đi\n"
@@ -93,14 +92,14 @@ Route11_Text_BernieIntro::
 
 Route11_Text_BernieDefeat::
     .string "Ôi chao!\n"
-    .string "Cậu đúng là cục pin nổ!$"
+    .string "Cậu đúng là tia lửa điện!$"
 
 Route11_Text_BerniePostBattle::
-    .string "Thôi, quay lại làm thôi.$"
+    .string "Thôi, quay lại làm việc thôi.$"
 
 Route11_Text_DaveIntro::
     .string "Tớ nuôi POKéMON rất kỹ.\n"
-    .string "Giờ chắc chúng sẵn sàng!$"
+    .string "Giờ chắc chúng sẵn sàng rồi!$"
 
 Route11_Text_DaveDefeat::
     .string "Tạm biệt!\n"
@@ -111,4 +110,4 @@ Route11_Text_DavePostBattle::
     .string "Tớ phải tìm con mạnh hơn!$"
 
 Route11_Text_DiglettsCave::
-    .string "HANG TAUPIQUEUR$"
+    .string "CAVE TAUPIQUEUR$"

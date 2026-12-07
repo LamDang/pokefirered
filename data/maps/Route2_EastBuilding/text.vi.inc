@@ -1,11 +1,10 @@
 Route2_EastBuilding_Text_GiveHM05IfSeen10Mons::
     .string "Chào! Nhớ tôi không?\n"
-    .string "Tôi là trợ lý của\n"
-    .string "PROF. CHEN.\p"
+    .string "Tôi là TRỢ LÝ của GS. CHEN.\p"
     .string "Nếu POKéDEX của bạn đủ dữ\n"
     .string "liệu mười loài, tôi được\l"
     .string "giao tặng bạn phần thưởng.\p"
-    .string "PROF. CHEN đã giao cho tôi\n"
+    .string "GS. CHEN đã giao cho tôi\n"
     .string "HM05 để trao cho bạn.\p"
     .string "Vậy {PLAYER}, để tôi hỏi nhé.\p"
     .string "Bạn đã thu thập dữ liệu về\n"
@@ -19,7 +18,7 @@ Route2_EastBuilding_Text_GreatHereYouGo::
 
 Route2_EastBuilding_Text_ReceivedHM05FromAide::
     .string "{PLAYER} đã nhận HM05\n"
-    .string "từ người trợ lý.$"
+    .string "từ TRỢ LÝ.$"
 
 Route2_EastBuilding_Text_ExplainHM05::
     .string "HM05 chứa chiêu thức ẩn\n"
@@ -29,4 +28,4 @@ Route2_EastBuilding_Text_ExplainHM05::
 
 Route2_EastBuilding_Text_CanGetThroughRockTunnel::
     .string "POKéMON học LÓE SÁNG là\n"
-    .string "qua được TUNNEL ROCHEUX.$"
+    .string "qua được GROTTE.$"

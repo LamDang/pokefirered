@@ -6,18 +6,18 @@ PokemonTower_6F_Text_AngelicaDefeat::
     .string "Hự!$"
 
 PokemonTower_6F_Text_AngelicaPostBattle::
-    .string "Ta thấy thiếu máu, yếu quá…$"
+    .string "Tôi thấy thiếu máu, yếu quá…$"
 
 PokemonTower_6F_Text_EmiliaIntro::
     .string "Urff…\n"
     .string "Kwaah!$"
 
 PokemonTower_6F_Text_EmiliaDefeat::
-    .string "Có gì đó rơi ra!$"
+    .string "Có gì đó rơi ra kìa!$"
 
 PokemonTower_6F_Text_EmiliaPostBattle::
-    .string "Tóc tôi không rụng!\n"
-    .string "Là một linh hồn hung ác!$"
+    .string "Không phải tóc tôi rụng đâu!\n"
+    .string "Đó là ác linh đấy!$"
 
 PokemonTower_6F_Text_JenniferIntro::
     .string "Khè…khè…khè…\n"
@@ -34,9 +34,10 @@ PokemonTower_6F_Text_BeGoneIntruders::
     .string "Kẻ xâm nhập…$"
 
 PokemonTower_6F_Text_GhostWasCubonesMother::
-    .string "Bóng ma là linh hồn bất an\n"
-    .string "của mẹ OSSELAIT!$"
+    .string "Con ma chính là linh hồn chưa\n"
+    .string "siêu thoát của mẹ OSSELAIT!$"
 
 PokemonTower_6F_Text_MothersSpiritWasCalmed::
-    .string "Linh hồn mẹ đã yên nghỉ.\p"
-    .string "Nó đã đi về cõi vĩnh hằng…$"
+    .string "Linh hồn người mẹ đã được\n"
+    .string "xoa dịu.\p"
+    .string "Bà ấy đã về với thế giới bên kia…$"

@@ -3,14 +3,14 @@ CinnabarIsland_PokemonLab_ResearchRoom_Text_EeveeCanEvolveIntroThreeMons::
     .string "một trong ba loài POKéMON.$"
 
 CinnabarIsland_PokemonLab_ResearchRoom_Text_LegendaryBirdEmail::
-    .string "Có một tin nhắn e-mail.\p"
+    .string "Có một e-mail.\p"
     .string "… … …\p"
     .string "Có ba loài POKéMON chim\n"
     .string "huyền thoại.\p"
     .string "Đó là ARTIKODIN, ÉLECTHOR\n"
     .string "và SULFURA.\p"
     .string "Tung tích của chúng vẫn là\n"
-    .string "bí ẩn.\p"
+    .string "một bí ẩn.\p"
     .string "Chúng tôi định khám phá\n"
     .string "hang động gần AZURIA.\p"
     .string "Từ: ĐỘI NGHIÊN CỨU\n"

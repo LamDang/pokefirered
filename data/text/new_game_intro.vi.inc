@@ -11,121 +11,121 @@ gNameChoice_Leaf::
     .string "LEAF$"
 
 gNameChoice_Fire::
-    .string "LỬA$"
+    .string "FIRE$"
 
 gNameChoice_Gary::
-    .string "GARY$"
+    .string "YAN$"
 
 gNameChoice_Kaz::
-    .string "KAZ$"
+    .string "MAËL$"
 
 gNameChoice_Toru::
-    .string "TORU$"
+    .string "DAVY$"
 
 gNameChoice_Ash::
-    .string "ASH$"
+    .string "DANNY$"
 
 gNameChoice_Kene::
-    .string "KENE$"
+    .string "GURVAN$"
 
 gNameChoice_Geki::
-    .string "GEKI$"
+    .string "GONTRAN$"
 
 gNameChoice_Jak::
-    .string "JAK$"
+    .string "AYRTON$"
 
 gNameChoice_Janne::
-    .string "JANNE$"
+    .string "DAMIEN$"
 
 gNameChoice_Jonn::
-    .string "JONN$"
+    .string "FRANCK$"
 
 gNameChoice_Kamon::
-    .string "KAMON$"
+    .string "GREG$"
 
 gNameChoice_Karl::
-    .string "KARL$"
+    .string "KAMEL$"
 
 gNameChoice_Taylor::
-    .string "TAYLOR$"
+    .string "LORIS$"
 
 gNameChoice_Oscar::
-    .string "OSCAR$"
+    .string "MARIO$"
 
 gNameChoice_Hiro::
-    .string "HIRO$"
+    .string "POLO$"
 
 gNameChoice_Max::
     .string "MAX$"
 
 gNameChoice_Jon::
-    .string "JON$"
+    .string "TOM$"
 
 gNameChoice_Ralph::
     .string "RALPH$"
 
 gNameChoice_Kay::
-    .string "KAY$"
+    .string "VINCE$"
 
 gNameChoice_Tosh::
     .string "TOSH$"
 
 gNameChoice_Roak::
-    .string "ROAK$"
+    .string "ZACK$"
 
 gNameChoice_Omi::
-    .string "OMI$"
+    .string "AUDREY$"
 
 gNameChoice_Jodi::
-    .string "JODI$"
+    .string "CARMEN$"
 
 gNameChoice_Amanda::
-    .string "AMANDA$"
+    .string "CARO$"
 
 gNameChoice_Hillary::
-    .string "HILLARY$"
+    .string "EDITH$"
 
 gNameChoice_Makey::
-    .string "MAKEY$"
+    .string "EMMA$"
 
 gNameChoice_Michi::
-    .string "MICHI$"
+    .string "FLO$"
 
 gNameChoice_Paula::
-    .string "PAULA$"
+    .string "HÉLÈNE$"
 
 gNameChoice_June::
-    .string "JUNE$"
+    .string "INGRID$"
 
 gNameChoice_Cassie::
-    .string "CASSIE$"
+    .string "JOANNA$"
 
 gNameChoice_Rey::
-    .string "REY$"
+    .string "LINDA$"
 
 gNameChoice_Seda::
-    .string "SEDA$"
+    .string "LUCIE$"
 
 gNameChoice_Kiko::
-    .string "KIKO$"
+    .string "MARION$"
 
 gNameChoice_Mina::
-    .string "MINA$"
+    .string "NADIA$"
 
 gNameChoice_Norie::
-    .string "NORIE$"
+    .string "NOLWENN$"
 
 gNameChoice_Sai::
-    .string "SAI$"
+    .string "PAULINE$"
 
 gNameChoice_Momo::
-    .string "MOMO$"
+    .string "SAYAKA$"
 
 gNameChoice_Suzi::
-    .string "SUZI$"
+    .string "YUKI$"
 
 gControlsGuide_Text_Intro::
-    .string "Các nút được giải thích\n"
+    .string "Sau đây là giải thích các nút,\n"
     .string "theo thứ tự quan trọng.$"
 
 gControlsGuide_Text_DPad::
@@ -135,7 +135,7 @@ gControlsGuide_Text_DPad::
 
 gControlsGuide_Text_AButton::
     .string "Dùng để xác nhận, kiểm tra\n"
-    .string "đồ vật, nói chuyện và đọc.$"
+    .string "đồ vật, nói chuyện và cuộn chữ.$"
 
 gControlsGuide_Text_BButton::
     .string "Dùng để thoát, hủy lựa chọn\n"
@@ -146,42 +146,41 @@ gControlsGuide_Text_StartButton::
     .string "MENU.$"
 
 gControlsGuide_Text_SelectButton::
-    .string "Dùng để dời và sử dụng\n"
-    .string "vật phẩm đã đăng ký.$"
+    .string "Dùng để sắp xếp vật phẩm và\n"
+    .string "dùng vật phẩm đã đăng ký.$"
 
 gControlsGuide_Text_LRButtons::
-    .string "Nếu cần trợ giúp khi chơi\n"
-    .string "hoặc cách làm các việc,\n"
+    .string "Nếu cần trợ giúp khi chơi,\n"
+    .string "hay muốn biết cách làm gì đó,\n"
     .string "hãy nhấn nút L hoặc R.$"
 
 gOakSpeech_Text_AskPlayerGender::
-    .string "Giờ nói ta biết. Cháu là\n"
+    .string "Nào, cho ta biết nhé. Cháu là\n"
     .string "con trai hay con gái?$"
 
 gPikachuIntro_Text_Page1::
-    .string "Trong thế giới mà bạn sắp\n"
-    .string "bước vào, bạn sẽ bắt đầu\n"
-    .string "một cuộc phiêu lưu lớn với\n"
-    .string "vai trò nhân vật chính.\n"
+    .string "Trong thế giới bạn sắp bước vào,\n"
+    .string "bạn sẽ là nhân vật chính của\n"
+    .string "một cuộc phiêu lưu vĩ đại.\n"
     .string "\n"
-    .string "Hãy trò chuyện với người\n"
-    .string "và khám phá mọi thứ.\n"
-    .string "Hãy thu thập tin từ mọi nơi.$"
+    .string "Hãy trò chuyện với mọi người, xem\n"
+    .string "xét mọi nơi, từ phố xá đến hang\n"
+    .string "động, và thu thập mọi manh mối.$"
 
 gPikachuIntro_Text_Page2::
-    .string "Lối đi mới sẽ mở ra khi bạn\n"
-    .string "giúp người gặp khó, vượt\n"
-    .string "thử thách và giải bí ẩn.\n"
+    .string "Lối đi mới sẽ mở ra khi bạn giúp\n"
+    .string "người gặp khó, vượt qua thử thách\n"
+    .string "và giải đáp những điều bí ẩn.\n"
     .string "\n"
-    .string "Đôi khi bạn sẽ bị kẻ khác\n"
-    .string "thách đấu, và bị thú hoang\n"
-    .string "tấn công. Hãy luôn can đảm.$"
+    .string "Đôi khi bạn sẽ bị người khác thách\n"
+    .string "đấu, hay bị sinh vật hoang tấn công.\n"
+    .string "Hãy dũng cảm và tiếp tục tiến bước.$"
 
 gPikachuIntro_Text_Page3::
-    .string "Qua phiêu lưu, chúng tôi\n"
-    .string "mong bạn sẽ gặp gỡ đủ loại\n"
-    .string "người và dần trưởng thành.\n"
-    .string "Đó là điều tôi mong nhất.\n"
+    .string "Qua chuyến phiêu lưu, chúng tôi\n"
+    .string "mong bạn sẽ gặp gỡ đủ kiểu người\n"
+    .string "và trưởng thành hơn. Đó chính là\n"
+    .string "mục tiêu lớn nhất của chúng tôi.\n"
     .string "\n"
     .string "Hãy nhấn nút A, và để cuộc\n"
     .string "phiêu lưu của bạn bắt đầu!$"
@@ -199,16 +198,17 @@ gOakSpeech_Text_ThisWorld::
     .string "Thế giới này…$"
 
 gOakSpeech_Text_IsInhabitedFarAndWide::
-    .string "…là nơi muôn loài sinh sống\n"
-    .string "khắp chốn, gọi là POKéMON.\p$"
+    .string "…khắp nơi đều có những sinh vật\n"
+    .string "gọi là POKéMON sinh sống.\p"
+    .string "$"
 
 gOakSpeech_Text_IStudyPokemon::
-    .string "Với người này, POKéMON\n"
-    .string "là thú cưng.\p"
-    .string "Người khác cho chúng đấu.\p"
+    .string "Có người coi POKéMON là thú cưng,\n"
+    .string "có người dùng chúng để chiến đấu.\p"
     .string "Còn ta thì…\p"
-    .string "Ta nghiên cứu POKéMON\n"
-    .string "như một nghề.\p$"
+    .string "Nghề của ta là\n"
+    .string "nghiên cứu POKéMON.\p"
+    .string "$"
 
 gOakSpeech_Text_TellMeALittleAboutYourself::
     .string "Nhưng trước tiên, hãy kể\n"

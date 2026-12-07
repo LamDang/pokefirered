@@ -1,26 +1,28 @@
 CeruleanCity_Gym_Text_MistyIntro::
     .string "Chào, gương mặt mới này!\p"
-    .string "HLV có triết lý về POKéMON\n"
-    .string "thì mới lên pro được.\p"
-    .string "Cậu theo cách nào khi bắt\n"
-    .string "và huấn luyện POKéMON?\p"
-    .string "Triết lý của tôi: tấn công\n"
-    .string "dồn dập, POKéMON hệ NƯỚC!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+    .string "Huấn luyện viên phải có triết lý\n"
+    .string "riêng thì mới thành cao thủ được.\p"
+    .string "Cậu bắt và huấn luyện\n"
+    .string "POKéMON theo cách nào?\p"
+    .string "Triết lý của tôi là tổng tấn công\n"
+    .string "bằng POKéMON hệ NƯỚC!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
 CeruleanCity_Gym_Text_ExplainTM03::
     .string "TM03 dạy chiêu XUNG NƯỚC.\p"
-    .string "Dùng cho POKéMON ở nước!$"
+    .string "Hãy dạy nó cho POKéMON\n"
+    .string "sống dưới nước nhé!$"
 
 CeruleanCity_Gym_Text_ExplainCascadeBadge::
-    .string "HUY HIỆU THÁC NƯỚC khiến\n"
-    .string "POKéMON Lv. 30 nghe lời.\p"
-    .string "Kể cả những con từ ngoài\n"
-    .string "mà cậu nhận qua trao đổi.\p"
-    .string "Còn nữa. Giờ cậu dùng CẮT\n"
-    .string "mọi lúc, kể cả ngoài trận.\p"
-    .string "Cậu có thể CẮT cây nhỏ để\n"
-    .string "mở ra lối đi mới.\p"
-    .string "Cậu nhận được cả TM tôi mê!$"
+    .string "HUY HIỆU CASCADE khiến mọi\n"
+    .string "POKéMON tới Lv. 30 nghe lời cậu.\p"
+    .string "Kể cả những con cậu nhận\n"
+    .string "được qua trao đổi.\p"
+    .string "Còn nữa. Giờ cậu có thể dùng CẮT\n"
+    .string "bất cứ lúc nào, kể cả ngoài trận.\p"
+    .string "Cậu có thể dùng CẮT chặt cây\n"
+    .string "nhỏ để mở ra lối đi mới.\p"
+    .string "Cậu nhận luôn TM tôi thích\n"
+    .string "nhất này nữa nhé!$"
 
 CeruleanCity_Gym_Text_ReceivedTM03FromMisty::
     .string "{PLAYER} đã nhận TM03\n"
@@ -33,8 +35,8 @@ CeruleanCity_Gym_Text_MistyDefeat::
     .string "Chà!\n"
     .string "Cậu giỏi quá đi!\p"
     .string "Được rồi!\p"
-    .string "Nhận HUY HIỆU THÁC NƯỚC để\n"
-    .string "chứng tỏ cậu đã thắng tôi.$"
+    .string "Nhận HUY HIỆU CASCADE này\n"
+    .string "để chứng tỏ cậu đã thắng tôi.$"
 
 CeruleanCity_Gym_Text_DianaIntro::
     .string "Gì cơ? Cậu á?\n"
@@ -45,7 +47,7 @@ CeruleanCity_Gym_Text_DianaDefeat::
     .string "Cậu áp đảo tôi rồi!$"
 
 CeruleanCity_Gym_Text_DianaPostBattle::
-    .string "Cậu phải đấu HLV khác mới\n"
+    .string "Cậu phải đấu với người khác mới\n"
     .string "biết mình giỏi tới cỡ nào.$"
 
 CeruleanCity_Gym_Text_LuisIntro::
@@ -57,20 +59,20 @@ CeruleanCity_Gym_Text_LuisDefeat::
     .string "Không thể nào!$"
 
 CeruleanCity_Gym_Text_LuisPostBattle::
-    .string "ONDINE là HUẤN LUYỆN VIÊN\n"
-    .string "sẽ ngày càng giỏi hơn.\p"
-    .string "Cô ấy đâu thua kẻ như cậu!$"
+    .string "ONDINE là huấn luyện viên\n"
+    .string "sẽ còn tiến bộ hơn nữa.\p"
+    .string "Cô ấy không thua kẻ như cậu đâu!$"
 
 CeruleanCity_Gym_Text_GymGuyAdvice::
     .string "Này!\n"
     .string "Nhà vô địch tương lai!\p"
     .string "Để tôi mách cậu vài chiêu!\p"
-    .string "CHỦ PHÒNG ONDINE là cao thủ\n"
+    .string "THỦ LĨNH ONDINE là cao thủ\n"
     .string "dùng POKéMON hệ NƯỚC.\p"
-    .string "Cậu rút cạn nước của cô ấy\n"
-    .string "bằng POKéMON hệ CỎ.\p"
+    .string "Cậu có thể dùng POKéMON hệ CỎ\n"
+    .string "để hút cạn nước của chúng.\p"
     .string "Hoặc dùng POKéMON hệ ĐIỆN\n"
-    .string "mà giật cho cô ấy một phát!$"
+    .string "mà giật cho chúng một phát!$"
 
 CeruleanCity_Gym_Text_WeMakePrettyGoodTeam::
     .string "Cậu thắng ONDINE rồi!\n"
@@ -80,13 +82,13 @@ CeruleanCity_Gym_Text_WeMakePrettyGoodTeam::
 
 CeruleanCity_Gym_Text_GymStatue::
     .string "PHÒNG GYM AZURIA\n"
-    .string "CHỦ PHÒNG: ONDINE\p"
-    .string "HLV CHIẾN THẮNG:\n"
+    .string "THỦ LĨNH: ONDINE\p"
+    .string "NGƯỜI THẮNG CUỘC:\n"
     .string "{RIVAL}$"
 
 CeruleanCity_Gym_Text_GymStatuePlayerWon::
     .string "PHÒNG GYM AZURIA\n"
-    .string "CHỦ PHÒNG: ONDINE\p"
-    .string "HLV CHIẾN THẮNG:\n"
+    .string "THỦ LĨNH: ONDINE\p"
+    .string "NGƯỜI THẮNG CUỘC:\n"
     .string "{RIVAL}, {PLAYER}$"
 

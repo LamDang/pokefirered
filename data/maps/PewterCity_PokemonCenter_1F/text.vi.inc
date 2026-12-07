@@ -9,14 +9,14 @@ PewterCity_PokemonCenter_1F_Text_Jigglypuff::
     .string "RONDOUDOU: Puu pupuu!$"
 
 PewterCity_PokemonCenter_1F_Text_WhenJiggylypuffSingsMonsGetDrowsy::
-    .string "Ngáp!\p"
+    .string "Oáp!\p"
     .string "Khi RONDOUDOU hát, POKéMON\n"
     .string "sẽ buồn ngủ…\p"
     .string "…Tôi cũng vậy…\n"
     .string "Khò khò…$"
 
 PewterCity_PokemonCenter_1F_Text_TradingMyClefairyForPikachu::
-    .string "Tôi muốn có PIKACHU, nên\n"
+    .string "Tôi thích PIKACHU lắm, nên\n"
     .string "đem MÉLOFÉE đi đổi lấy nó.$"
 
 PewterCity_PokemonCenter_1F_Text_TradingPikachuWithKid::

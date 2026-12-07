@@ -7,8 +7,8 @@ Route4_PokemonCenter_1F_Text_CanHaveSixMonsWithYou::
 Route4_PokemonCenter_1F_Text_TeamRocketAttacksCerulean::
     .string "TEAM ROCKET tấn công dân\n"
     .string "AZURIA…\p"
-    .string "Không ngày nào TEAM ROCKET\n"
-    .string "vắng mặt trên báo cả.$"
+    .string "Chẳng ngày nào báo không\n"
+    .string "đưa tin về TEAM ROCKET.$"
 
 Route4_PokemonCenter_1F_Text_LaddieBuyMagikarpForJust500::
     .string "ÔNG: Chào cháu trai!\n"
@@ -25,7 +25,7 @@ Route4_PokemonCenter_1F_Text_SweetieBuyMagikarpForJust500::
     .string "Vậy cháu mua nhé, chịu chứ?$"
 
 Route4_PokemonCenter_1F_Text_PaidOutrageouslyForMagikarp::
-    .string "{PLAYER} đã trả cái giá cắt cổ ¥500\n"
+    .string "{PLAYER} đã trả giá cắt cổ ¥500\n"
     .string "để mua con MAGICARPE…$"
 
 Route4_PokemonCenter_1F_Text_OnlyDoingThisAsFavorToYou::
@@ -37,7 +37,8 @@ Route4_PokemonCenter_1F_Text_NoRoomForMorePokemon::
     .string "POKéMON nào nữa rồi.$"
 
 Route4_PokemonCenter_1F_Text_YoullNeedMoreMoney::
-    .string "Cháu cần thêm tiền nữa!$"
+    .string "Cháu phải có nhiều tiền hơn\n"
+    .string "thế chứ!$"
 
 Route4_PokemonCenter_1F_Text_IDontGiveRefunds::
     .string "ÔNG: Chà, bác không trả lại\n"

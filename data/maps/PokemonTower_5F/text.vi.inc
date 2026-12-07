@@ -4,14 +4,14 @@ PokemonTower_5F_Text_RestHereInPurifiedSpace::
     .string "Con có thể nghỉ ở đây.$"
 
 PokemonTower_5F_Text_TammyIntro::
-    .string "Đưa…ta…\n"
-    .string "tất cả…ngươi…$"
+    .string "Đưa…hết…\n"
+    .string "cho…ta…$"
 
 PokemonTower_5F_Text_TammyDefeat::
     .string "Hự!$"
 
 PokemonTower_5F_Text_TammyPostBattle::
-    .string "Tôi đã bị ám rồi.$"
+    .string "Tôi đã bị ma ám.$"
 
 PokemonTower_5F_Text_RuthIntro::
     .string "Ngươi…sẽ…\n"
@@ -40,11 +40,11 @@ PokemonTower_5F_Text_JanaeDefeat::
     .string "Hú!$"
 
 PokemonTower_5F_Text_JanaePostBattle::
-    .string "Tôi đã sa vào ác linh dù đã\n"
-    .string "khổ luyện trên núi…$"
+    .string "Dù đã khổ luyện trên núi, tôi\n"
+    .string "vẫn bị ác linh nhập…$"
 
 PokemonTower_5F_Text_PurifiedZoneMonsFullyHealed::
-    .string "Đã vào vùng thanh tẩy và\n"
-    .string "được bảo vệ.\p"
+    .string "Đã bước vào vùng được thanh\n"
+    .string "tẩy và bảo hộ.\p"
     .string "POKéMON của {PLAYER} đã được\n"
     .string "hồi phục hoàn toàn.$"

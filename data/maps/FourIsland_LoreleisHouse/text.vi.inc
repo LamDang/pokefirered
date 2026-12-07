@@ -5,8 +5,8 @@ FourIsland_LoreleisHouse_Text_IfAnythingWereToHappenToIsland::
     .string "trên hòn đảo tôi sinh ra…\p"
     .string "Tôi sẽ chẳng hay biết nếu\n"
     .string "đang ở LIGUE POKéMON.\p"
-    .string "Liệu như vậy có phải là vô\n"
-    .string "trách nhiệm với quê hương…$"
+    .string "Như thế có phải là vô trách\n"
+    .string "nhiệm với quê hương không nhỉ…$"
 
 FourIsland_LoreleisHouse_Text_IllReturnToLeagueInShortWhile::
     .string "OLGA: Vậy là cậu đã lo xong\n"
@@ -21,8 +21,8 @@ FourIsland_LoreleisHouse_Text_IllReturnToLeagueInShortWhile::
 FourIsland_LoreleisHouse_Text_WillDoWhatICanHereAndNow::
     .string "Tôi không biết tương lai sẽ\n"
     .string "ra sao, nhưng…\p"
-    .string "Tôi sẽ làm hết sức ngay lúc\n"
-    .string "này. Tôi chỉ làm được vậy.$"
+    .string "Tôi sẽ làm hết sức mình ngay\n"
+    .string "tại đây, lúc này. Chỉ vậy thôi.$"
 
 FourIsland_LoreleisHouse_Text_StuffedMonDollsGalore::
-    .string "Đầy ắp búp bê POKéMON!$"
+    .string "Toàn là búp bê POKéMON nhồi bông!$"

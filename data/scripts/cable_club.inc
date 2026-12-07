@@ -1290,8 +1290,8 @@ TwoIsland_JoyfulGameCorner_EventScript_ShowDodrioBerryPickingRecords::
 
 #ifdef VIETNAMESE
 CableClub_Text_WelcomeWhichCableClubService::
-	.string "Chào mừng đến POKéMON CABLE\n"
-	.string "CLUB.\p"
+	.string "Chào mừng bạn đến với\n"
+	.string "CLB CÁP POKéMON.\p"
 	.string "Bạn muốn dùng dịch vụ nào\n"
 	.string "của chúng tôi?$"
 #else
@@ -1314,8 +1314,8 @@ CableClub_Text_WhichService::
 
 #ifdef VIETNAMESE
 CableClub_Text_TradeMonsUsingLinkCable::
-	.string "Đổi POKéMON với người khác\n"
-	.string "bằng cáp GBA Game Link.$"
+	.string "Trao đổi POKéMON với người\n"
+	.string "chơi khác qua cáp GBA Game Link.$"
 #else
 CableClub_Text_TradeMonsUsingLinkCable::
 	.string "Trade POKéMON with another player\n"
@@ -1324,8 +1324,8 @@ CableClub_Text_TradeMonsUsingLinkCable::
 
 #ifdef VIETNAMESE
 CableClub_Text_BattleUsingLinkCable::
-	.string "Bạn có thể đấu với HLV khác\n"
-	.string "bằng cáp GBA Game Link.$"
+	.string "Đấu với HUẤN LUYỆN VIÊN khác\n"
+	.string "qua cáp GBA Game Link.$"
 #else
 CableClub_Text_BattleUsingLinkCable::
 	.string "You may battle another TRAINER\n"
@@ -1343,8 +1343,8 @@ CableClub_Text_CloseThisMenu::
 
 #ifdef VIETNAMESE
 CableClub_Text_NeedTwoMonsForDoubleBattle::
-	.string "Để đấu DOUBLE BATTLE, cần\n"
-	.string "có ít nhất hai POKéMON.$"
+	.string "Để đấu TRẬN ĐÔI, bạn phải có\n"
+	.string "ít nhất hai POKéMON.$"
 #else
 CableClub_Text_NeedTwoMonsForDoubleBattle::
 	.string "For a DOUBLE BATTLE, you must\n"
@@ -1353,8 +1353,8 @@ CableClub_Text_NeedTwoMonsForDoubleBattle::
 
 #ifdef VIETNAMESE
 CableClub_Text_NeedTwoMonsToTrade::
-	.string "Để trao đổi, cần mang theo\n"
-	.string "ít nhất hai POKéMON.$"
+	.string "Để trao đổi, bạn phải mang\n"
+	.string "theo ít nhất hai POKéMON.$"
 #else
 CableClub_Text_NeedTwoMonsToTrade::
 	.string "For trading, you must have at\n"
@@ -1363,8 +1363,8 @@ CableClub_Text_NeedTwoMonsToTrade::
 
 #ifdef VIETNAMESE
 CableClub_Text_CantTradeEnigmaBerry::
-	.string "POKéMON đang giữ QUẢ {STR_VAR_1}\n"
-	.string "không thể trao đổi.$"
+	.string "Không thể trao đổi POKéMON\n"
+	.string "đang giữ QUẢ {STR_VAR_1}.$"
 #else
 CableClub_Text_CantTradeEnigmaBerry::
 	.string "A POKéMON holding the {STR_VAR_1}\n"
@@ -1373,8 +1373,8 @@ CableClub_Text_CantTradeEnigmaBerry::
 
 #ifdef VIETNAMESE
 CableClub_Text_PleaseWaitBCancel::
-	.string "Xin chờ chút.\n"
-	.string "… … Nút B: Huỷ$"
+	.string "Xin chờ một chút.\n"
+	.string "… … Nút B: Hủy$"
 #else
 CableClub_Text_PleaseWaitBCancel::
 	.string "Please wait.\n"
@@ -1385,7 +1385,7 @@ CableClub_Text_PleaseWaitBCancel::
 CableClub_Text_WhenAllPlayersReadyAConfirmBCancel::
 	.string "Khi mọi người đã sẵn sàng…\n"
 	.string "Nút A: Xác nhận\l"
-	.string "Nút B: Huỷ$"
+	.string "Nút B: Hủy$"
 #else
 CableClub_Text_WhenAllPlayersReadyAConfirmBCancel::
 	.string "When all players are ready…\n"
@@ -1395,9 +1395,9 @@ CableClub_Text_WhenAllPlayersReadyAConfirmBCancel::
 
 #ifdef VIETNAMESE
 CableClub_Text_StartLinkWithXPlayersAConfirmBCancel::
-	.string "Kết nối với {STR_VAR_1} người chơi.\n"
+	.string "Kết nối {STR_VAR_1} người chơi.\n"
 	.string "Nút A: Xác nhận\l"
-	.string "Nút B: Huỷ$"
+	.string "Nút B: Hủy$"
 #else
 CableClub_Text_StartLinkWithXPlayersAConfirmBCancel::
 	.string "Start link with {STR_VAR_1} players.\n"
@@ -1408,7 +1408,7 @@ CableClub_Text_StartLinkWithXPlayersAConfirmBCancel::
 #ifdef VIETNAMESE
 CableClub_Text_AwaitingLinkupBCancel::
 	.string "Đang chờ kết nối…\n"
-	.string "… … Nút B: Huỷ$"
+	.string "… … Nút B: Hủy$"
 #else
 CableClub_Text_AwaitingLinkupBCancel::
 	.string "Awaiting linkup…\n"
@@ -1418,8 +1418,8 @@ CableClub_Text_AwaitingLinkupBCancel::
 @ Unused, translated in Emerald
 #ifdef VIETNAMESE
 CableClub_Text_OkayToSaveProgress::
-	.string "Trước khi bắt đầu sẽ lưu\n"
-	.string "tiến trình. Đồng ý chứ?$"
+	.string "Trước khi bắt đầu, trò chơi sẽ\n"
+	.string "được lưu lại. Bạn đồng ý chứ?$"
 #else
 CableClub_Text_OkayToSaveProgress::
 	.string "はじめる　まえに　レポートを\n"
@@ -1436,7 +1436,7 @@ CableClub_Text_PleaseEnter::
 
 #ifdef VIETNAMESE
 CableClub_Text_DirectYouToYourRoom::
-	.string "Tôi sẽ dẫn bạn vào phòng.$"
+	.string "Tôi sẽ đưa bạn vào phòng ngay.$"
 #else
 CableClub_Text_DirectYouToYourRoom::
 	.string "I'll direct you to your room now.$"
@@ -1444,9 +1444,9 @@ CableClub_Text_DirectYouToYourRoom::
 
 #ifdef VIETNAMESE
 CableClub_Text_SomeoneIsNotReadyToLink::
-	.string "Có người chưa sẵn sàng.\p"
+	.string "Có người chưa sẵn sàng kết nối.\p"
 	.string "Hãy quay lại khi mọi người\n"
-	.string "đã chuẩn bị xong.$"
+	.string "đã chuẩn bị xong nhé.$"
 #else
 CableClub_Text_SomeoneIsNotReadyToLink::
 	.string "Someone is not ready to link.\p"
@@ -1456,8 +1456,8 @@ CableClub_Text_SomeoneIsNotReadyToLink::
 
 #ifdef VIETNAMESE
 CableClub_Text_LinkErrorPleaseReset::
-	.string "Xin lỗi, có lỗi kết nối…\n"
-	.string "Hãy khởi động lại và thử.$"
+	.string "Xin lỗi, đã xảy ra lỗi kết nối…\n"
+	.string "Hãy khởi động lại rồi thử lại.$"
 #else
 CableClub_Text_LinkErrorPleaseReset::
 	.string "Sorry, we have a link error…\n"
@@ -1466,8 +1466,8 @@ CableClub_Text_LinkErrorPleaseReset::
 
 #ifdef VIETNAMESE
 CableClub_Text_PlayersMadeDifferentSelections::
-	.string "Các bên kết nối dường như đã\n"
-	.string "chọn lựa chọn khác nhau.$"
+	.string "Có vẻ các bên kết nối đã\n"
+	.string "chọn khác nhau.$"
 #else
 CableClub_Text_PlayersMadeDifferentSelections::
 	.string "The link partners appear to have\n"
@@ -1485,7 +1485,7 @@ CableClub_Text_PleaseVisitAgain::
 #ifdef VIETNAMESE
 CableClub_Text_IncorrectNumberOfParticipants::
 	.string "Số người tham gia\n"
-	.string "không đúng.$"
+	.string "không hợp lệ.$"
 #else
 CableClub_Text_IncorrectNumberOfParticipants::
 	.string "The number of participants is\n"
@@ -1494,8 +1494,8 @@ CableClub_Text_IncorrectNumberOfParticipants::
 
 #ifdef VIETNAMESE
 CableClub_Text_CantSingleBattleWithXPlayers::
-	.string "SINGLE BATTLE không thể\n"
-	.string "chơi với {STR_VAR_1} người.$"
+	.string "Không thể chơi TRẬN ĐƠN\n"
+	.string "với {STR_VAR_1} người.$"
 #else
 CableClub_Text_CantSingleBattleWithXPlayers::
 	.string "The SINGLE BATTLE Mode can't be\n"
@@ -1504,8 +1504,8 @@ CableClub_Text_CantSingleBattleWithXPlayers::
 
 #ifdef VIETNAMESE
 CableClub_Text_CantDoubleBattleWithXPlayers::
-	.string "DOUBLE BATTLE không thể\n"
-	.string "chơi với {STR_VAR_1} người.$"
+	.string "Không thể chơi TRẬN ĐÔI\n"
+	.string "với {STR_VAR_1} người.$"
 #else
 CableClub_Text_CantDoubleBattleWithXPlayers::
 	.string "The DOUBLE BATTLE Mode can't be\n"
@@ -1514,8 +1514,8 @@ CableClub_Text_CantDoubleBattleWithXPlayers::
 
 #ifdef VIETNAMESE
 CableClub_Text_NeedFourPlayers::
-	.string "Cần bốn người mới chơi\n"
-	.string "được Chế độ Đấu này.$"
+	.string "Phải có đủ bốn người mới chơi\n"
+	.string "được chế độ đấu này.$"
 #else
 CableClub_Text_NeedFourPlayers::
 	.string "There must be four players to play\n"
@@ -1546,7 +1546,7 @@ Text_TerminateLinkIfYouLeaveRoom::
 Text_TerminateLinkConfirmation::
 	.string "Đang ngắt kết nối…\n"
 	.string "Bạn sẽ được đưa ra khỏi\l"
-	.string "phòng. Xin chờ chút.$"
+	.string "phòng. Xin chờ một chút.$"
 #else
 Text_TerminateLinkConfirmation::
 	.string "Terminating link…\n"
@@ -1566,8 +1566,8 @@ Text_TrainerTooBusyToNotice::
 
 #ifdef VIETNAMESE
 Text_LookedAtPlayersTrainerCard::
-	.string "Đã xem TRAINER CARD\n"
-	.string "của {STR_VAR_1}!$"
+	.string "Tuyệt! Được xem TRAINER CARD\n"
+	.string "của {STR_VAR_1} rồi!$"
 #else
 Text_LookedAtPlayersTrainerCard::
 	.string "Score! Got to look at {STR_VAR_1}'s\n"
@@ -1576,9 +1576,9 @@ Text_LookedAtPlayersTrainerCard::
 
 #ifdef VIETNAMESE
 Text_LookedAtPlayersTrainerCardColored::
-	.string "Đã xem TRAINER CARD\n"
-	.string "của {STR_VAR_1}!\p"
-	.string "Là thẻ màu {STR_VAR_2}!$"
+	.string "Tuyệt! Được xem TRAINER CARD\n"
+	.string "của {STR_VAR_1} rồi!\p"
+	.string "Đó là thẻ màu {STR_VAR_2}!$"
 #else
 Text_LookedAtPlayersTrainerCardColored::
 	.string "Score! Got to look at {STR_VAR_1}'s\n"
@@ -1588,8 +1588,8 @@ Text_LookedAtPlayersTrainerCardColored::
 
 #ifdef VIETNAMESE
 Text_TakeSeatStartBattle::
-	.string "Hãy ngồi vào chỗ và bắt đầu\n"
-	.string "trận đấu của bạn.$"
+	.string "Mời bạn ngồi vào chỗ và bắt\n"
+	.string "đầu trận đấu.$"
 #else
 Text_TakeSeatStartBattle::
 	.string "Please take your seat and start\n"
@@ -1598,8 +1598,8 @@ Text_TakeSeatStartBattle::
 
 #ifdef VIETNAMESE
 Text_TakeSeatStartTrade::
-	.string "Hãy ngồi vào chỗ và bắt đầu\n"
-	.string "trao đổi của bạn.$"
+	.string "Mời bạn ngồi vào chỗ và bắt\n"
+	.string "đầu trao đổi.$"
 #else
 Text_TakeSeatStartTrade::
 	.string "Please take your seat and start\n"
@@ -1609,7 +1609,7 @@ Text_TakeSeatStartTrade::
 @ Unused, leftover from RS
 #ifdef VIETNAMESE
 RecordCorner_Text_ThanksForComing::
-	.string "Cảm ơn đã sử dụng dịch vụ$"
+	.string "Cảm ơn bạn đã sử dụng dịch vụ!$"
 #else
 RecordCorner_Text_ThanksForComing::
 	.string "ごりよう　ありがとう　ございました$"
@@ -1636,9 +1636,9 @@ CableClub_Text_HopeToSeeYouAgain::
 #ifdef VIETNAMESE
 CableClub_Text_NotSetUpForFarAwayRegion::
 	.string "Tôi vô cùng xin lỗi.\p"
-	.string "Chúng tôi chưa hỗ trợ đổi\n"
-	.string "với HLV ở vùng khác\l"
-	.string "xa xôi…$"
+	.string "Chúng tôi chưa thể tổ chức trao\n"
+	.string "đổi với HUẤN LUYỆN VIÊN ở\l"
+	.string "vùng đất xa xôi khác…$"
 #else
 CableClub_Text_NotSetUpForFarAwayRegion::
 	.string "I'm awfully sorry.\p"
@@ -1649,7 +1649,7 @@ CableClub_Text_NotSetUpForFarAwayRegion::
 
 #ifdef VIETNAMESE
 CableClub_Text_OtherTrainerNotReady::
-	.string "HLV kia chưa sẵn sàng.$"
+	.string "Người chơi bên kia chưa sẵn sàng.$"
 #else
 CableClub_Text_OtherTrainerNotReady::
 	.string "The other TRAINER is not ready.$"
@@ -1677,7 +1677,7 @@ CableClub_Text_AdapterNotConnected::
 
 #ifdef VIETNAMESE
 CableClub_Text_ParticipantsStepUpToCounter::
-	.string "Mời người tham gia bước đến\n"
+	.string "Xin mời người tham gia đến\n"
 	.string "quầy tiếp tân.$"
 #else
 CableClub_Text_ParticipantsStepUpToCounter::
@@ -1697,7 +1697,7 @@ CableClub_Text_Hello::
 @ Unused, translated in Emerald
 #ifdef VIETNAMESE
 CableClub_Text_PleaseWait::
-	.string "Xin chờ một chút$"
+	.string "Xin vui lòng chờ một chút.$"
 #else
 CableClub_Text_PleaseWait::
 	.string "しょうしょう　おまちください$"
@@ -1705,8 +1705,8 @@ CableClub_Text_PleaseWait::
 
 #ifdef VIETNAMESE
 CableClub_Text_YouMayTradeHere::
-	.string "Ở đây bạn có thể đổi\n"
-	.string "POKéMON với HLV khác.$"
+	.string "Ở đây bạn có thể trao đổi\n"
+	.string "POKéMON với người chơi khác.$"
 #else
 CableClub_Text_YouMayTradeHere::
 	.string "You may trade your POKéMON here\n"
@@ -1725,8 +1725,8 @@ CableClub_Text_YouMayBattleHere::
 
 #ifdef VIETNAMESE
 CableClub_Text_CanMakeBerryPowder::
-	.string "Hai đến năm HLV có thể\n"
-	.string "cùng làm BERRY POWDER.$"
+	.string "Từ hai đến năm người chơi có\n"
+	.string "thể cùng làm BỘT QUẢ.$"
 #else
 CableClub_Text_CanMakeBerryPowder::
 	.string "Two to five TRAINERS can make\n"
@@ -1737,7 +1737,7 @@ CableClub_Text_CanMakeBerryPowder::
 #ifdef VIETNAMESE
 CableClub_Text_CanMixRecords::
 	.string "Tôi sẽ giải thích cách chơi\n"
-	.string "ở WIRELESS CLUB.$"
+	.string "ở CLB KHÔNG DÂY.$"
 #else
 CableClub_Text_CanMixRecords::
 	.string "ワイヤレス　クラブでの\n"
@@ -1746,7 +1746,7 @@ CableClub_Text_CanMixRecords::
 
 #ifdef VIETNAMESE
 CableClub_Text_CancelSelectedItem::
-	.string "Huỷ mục MENU đã chọn.$"
+	.string "Hủy mục đã chọn trong MENU.$"
 #else
 CableClub_Text_CancelSelectedItem::
 	.string "Cancels the selected MENU item.$"
@@ -1772,8 +1772,8 @@ CableClub_Text_ReturnsToPreviousStep::
 
 #ifdef VIETNAMESE
 CableClub_Text_NeedBerryForBerryCrush::
-	.string "Để dùng BERRY CRUSH, cần\n"
-	.string "có ít nhất một QUẢ BERRY.$"
+	.string "Để chơi NGHIỀN QUẢ, bạn phải\n"
+	.string "có ít nhất một QUẢ MỌNG.$"
 #else
 CableClub_Text_NeedBerryForBerryCrush::
 	.string "To use the BERRY CRUSH service,\n"
@@ -1803,10 +1803,10 @@ CableClub_Text_NoEnigmaBerryInUnionRoom::
 #ifdef VIETNAMESE
 CableClub_Text_UnionRoomAdapterNotConnected::
 	.string "Đây là UNION ROOM của\n"
-	.string "POKéMON WIRELESS CLUB.\p"
-	.string "Tiếc là Wireless Adapter\n"
-	.string "chưa kết nối đúng cách.\p"
-	.string "Hãy ghé lại lần nữa nhé.$"
+	.string "CLB KHÔNG DÂY POKéMON.\p"
+	.string "Rất tiếc, Wireless Adapter của\n"
+	.string "bạn chưa được kết nối đúng cách.\p"
+	.string "Hãy ghé lại lần sau nhé.$"
 #else
 CableClub_Text_UnionRoomAdapterNotConnected::
 	.string "This is the POKéMON WIRELESS CLUB\n"
@@ -1819,7 +1819,7 @@ CableClub_Text_UnionRoomAdapterNotConnected::
 @ Unused, translated in Emerald
 #ifdef VIETNAMESE
 CableClub_Text_OhExcuseMe::
-	.string "À‥‥\n"
+	.string "À……\n"
 	.string "Quý khách ơi!$"
 #else
 CableClub_Text_OhExcuseMe::
@@ -1842,8 +1842,8 @@ Text_PlayerIsPlayingRightNowGoForIt::
 #ifdef VIETNAMESE
 Text_DescribeWhichGame::
 	.string "Tôi có thể giải thích luật\n"
-	.string "nếu bạn muốn.\p"
-	.string "Tôi nên giải thích trò nào?$"
+	.string "chơi nếu bạn muốn.\p"
+	.string "Bạn muốn nghe về trò nào?$"
 #else
 Text_DescribeWhichGame::
 	.string "I can explain game rules to you,\n"
@@ -1853,17 +1853,17 @@ Text_DescribeWhichGame::
 
 #ifdef VIETNAMESE
 Text_PokemonJumpInfo::
-	.string "“POKéMON JUMP”\p"
-	.string "Dùng Nút A để POKéMON nhảy\n"
-	.string "qua dây VINE WHIP.\p"
+	.string "“POKéMON NHẢY”\p"
+	.string "Bấm Nút A để POKéMON nhảy\n"
+	.string "qua sợi ROI DÂY.\p"
 	.string "Chỉ POKéMON nhỏ cao chừng\n"
-	.string "70cm trở xuống mới chơi.\p"
+	.string "70cm trở xuống mới được chơi.\p"
 	.string "POKéMON chỉ biết bơi, đào\n"
 	.string "hay bay thì không giỏi nhảy.\p"
-	.string "Vì vậy những POKéMON đó\n"
+	.string "Vì vậy, những POKéMON đó\n"
 	.string "không thể tham gia.\p"
-	.string "Điều tốt sẽ đến nếu mọi\n"
-	.string "người nhảy đúng nhịp.$"
+	.string "Nếu mọi người cùng nhảy\n"
+	.string "đúng nhịp sẽ có điều hay đấy!$"
 #else
 Text_PokemonJumpInfo::
 	.string "“POKéMON JUMP”\p"
@@ -1881,11 +1881,11 @@ Text_PokemonJumpInfo::
 
 #ifdef VIETNAMESE
 Text_DodrioBerryPickingInfo::
-	.string "“DODRIO BERRY-PICKING”\p"
-	.string "Điều khiển ba đầu DODRIO\n"
-	.string "để bắt QUẢ BERRY rơi xuống.\p"
-	.string "Bấm phải, lên hoặc trái\n"
-	.string "trên {PLUS}để chuyển đầu.\p"
+	.string "“DODRIO HÁI QUẢ”\p"
+	.string "Điều khiển ba cái đầu của\n"
+	.string "DODRIO để hứng QUẢ MỌNG rơi.\p"
+	.string "Bấm phải, lên hoặc trái trên\n"
+	.string "{PLUS} để đổi đầu.\p"
 	.string "Để chơi trò này, bạn phải\n"
 	.string "có một DODRIO.$"
 #else
@@ -1902,7 +1902,7 @@ Text_DodrioBerryPickingInfo::
 #ifdef VIETNAMESE
 Text_TalkToManToPlay::
 	.string "Nếu muốn chơi, hãy nói với\n"
-	.string "người đàn ông bên cạnh tôi.$"
+	.string "chú đứng cạnh tôi nhé.$"
 #else
 Text_TalkToManToPlay::
 	.string "If you want to play a game,\n"
@@ -1911,10 +1911,10 @@ Text_TalkToManToPlay::
 
 #ifdef VIETNAMESE
 Text_WelcomeCanYouWait::
-	.string "Chào mừng bạn!\n"
+	.string "Xin chào, chào mừng bạn!\n"
 	.string "Bạn có thể chơi qua\l"
 	.string "Hệ thống Liên lạc Không dây.\p"
-	.string "Bạn chờ một chút nhé?$"
+	.string "Bạn chờ một chút được không?$"
 #else
 Text_WelcomeCanYouWait::
 	.string "Hi, welcome!\n"
@@ -1935,7 +1935,7 @@ CableClub_Text_ComeAgain::
 Text_AdapterNotConnectedMinigame::
 	.string "Wireless Adapter chưa được\n"
 	.string "kết nối.\p"
-	.string "Quay lại khi lắp xong nhé!$"
+	.string "Lắp xong thì quay lại nhé!$"
 #else
 Text_AdapterNotConnectedMinigame::
 	.string "The Wireless Adapter isn't\n"
@@ -1966,7 +1966,7 @@ Text_EnterWhichPokemon::
 #ifdef VIETNAMESE
 Text_AllGoodToGo::
 	.string "Được rồi, bạn đã sẵn sàng.\n"
-	.string "Đừng để thua nhé!$"
+	.string "Đừng để người khác thắng nhé!$"
 #else
 Text_AllGoodToGo::
 	.string "Okay, you're all good to go.\n"
@@ -1988,8 +1988,8 @@ Text_LeavingDoComeAgain::
 EventScript_ExplainPokemonJumpRequirements::
 	.string "Có vẻ bạn không có POKéMON\n"
 	.string "nào tham gia được…\p"
-	.string "Bạn muốn tôi giải thích loại\n"
-	.string "POKéMON nào chơi được?$"
+	.string "Bạn có muốn nghe giải thích\n"
+	.string "loại POKéMON nào được chơi không?$"
 #else
 EventScript_ExplainPokemonJumpRequirements::
 	.string "It doesn't look like you have any\n"
@@ -2000,10 +2000,10 @@ EventScript_ExplainPokemonJumpRequirements::
 
 #ifdef VIETNAMESE
 Text_ShortJumpingPokemonAllowed::
-	.string "“POKéMON JUMP” mở cho\n"
-	.string "POKéMON cao 70cm trở xuống.\p"
-	.string "Không cho tham gia là\n"
-	.string "POKéMON không thể nhảy.\p"
+	.string "“POKéMON NHẢY” dành cho\n"
+	.string "POKéMON cao chừng 70cm trở xuống.\p"
+	.string "POKéMON không biết nhảy thì\n"
+	.string "không được tham gia.\p"
 	.string "Bạn biết đấy, như POKéMON\n"
 	.string "chỉ biết bơi, đào hay bay.\p"
 	.string "Bạn chỉ cần biết vậy thôi.$"
@@ -2020,7 +2020,7 @@ Text_ShortJumpingPokemonAllowed::
 
 #ifdef VIETNAMESE
 Text_OnlyDodrioAllowed::
-	.string "“DODRIO BERRY-PICKING”…\n"
+	.string "“DODRIO HÁI QUẢ”…\n"
 	.string "Cái tên đã nói lên tất cả.\p"
 	.string "Bạn phải có một DODRIO mới\n"
 	.string "chơi được trò này.$"
@@ -2036,7 +2036,7 @@ Text_OnlyDodrioAllowed::
 #ifdef VIETNAMESE
 Text_RetryFromStartPlease::
 	.string "Hãy thử làm lại\n"
-	.string "từ đầu một lần nữa nhé$"
+	.string "từ đầu một lần nữa nhé.$"
 #else
 Text_RetryFromStartPlease::
 	.string "もういちど　はじめから\n"
@@ -2046,7 +2046,7 @@ Text_RetryFromStartPlease::
 #ifdef VIETNAMESE
 CableClub_Text_WelcomeWhichDirectCornerRoom::
 	.string "Chào mừng đến DIRECT CORNER\n"
-	.string "của POKéMON WIRELESS CLUB.\p"
+	.string "của CLB KHÔNG DÂY POKéMON.\p"
 	.string "Ở đây bạn có thể giao lưu\n"
 	.string "trực tiếp với bạn bè.\p"
 	.string "Bạn muốn vào phòng nào?$"
@@ -2062,7 +2062,8 @@ CableClub_Text_WelcomeWhichDirectCornerRoom::
 
 #ifdef VIETNAMESE
 CableClub_Text_TradePokemon::
-	.string "Bạn có muốn đổi POKéMON?$"
+	.string "Bạn có muốn trao đổi POKéMON\n"
+	.string "không?$"
 #else
 CableClub_Text_TradePokemon::
 	.string "Would you like to trade POKéMON?$"
@@ -2070,7 +2071,7 @@ CableClub_Text_TradePokemon::
 
 #ifdef VIETNAMESE
 CableClub_Text_PlayWhichBattleMode::
-	.string "Bạn muốn chơi Chế độ Đấu\n"
+	.string "Bạn muốn chơi chế độ đấu\n"
 	.string "nào?$"
 #else
 CableClub_Text_PlayWhichBattleMode::
@@ -2080,8 +2081,8 @@ CableClub_Text_PlayWhichBattleMode::
 
 #ifdef VIETNAMESE
 CableClub_Text_UseBerryCrush::
-	.string "Bạn có muốn dùng Hệ thống\n"
-	.string "BERRY CRUSH không?$"
+	.string "Bạn có muốn dùng hệ thống\n"
+	.string "NGHIỀN QUẢ không?$"
 #else
 CableClub_Text_UseBerryCrush::
 	.string "Would you like to use the\n"
@@ -2090,19 +2091,19 @@ CableClub_Text_UseBerryCrush::
 
 #ifdef VIETNAMESE
 CableClub_Text_ExplainBattleModes::
-	.string "Có ba Chế độ Đấu.\p"
-	.string "SINGLE BATTLE cho hai HLV,\n"
-	.string "mỗi bên một POKéMON trở lên.\p"
-	.string "Mỗi HLV ra trận một POKéMON\n"
-	.string "mỗi lần.\p"
-	.string "DOUBLE BATTLE cho hai HLV,\n"
-	.string "mỗi bên hai POKéMON trở lên.\p"
-	.string "Mỗi HLV tung ra hai POKéMON\n"
-	.string "cùng lúc.\p"
-	.string "MULTI BATTLE cho bốn HLV,\n"
-	.string "mỗi bên một POKéMON trở lên.\p"
-	.string "Mỗi HLV ra trận một POKéMON\n"
-	.string "mỗi lần.$"
+	.string "Có ba chế độ đấu.\p"
+	.string "TRẬN ĐƠN dành cho hai HLV,\n"
+	.string "mỗi người một POKéMON trở lên.\p"
+	.string "Mỗi HLV chỉ cho một POKéMON\n"
+	.string "ra trận mỗi lần.\p"
+	.string "TRẬN ĐÔI dành cho hai HLV,\n"
+	.string "mỗi người hai POKéMON trở lên.\p"
+	.string "Mỗi HLV sẽ tung ra hai\n"
+	.string "POKéMON cùng lúc.\p"
+	.string "TRẬN PHỐI HỢP dành cho bốn HLV,\n"
+	.string "mỗi người một POKéMON trở lên.\p"
+	.string "Mỗi HLV chỉ cho một POKéMON\n"
+	.string "ra trận mỗi lần.$"
 #else
 CableClub_Text_ExplainBattleModes::
 	.string "There are three Battle Modes.\p"
@@ -2122,10 +2123,10 @@ CableClub_Text_ExplainBattleModes::
 
 #ifdef VIETNAMESE
 CableClub_Text_ChooseGroupLeaderOfTwo::
-	.string "Hãy quyết định ai trong hai\n"
-	.string "sẽ làm LEADER.\p"
+	.string "Hai bạn hãy quyết định xem\n"
+	.string "ai sẽ làm TRƯỞNG NHÓM.\p"
 	.string "Người còn lại phải chọn\n"
-	.string "“JOIN GROUP.”$"
+	.string "“VÀO NHÓM.”$"
 #else
 CableClub_Text_ChooseGroupLeaderOfTwo::
 	.string "Please decide which of you two\n"
@@ -2136,10 +2137,10 @@ CableClub_Text_ChooseGroupLeaderOfTwo::
 
 #ifdef VIETNAMESE
 CableClub_Text_ChooseGroupLeaderOfFour::
-	.string "Hãy quyết định ai trong bốn\n"
-	.string "sẽ làm GROUP LEADER.\p"
-	.string "Người còn lại phải chọn\n"
-	.string "“JOIN GROUP.”$"
+	.string "Bốn bạn hãy quyết định xem\n"
+	.string "ai sẽ làm TRƯỞNG NHÓM.\p"
+	.string "Những người còn lại phải chọn\n"
+	.string "“VÀO NHÓM.”$"
 #else
 CableClub_Text_ChooseGroupLeaderOfFour::
 	.string "Please decide which of you four\n"
@@ -2150,10 +2151,10 @@ CableClub_Text_ChooseGroupLeaderOfFour::
 
 #ifdef VIETNAMESE
 CableClub_Text_ChooseGroupLeader::
-	.string "Hãy quyết định ai sẽ làm\n"
-	.string "GROUP LEADER.\p"
-	.string "Người còn lại phải chọn\n"
-	.string "“JOIN GROUP.”$"
+	.string "Các bạn hãy quyết định xem\n"
+	.string "ai sẽ làm TRƯỞNG NHÓM.\p"
+	.string "Những người còn lại phải chọn\n"
+	.string "“VÀO NHÓM.”$"
 #else
 CableClub_Text_ChooseGroupLeader::
 	.string "Please decide which of you will\n"
@@ -2165,11 +2166,11 @@ CableClub_Text_ChooseGroupLeader::
 #ifdef VIETNAMESE
 CableClub_Text_WelcomeUnionRoomEnter::
 	.string "Chào mừng đến UNION ROOM\n"
-	.string "của POKéMON WIRELESS CLUB.\p"
+	.string "của CLB KHÔNG DÂY POKéMON.\p"
 	.string "Ở đây bạn có thể giao lưu\n"
-	.string "trực tiếp với HLV, kể cả\l"
-	.string "người bạn chưa quen.\p"
-	.string "Bạn muốn vào PHÒNG không?$"
+	.string "trực tiếp với HUẤN LUYỆN VIÊN\l"
+	.string "khác, kể cả người lạ.\p"
+	.string "Bạn có muốn vào PHÒNG không?$"
 #else
 CableClub_Text_WelcomeUnionRoomEnter::
 	.string "Welcome to the POKéMON WIRELESS\n"
@@ -2182,9 +2183,9 @@ CableClub_Text_WelcomeUnionRoomEnter::
 
 #ifdef VIETNAMESE
 CableClub_Text_UnionRoomInfo::
-	.string "Các HLV trong UNION ROOM là\n"
-	.string "những người quanh bạn cũng\l"
-	.string "đã vào PHÒNG.\p"
+	.string "Các HUẤN LUYỆN VIÊN trong UNION\n"
+	.string "ROOM là những người chơi quanh\l"
+	.string "bạn cũng đã vào PHÒNG.\p"
 	.string "Ở đây bạn có thể làm đủ thứ,\n"
 	.string "chẳng hạn như chào hỏi nhau.\p"
 	.string "Bạn có thể đưa hai POKéMON\n"
@@ -2193,7 +2194,7 @@ CableClub_Text_UnionRoomInfo::
 	.string "với hai đến năm người.\p"
 	.string "Hoặc bạn có thể đăng ký một\n"
 	.string "POKéMON để trao đổi.\p"
-	.string "Bạn muốn vào PHÒNG không?$"
+	.string "Bạn có muốn vào PHÒNG không?$"
 #else
 CableClub_Text_UnionRoomInfo::
 	.string "The TRAINERS in the UNION ROOM\n"
@@ -2212,8 +2213,8 @@ CableClub_Text_UnionRoomInfo::
 
 #ifdef VIETNAMESE
 CableClub_Text_EnjoyUnionRoom::
-	.string "Chúc bạn vui vẻ khi ở\n"
-	.string "UNION ROOM.$"
+	.string "Chúc bạn vui vẻ ở\n"
+	.string "UNION ROOM nhé.$"
 #else
 CableClub_Text_EnjoyUnionRoom::
 	.string "I hope you enjoy your time in\n"
@@ -2225,12 +2226,12 @@ CableClub_Text_FirstTimeRightThisWay::
 	.string "Xin chào!\n"
 	.string "Tôi tên là TEALA.\p"
 	.string "Chắc đây là lần đầu bạn\n"
-	.string "lên đây.\p"
-	.string "Tôi sẽ chỉ bạn cách Hệ thống\n"
-	.string "Liên lạc Không dây chạy.\p"
-	.string "Trước hết, để tôi giới\n"
-	.string "thiệu tầng này của CENTER.\p"
-	.string "Mời đi lối này.$"
+	.string "lên tầng này.\p"
+	.string "Tôi sẽ chỉ cho bạn cách dùng\n"
+	.string "Hệ thống Liên lạc Không dây.\p"
+	.string "Trước hết, tôi sẽ giới thiệu\n"
+	.string "tầng này của TRUNG TÂM POKéMON.\p"
+	.string "Mời bạn đi lối này.$"
 #else
 CableClub_Text_FirstTimeRightThisWay::
 	.string "Hello!\n"
@@ -2250,19 +2251,19 @@ CableClub_Text_ExplainWirelessClubFirstTime::
 	.string "phòng.\p"
 	.string "Đầu tiên là phòng bên trái.\n"
 	.string "Đó là UNION ROOM.\p"
-	.string "Bạn có thể kết nối với HLV\n"
-	.string "quanh mình cũng đã vào\l"
-	.string "UNION ROOM.\p"
+	.string "Bạn có thể kết nối với các\n"
+	.string "HUẤN LUYỆN VIÊN quanh mình\l"
+	.string "cũng đã vào UNION ROOM.\p"
 	.string "Với họ, bạn có thể trò\n"
 	.string "chuyện, đấu và trao đổi.\p"
 	.string "Thứ hai, phòng bên phải là\n"
 	.string "DIRECT CORNER.\p"
-	.string "Trong phòng này, bạn có thể\n"
-	.string "đổi hay đấu POKéMON.\p"
+	.string "Ở phòng này, bạn có thể trao đổi\n"
+	.string "hay đấu POKéMON với bạn bè.\p"
 	.string "Nếu Wireless Adapter chưa\n"
 	.string "kết nối, bạn vẫn có thể nối\l"
 	.string "bằng cáp GBA Game Link.\p"
-	.string "Nếu vậy, bạn phải đến\n"
+	.string "Khi đó, bạn phải đến\n"
 	.string "DIRECT CORNER.\p"
 	.string "Chúc bạn vui với Hệ thống\n"
 	.string "Liên lạc Không dây.$"
@@ -2293,9 +2294,9 @@ CableClub_Text_ExplainWirelessClubFirstTime::
 #ifdef VIETNAMESE
 CableClub_Text_AskAboutLinking::
 	.string "Chào {PLAYER}!\p"
-	.string "Là tôi, TEALA, nhân viên\n"
-	.string "tầng 2 của POKéMON CENTER.\p"
-	.string "Bạn có gì cần hỏi tôi\n"
+	.string "Là tôi, TEALA, nhân viên tầng 2\n"
+	.string "của TRUNG TÂM POKéMON đây.\p"
+	.string "Bạn có điều gì cần hỏi tôi\n"
 	.string "về việc kết nối không?$"
 #else
 CableClub_Text_AskAboutLinking::
@@ -2308,30 +2309,30 @@ CableClub_Text_AskAboutLinking::
 
 #ifdef VIETNAMESE
 CableClub_Text_ExplainWirelessClub::
-	.string "Để tôi giải thích cách\n"
-	.string "POKéMON WIRELESS CLUB chạy.\p"
+	.string "Để tôi giải thích cách hoạt động\n"
+	.string "của CLB KHÔNG DÂY POKéMON.\p"
 	.string "Ở tầng trên cùng này có\n"
 	.string "hai phòng.\p"
 	.string "Đầu tiên là phòng bên trái.\n"
 	.string "Đó là UNION ROOM.\p"
-	.string "Bạn có thể kết nối với HLV\n"
-	.string "quanh mình cũng đã vào\l"
-	.string "UNION ROOM.\p"
+	.string "Bạn có thể kết nối với các\n"
+	.string "HUẤN LUYỆN VIÊN quanh mình\l"
+	.string "cũng đã vào UNION ROOM.\p"
 	.string "Với họ, bạn có thể trò\n"
 	.string "chuyện, đấu và trao đổi.\p"
 	.string "Thứ hai, phòng bên phải là\n"
 	.string "DIRECT CORNER.\p"
-	.string "Trong phòng này, bạn có thể\n"
-	.string "đổi hay đấu POKéMON.\p"
+	.string "Ở phòng này, bạn có thể trao đổi\n"
+	.string "hay đấu POKéMON với bạn bè.\p"
 	.string "Đôi khi bạn không tìm được\n"
 	.string "bạn bè trong UNION ROOM hay\l"
 	.string "DIRECT CORNER.\p"
-	.string "Khi đó, hãy đến gần\n"
+	.string "Khi đó, hãy đứng gần\n"
 	.string "bạn bè của mình hơn.\p"
 	.string "Nếu Wireless Adapter chưa\n"
 	.string "kết nối, bạn vẫn có thể nối\l"
 	.string "bằng cáp GBA Game Link.\p"
-	.string "Nếu vậy, bạn phải đến\n"
+	.string "Khi đó, bạn phải đến\n"
 	.string "DIRECT CORNER.\p"
 	.string "Chúc bạn vui với Hệ thống\n"
 	.string "Liên lạc Không dây.$"

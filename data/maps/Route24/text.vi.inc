@@ -1,101 +1,101 @@
 Route24_Text_JustEarnedFabulousPrize::
-    .string "Chúc mừng! Cậu đã đánh bại\n"
-    .string "năm HLV của bọn tôi!\p"
-    .string "Cậu vừa nhận phần thưởng\n"
-    .string "tuyệt vời!$"
+    .string "Chúc mừng! Cậu đã hạ cả năm\n"
+    .string "HUẤN LUYỆN VIÊN của bọn tớ!\p"
+    .string "Cậu đã giành được một phần\n"
+    .string "thưởng tuyệt vời!$"
 
 Route24_Text_ReceivedNuggetFromMysteryTrainer::
-    .string "{PLAYER} nhận được một NUGGET\n"
+    .string "{PLAYER} nhận được CỤC VÀNG\n"
     .string "từ HUẤN LUYỆN VIÊN bí ẩn!$"
 
 Route24_Text_YouDontHaveAnyRoom::
-    .string "Cậu không còn chỗ trống!$"
+    .string "Nhóc hết chỗ chứa rồi!$"
 
 Route24_Text_JoinTeamRocket::
-    .string "Nhân tiện, cậu muốn vào\n"
+    .string "Nhân tiện, nhóc có muốn vào\n"
     .string "TEAM ROCKET không?\p"
     .string "Bọn ta là băng tội phạm\n"
-    .string "chuyên về POKéMON đấy!\p"
+    .string "chuyên nghiệp về POKéMON!\p"
     .string "Muốn gia nhập chứ?\p"
-    .string "Cậu chắc chứ?\p"
+    .string "Nhóc chắc chứ?\p"
     .string "Thôi nào, gia nhập đi!\p"
-    .string "Ta bảo cậu gia nhập đó!\p"
-    .string "…Được, cần thuyết phục nhỉ!\p"
-    .string "Ta sẽ ra lời đề nghị mà cậu\n"
-    .string "không thể từ chối!$"
+    .string "Ta bảo nhóc gia nhập mà!\p"
+    .string "…Được, phải thuyết phục nhỉ!\p"
+    .string "Ta sẽ đưa ra lời đề nghị mà\n"
+    .string "nhóc không thể từ chối!$"
 
 Route24_Text_RocketDefeat::
     .string "Arrgh!\n"
-    .string "Cậu giỏi đấy!$"
+    .string "Nhóc giỏi đấy!$"
 
 Route24_Text_YoudBecomeTopRocketLeader::
-    .string "Với tài năng đó, cậu sẽ là\n"
-    .string "thủ lĩnh của TEAM ROCKET.\p"
-    .string "Thôi, nghĩ về cơ hội này!\n"
-    .string "Đừng để dịp này trôi qua.$"
+    .string "Với tài năng đó, nhóc sẽ thành\n"
+    .string "cán bộ cấp cao của TEAM ROCKET.\p"
+    .string "Nào, nghĩ đến cơ hội này đi!\n"
+    .string "Đừng để nó trôi qua uổng phí.$"
 
 Route24_Text_ShaneIntro::
-    .string "Tôi đã thấy cậu lập công\n"
-    .string "từ trong bụi cỏ!$"
+    .string "Tớ thấy hết chiến công của\n"
+    .string "cậu từ trong bụi cỏ đấy!$"
 
 Route24_Text_ShaneDefeat::
-    .string "Tôi biết là không được mà!$"
+    .string "Tớ biết là không được mà!$"
 
 Route24_Text_ShanePostBattle::
-    .string "Tôi trốn vì mấy người trên\n"
-    .string "cầu làm tôi sợ.$"
+    .string "Tớ trốn vì mấy người trên\n"
+    .string "cầu làm tớ sợ.$"
 
 Route24_Text_EthanIntro::
-    .string "Được! Tôi là số 5!\n"
-    .string "Tôi sẽ giẫm bẹp cậu!$"
+    .string "Được! Tớ là số 5!\n"
+    .string "Tớ sẽ đè bẹp cậu!$"
 
 Route24_Text_EthanDefeat::
     .string "Ối chà!\n"
     .string "Quá đỉnh!$"
 
 Route24_Text_EthanPostBattle::
-    .string "Tôi đã cố hết sức.\n"
+    .string "Tớ đã cố hết sức.\n"
     .string "Không hối tiếc gì!$"
 
 Route24_Text_ReliIntro::
-    .string "Tôi là số 4!\n"
+    .string "Tớ là số 4!\n"
     .string "Mệt chưa nào?$"
 
 Route24_Text_ReliDefeat::
-    .string "Tôi cũng thua rồi!$"
+    .string "Tớ cũng thua rồi!$"
 
 Route24_Text_ReliPostBattle::
-    .string "Tôi đã cố hết sức,\n"
+    .string "Tớ đã cố hết sức,\n"
     .string "nên không hối tiếc!$"
 
 Route24_Text_TimmyIntro::
     .string "Đây là số 3!\n"
-    .string "Tôi không dễ chơi đâu!$"
+    .string "Tớ không dễ xơi đâu!$"
 
 Route24_Text_TimmyDefeat::
     .string "Á!\n"
-    .string "Bị giẫm bẹp dí!$"
+    .string "Bị đè bẹp dí rồi!$"
 
 Route24_Text_TimmyPostBattle::
-    .string "Tôi đã cố hết sức.\n"
+    .string "Tớ đã cố hết sức.\n"
     .string "Không hối tiếc gì!$"
 
 Route24_Text_AliIntro::
-    .string "Tôi đứng thứ nhì!\n"
-    .string "Giờ nghiêm túc rồi đấy!$"
+    .string "Tớ là số 2!\n"
+    .string "Giờ mới nghiêm túc đây!$"
 
 Route24_Text_AliDefeat::
-    .string "Sao tôi có thể thua chứ?$"
+    .string "Sao tớ lại thua được chứ?$"
 
 Route24_Text_AliPostBattle::
-    .string "Tôi đã cố hết sức.\n"
+    .string "Tớ đã cố hết sức.\n"
     .string "Không hối tiếc gì!$"
 
 Route24_Text_CaleIntro::
     .string "Người ta gọi đây là CẦU\n"
     .string "NUGGET!\p"
-    .string "Đánh bại năm HLV bọn tôi để\n"
-    .string "giành thưởng tuyệt vời!\p"
+    .string "Hạ cả năm HUẤN LUYỆN VIÊN bọn\n"
+    .string "tớ để giành thưởng lớn!\p"
     .string "Nghĩ là cậu đủ sức chứ?$"
 
 Route24_Text_CaleDefeat::
@@ -103,5 +103,5 @@ Route24_Text_CaleDefeat::
     .string "Hay lắm!$"
 
 Route24_Text_CalePostBattle::
-    .string "Tôi đã cố hết sức.\n"
+    .string "Tớ đã cố hết sức.\n"
     .string "Không hối tiếc gì!$"

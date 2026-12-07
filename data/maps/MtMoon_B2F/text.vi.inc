@@ -16,9 +16,9 @@ MtMoon_B2F_Text_ThenThisFossilIsMine::
     .string "Vậy hóa thạch này của tớ!$"
 
 MtMoon_B2F_Text_LabOnCinnabarRegeneratesFossils::
-    .string "Tận ngoài CRAMOIS’ÎLE,\n"
-    .string "có một PHÒNG LAB POKéMON.\p"
-    .string "Họ nghiên cứu việc tái tạo\n"
+    .string "Ở tận CRAMOIS’ÎLE xa xôi có một\n"
+    .string "VIỆN NGHIÊN CỨU POKéMON.\p"
+    .string "Họ nghiên cứu cách tái tạo\n"
     .string "hóa thạch.$"
 
 MtMoon_B2F_Text_Grunt1Intro::
@@ -39,14 +39,15 @@ MtMoon_B2F_Text_Grunt1PostBattle::
 MtMoon_B2F_Text_Grunt2Intro::
     .string "TEAM ROCKET tụi tao là\n"
     .string "băng đảng POKéMON!\p"
-    .string "Sức mạnh của ta khiến\nai cũng khiếp sợ!$"
+    .string "Sức mạnh của bọn tao khiến\n"
+    .string "ai cũng khiếp sợ!$"
 
 MtMoon_B2F_Text_Grunt2Defeat::
     .string "Tao toi rồi!$"
 
 MtMoon_B2F_Text_Grunt2PostBattle::
     .string "Chết tiệt!\n"
-    .string "Đồng bọn tao không tha mày!$"
+    .string "Đồng bọn tao không để yên đâu!$"
 
 MtMoon_B2F_Text_Grunt3Intro::
     .string "Tụi tao làm vố lớn ở đây!\n"
@@ -72,13 +73,13 @@ MtMoon_B2F_Text_Grunt4PostBattle::
     .string "trước cả khi con người đến.$"
 
 MtMoon_B2F_Text_YouWantDomeFossil::
-    .string "Muốn DOME FOSSIL không?$"
+    .string "Muốn lấy HÓA THẠCH VÒM không?$"
 
 MtMoon_B2F_Text_YouWantHelixFossil::
-    .string "Muốn HELIX FOSSIL không?$"
+    .string "Muốn lấy HÓA THẠCH ỐC không?$"
 
 MtMoon_B2F_Text_ObtainedHelixFossil::
-    .string "Đã nhận được HELIX FOSSIL!$"
+    .string "Đã nhận được HÓA THẠCH ỐC!$"
 
 MtMoon_B2F_Text_ObtainedDomeFossil::
-    .string "Đã nhận được DOME FOSSIL!$"
+    .string "Đã nhận được HÓA THẠCH VÒM!$"

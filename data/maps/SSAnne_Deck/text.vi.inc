@@ -12,7 +12,7 @@ SSAnne_Deck_Text_FeelSeasick::
     .string "hít chút khí trời…$"
 
 SSAnne_Deck_Text_EdmondIntro::
-    .string "Này, thủy thủ!\p"
+    .string "Ahoy, bạn hiền!\p"
     .string "Mình nhảy một điệu nào!$"
 
 SSAnne_Deck_Text_EdmondDefeat::
@@ -23,13 +23,13 @@ SSAnne_Deck_Text_EdmondPostBattle::
     .string "có bao nhiêu loài POKéMON?$"
 
 SSAnne_Deck_Text_TrevorIntro::
-    .string "Chào cậu!\n"
+    .string "Ahoy!\n"
     .string "Cậu bị say sóng à?$"
 
 SSAnne_Deck_Text_TrevorDefeat::
-    .string "Tớ chỉ bất cẩn thôi!$"
+    .string "Tôi chỉ bất cẩn thôi!$"
 
 SSAnne_Deck_Text_TrevorPostBattle::
-    .string "Ba tớ nói trên đời\n"
+    .string "Ba tôi nói trên đời\n"
     .string "có 100 loài POKéMON.\p"
-    .string "Tớ nghĩ còn nhiều hơn thế.$"
+    .string "Tôi nghĩ còn nhiều hơn thế.$"

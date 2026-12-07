@@ -14,8 +14,8 @@ Route104_Text_PlantBerriesInSoilTakeThis::
 
 Route104_Text_TrainersOftenMakeMonHoldBerries::
 	.string "Trông cháu là\n"
-	.string "Huấn Luyện Viên nhỉ?\p"
-	.string "Huấn Luyện Viên hay cho\n"
+	.string "huấn luyện viên nhỉ?\p"
+	.string "Huấn luyện viên hay cho\n"
 	.string "POKéMON cầm theo quả mọng\p"
 	.string "Nhân lên hay dùng tùy cháu$"
 
@@ -27,7 +27,7 @@ Route111_Text_WateredPlantsEveryDayTakeBerry::
 	.string "Cho cháu này$"
 
 Route111_Text_TryToMakeRedPokeblock::
-	.string "Cố làm POKéCHẮN màu đỏ nhé!\n"
+	.string "Cố làm POKéBLOC màu đỏ nhé!\n"
 	.string "{STR_VAR_1} cũng cố lên nha!$"
 
 Route111_Text_WhatColorBerriesToLookForToday::
@@ -36,19 +36,19 @@ Route111_Text_WhatColorBerriesToLookForToday::
 
 Route114_Text_GatheringBerriesForContest::
 	.string "Tớ đang gom quả mọng để\n"
-	.string "vô địch Cuộc Thi POKéMON\p"
+	.string "vô địch cuộc thi POKéMON\p"
 	.string "Được thì chia cho cậu nhé!$"
 
 Route114_Text_GoodLuckToYouToo::
 	.string "Cậu cũng cố lên nhé!$"
 
 Route114_Text_WhatBerriesShouldIPlantToday::
-	.string "Hôm nay trồng mọng gì...\n"
-	.string "làm POKéCHẮN màu gì đây...\p"
+	.string "Hôm nay trồng quả gì...\n"
+	.string "làm POKéBLOC màu gì đây...\p"
 	.string "Băn khoăn cũng là niềm vui$"
 
 Route120_Text_PokeblocksExpressionOfLove::
-	.string "Lắc hộp, POKéCHẮN rơi ra...\p"
+	.string "Lắc hộp, POKéBLOC rơi ra...\p"
 	.string "Rồi POKéMON đớp lấy và\n"
 	.string "ăn ngon lành...\p"
 	.string "Đó chính là tình yêu nhỉ?$"
@@ -80,12 +80,12 @@ LilycoveCity_Text_BerrySuitsYou::
 
 LilycoveCity_Text_BecauseYoureTrainer::
 	.string "Quả nhiên đó là vì......\p"
-	.string "cậu là một Huấn Luyện Viên!$"
+	.string "cậu là một huấn luyện viên!$"
 
 LilycoveCity_Text_PokeblocksSuitPokemon::
 	.string "Quả nhiên là\p"
 	.string "như sự giản dị hợp với tôi,\n"
-	.string "POKéCHẮN hợp POKéMON vậy$"
+	.string "POKéBLOC hợp POKéMON vậy$"
 
 Route123_BerryMastersHouse_Text_YoureDeservingOfBerry::
 	.string "Người ta gọi ta là Bậc Thầy\n"
@@ -100,7 +100,7 @@ Route123_BerryMastersHouse_Text_WhyBeStingyTakeAnother::
 
 Route123_BerryMastersHouse_Text_VisitPrettyPetalFlowerShop::
 	.string "Ghé cả tiệm hoa Sun-Touka\n"
-	.string "gần ARGENTA nhé\p"
+	.string "gần MÉROUVILLE nhé\p"
 	.string "Hãy làm thế giới đầy hoa!$"
 
 Route123_BerryMastersHouse_Text_DoneForToday::
@@ -187,7 +187,7 @@ Route104_PrettyPetalFlowerShop_Text_WailmerPailExplanation::
 Route104_PrettyPetalFlowerShop_Text_ImGrowingFlowers::
 	.string "Noi gương các chị, em cũng\n"
 	.string "đang chăm trồng hoa đấy\p"
-	.string "Đây! Cho anh này!$"
+	.string "Đây! Cho bạn này!$"
 
 Route104_PrettyPetalFlowerShop_Text_MachineMixesBerries::
 	.string "Quả mọng có thể trồng cho\n"

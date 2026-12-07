@@ -1,30 +1,30 @@
 Route10_PokemonCenter_1F_Text_EveryTypeStrongerThanOthers::
     .string "Các hệ POKéMON tương khắc\n"
-    .string "khác nhau với nhau.\p"
+    .string "nhau theo nhiều cách khác nhau.\p"
     .string "Mỗi hệ đều mạnh hơn vài hệ\n"
     .string "và yếu hơn vài hệ khác.$"
 
 Route10_PokemonCenter_1F_Text_NuggetUselessSoldFor5000::
-    .string "Cục VÀNG chẳng có ích gì.\n"
-    .string "Nên tôi bán nó được ¥5000.$"
+    .string "CỤC VÀNG chẳng có ích gì cả.\n"
+    .string "Nên tôi bán nó lấy ¥5000.$"
 
 Route10_PokemonCenter_1F_Text_HeardGhostsHauntLavender::
-    .string "Tôi nghe nói ma ám\n"
-    .string "ở LAVANVILLE.$"
+    .string "Tôi nghe nói LAVANVILLE\n"
+    .string "bị ma ám đấy.$"
 
 Route10_PokemonCenter_1F_Text_GiveEverstoneIfCaught20Mons::
     .string "Ồ… {PLAYER}!\n"
     .string "Tôi đã tìm bạn khắp nơi!\p"
     .string "Là tôi đây, một trong những\n"
-    .string "TRỢ LÝ của GIÁO SƯ CHEN.\p"
-    .string "Nếu POKéDEX của bạn đủ\n"
-    .string "dữ liệu hai mươi loài,\l"
-    .string "tôi sẽ trao quà của CHEN.\p"
+    .string "TRỢ LÝ của GS. CHEN.\p"
+    .string "Nếu POKéDEX của bạn có đủ\n"
+    .string "dữ liệu hai mươi loài, tôi sẽ\l"
+    .string "trao bạn phần quà của GS. CHEN.\p"
     .string "Ông ấy giao tôi giữ viên\n"
     .string "ĐÁ VĨNH HẰNG này.\p"
     .string "Vậy, {PLAYER}, cho tôi hỏi nhé.\p"
     .string "Bạn đã có dữ liệu ít nhất\n"
-    .string "hai mươi POKéMON chưa?$"
+    .string "hai mươi loài POKéMON chưa?$"
 
 Route10_PokemonCenter_1F_Text_GreatHereYouGo::
     .string "Tuyệt! Bạn đã bắt hoặc có\n"
@@ -43,5 +43,5 @@ Route10_PokemonCenter_1F_Text_ExplainEverstone::
     .string "muốn một POKéMON tiến hóa.\p"
     .string "Khi đó, hãy đưa ĐÁ VĨNH\n"
     .string "HẰNG cho POKéMON ấy.\p"
-    .string "Theo GIÁO SƯ, nó sẽ ngăn\n"
-    .string "sự tiến hóa.$"
+    .string "Theo lời GIÁO SƯ, nó sẽ\n"
+    .string "ngăn POKéMON tiến hóa.$"

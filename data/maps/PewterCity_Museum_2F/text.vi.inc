@@ -1,11 +1,12 @@
 Text_SeismicTossTeach::
     .string "Những bí ẩn của vũ trụ…\n"
-    .string "Những kỳ quan của địa cầu…\p"
+    .string "Những huyền bí của địa cầu…\p"
     .string "Có quá nhiều thứ mà ta vẫn\n"
     .string "còn biết rất ít.\p"
-    .string "Nhưng điều đó nên thúc ta\n"
-    .string "học thêm, chứ đừng bỏ cuộc.\p"
-    .string "Thứ duy nhất nên ném đi…\p"
+    .string "Nhưng điều đó phải thúc ta học\n"
+    .string "chăm hơn, chứ đừng quăng khăn\l"
+    .string "xin thua.\p"
+    .string "Thứ duy nhất nên quăng là…\p"
     .string "À, hay là chiêu QUĂNG ĐẤT?\n"
     .string "Tôi dạy nó cho POKéMON nhé?$"
 
@@ -18,13 +19,13 @@ Text_SeismicTossWhichMon::
     .string "QUĂNG ĐẤT?$"
 
 Text_SeismicTossTaught::
-    .string "Mong cậu đừng bỏ cuộc nhé.\n"
-    .string "Cố lên.$"
+    .string "Mong cậu đừng quăng khăn\n"
+    .string "xin thua nhé. Cố lên.$"
 
 PewterCity_Museum_1F_Text_WhatsSpecialAboutMoonStone::
     .string "ĐÁ MẶT TRĂNG hả?\p"
     .string "Nó có gì đặc biệt vậy?\n"
-    .string "Tôi thấy nó như đá thường.$"
+    .string "Trông chỉ như hòn đá thường.$"
 
 PewterCity_Museum_1F_Text_BoughtColorTVForMoonLanding::
     .string "Ngày 20 tháng 7, 1969!\p"
@@ -43,7 +44,7 @@ PewterCity_Museum_1F_Text_AskedDaddyToCatchPikachu::
     .string "Em nhờ bố bắt một con rồi!$"
 
 PewterCity_Museum_1F_Text_PikachuSoonIPromise::
-    .string "Ừ, sắp có PIKACHU rồi, hứa!$"
+    .string "Ừ, bố hứa sẽ sớm có PIKACHU!$"
 
 PewterCity_Museum_1F_Text_SpaceShuttle::
     .string "Tàu Con Thoi$"

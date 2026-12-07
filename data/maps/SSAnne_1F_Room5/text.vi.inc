@@ -3,8 +3,8 @@ SSAnne_1F_Room5_Text_ArthurIntro::
     .string "Sao dám xông vào đây!$"
 
 SSAnne_1F_Room5_Text_ArthurDefeat::
-    .string "Hừ! Đứa trẻ vô lễ!\n"
-    .string "Đồ con nít vô phép vô tắc!$"
+    .string "Hừ! Đứa trẻ hỗn hào!\n"
+    .string "Chẳng biết phép tắc gì cả!$"
 
 SSAnne_1F_Room5_Text_ArthurPostBattle::
     .string "Ta muốn được yên tĩnh!\n"

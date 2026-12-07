@@ -1,9 +1,9 @@
 SaffronCity_Mart_Text_MaxRepelMoreEffectiveThanSuper::
-    .string "MAX REPEL ngăn POKéMON yếu\n"
-    .string "không xuất hiện.\p"
-    .string "MAX REPEL bền hơn\n"
-    .string "SUPER REPEL.$"
+    .string "XUA ĐUỔI MAX ngăn POKéMON yếu\n"
+    .string "xuất hiện.\p"
+    .string "XUA ĐUỔI MAX có tác dụng lâu\n"
+    .string "hơn XUA ĐUỔI SIÊU.$"
 
 SaffronCity_Mart_Text_ReviveIsCostly::
-    .string "REVIVE đắt, nhưng hồi sinh\n"
-    .string "POKéMON đã ngất xỉu!$"
+    .string "PHỤC HỒI hơi đắt, nhưng nó hồi\n"
+    .string "sinh được POKéMON đã gục!$"

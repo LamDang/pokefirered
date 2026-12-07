@@ -1,6 +1,6 @@
 SSAnne_B1F_Room1_Text_PhillipIntro::
-    .string "Này nhóc, thua là phải bước\n"
-    .string "ván cầu nhé!$"
+    .string "Này nhóc, thua là phải đi ván\n"
+    .string "nhảy xuống biển đấy nhé!$"
 
 SSAnne_B1F_Room1_Text_PhillipDefeat::
     .string "Á!\n"
@@ -12,8 +12,8 @@ SSAnne_B1F_Room1_Text_PhillipPostBattle::
 
 SSAnne_B1F_Room1_Text_BarnyIntro::
     .string "Chào người lạ!\p"
-    .string "Không rõ cậu từ biển hay\n"
-    .string "núi tới, ghé tán gẫu đi.\p"
+    .string "Không rõ cậu từ biển hay núi\n"
+    .string "tới, cứ dừng lại tán gẫu đi.\p"
     .string "POKéMON của tôi đều từ\n"
     .string "biển cả.$"
 

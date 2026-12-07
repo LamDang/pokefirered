@@ -1,11 +1,12 @@
 ViridianCity_Text_CanCarryMonsAnywhere::
     .string "Mấy POKéBALL bên hông kìa!\n"
     .string "Cậu có POKéMON đúng không?\p"
-    .string "Thật hay khi lúc nào cũng\n"
-    .string "mang POKéMON theo được.$"
+    .string "Lúc nào ở đâu cũng mang\n"
+    .string "POKéMON theo được, hay thật.$"
 
 ViridianCity_Text_GymClosedWonderWhoLeaderIs::
-    .string "PHÒNG GYM này luôn đóng.\p"
+    .string "PHÒNG GYM này lúc nào cũng\n"
+    .string "đóng cửa.\p"
     .string "Không biết THỦ LĨNH là ai?$"
 
 ViridianCity_Text_ViridiansGymLeaderReturned::
@@ -23,12 +24,12 @@ ViridianCity_Text_ExplainCaterpieWeedle::
     .string "CHENIPAN không có độc,\n"
     .string "nhưng ASPICOT thì có.\p"
     .string "Coi chừng POKéMON của cậu\n"
-    .string "bị ASPICOT chích ĐỘC CHÂM.$"
+    .string "bị ASPICOT chích NGÒI ĐỘC.$"
 
 ViridianCity_Text_GrandpaHasntHadCoffeeYet::
     .string "Ôi, ông ơi!\n"
     .string "Đừng có khó tính thế!\p"
-    .string "Xin lỗi cháu nhé. Ông chưa\n"
+    .string "Xin lỗi bạn nhé. Ông chưa\n"
     .string "uống cà phê nên vậy thôi.$"
 
 ViridianCity_Text_GoShoppingInPewterOccasionally::
@@ -67,8 +68,9 @@ ViridianCity_Text_ThatWasEducationalTakeThis::
 ViridianCity_Text_WatchThatToLearnBasics::
     .string "Nếu có gì cậu chưa hiểu,\n"
     .string "hãy xem cái đó.\p"
-    .string "Nó sẽ dạy cậu điều cơ bản\n"
-    .string "của nghề luyện POKéMON.$"
+    .string "Nó sẽ dạy cậu những điều\n"
+    .string "cơ bản để làm huấn luyện\l"
+    .string "viên POKéMON.$"
 
 ViridianCity_Text_WeakenMonsFirstToCatch::
     .string "Rồi, uống cà phê xong rồi,\n"
@@ -85,7 +87,7 @@ ViridianCity_Text_HowsTeachyTVHelping::
     .string "giờ phải lên đường thôi!\p"
     .string "Nhưng tôi pha đậm quá.\n"
     .string "Làm tôi nhức cả đầu…\p"
-    .string "Nhân tiện, cái TEACHY TV cũ\n"
+    .string "Nhân tiện, cái TV HỌC TẬP cũ\n"
     .string "có giúp gì cho cậu không?$"
 
 ViridianCity_Text_MyGrandsonOnTheShow::
@@ -96,7 +98,7 @@ ViridianCity_Text_MyGrandsonOnTheShow::
 
 ViridianCity_Text_TooBusyForTeachyTV::
     .string "Hừm… Cậu bận đến mức không\n"
-    .string "có giờ xem TEACHY TV…\p"
+    .string "có giờ xem TV HỌC TẬP…\p"
     .string "Thời gian là vàng bạc, đừng\n"
     .string "nên phí phạm…$"
 
@@ -105,21 +107,21 @@ ViridianCity_Text_CitySign::
     .string "Thiên Đường Xanh Vĩnh Cửu$"
 
 ViridianCity_Text_CatchMonsForEasierBattles::
-    .string "MẸO CHO huấn luyện viên\p"
-    .string "Bắt POKéMON và mở rộng\n"
+    .string "MẸO HUẤN LUYỆN VIÊN\p"
+    .string "Hãy bắt POKéMON để mở rộng\n"
     .string "bộ sưu tập của bạn.\p"
-    .string "Càng có nhiều, càng dễ\n"
-    .string "chiến đấu hơn.$"
+    .string "Càng có nhiều, chiến đấu\n"
+    .string "càng dễ dàng hơn.$"
 
 ViridianCity_Text_MovesLimitedByPP::
-    .string "MẸO CHO huấn luyện viên\p"
-    .string "Chiêu thức POKéMON bị giới\n"
-    .string "hạn bởi POWER POINTS, PP.\p"
-    .string "Để hồi PP, cho POKéMON mệt\n"
+    .string "MẸO HUẤN LUYỆN VIÊN\p"
+    .string "Mỗi chiêu của POKéMON chỉ\n"
+    .string "dùng được số lần bằng LỰC.\p"
+    .string "Để hồi LỰC, hãy cho POKéMON\n"
     .string "nghỉ ở TRUNG TÂM POKéMON.$"
 
 ViridianCity_Text_GymSign::
-    .string "PHÒNG GYM POKéMON JADIELLE$"
+    .string "PHÒNG GYM JADIELLE$"
 
 ViridianCity_Text_GymDoorsAreLocked::
     .string "Cửa PHÒNG GYM JADIELLE\n"

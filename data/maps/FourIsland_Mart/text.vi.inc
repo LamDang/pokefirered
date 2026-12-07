@@ -1,6 +1,6 @@
 FourIsland_Mart_Text_LoreleiGrewUpOnThisIsland::
-    .string "Một HUẤN LUYỆN VIÊN tài ba\n"
-    .string "đã lớn lên trên đảo này.\p"
+    .string "Đảo này từng nuôi lớn một\n"
+    .string "huấn luyện viên tài ba đấy.\p"
     .string "Cá là cậu cũng biết cô ấy.\n"
     .string "OLGA của TỨ THIÊN VƯƠNG!\p"
     .string "Hồi OLGA còn bé tí, tôi đã\n"
@@ -11,5 +11,5 @@ FourIsland_Mart_Text_IcefallCaveIsFrigid::
     .string "có khí hậu ấm áp.\p"
     .string "Nhưng có một ngoại lệ mà\n"
     .string "cậu cần biết đấy.\p"
-    .string "GROTTE GLACÉE lạnh giá vì\n"
+    .string "GROTTE DE GLACE lạnh giá vì\n"
     .string "lũ POKéMON sống bên trong.$"

@@ -1,7 +1,7 @@
 @ Flavor text for interacting with various background objects
 
 Text_Bookshelf::
-	.string "Chật cứng toàn là\n"
+	.string "Kệ chật cứng toàn là\n"
 	.string "sách về POKéMON.$"
 
 Text_NothingButPokemonBooks::
@@ -9,7 +9,7 @@ Text_NothingButPokemonBooks::
 	.string "toàn là sách về POKéMON.$"
 
 Text_ATownMap::
-	.string "Một BẢN ĐỒ THỊ TRẤN.$"
+	.string "Một tấm BẢN ĐỒ.$"
 
 Text_PokeMartShelf::
 	.string "Chà!\n"
@@ -24,42 +24,42 @@ Text_Kitchen::
 	.string "Có ai đó vừa nấu ăn ở đây.$"
 
 Text_Dresser::
-	.string "Một cái tủ làm rất đẹp.\n"
-	.string "Chứa được nhiều đồ lắm.$"
+	.string "Một chiếc tủ đóng rất đẹp.\n"
+	.string "Chứa được khối đồ đấy.$"
 
 Text_Snacks::
 	.string "Có cả đống đồ ăn vặt ở đây.$"
 
 Text_PokemartSign::
-	.string "Đáp ứng mọi nhu cầu!\n"
+	.string "Đáp ứng mọi nhu cầu vật phẩm!\n"
 	.string "CỬA HÀNG POKéMON$"
 
 Text_PokecenterSign::
-	.string "Chữa Lành POKéMON Của Bạn!\n"
+	.string "Chữa lành cho POKéMON!\n"
 	.string "TRUNG TÂM POKéMON$"
 
 Text_Indigo_UltimateGoal::
 	.string "PLATEAU INDIGO\p"
 	.string "Đích đến tối thượng\n"
-	.string "của mọi HUẤN LUYỆN VIÊN!\l"
+	.string "của mọi huấn luyện viên!\l"
 	.string "TRỤ SỞ LIGUE POKéMON$"
 
 Text_Indigo_HighestAuthority::
 	.string "PLATEAU INDIGO\p"
-	.string "Quyền uy POKéMON tối cao!\n"
+	.string "Cơ quan POKéMON tối cao!\n"
 	.string "TRỤ SỞ LIGUE POKéMON$"
 
 Text_Food::
-	.string "Chắc hẳn nó chứa đầy đủ mọi\n"
-	.string "thứ đồ ăn ngon lành.$"
+	.string "Trong này chắc đầy ắp\n"
+	.string "đủ thứ đồ ăn ngon.$"
 
 Text_Blueprints::
-	.string "Một loại bản vẽ kỹ thuật.\n"
-	.string "Đầy sơ đồ và chữ nghĩa.$"
+	.string "Hình như là một bản thiết kế.\n"
+	.string "Toàn sơ đồ với chữ chi chít.$"
 
 Text_Painting::
-	.string "Tranh đẹp vẽ một POKéMON.\n"
-	.string "Trông nó rất khoan khoái.$"
+	.string "Một bức tranh POKéMON rất đẹp.\n"
+	.string "Trông nó khoan khoái ghê.$"
 
 Text_PowerPlantMachine::
 	.string "Cỗ máy này là gì nhỉ?\n"
@@ -70,11 +70,11 @@ Text_Telephone::
 	.string "Tốt nhất đừng dùng nó.$"
 
 Text_Computer::
-	.string "Toàn chữ và số phức tạp\n"
+	.string "Toàn chữ với số phức tạp,\n"
 	.string "chẳng hiểu gì cả…$"
 
 Text_AdvertisingPoster::
-	.string "Áp phích quảng cáo\n"
+	.string "Một tấm áp phích quảng cáo\n"
 	.string "đủ loại sản phẩm.$"
 
 Text_TastyFood::
@@ -87,7 +87,7 @@ Text_TrashBin::
 	.string "Chẳng có gì cả!$"
 
 Text_Cup::
-	.string "Một chiếc cốc có in dấu\n"
+	.string "Một chiếc cốc có in hình\n"
 	.string "POKéMON.$"
 
 Text_PolishedWindow::
@@ -100,14 +100,14 @@ Text_BeautifulSkyWindow::
 
 Text_BlinkingLights::
 	.string "Những ánh đèn đủ màu sắc\n"
-	.string "đang nhấp nháy tắt bật.$"
+	.string "đang nhấp nháy liên hồi.$"
 
 Text_NeatlyLinedUpTools::
 	.string "Đủ loại dụng cụ được xếp\n"
 	.string "ngay ngắn gọn gàng.$"
 
 Text_ImpressiveMachine::
-	.string "Một loại máy móc nào đó.\n"
+	.string "Một cỗ máy gì đó.\n"
 	.string "Trông thật ấn tượng.$"
 
 Text_VideoGame::
@@ -115,8 +115,8 @@ Text_VideoGame::
 	.string "Trông vui ghê!$"
 
 Text_Burglary::
-	.string "Rõ ràng có dấu trộm cắp\n"
-	.string "ở đây…$"
+	.string "Rõ ràng là có trộm\n"
+	.string "đột nhập vào đây…$"
 
 Text_PlayerFacingTVScreen::
 	.string "Có một POKéMON trên TV!\n"

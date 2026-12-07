@@ -2,7 +2,7 @@ TwoIsland_PokemonCenter_1F_Text_HaveYouVisitedGameCorner::
     .string "Bạn đã ghé CASINO\n"
     .string "chưa?\p"
     .string "Đi một mình thì chán lắm.\n"
-    .string "Rủ thêm bạn đi cùng đi chứ.$"
+    .string "Phải rủ thêm bạn đi cùng.$"
 
 TwoIsland_PokemonCenter_1F_Text_OldLadyLivesOutOnCape::
     .string "Ít người sống ở\n"

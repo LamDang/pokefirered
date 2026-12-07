@@ -25,10 +25,10 @@ RocketHideout_B1F_Text_Grunt3Intro::
     .string "Báo động kẻ xâm nhập!$"
 
 RocketHideout_B1F_Text_Grunt3Defeat::
-    .string "Mình không làm được!$"
+    .string "Tao không làm nổi!$"
 
 RocketHideout_B1F_Text_Grunt3PostBattle::
-    .string "SILPH SCOPE? Hừ!\n"
+    .string "KÍNH SYLPHE à? Hừ!\n"
     .string "Tao không biết nó ở đâu.$"
 
 RocketHideout_B1F_Text_Grunt4Intro::
@@ -38,8 +38,8 @@ RocketHideout_B1F_Text_Grunt4Defeat::
     .string "Không xong rồi!$"
 
 RocketHideout_B1F_Text_Grunt4PostBattle::
-    .string "Được, tao nói…\n"
-    .string "Lên thang máy gặp BOSS đi.$"
+    .string "Được rồi, ta nói…\n"
+    .string "Đi thang máy xuống gặp TRÙM.$"
 
 RocketHideout_B1F_Text_Grunt5Intro::
     .string "Lạc đường à, chuột nhắt?$"
@@ -48,5 +48,5 @@ RocketHideout_B1F_Text_Grunt5Defeat::
     .string "Tại sao…?$"
 
 RocketHideout_B1F_Text_Grunt5PostBattle::
-    .string "Ối, tiếng ồn đó đã làm cửa\n"
-    .string "mở ra rồi!$"
+    .string "Ối, ầm ĩ thế nào lại làm\n"
+    .string "cửa mở ra mất rồi!$"

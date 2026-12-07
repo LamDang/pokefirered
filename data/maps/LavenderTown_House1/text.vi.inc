@@ -3,10 +3,10 @@ LavenderTown_House1_Text_Cubone::
 
 LavenderTown_House1_Text_RocketsKilledCubonesMother::
     .string "Bọn ROCKET đáng ghét đó!\n"
-    .string "Không thể tha thứ chúng!\p"
-    .string "Mẹ OSSELAIT tội nghiệp đó…\p"
-    .string "Đã bị giết khi cố chạy trốn\n"
-    .string "khỏi TEAM ROCKET.$"
+    .string "Không đáng được tha thứ!\p"
+    .string "Mẹ của OSSELAIT tội nghiệp…\p"
+    .string "Nó đã bị giết khi cố chạy\n"
+    .string "trốn khỏi TEAM ROCKET.$"
 
 LavenderTown_House1_Text_GhostOfPokemonTowerIsGone::
     .string "Hồn ma ở TOUR POKéMON đã\n"

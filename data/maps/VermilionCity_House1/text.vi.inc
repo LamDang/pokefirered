@@ -5,9 +5,9 @@ VermilionCity_House1_Text_ImFishingGuruDoYouLikeToFish::
     .string "Cháu có thích câu cá không?$"
 
 VermilionCity_House1_Text_TakeThisAndFish::
-    .string "Tuyệt! Ta thích cháu đấy.\n"
-    .string "Ta với cháu hợp nhau đấy.\p"
-    .string "Cầm lấy mà câu nhé, nhóc!$"
+    .string "Tuyệt! Ta thích phong cách\n"
+    .string "của cháu. Ta với cháu hợp nhau.\p"
+    .string "Cầm lấy mà câu nhé, bạn nhỏ!$"
 
 VermilionCity_House1_Text_ReceivedOldRodFromFishingGuru::
     .string "{PLAYER} nhận được CẦN CÂU CŨ từ\n"
@@ -16,8 +16,8 @@ VermilionCity_House1_Text_ReceivedOldRodFromFishingGuru::
 VermilionCity_House1_Text_FishingIsAWayOfLife::
     .string "Câu cá là một lối sống!\n"
     .string "Nó như áng thơ tuyệt mỹ.\p"
-    .string "Từ biển tới sông, hãy\n"
-    .string "câu con cá lớn nhé, bạn ta.$"
+    .string "Từ biển khơi tới sông suối,\n"
+    .string "hãy câu được con cá to nhé!$"
 
 VermilionCity_House1_Text_OhThatsSoDisappointing::
     .string "Ôi…\n"
@@ -29,5 +29,5 @@ VermilionCity_House1_Text_HowAreTheFishBiting::
 
 VermilionCity_House1_Text_NoRoomForNiceGift::
     .string "Ôi không!\p"
-    .string "Ta có quà cho cháu, mà cháu\n"
-    .string "không còn chỗ để chứa rồi!$"
+    .string "Ta có món quà hay cho cháu,\n"
+    .string "mà cháu không còn chỗ rồi!$"

@@ -6,8 +6,8 @@ SevenIsland_SevaultCanyon_Text_CyndyDefeat::
     .string "Có gì đó không ổn rồi…$"
 
 SevenIsland_SevaultCanyon_Text_CyndyPostBattle::
-    .string "Đà này, chắc tớ phải\n"
-    .string "hoãn lên THÁP HUẤN LUYỆN…$"
+    .string "Thế này thì chắc tớ phải tạm\n"
+    .string "hoãn vụ TOUR DRESSEURS rồi…$"
 
 SevenIsland_SevaultCanyon_Text_EvanIntro::
     .string "Dù bạn tình cờ có những\n"
@@ -19,25 +19,25 @@ SevenIsland_SevaultCanyon_Text_EvanDefeat::
     .string "Bạn đúng là bậc thầy.$"
 
 SevenIsland_SevaultCanyon_Text_EvanPostBattle::
-    .string "Đôi khi bạn gặp người\n"
-    .string "có POKéMON cực mạnh mà lại\l"
-    .string "chẳng biết phải làm gì.\p"
-    .string "Trước khi rèn POKéMON, ta\n"
-    .string "phải tự lớn lên trước đã.$"
+    .string "Thỉnh thoảng lại gặp những\n"
+    .string "huấn luyện viên có POKéMON\l"
+    .string "cực mạnh mà chẳng biết dùng.\p"
+    .string "Trước khi rèn POKéMON, huấn\n"
+    .string "luyện viên phải tự trưởng thành.$"
 
 SevenIsland_SevaultCanyon_Text_JacksonIntro::
-    .string "Tôi gắng giữ môi trường.\n"
-    .string "Đáp lại, đất trời che tôi!$"
+    .string "Tôi bảo vệ môi trường.\n"
+    .string "Đổi lại, thiên nhiên che chở tôi!$"
 
 SevenIsland_SevaultCanyon_Text_JacksonDefeat::
     .string "Ồ! Bạn mạnh thật!\n"
     .string "Bảo vệ tôi luôn được không?$"
 
 SevenIsland_SevaultCanyon_Text_JacksonPostBattle::
-    .string "Giữa muôn vì sao, hành tinh\n"
-    .string "ta chỉ là một giọt nước.\p"
-    .string "Nhưng ta muốn giữ giọt\n"
-    .string "nước đó cho mọi người.$"
+    .string "Nhìn từ giữa muôn vì sao, hành\n"
+    .string "tinh ta chỉ là một giọt nước.\p"
+    .string "Nhưng chúng tôi muốn gìn giữ\n"
+    .string "giọt nước ấy cho mọi người.$"
 
 SevenIsland_SevaultCanyon_Text_KatelynIntro::
     .string "Đôi giày của bạn trông\n"
@@ -48,7 +48,7 @@ SevenIsland_SevaultCanyon_Text_KatelynDefeat::
     .string "lại lợi hại ghê.$"
 
 SevenIsland_SevaultCanyon_Text_KatelynPostBattle::
-    .string "Mẹ mua đôi GIÀY CHẠY BỘ\n"
+    .string "Mẹ bạn mua đôi GIÀY CHẠY BỘ\n"
     .string "sành điệu đó cho bạn à?\p"
     .string "Chắc mẹ cưng bạn lắm.$"
 
@@ -82,8 +82,8 @@ SevenIsland_SevaultCanyon_Text_MichellePostBattle::
     .string "cách hít thở thật sâu.$"
 
 SevenIsland_SevaultCanyon_Text_LexIntro::
-    .string "LEX: NYA yêu quý ơi, cùng\n"
-    .string "nhau ta sẽ thắng!$"
+    .string "LEX: NYA yêu dấu, cùng nhau\n"
+    .string "ta nhất định sẽ thắng!$"
 
 SevenIsland_SevaultCanyon_Text_LexDefeat::
     .string "LEX: Hình như ta đã quá\n"
@@ -92,15 +92,15 @@ SevenIsland_SevaultCanyon_Text_LexDefeat::
 SevenIsland_SevaultCanyon_Text_LexPostBattle::
     .string "LEX: Ta nghĩ đây là bài học\n"
     .string "tốt cho NYA.\p"
-    .string "Cảm tạ bạn nhiều.$"
+    .string "Ta xin cảm ơn bạn.$"
 
 SevenIsland_SevaultCanyon_Text_LexNotEnoughMons::
-    .string "LEX: Cho ta đấu với bạn\n"
-    .string "theo kiểu hai chọi một nhé?$"
+    .string "LEX: Bạn có thể đấu với cả\n"
+    .string "hai chúng ta cùng lúc chứ?$"
 
 SevenIsland_SevaultCanyon_Text_NyaIntro::
     .string "NYA: Mình sẽ cố hết sức để\n"
-    .string "không làm phiền thầy LEX!$"
+    .string "không làm liên lụy thầy LEX!$"
 
 SevenIsland_SevaultCanyon_Text_NyaDefeat::
     .string "NYA: Ôi không…\n"
@@ -108,24 +108,24 @@ SevenIsland_SevaultCanyon_Text_NyaDefeat::
 
 SevenIsland_SevaultCanyon_Text_NyaPostBattle::
     .string "NYA: Mình nghĩ mình cần\n"
-    .string "được rèn giũa và chỉ dạy\l"
-    .string "nhiều hơn dưới trướng LEX…\p"
-    .string "…Vậy LEX ơi, làm ơn, mình ở\n"
-    .string "lại với thầy thế này nhé?$"
+    .string "được thầy LEX rèn giũa\l"
+    .string "và chỉ dạy nhiều hơn nữa…\p"
+    .string "…Vậy thầy LEX ơi, cho em\n"
+    .string "được ở bên thầy thế này nhé?$"
 
 SevenIsland_SevaultCanyon_Text_NyaNotEnoughMons::
-    .string "NYA: Xin lỗi, ta đấu kiểu\n"
-    .string "hai chọi hai được không?$"
+    .string "NYA: Xin lỗi, mình đấu kiểu\n"
+    .string "hai đấu hai được không?$"
 
 SevenIsland_SevaultCanyon_Text_RouteSign::
-    .string "HẺM NÚI SEVAULT\n"
-    .string "TRƯỚC MẶT: TÀN TÍCH TANOBY$"
+    .string "CANYON SESOR\n"
+    .string "TRƯỚC MẶT: RUINES TANOBY$"
 
 SevenIsland_SevaultCanyon_Text_BrunoTrainedWithBrawly::
-    .string "Tự rèn một mình chắc chắn\n"
+    .string "Tự mình khổ luyện chắc chắn\n"
     .string "không phải điều xấu.\p"
-    .string "Nhưng nhắm đỉnh cao bên\n"
-    .string "một người bạn cũng đâu tệ.\p"
+    .string "Nhưng cùng bạn đồng hành\n"
+    .string "hướng tới đỉnh cao cũng hay.\p"
     .string "Ngay cả ALDO…\n"
     .string "Ngày xưa anh ấy từng tập\l"
-    .string "cùng một người tên MATEO.$"
+    .string "cùng một người tên BASTIEN.$"

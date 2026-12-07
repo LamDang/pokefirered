@@ -2,7 +2,7 @@ Route25_SeaCottage_Text_ImBillHelpMeOutPal::
     .string "Chào! Tớ là một POKéMON…\n"
     .string "…Không, đâu phải!\p"
     .string "Cứ gọi tớ là LÉO!\n"
-    .string "Tớ mê POKéMON thứ thiệt đó!\p"
+    .string "Tớ là dân MÊ POKéMON chính hiệu!\p"
     .string "Này!\n"
     .string "Sao lại nhìn nghi ngờ vậy?\p"
     .string "Tớ không đùa đâu, bạn ơi.\p"
@@ -15,7 +15,7 @@ Route25_SeaCottage_Text_ImBillHelpMeOutLady::
     .string "Chào! Tớ là một POKéMON…\n"
     .string "…Không, đâu phải!\p"
     .string "Cứ gọi tớ là LÉO!\n"
-    .string "Tớ mê POKéMON thứ thiệt đó!\p"
+    .string "Tớ là dân MÊ POKéMON chính hiệu!\p"
     .string "Này!\n"
     .string "Sao lại nhìn nghi ngờ vậy?\p"
     .string "Tớ không đùa đâu, cô nương.\p"
@@ -25,10 +25,10 @@ Route25_SeaCottage_Text_ImBillHelpMeOutLady::
     .string "Giúp tớ một tay đi!$"
 
 Route25_SeaCottage_Text_RunCellSeparationOnPC::
-    .string "Đợi tớ vào bên trong máy\n"
-    .string "TELEPORTER đã.\p"
-    .string "Tớ vào rồi thì ra PC tớ mở\n"
-    .string "Hệ Thống Tách Tế Bào nhé.$"
+    .string "Đợi tớ vào trong MÁY DỊCH\n"
+    .string "CHUYỂN đã.\p"
+    .string "Tớ vào rồi thì bạn ra PC của\n"
+    .string "tớ, chạy Hệ Thống Tách Tế Bào.$"
 
 Route25_SeaCottage_Text_NoPleaseChief::
     .string "Không à!?\n"
@@ -71,7 +71,7 @@ Route25_SeaCottage_Text_ThanksLadyTakeThis::
     .string "Ồ, đây, lấy cái này nhé.$"
 
 Route25_SeaCottage_Text_ReceivedSSTicketFromBill::
-    .string "{PLAYER} đã nhận S.S. TICKET\n"
+    .string "{PLAYER} đã nhận VÉ S.S.\n"
     .string "từ LÉO.$"
 
 Route25_SeaCottage_Text_YouveGotTooMuchStuff::
@@ -85,7 +85,7 @@ Route25_SeaCottage_Text_SSAnnePartyYouGoInstead::
     .string "Họ mời tớ dự tiệc, nhưng tớ\n"
     .string "ngại mấy chỗ sang chảnh.\p"
     .string "Hay bạn đi thay tớ nhé?\n"
-    .string "Đi và chơi cho vui vẻ đi.$"
+    .string "Cứ đi chơi cho vui vào!$"
 
 Route25_SeaCottage_Text_CheckOutRareMonsOnPC::
     .string "LÉO: Muốn xem vài POKéMON\n"
@@ -93,12 +93,12 @@ Route25_SeaCottage_Text_CheckOutRareMonsOnPC::
     .string "Cứ tự nhiên xem PC tớ đi.$"
 
 Route25_SeaCottage_Text_TeleporterIsDisplayed::
-    .string "TELEPORTER hiện trên màn\n"
-    .string "hình PC.$"
+    .string "MÁY DỊCH CHUYỂN hiện trên\n"
+    .string "màn hình PC.$"
 
 Route25_SeaCottage_Text_InitiatedTeleportersCellSeparator::
-    .string "{PLAYER} đã khởi động Bộ Tách Tế\n"
-    .string "Bào của TELEPORTER.$"
+    .string "{PLAYER} đã khởi động Bộ Tách\n"
+    .string "Tế Bào của MÁY DỊCH CHUYỂN.$"
 
 Route25_SeaCottage_Text_BillsFavoriteMonList::
     .string "POKéMON yêu thích của LÉO!$"

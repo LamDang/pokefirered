@@ -6,11 +6,11 @@ Route20_Text_BarryDefeat::
     .string "Tõm!$"
 
 Route20_Text_BarryPostBattle::
-    .string "Ước gì cưỡi được POKéMON.\n"
-    .string "Hẳn cậu chẳng mệt gì.$"
+    .string "Ước gì tôi cưỡi được POKéMON.\n"
+    .string "Chắc cậu chẳng mệt gì nhỉ.$"
 
 Route20_Text_ShirleyIntro::
-    .string "ÉCUME là chốn nghỉ yên ả.\n"
+    .string "ÎLES ÉCUME là chốn nghỉ yên ả.\n"
     .string "Tôi đang nghỉ mát ở đây.$"
 
 Route20_Text_ShirleyDefeat::
@@ -37,8 +37,8 @@ Route20_Text_IreneDefeat::
     .string "Chẳng nương tay gì cả!$"
 
 Route20_Text_IrenePostBattle::
-    .string "Xa xưa, ÉCUME từng là một\n"
-    .string "hòn đảo duy nhất.$"
+    .string "Thời xa xưa, ÎLES ÉCUME\n"
+    .string "từng chỉ là một hòn đảo.$"
 
 Route20_Text_DeanIntro::
     .string "Ngắm cơ bắp cuồn cuộn\n"
@@ -57,7 +57,7 @@ Route20_Text_DarrinIntro::
 
 Route20_Text_DarrinDefeat::
     .string "Á!\n"
-    .string "Bị bắn trúng rồi!$"
+    .string "Trúng ngư lôi rồi!$"
 
 Route20_Text_DarrinPostBattle::
     .string "Cưỡi POKéMON trông vui\n"
@@ -72,16 +72,16 @@ Route20_Text_RogerDefeat::
     .string "Giờ tôi phải làm sao đây?$"
 
 Route20_Text_RogerPostBattle::
-    .string "Lũ chim của tôi kiệt sức.\n"
-    .string "Không BAY tôi về được nữa!$"
+    .string "Lũ chim của tôi kiệt sức rồi.\n"
+    .string "Chúng không BAY chở tôi về nổi!$"
 
 Route20_Text_NoraIntro::
-    .string "Bạn trai tặng tôi\n"
-    .string "viên ngọc trai to.$"
+    .string "Bạn trai tặng tôi mấy viên\n"
+    .string "ngọc trai to.$"
 
 Route20_Text_NoraDefeat::
-    .string "Ôi không! Ngọc trai\n"
-    .string "của tôi ở trong đó!$"
+    .string "Ôi không! Ngọc trai của tôi\n"
+    .string "ở trong chúng mà!$"
 
 Route20_Text_NoraPostBattle::
     .string "Ngọc trai trong CRUSTABRI\n"
@@ -102,7 +102,7 @@ Route20_Text_MissyPostBattle::
 
 Route20_Text_MelissaIntro::
     .string "CRAMOIS’ÎLE phía tây có một\n"
-    .string "LAB dành cho POKéMON.\p"
+    .string "PHÒNG THÍ NGHIỆM POKéMON.\p"
     .string "Bố tôi làm việc ở đó.$"
 
 Route20_Text_MelissaDefeat::
@@ -118,8 +118,8 @@ Route20_Text_SeafoamIslands::
     .string "ÎLES ÉCUME$"
 
 Route20_Text_MistyTrainsHere::
-    .string "Huấn luyện viên mạnh và\n"
-    .string "POKéMON HỆ NƯỚC là cảnh\l"
+    .string "HUẤN LUYỆN VIÊN mạnh và\n"
+    .string "POKéMON hệ NƯỚC là cảnh\l"
     .string "thường thấy ở vùng này.\p"
     .string "Nghe nói ONDINE của PHÒNG\n"
     .string "GYM AZURIA luyện tập ở đây.$"

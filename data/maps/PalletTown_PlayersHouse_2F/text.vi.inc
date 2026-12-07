@@ -5,6 +5,6 @@ PalletTown_PlayersHouse_2F_Text_PlayedWithNES::
 
 PalletTown_PlayersHouse_2F_Text_PressLRForHelp::
     .string "Một tờ thông báo dán tường…\p"
-    .string "Bối rối thì gọi HELP nhé!\n"
+    .string "Nếu bối rối, hãy xem TRỢ GIÚP!\n"
     .string "Nhấn nút L hoặc R!$"
 

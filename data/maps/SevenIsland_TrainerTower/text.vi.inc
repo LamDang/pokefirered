@@ -1,21 +1,23 @@
 SevenIsland_TrainerTower_Text_DarioIntro::
-    .string "Ta đã cảm nhận cậu đến.$"
+    .string "Ta đã cảm nhận được\n"
+    .string "cậu đang tới.$"
 
 SevenIsland_TrainerTower_Text_DarioDefeat::
-    .string "Đầu hàng rồi…$"
+    .string "Ta chịu thua…$"
 
 SevenIsland_TrainerTower_Text_DarioPostBattle::
-    .string "Ta cảm nhận tương lai cậu\n"
-    .string "sẽ gặp nhiều người khác.\p"
-    .string "Rồi các cậu sẽ gắn kết bằng\n"
-    .string "một sức mạnh kỳ lạ.$"
+    .string "Ta cảm nhận được rằng sau\n"
+    .string "này cậu sẽ gặp gỡ nhiều người.\p"
+    .string "Các cậu sẽ gắn kết với nhau\n"
+    .string "bởi một sức mạnh kỳ lạ.$"
 
 SevenIsland_TrainerTower_Text_RodetteIntro::
     .string "Đâu đó trên đảo này, có\n"
     .string "POKéMON kỳ lạ đang say ngủ.$"
 
 SevenIsland_TrainerTower_Text_RodetteDefeat::
-    .string "HUẤN LUYỆN VIÊN giỏi quá!$"
+    .string "Huấn luyện viên gì mà\n"
+    .string "giỏi quá!$"
 
 SevenIsland_TrainerTower_Text_RodettePostBattle::
     .string "Đâu đó trên đảo này, có\n"
@@ -24,17 +26,17 @@ SevenIsland_TrainerTower_Text_RodettePostBattle::
     .string "đợi cậu không?$"
 
 SevenIsland_TrainerTower_Text_TrainerTowerSign::
-    .string "LỐI VÀO THÁP HUẤN LUYỆN\n"
-    .string "Hãy đón nhận thử thách nào!$"
+    .string "LỐI VÀO TOUR DRESSEURS\n"
+    .string "Hãy vượt qua thử thách nào!$"
 
 SevenIsland_TrainerTower_Text_TrainerTowerAhead::
-    .string "THÁP HUẤN LUYỆN PHÍA TRƯỚC$"
+    .string "TOUR DRESSEURS PHÍA TRƯỚC$"
 
 @ Unused text perhaps indicating Trainer Tower was planned to be unlocked by something
 SevenIsland_TrainerTower_Text_LooksLikeTrainerTowerIsClosed::
     .string "Hình như giờ chưa thể vào\n"
-    .string "THÁP HUẤN LUYỆN được…$"
+    .string "TOUR DRESSEURS được…$"
 
 SevenIsland_TrainerTower_Text_TrainerTowerIsOpenLetsGoIn::
-    .string "THÁP HUẤN LUYỆN đã mở cửa!\n"
+    .string "TOUR DRESSEURS đã mở cửa!\n"
     .string "Mau vào thử xem nào!$"
