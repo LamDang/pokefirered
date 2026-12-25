@@ -330,6 +330,7 @@ static u8 ListMenuGetTopMargin(const struct ListMenu *list)
 #define ListMenuGetTopMargin(list) ((list)->template.upText_Y)
 #endif
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
 // Per-row vertical pitch for a list menu. Vietnamese dialogue glyphs are 16px
 // tall (vs 14px Latin), but AddTextPrinter trims 2px off the top so they still
 // fit a 14px-tall slot. Match the pitch to that trimmed height; otherwise every
@@ -338,11 +339,14 @@ static u8 ListMenuGetTopMargin(const struct ListMenu *list)
 static u8 ListMenuGetRowPitch(const struct ListMenu *list)
 {
     u8 height = GetFontAttribute(list->template.fontId, FONTATTR_MAX_LETTER_HEIGHT);
-#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+
     height -= ListMenuGetAccentOverhang(list);
-#endif
     return height + list->template.itemVerticalPadding;
 }
+#else
+// A macro, so that the English ROM still matches the original.
+#define ListMenuGetRowPitch(list) (GetFontAttribute((list)->template.fontId, FONTATTR_MAX_LETTER_HEIGHT) + (list)->template.itemVerticalPadding)
+#endif
 
 u16 ListMenuGetYCoordForPrintingArrowCursor(u8 listTaskId)
 {
