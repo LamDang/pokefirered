@@ -3,15 +3,14 @@
 TrainerTower_Lobby_Text_WelcomeToTrainerTower::
     .string "Xin chào!\p"
     .string "Chào mừng đến TOUR DRESSEURS,\n"
-    .string "nơi các huấn luyện viên khắp\l"
-    .string "nơi tụ hội!$"
+    .string "nơi huấn luyện viên bốn phương tụ hội!$"
 
 TrainerTower_Lobby_Text_TrainersUpToFloorNum::
-    .string "Các huấn luyện viên khắp thế\n"
-    .string "giới tụ hội về đây để thi đấu.\p"
+    .string "Huấn luyện viên khắp thế giới\n"
+    .string "tụ hội về đây để thi đấu.\p"
     .string "Để tôi xem nào…\p"
-    .string "Hiện giờ mới chỉ có huấn luyện\n"
-    .string "viên tới tầng {STR_VAR_1} thôi.$"
+    .string "Hiện giờ mới chỉ có\n"
+    .string "huấn luyện viên tới tầng {STR_VAR_1} thôi.$"
 
 TrainerTower_Lobby_Text_TrainersUpEighthFloor::
     .string "Các huấn luyện viên đang chờ\n"
@@ -79,7 +78,7 @@ TrainerTower_Roof_Text_IdLikeToSeeBetterTime::
     .string "Điều tôi muốn thấy là bạn\n"
     .string "đạt thành tích tốt hơn…\p"
     .string "Tôi trông cậy vào bạn đấy.\p"
-    .string "Đến lúc đó, tạm biệt…$"
+    .string "Cho đến lúc đó, tạm biệt…$"
 
 TrainerTower_Text_XMinYZSec::
     .string "{STR_VAR_1} phút {STR_VAR_2}.{STR_VAR_3} giây.$"
@@ -109,10 +108,10 @@ TrainerTower_Lobby_Text_ThanksForCompeting::
     .string "Cảm ơn bạn đã tham gia!$"
 
 TrainerTower_Lobby_Text_WonderWhatKindsOfTrainers::
-    .string "Tôi đến xem mình giỏi cỡ\n"
-    .string "nào.\p"
-    .string "Không biết những huấn luyện\n"
-    .string "viên nào đang chờ mình nhỉ?\p"
+    .string "Tôi đến đây để xem\n"
+    .string "mình giỏi cỡ nào.\p"
+    .string "Không biết những huấn luyện viên\n"
+    .string "như thế nào đang chờ mình nhỉ?\p"
     .string "Hồi hộp quá đi!$"
 
 TrainerTower_Lobby_Text_StairsTougherThanAnyBattle::

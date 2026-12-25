@@ -12,7 +12,7 @@ PewterCity_Gym_Text_BrockIntro::
     .string "Chắc danh dự HUẤN LUYỆN VIÊN\n"
     .string "đã thôi thúc cậu nhỉ.\p"
     .string "Được thôi!\n"
-    .string "Cho tôi thấy hết sức của cậu!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+    .string "Hãy dốc hết sức cho tôi xem!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
 @ NOTE: This defeat text actually causes a buffer overflow. It's too long for the gDisplayedStringBattle
 @ buffer that it's put into, and it stomps all over the gBattleTextBuffs after, as well as the otherwise
@@ -86,7 +86,7 @@ PewterCity_Gym_Text_LetMeTakeYouToTheTop::
     .string "NHÀ VÔ ĐỊCH POKéMON không?\p"
     .string "Tôi không phải HUẤN LUYỆN VIÊN,\n"
     .string "nhưng tôi biết bí quyết thắng.\p"
-    .string "Để tôi đưa cậu lên đỉnh!$"
+    .string "Để tôi đưa cậu tới đỉnh vinh quang!$"
 
 PewterCity_Gym_Text_LetsGetHappening::
     .string "Được rồi!\n"
@@ -111,12 +111,12 @@ PewterCity_Gym_Text_YoureChampMaterial::
 PewterCity_Gym_Text_GymStatue::
     .string "PHÒNG GYM ARGENTA\n"
     .string "THỦ LĨNH: PIERRE\p"
-    .string "HUẤN LUYỆN VIÊN THẮNG:\n"
+    .string "NGƯỜI THẮNG CUỘC:\n"
     .string "{RIVAL}$"
 
 PewterCity_Gym_Text_GymStatuePlayerWon::
     .string "PHÒNG GYM ARGENTA\n"
     .string "THỦ LĨNH: PIERRE\p"
-    .string "HUẤN LUYỆN VIÊN THẮNG:\n"
+    .string "NGƯỜI THẮNG CUỘC:\n"
     .string "{RIVAL}, {PLAYER}$"
 

@@ -11,5 +11,5 @@ Route16_NorthEntrance_1F_Text_ExcuseMeWaitUp::
     .string "Làm ơn dừng lại đã!$"
 
 Route16_NorthEntrance_1F_Text_HowdYouGetInGoodEffort::
-    .string "Bạn vào đây bằng cách nào thế?\n"
+    .string "Cháu vào đây bằng cách nào thế?\n"
     .string "Cũng giỏi đấy!$"

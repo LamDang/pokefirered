@@ -18,17 +18,17 @@ Route25_SeaCottage_Text_ImBillHelpMeOutLady::
     .string "Tớ là dân MÊ POKéMON chính hiệu!\p"
     .string "Này!\n"
     .string "Sao lại nhìn nghi ngờ vậy?\p"
-    .string "Tớ không đùa đâu, cô nương.\p"
+    .string "Tớ không đùa đâu, cô bạn ơi.\p"
     .string "Tớ làm hỏng thí nghiệm,\n"
     .string "bị hợp thể với một POKéMON!\p"
     .string "Vậy, thế nào?\n"
     .string "Giúp tớ một tay đi!$"
 
 Route25_SeaCottage_Text_RunCellSeparationOnPC::
-    .string "Đợi tớ vào trong MÁY DỊCH\n"
-    .string "CHUYỂN đã.\p"
-    .string "Tớ vào rồi thì bạn ra PC của\n"
-    .string "tớ, chạy Hệ Thống Tách Tế Bào.$"
+    .string "Đợi tớ vào trong\n"
+    .string "MÁY DỊCH CHUYỂN đã.\p"
+    .string "Tớ vào rồi thì bạn ra PC của tớ,\n"
+    .string "chạy Hệ Thống Tách Tế Bào.$"
 
 Route25_SeaCottage_Text_NoPleaseChief::
     .string "Không à!?\n"
@@ -45,7 +45,7 @@ Route25_SeaCottage_Text_NoPleaseBeautiful::
     .string "Đừng lạnh lùng thế chứ!\p"
     .string "Thôi mà, cứu một người\n"
     .string "gặp rắc rối to đùng đi!\p"
-    .string "Cô thấy sao, người đẹp?\n"
+    .string "Bạn thấy sao, người đẹp?\n"
     .string "Làm ơn nhé?\l"
     .string "Được không?\l"
     .string "Tuyệt vời!$"
@@ -62,16 +62,16 @@ Route25_SeaCottage_Text_ThanksBudTakeThis::
 
 Route25_SeaCottage_Text_ThanksLadyTakeThis::
     .string "LÉO: Yeehah!\n"
-    .string "Cảm ơn cô! Tớ nợ cô đó!\p"
-    .string "À, cô đến xem bộ sưu tập\n"
+    .string "Cảm ơn cô bạn! Tớ nợ bạn đó!\p"
+    .string "À, bạn đến xem bộ sưu tập\n"
     .string "POKéMON của tớ hả?\p"
     .string "Không à?\n"
     .string "Thật đáng tiếc.\p"
-    .string "Phải cảm ơn cô mới được…\n"
+    .string "Phải cảm ơn bạn mới được…\n"
     .string "Ồ, đây, lấy cái này nhé.$"
 
 Route25_SeaCottage_Text_ReceivedSSTicketFromBill::
-    .string "{PLAYER} đã nhận VÉ S.S.\n"
+    .string "{PLAYER} đã nhận VÉ TÀU\n"
     .string "từ LÉO.$"
 
 Route25_SeaCottage_Text_YouveGotTooMuchStuff::

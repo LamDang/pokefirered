@@ -1,5 +1,5 @@
 SixIsland_WaterPath_House1_Text_LoveItNeedItHeracross::
-    .string "Hera, hera, SCARHINO!\n"
+    .string "Scar, scar, SCARHINO!\n"
     .string "To bự, bóng loáng, vua côn trùng!\l"
     .string "Yêu nó, cần nó, SCARHINO!$"
 

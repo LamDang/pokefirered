@@ -2721,7 +2721,9 @@ void DexScreen_PrintMonCategory(u8 windowId, u16 species, u8 x, u8 y)
 void DexScreen_PrintMonHeight(u8 windowId, u16 species, u8 x, u8 y)
 {
     u16 height;
+#ifdef UNITS_IMPERIAL
     u32 inches, feet;
+#endif
     const u8 *labelText;
     u8 buffer[32];
     u8 i;
@@ -2736,6 +2738,28 @@ void DexScreen_PrintMonHeight(u8 windowId, u16 species, u8 x, u8 y)
     buffer[i++] = 5;
     buffer[i++] = CHAR_SPACE;
 
+#ifdef UNITS_METRIC
+    // gPokedexEntries stores the height in decimeters.
+    if (DexScreen_GetSetPokedexFlag(species, FLAG_GET_CAUGHT, FALSE))
+    {
+        if (height >= 100)
+            buffer[i++] = height / 100 + CHAR_0;
+        else
+            buffer[i++] = CHAR_SPACE;
+        buffer[i++] = (height / 10) % 10 + CHAR_0;
+        buffer[i++] = CHAR_COMMA;
+        buffer[i++] = height % 10 + CHAR_0;
+    }
+    else
+    {
+        buffer[i++] = CHAR_QUESTION_MARK;
+        buffer[i++] = CHAR_QUESTION_MARK;
+        buffer[i++] = CHAR_COMMA;
+        buffer[i++] = CHAR_QUESTION_MARK;
+    }
+    buffer[i++] = CHAR_SPACE;
+    buffer[i++] = CHAR_m;
+#else
     if (DexScreen_GetSetPokedexFlag(species, FLAG_GET_CAUGHT, FALSE))
     {
         inches = 10000 * height / 254; // actually tenths of inches here
@@ -2769,6 +2793,7 @@ void DexScreen_PrintMonHeight(u8 windowId, u16 species, u8 x, u8 y)
         buffer[i++] = CHAR_DBL_QUOTE_RIGHT;
     }
 
+#endif
     buffer[i++] = EOS;
     DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, labelText, x, y, 0);
     x += 30;
@@ -2778,7 +2803,11 @@ void DexScreen_PrintMonHeight(u8 windowId, u16 species, u8 x, u8 y)
 void DexScreen_PrintMonWeight(u8 windowId, u16 species, u8 x, u8 y)
 {
     u16 weight;
+#ifdef UNITS_METRIC
+    u16 divisor;
+#else
     u32 lbs;
+#endif
     bool8 output;
     const u8 * labelText;
     const u8 * lbsText;
@@ -2798,6 +2827,25 @@ void DexScreen_PrintMonWeight(u8 windowId, u16 species, u8 x, u8 y)
 
     if (DexScreen_GetSetPokedexFlag(species, FLAG_GET_CAUGHT, FALSE))
     {
+#ifdef UNITS_METRIC
+        // gPokedexEntries stores the weight in hectograms.
+        output = FALSE;
+        for (divisor = 10000; divisor > 10; divisor /= 10)
+        {
+            if (weight / divisor != 0 || output)
+            {
+                output = TRUE;
+                buffer[i++] = (weight / divisor) % 10 + CHAR_0;
+            }
+            else
+            {
+                buffer[i++] = CHAR_SPACE;
+            }
+        }
+        buffer[i++] = (weight / 10) % 10 + CHAR_0;
+        buffer[i++] = CHAR_COMMA;
+        buffer[i++] = weight % 10 + CHAR_0;
+#else
         lbs = (weight * 100000) / 4536; // Convert to hundredths of lb
 
         // Round up to the nearest 0.1 lb
@@ -2843,6 +2891,7 @@ void DexScreen_PrintMonWeight(u8 windowId, u16 species, u8 x, u8 y)
         lbs %= 100;
         buffer[i++] = CHAR_PERIOD;
         buffer[i++] = (lbs / 10) + CHAR_0;
+#endif
     }
     else
     {
@@ -2850,7 +2899,11 @@ void DexScreen_PrintMonWeight(u8 windowId, u16 species, u8 x, u8 y)
         buffer[i++] = CHAR_QUESTION_MARK;
         buffer[i++] = CHAR_QUESTION_MARK;
         buffer[i++] = CHAR_QUESTION_MARK;
+#ifdef UNITS_METRIC
+        buffer[i++] = CHAR_COMMA;
+#else
         buffer[i++] = CHAR_PERIOD;
+#endif
         buffer[i++] = CHAR_QUESTION_MARK;
     }
     buffer[i++] = CHAR_SPACE;

@@ -101,8 +101,8 @@ Route20_Text_MissyPostBattle::
     .string "MANOIR POKéMON.$"
 
 Route20_Text_MelissaIntro::
-    .string "CRAMOIS’ÎLE phía tây có một\n"
-    .string "PHÒNG THÍ NGHIỆM POKéMON.\p"
+    .string "CRAMOIS’ÎLE ở phía tây có một\n"
+    .string "VIỆN NGHIÊN CỨU POKéMON.\p"
     .string "Bố tôi làm việc ở đó.$"
 
 Route20_Text_MelissaDefeat::

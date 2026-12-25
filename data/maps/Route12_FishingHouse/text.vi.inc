@@ -1,8 +1,8 @@
 Route12_FishingHouse_Text_DoYouLikeToFish::
-    .string "Tôi là em trai của BẬC THẦY\n"
-    .string "CÂU CÁ.\p"
+    .string "Tôi là em trai của\n"
+    .string "BẬC THẦY CÂU CÁ.\p"
     .string "Tôi mêêê câu cá lắm!\n"
-    .string "Không câu là chịu chả nổi.\p"
+    .string "Không câu là tôi chịu không nổi.\p"
     .string "Này, cậu thích câu cá chứ?$"
 
 Route12_FishingHouse_Text_TakeThisAndFish::
@@ -49,14 +49,14 @@ Route12_FishingHouse_Text_OhMagikarpAllowMeToSee::
 Route12_FishingHouse_Text_WhoaXInchesTakeThis::
     .string "… … …Chà!\n"
     .string "{STR_VAR_2} cm!\p"
-    .string "Cậu cảm nhận được vẻ đẹp\n"
-    .string "thi vị, tinh tế của câu cá!\p"
+    .string "Hiếm ai cảm được nét thi vị,\n"
+    .string "tinh tế của câu cá như cậu!\p"
     .string "Cậu phải nhận cái này.\n"
     .string "Không được từ chối đâu!$"
 
 Route12_FishingHouse_Text_LookForwardToGreaterRecords::
-    .string "Tôi mong thấy những kỷ lục\n"
-    .string "lớn hơn nữa từ cậu!$"
+    .string "Tôi mong cậu sẽ lập kỷ lục\n"
+    .string "lớn hơn nữa!$"
 
 Route12_FishingHouse_Text_HuhXInchesSameSizeAsLast::
     .string "Hả?\n"
@@ -71,7 +71,7 @@ Route12_FishingHouse_Text_HmmXInchesDoesntMeasureUp::
     .string "mà cậu mang đến trước đó.$"
 
 Route12_FishingHouse_Text_DoesntLookLikeMagikarp::
-    .string "Ờ… Cái đó trông chẳng giống\n"
+    .string "Ờ… Con đó trông chẳng giống\n"
     .string "MAGICARPE cho lắm.$"
 
 Route12_FishingHouse_Text_NoRoomForGift::
@@ -81,7 +81,7 @@ Route12_FishingHouse_Text_NoRoomForGift::
 
 Route12_FishingHouse_Text_MostGiganticMagikarpXInches::
     .string "Con MAGICARPE khổng lồ nhất\n"
-    .string "mà tôi từng chứng kiến…\p"
+    .string "mà tôi từng thấy…\p"
     .string "{STR_VAR_3} cm!$"
 
 Route12_FishingHouse_Text_BlankChartOfSomeSort::

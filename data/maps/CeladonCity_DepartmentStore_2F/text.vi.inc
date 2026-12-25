@@ -6,7 +6,7 @@ CeladonCity_DepartmentStore_2F_Text_SuperRepelMorePowerfulRepel::
 
 CeladonCity_DepartmentStore_2F_Text_BuyReviveForLongOutings::
     .string "Đi xa thì bạn nên mua thêm\n"
-    .string "PHỤC HỒI đấy.$"
+    .string "thuốc HỒI SINH đấy.$"
 
 CeladonCity_DepartmentStore_2F_Text_FloorSign::
     .string "Hàng hảo hạng dành cho\n"

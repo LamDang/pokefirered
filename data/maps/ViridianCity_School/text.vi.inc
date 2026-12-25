@@ -1,5 +1,5 @@
 ViridianCity_School_Text_TryingToMemorizeNotes::
-    .string "Chà! Mình đang cố học thuộc\n"
+    .string "Phù! Tớ đang cố học thuộc\n"
     .string "hết ghi chú đây.$"
 
 ViridianCity_School_Text_ReadBlackboardCarefully::
@@ -35,20 +35,20 @@ ViridianCity_School_Text_NotebookThirdPage::
 
 ViridianCity_School_Text_NotebookFourthPage::
     .string "Trang thứ tư…\p"
-    .string "Mọi HUẤN LUYỆN VIÊN đều có\n"
-    .string "chung một mục tiêu đơn giản.\p"
-    .string "Đó là đánh bại tám THỦ\n"
-    .string "LĨNH GYM hàng đầu.\p"
+    .string "Mục tiêu tối thượng của mọi\n"
+    .string "HUẤN LUYỆN VIÊN rất đơn giản.\p"
+    .string "Đó là đánh bại tám\n"
+    .string "THỦ LĨNH GYM hàng đầu.\p"
     .string "Làm được vậy sẽ có quyền\n"
     .string "đối mặt với…\p"
     .string "TỨ THIÊN VƯƠNG của\n"
     .string "LIGUE POKéMON!$"
 
 ViridianCity_School_Text_TurnThePage::
-    .string "Lật sang trang?$"
+    .string "Lật sang trang sau?$"
 
 ViridianCity_School_Text_HeyDontLookAtMyNotes::
-    .string "CÔ GÁI: Này!\n"
+    .string "CÔ BÉ: Này!\n"
     .string "Đừng xem ghi chú của tớ!$"
 
 ViridianCity_School_Text_BlackboardListsStatusProblems::
@@ -67,7 +67,7 @@ ViridianCity_School_Text_ExplainSleep::
     .string "thức nó dậy.$"
 
 ViridianCity_School_Text_ExplainBurn::
-    .string "Bỏng làm giảm sức TẤN CÔNG.\n"
+    .string "Bỏng làm giảm chỉ số CÔNG.\n"
     .string "Nó còn làm mất MÁU liên tục.\p"
     .string "Bỏng vẫn còn sau trận đấu.\n"
     .string "Dùng TRỊ BỎNG để chữa.$"
@@ -83,7 +83,7 @@ ViridianCity_School_Text_ExplainFreeze::
     .string "hoàn toàn bất động.\p"
     .string "Nó vẫn bị đóng băng ngay cả\n"
     .string "sau khi trận đấu kết thúc.\p"
-    .string "Dùng THUỐC TAN ĐÁ để rã đông\n"
+    .string "Dùng TRỊ ĐÓNG BĂNG để rã đông\n"
     .string "cho POKéMON tội nghiệp.$"
 
 ViridianCity_School_Text_ExplainParalysis::

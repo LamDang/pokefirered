@@ -1,6 +1,6 @@
 VermilionCity_House1_Text_ImFishingGuruDoYouLikeToFish::
     .string "Ta là BẬC THẦY CÂU CÁ!\p"
-    .string "Ta yêu câu cá vô cùng!\n"
+    .string "Ta mêêê câu cá lắm!\n"
     .string "Không thể sống thiếu nó.\p"
     .string "Cháu có thích câu cá không?$"
 

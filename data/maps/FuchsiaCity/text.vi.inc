@@ -14,8 +14,8 @@ FuchsiaCity_Text_WheresSara::
     .string "Tôi hẹn gặp cô ấy ở đây mà.$"
 
 FuchsiaCity_Text_ItemBallInThere::
-    .string "Quả bóng vật phẩm kia…\n"
-    .string "Bạn cũng muốn nó à?\p"
+    .string "Quả bóng vật phẩm trong kia…\n"
+    .string "Bạn muốn lấy nó à?\p"
     .string "Tớ cũng vậy!\n"
     .string "…Hả? Đó là POKéMON sao?$"
 

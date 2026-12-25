@@ -4,7 +4,7 @@ SSAnne_Kitchen_Text_BusyOutOfTheWay::
     .string "Tránh ra nào!$"
 
 SSAnne_Kitchen_Text_SawOddBerryInTrash::
-    .string "Tôi thấy một quả BERRY lạ\n"
+    .string "Tôi thấy một QUẢ MỌNG lạ\n"
     .string "trong thùng rác. Là gì nhỉ?$"
 
 SSAnne_Kitchen_Text_SoBusyImDizzy::
@@ -34,8 +34,8 @@ SSAnne_Kitchen_Text_IAmLeChefMainCourseIs::
 
 SSAnne_Kitchen_Text_SalmonDuSalad::
     .string "Salade du Cá Hồi!\p"
-    .string "Có điều les khách lại sẽ\n"
-    .string "cằn nhằn vì toàn là cá!$"
+    .string "Có điều les khách có thể sẽ\n"
+    .string "cằn nhằn vì lại là cá nữa!$"
 
 SSAnne_Kitchen_Text_EelsAuBarbecue::
     .string "Lươn au Barbecue!\p"

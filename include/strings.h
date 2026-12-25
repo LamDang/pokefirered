@@ -1381,6 +1381,7 @@ extern const u8 gText_DelAllCancelOk[];
 
 // naming_screen
 extern const u8 gText_MoveOkBack[];
+extern const u8 gText_NamingScreenToneHelp[];
 extern const u8 gText_AlphabetUpperLower[];
 extern const u8 gText_YourName[];
 extern const u8 gText_BoxName[];

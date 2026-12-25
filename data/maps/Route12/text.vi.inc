@@ -37,8 +37,8 @@ Route12_Text_ChipDefeat::
     .string "Con đó sổng mất rồi!$"
 
 Route12_Text_ChipPostBattle::
-    .string "Có cần câu xịn hơn, tôi sẽ\n"
-    .string "câu được POKéMON ngon hơn…$"
+    .string "Có CẦN CÂU tốt hơn, tôi sẽ\n"
+    .string "câu được POKéMON xịn hơn…$"
 
 Route12_Text_JustinIntro::
     .string "Tôi đang tìm ĐÁ MẶT TRĂNG.\n"
@@ -58,15 +58,15 @@ Route12_Text_LucaIntro::
     .string "POKéMON dưới biển cả.$"
 
 Route12_Text_LucaDefeat::
-    .string "Rút phích cắm rồi!$"
+    .string "Bị rút phích cắm rồi!$"
 
 Route12_Text_LucaPostBattle::
     .string "Nước dẫn điện, nên hãy dùng\n"
     .string "điện mà giật POKéMON biển.$"
 
 Route12_Text_HankIntro::
-    .string "TAY CÂU CỪ đấu với NHÓC\n"
-    .string "POKéMON!$"
+    .string "GÃ MÊ CÂU đấu với\n"
+    .string "NHÓC POKéMON!$"
 
 Route12_Text_HankDefeat::
     .string "Lợi hại quá đi!$"
@@ -139,7 +139,7 @@ Route12_Text_GiaPostBattle::
     .string "Anh làm hỏng hết rồi!$"
 
 Route12_Text_GiaNotEnoughMons::
-    .string "GIA: Em không nỡ đấu khi\n"
-    .string "không có JES của em!\p"
+    .string "GIA: Tớ không nỡ đấu khi\n"
+    .string "không có JES của tớ!\p"
     .string "Cậu có thêm một POKéMON\n"
     .string "nữa không?$"

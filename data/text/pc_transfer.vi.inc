@@ -1,26 +1,24 @@
 Text_MonSentToBoxInSomeonesPC::
     .string "{STR_VAR_2} đã được chuyển tới\n"
     .string "PC của AI ĐÓ.\p"
-    .string "Nó được đưa vào \n"
-    .string "HỘP “{STR_VAR_1}.”$"
+    .string "Nó được cất vào “{STR_VAR_1}”.$"
 
 Text_MonSentToBoxInBillsPC::
     .string "{STR_VAR_2} đã được chuyển tới\n"
     .string "PC của LÉO.\p"
-    .string "Nó được đưa vào \n"
-    .string "HỘP “{STR_VAR_1}.”$"
+    .string "Nó được cất vào “{STR_VAR_1}”.$"
 
 Text_MonSentToBoxSomeonesBoxFull::
-    .string "HỘP “{STR_VAR_3}” trên\n"
-    .string "PC của AI ĐÓ đã đầy.\p"
+    .string "“{STR_VAR_3}” trên PC của AI ĐÓ\n"
+    .string "đã đầy.\p"
     .string "{STR_VAR_2} đã được chuyển tới\n"
-    .string "HỘP “{STR_VAR_1}.”$"
+    .string "“{STR_VAR_1}”.$"
 
 Text_MonSentToBoxBillsBoxFull::
-    .string "HỘP “{STR_VAR_3}” trên\n"
-    .string "PC của LÉO đã đầy.\p"
+    .string "“{STR_VAR_3}” trên PC của LÉO\n"
+    .string "đã đầy.\p"
     .string "{STR_VAR_2} đã được chuyển tới\n"
-    .string "HỘP “{STR_VAR_1}.”$"
+    .string "“{STR_VAR_1}”.$"
 
 Text_PlayerObtainedTheMon::
     .string "{PLAYER} đã nhận được\n"

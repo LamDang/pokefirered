@@ -8,8 +8,8 @@ SixIsland_GreenPath_Text_JaclynDefeat::
 
 SixIsland_GreenPath_Text_JaclynPostBattle::
     .string "Mình đãng trí quá đi!\p"
-    .string "Phải tập trung mới\n"
-    .string "DỊCH CHUYỂN về nhà đúng được!$"
+    .string "Phải tập trung thì mới\n"
+    .string "DỊCH CHUYỂN về đúng nhà được!$"
 
 SixIsland_GreenPath_Text_LeftRouteSign::
     .string "CHEMIN VERT\n"
@@ -17,5 +17,5 @@ SixIsland_GreenPath_Text_LeftRouteSign::
 
 SixIsland_GreenPath_Text_RightRouteSign::
     .string "CHEMIN VERT\n"
-    .string "Sống Xanh, Giữ Sạch Đảo!$"
+    .string "Sống Xanh, Giữ Sạch Thiên Nhiên!$"
 

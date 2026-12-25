@@ -22,7 +22,7 @@ Route9_Text_ChrisPostBattle::
     .string "Cứ đi tiếp đi!$"
 
 Route9_Text_DrewIntro::
-    .string "Tôi đi GROTTE để\n"
+    .string "Tôi đi qua GROTTE để\n"
     .string "tới LAVANVILLE…$"
 
 Route9_Text_DrewDefeat::
@@ -91,15 +91,15 @@ Route9_Text_AlanPostBattle::
     .string "Dân hảo sảng thì luôn cười!$"
 
 Route9_Text_ConnerIntro::
-    .string "Xông lên, POKéMON hệ BỌ\n"
+    .string "Xông lên, POKéMON hệ SÂU\n"
     .string "siêu đẳng của tớ!$"
 
 Route9_Text_ConnerDefeat::
     .string "Mấy con bọ của tớ…$"
 
 Route9_Text_ConnerPostBattle::
-    .string "Nếu cậu ghét POKéMON hệ BỌ,\n"
-    .string "thì cậu làm tớ bực mình đấy!$"
+    .string "Cậu mà ghét POKéMON hệ SÂU\n"
+    .string "thì tớ giận cậu sâu sắc luôn!$"
 
 Route9_Text_RouteSign::
     .string "ĐƯỜNG 9\n"

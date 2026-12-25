@@ -7,8 +7,8 @@ SSAnne_Deck_Text_ScrubbingDecksHardWork::
     .string "Cọ rửa sàn tàu mệt thật!$"
 
 SSAnne_Deck_Text_FeelSeasick::
-    .string "Ọe… Tớ thấy khó chịu quá…\p"
-    .string "Tớ bị say sóng, nên ra đây\n"
+    .string "Ọe… Tôi thấy khó chịu quá…\p"
+    .string "Tôi bị say sóng, nên ra đây\n"
     .string "hít chút khí trời…$"
 
 SSAnne_Deck_Text_EdmondIntro::
@@ -19,7 +19,7 @@ SSAnne_Deck_Text_EdmondDefeat::
     .string "Cậu giỏi thật đấy!$"
 
 SSAnne_Deck_Text_EdmondPostBattle::
-    .string "Cậu nghĩ thế giới rộng lớn\n"
+    .string "Cậu nghĩ thế giới rộng lớn này\n"
     .string "có bao nhiêu loài POKéMON?$"
 
 SSAnne_Deck_Text_TrevorIntro::

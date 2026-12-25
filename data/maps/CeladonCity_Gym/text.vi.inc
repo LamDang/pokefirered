@@ -40,7 +40,7 @@ CeladonCity_Gym_Text_ReceivedTM19FromErika::
     .string "từ ERIKA.$"
 
 CeladonCity_Gym_Text_ExplainTM19::
-    .string "TM19 chứa chiêu HÚT CỰC ĐẠI.\p"
+    .string "TM19 chứa chiêu HÚT CẠN.\p"
     .string "Một nửa sát thương gây ra\n"
     .string "sẽ được hút để hồi máu.\p"
     .string "Bạn không thấy đây là một\n"
@@ -103,11 +103,11 @@ CeladonCity_Gym_Text_TamiaPostBattle::
 CeladonCity_Gym_Text_LisaIntro::
     .string "Ồ, này!\p"
     .string "Ở đây chúng tôi không thích\n"
-    .string "POKéMON hệ BỌ hay LỬA!$"
+    .string "POKéMON hệ SÂU hay LỬA!$"
 
 CeladonCity_Gym_Text_LisaDefeat::
     .string "Ôi!\n"
-    .string "Bạn!$"
+    .string "Cái bạn này!$"
 
 CeladonCity_Gym_Text_LisaPostBattle::
     .string "THỦ LĨNH ERIKA tuy ít nói,\n"

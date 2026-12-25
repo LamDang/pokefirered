@@ -18,8 +18,8 @@ SilphCo_6F_Text_ThatManIsSuchACoward::
     .string "Nhát gan hết chỗ nói!$"
 
 SilphCo_6F_Text_NeedsMeToLookAfterHim::
-    .string "Anh ấy vụng về đến mức cần\n"
-    .string "người như tôi chăm sóc.$"
+    .string "Anh ấy chẳng biết tự lo, nên\n"
+    .string "cần người như tôi chăm sóc.$"
 
 SilphCo_6F_Text_RocketsTryingToConquerWorld::
     .string "TEAM ROCKET muốn dùng\n"
@@ -38,7 +38,7 @@ SilphCo_6F_Text_ComeWorkForSilphWhenYoureOlder::
     .string "cho SYLPHE nhé.$"
 
 SilphCo_6F_Text_Grunt1Intro::
-    .string "Ta là một trong bốn ANH EM\n"
+    .string "Tao là một trong bốn ANH EM\n"
     .string "ROCKET!$"
 
 SilphCo_6F_Text_Grunt1Defeat::
@@ -46,7 +46,7 @@ SilphCo_6F_Text_Grunt1Defeat::
 
 SilphCo_6F_Text_Grunt1PostBattle::
     .string "Không sao!\n"
-    .string "Anh em ta sẽ báo thù cho ta!$"
+    .string "Anh em tao sẽ báo thù cho tao!$"
 
 SilphCo_6F_Text_TaylorIntro::
     .string "Lão CHỦ TỊCH đáng ghét!\p"

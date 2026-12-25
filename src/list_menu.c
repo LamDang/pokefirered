@@ -302,6 +302,34 @@ void ListMenuGetScrollAndRow(u8 listTaskId, u16 *cursorPos, u16 *itemsAbove)
         *itemsAbove = list->itemsAbove;
 }
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+// AddTextPrinter moves the dialogue fonts up by 2px, so the accents of a row are
+// drawn in the last 2px of the row above (which the glyphs there leave empty).
+static u8 ListMenuGetAccentOverhang(const struct ListMenu *list)
+{
+    switch (list->template.fontId)
+    {
+    case FONT_NORMAL:
+    case FONT_NORMAL_COPY_1:
+    case FONT_NORMAL_COPY_2:
+    case FONT_MALE:
+    case FONT_FEMALE:
+        return 2;
+    }
+    return 0;
+}
+
+// Empty space above the first row, without the 2px its accents may use.
+static u8 ListMenuGetTopMargin(const struct ListMenu *list)
+{
+    u8 overhang = ListMenuGetAccentOverhang(list);
+
+    return (list->template.upText_Y > overhang) ? list->template.upText_Y - overhang : 0;
+}
+#else
+#define ListMenuGetTopMargin(list) ((list)->template.upText_Y)
+#endif
+
 // Per-row vertical pitch for a list menu. Vietnamese dialogue glyphs are 16px
 // tall (vs 14px Latin), but AddTextPrinter trims 2px off the top so they still
 // fit a 14px-tall slot. Match the pitch to that trimmed height; otherwise every
@@ -311,16 +339,7 @@ static u8 ListMenuGetRowPitch(const struct ListMenu *list)
 {
     u8 height = GetFontAttribute(list->template.fontId, FONTATTR_MAX_LETTER_HEIGHT);
 #if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
-    switch (list->template.fontId)
-    {
-    case FONT_NORMAL:
-    case FONT_NORMAL_COPY_1:
-    case FONT_NORMAL_COPY_2:
-    case FONT_MALE:
-    case FONT_FEMALE:
-        height -= 2;
-        break;
-    }
+    height -= ListMenuGetAccentOverhang(list);
 #endif
     return height + list->template.itemVerticalPadding;
 }
@@ -449,6 +468,11 @@ static void ListMenuErasePrintedCursor(struct ListMenu *list, u16 itemsAbove)
         u8 yMultiplier = ListMenuGetRowPitch(list);
         u8 width  = GetMenuCursorDimensionByFont(list->template.fontId, 0);
         u8 height = GetMenuCursorDimensionByFont(list->template.fontId, 1);
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+        // Don't wipe the accents of the next row.
+        if (height > yMultiplier - ListMenuGetAccentOverhang(list))
+            height = yMultiplier - ListMenuGetAccentOverhang(list);
+#endif
         FillWindowPixelRect(list->template.windowId,
                             PIXEL_FILL(list->template.fillValue),
                             list->template.cursor_X,
@@ -540,7 +564,16 @@ static u8 ListMenuUpdateSelectedRowIndexAndScrollOffset(struct ListMenu *list, b
 
 static void ListMenuScroll(struct ListMenu *list, u8 count, bool8 movingDown)
 {
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    // Draw the list again instead of scrolling it when the accents would be cut: those of
+    // the first row (no margin above it), or those of the second one (covered by the
+    // opaque background of a new first row).
+    if (count >= list->template.maxShowed
+     || list->template.upText_Y < ListMenuGetAccentOverhang(list)
+     || (list->template.fillValue != 0 && list->template.itemVerticalPadding < ListMenuGetAccentOverhang(list)))
+#else
     if (count >= list->template.maxShowed)
+#endif
     {
         FillWindowPixelBuffer(list->template.windowId, PIXEL_FILL(list->template.fillValue));
         ListMenuPrintEntries(list, list->cursorPos, 0, list->template.maxShowed);
@@ -557,6 +590,9 @@ static void ListMenuScroll(struct ListMenu *list, u8 count, bool8 movingDown)
             ListMenuPrintEntries(list, list->cursorPos, 0, count);
 
             y = (list->template.maxShowed * yMultiplier) + list->template.upText_Y;
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+            y -= ListMenuGetAccentOverhang(list); // accents of the row that left the list
+#endif
             width = GetWindowAttribute(list->template.windowId, WINDOW_WIDTH) * 8;
             height = (GetWindowAttribute(list->template.windowId, WINDOW_HEIGHT) * 8) - y;
             FillWindowPixelRect(list->template.windowId,
@@ -573,7 +609,7 @@ static void ListMenuScroll(struct ListMenu *list, u8 count, bool8 movingDown)
             width = GetWindowAttribute(list->template.windowId, WINDOW_WIDTH) * 8;
             FillWindowPixelRect(list->template.windowId,
                                 PIXEL_FILL(list->template.fillValue),
-                                0, 0, width, list->template.upText_Y);
+                                0, 0, width, ListMenuGetTopMargin(list));
         }
     }
 }

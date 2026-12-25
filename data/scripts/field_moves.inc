@@ -129,7 +129,7 @@ EventScript_DontSmashRock::
 #ifdef VIETNAMESE
 Text_UseRockSmash::
 	.string "Tảng đá này có vẻ đập vỡ được.\n"
-	.string "Bạn có muốn dùng ĐẬP ĐÁ không?$"
+	.string "Bạn có muốn dùng PHÁ ĐÁ không?$"
 #else
 Text_UseRockSmash::
 	.string "This rock appears to be breakable.\n"
@@ -189,8 +189,8 @@ EventScript_DontUseStrength::
 
 #ifdef VIETNAMESE
 Text_UseStrength::
-	.string "Một tảng đá lớn, nhưng một\n"
-	.string "POKéMON có thể đẩy nó sang bên.\p"
+	.string "Tảng đá này rất lớn, nhưng có lẽ\n"
+	.string "POKéMON sẽ đẩy nó sang bên được.\p"
 	.string "Bạn có muốn dùng SỨC LỰC không?$"
 #else
 Text_UseStrength::
@@ -213,8 +213,8 @@ Text_MonUsedStrengthCanMoveBoulders::
 
 #ifdef VIETNAMESE
 Text_MonMayPushBoulder::
-	.string "Một tảng đá lớn, nhưng một\n"
-	.string "POKéMON có thể đẩy nó sang bên.$"
+	.string "Tảng đá này rất lớn, nhưng có lẽ\n"
+	.string "POKéMON sẽ đẩy nó sang bên được.$"
 #else
 Text_MonMayPushBoulder::
 	.string "It's a big boulder, but a POKéMON\n"

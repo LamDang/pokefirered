@@ -4,10 +4,10 @@
 JPText_BodySlamTeach::
     .string "Nào! Phịch!\n"
     .string "Xem ai gục trước nào?\l"
-    .string "Bọn tôi đang thi VỒ đấy.\p"
+    .string "Bọn tôi đang thi ĐÈ BẸP đấy.\p"
     .string "Cậu mà nhảy vào thì\n"
     .string "chắc bị đè bẹp mất…\l"
-    .string "Hay để tôi dạy VỒ\l"
+    .string "Hay để tôi dạy ĐÈ BẸP\l"
     .string "cho POKéMON của cậu nhé?$"
 
 JPText_BodySlamDeclined::

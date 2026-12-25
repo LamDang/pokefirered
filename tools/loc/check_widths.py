@@ -33,6 +33,8 @@ def load_char_to_byte():
         mm = re.match(r"^\s*'(\\.|[^'])'\s*=\s*([0-9A-Fa-f]{2})", line.split("@")[0])
         if mm:
             ch = mm.group(1)
+            if ch in ("\\n", "\\l", "\\p"):
+                continue      # line-break controls (FE/FA/FB), not the letters n, l, p
             if ch.startswith("\\"):
                 ch = ch[1:]   # unescape \' -> ' , \\ -> \
             ch2b[ch] = int(mm.group(2), 16)
@@ -46,8 +48,28 @@ def load_char_to_byte():
     return ch2b
 
 
+# Width of the {A_BUTTON}... icons (F8 xx), from sKeypadIcons in src/text.c.
+KEYPAD_ICON_WIDTHS = {0x02: 16, 0x03: 16, 0x04: 24, 0x05: 24}  # L, R, START, SELECT; others 8
+
+
+def load_token_widths():
+    """{NAME} -> pixels, for the tokens that draw one fixed symbol. Placeholders
+    such as {PLAYER} and control codes are not listed and count as 0."""
+    widths = {}
+    for line in open(f"{ROOT}/charmap_vi.txt", encoding="utf-8"):
+        mm = re.match(r"^(\w+)\s*=\s*(F[89])\s+([0-9A-Fa-f]{2})\s*$", line.split("@")[0])
+        if mm:
+            code = int(mm.group(3), 16)
+            if mm.group(2) == "F8":
+                widths[mm.group(1)] = KEYPAD_ICON_WIDTHS.get(code, 8)
+            else:
+                widths[mm.group(1)] = W[0x100 + code] if 0x100 + code < len(W) else 8
+    return widths
+
+
 W = load_widths()
 CH2B = load_char_to_byte()
+TOKEN_W = load_token_widths()
 TOKEN = re.compile(r"\{[^}]*\}")
 BREAK = re.compile(r"\\[npl]")
 # A logical string is introduced by `.string ` (asm) or `_(` (C macro), then one
@@ -90,8 +112,9 @@ def extract_strings(raw):
 
 
 def line_width(seg):
-    w = 0
+    w = sum(TOKEN_W.get(t[1:-1].strip(), 0) for t in TOKEN.findall(seg))
     bad = set()
+    seg = TOKEN.sub("", seg)
     for c in seg:
         b = CH2B.get(c)
         if b is None:
@@ -146,7 +169,7 @@ def check(path, budget):
     for lineno, content in strings:
         if vi_lines is not None and lineno not in vi_lines:
             continue
-        for seg in break_re.split(TOKEN.sub("", content).replace("$", "")):
+        for seg in break_re.split(content.replace("$", "")):
             if not seg:
                 continue
             w, bad = line_width(seg)

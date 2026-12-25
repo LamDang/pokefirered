@@ -102,7 +102,9 @@ bool16 AddTextPrinter(struct TextPrinterTemplate *textSubPrinter, u8 speed, void
         u8 trim = (sTempTextPrinter.printerTemplate.y < 2) ? sTempTextPrinter.printerTemplate.y : 2;
         sTempTextPrinter.printerTemplate.y -= trim;
         sTempTextPrinter.printerTemplate.currentY -= trim;
-        sTempTextPrinter.printerTemplate.lineSpacing = 0;
+        // A caller can still ask for a tighter pitch with a negative spacing.
+        if (sTempTextPrinter.printerTemplate.lineSpacing < 0x80)
+            sTempTextPrinter.printerTemplate.lineSpacing = 0;
         break;
     }
     }

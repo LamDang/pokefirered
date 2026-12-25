@@ -13,7 +13,7 @@ ThreeIsland_DunsparceTunnel_Text_StruckGoldThisIsForYou::
     .string "đi tìm vàng chứ?\p"
     .string "Cậu không tưởng tượng nổi\n"
     .string "tôi vui đến mức nào đâu.\p"
-    .string "Nên là, để tôi thể hiện!\n"
+    .string "Vậy để tôi cho cậu thấy nhé!\n"
     .string "Cái này tặng cậu nè!$"
 
 ThreeIsland_DunsparceTunnel_Text_ThatsANugget::

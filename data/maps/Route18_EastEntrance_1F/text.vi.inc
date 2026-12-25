@@ -7,4 +7,4 @@ Route18_EastEntrance_1F_Text_CyclingRoadAllUphillFromHere::
     .string "dốc lên.$"
 
 Route18_EastEntrance_1F_Text_ExcuseMe::
-    .string "Xin lỗi nhé!$"
+    .string "Xin lỗi, chờ chút đã!$"

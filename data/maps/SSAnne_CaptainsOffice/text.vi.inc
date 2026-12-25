@@ -1,6 +1,6 @@
 SSAnne_CaptainsOffice_Text_CaptainIFeelSeasick::
     .string "THUYỀN TRƯỞNG: Ọe…\n"
-    .string "Tôi thấy kinh khủng quá…\l"
+    .string "Tôi khó chịu kinh khủng…\l"
     .string "Ợ! Say sóng rồi…$"
 
 SSAnne_CaptainsOffice_Text_RubbedCaptainsBack::
@@ -17,7 +17,7 @@ SSAnne_CaptainsOffice_Text_ThankYouHaveHMForCut::
     .string "Tôi sẽ cho cậu xem CẮT\n"
     .string "nếu không bị say sóng…\p"
     .string "À phải rồi! Cầm cái này đi!\n"
-    .string "Đây là MÁY BÍ TRUYỀN!\p"
+    .string "Đây là MÁY ẨN!\p"
     .string "Dạy CẮT cho POKéMON, rồi\n"
     .string "cậu xem nó CẮT lúc nào cũng được!$"
 
@@ -49,4 +49,4 @@ SSAnne_CaptainsOffice_Text_YuckShouldntHaveLooked::
 
 SSAnne_CaptainsOffice_Text_HowToConquerSeasickness::
     .string "Cách Chế Ngự Say Sóng…\n"
-    .string "THUYỀN TRƯỞNG đang đọc nó!$"
+    .string "THUYỀN TRƯỞNG đang đọc cuốn này!$"

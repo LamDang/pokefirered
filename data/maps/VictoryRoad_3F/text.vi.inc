@@ -1,19 +1,19 @@
 Text_DoubleEdgeTeach::
-    .string "Cháu nên tự hào về mình,\n"
-    .string "đã dũng cảm vượt qua\l"
+    .string "Cậu nên tự hào về mình vì đã\n"
+    .string "dũng cảm chiến đấu vượt qua\l"
     .string "ROUTE VICTOIRE.\p"
     .string "Để ghi nhận kỳ tích này,\n"
-    .string "ta sẽ dạy cháu LIỀU MẠNG.\p"
-    .string "Cháu có muốn ta dạy\n"
+    .string "tôi sẽ dạy cậu chiêu LIỀU MẠNG.\p"
+    .string "Cậu có muốn tôi dạy\n"
     .string "tuyệt chiêu đó không?$"
 
 Text_DoubleEdgeDeclined::
-    .string "Lúc nào ta cũng có thể\n"
-    .string "dạy cháu tuyệt chiêu này.$"
+    .string "Lúc nào tôi cũng có thể\n"
+    .string "dạy cậu tuyệt chiêu này.$"
 
 Text_DoubleEdgeWhichMon::
-    .string "Ta nên dạy LIỀU MẠNG\n"
-    .string "cho POKéMON nào?$"
+    .string "Tôi nên dạy LIỀU MẠNG cho\n"
+    .string "POKéMON nào đây?$"
 
 Text_DoubleEdgeTaught::
     .string "Giữ vững khí thế đó cho\n"

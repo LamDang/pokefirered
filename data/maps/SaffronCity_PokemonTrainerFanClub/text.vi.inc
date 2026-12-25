@@ -9,11 +9,11 @@ SaffronCity_PokemonTrainerFanClub_Text_YourePlayerWereYourFansNow::
     .string "Cậu là {PLAYER}!\p"
     .string "Bọn tớ vừa nói về cậu đó!\p"
     .string "Bọn tớ đang bàn chuyện có một\n"
-    .string "huấn luyện viên siêu giỏi mới nổi.\p"
+    .string "HUẤN LUYỆN VIÊN siêu giỏi mới nổi.\p"
     .string "Và người đó chính là cậu!\n"
     .string "Cậu ngầu quá đi!\p"
     .string "Nên bọn tớ quyết định lập\n"
-    .string "FAN CLUB của cậu!\p"
+    .string "CÂU LẠC BỘ FAN của cậu!\p"
     .string "Mong cậu cứ tiếp tục thi đấu\n"
     .string "để bọn tớ thấy cậu ngầu cỡ nào.\p"
     .string "Biết đâu người khác cũng sẽ\n"
@@ -116,7 +116,7 @@ SaffronCity_PokemonTrainerFanClub_Text_HmmAndYouAre::
     .string "Hừm…\n"
     .string "Còn cháu là ai?\p"
     .string "Cháu muốn đăng ký gia nhập\n"
-    .string "FAN CLUB của chúng ta sao?$"
+    .string "CÂU LẠC BỘ FAN của bọn ta sao?$"
 
 SaffronCity_PokemonTrainerFanClub_Text_YouveStillAWaysToGo::
     .string "À, vậy ra cháu là {PLAYER}\n"
@@ -126,7 +126,7 @@ SaffronCity_PokemonTrainerFanClub_Text_YouveStillAWaysToGo::
     .string "Nhưng để ta công nhận cháu\n"
     .string "là bậc thầy POKéMON…\p"
     .string "… …\p"
-    .string "Cháu còn phải đi xa lắm!$"
+    .string "Cháu còn phải cố gắng nhiều lắm!$"
 
 SaffronCity_PokemonTrainerFanClub_Text_YoullBeTalkedAboutIfYouKeepWinning::
     .string "Tất cả tụ họp ở đây đều là\n"
@@ -219,7 +219,7 @@ SaffronCity_PokemonTrainerFanClub_Text_ImYourNumberOneFan::
 SaffronCity_PokemonTrainerFanClub_Text_TrainerHasBeenOnFire::
     .string "Dạo này {STR_VAR_1} đang\n"
     .string "có phong độ cực cao.\p"
-    .string "Cách anh ấy đấu… Đúng kiểu\n"
+    .string "Cách cậu ấy đấu… Đúng kiểu\n"
     .string "mà tớ thích!$"
 
 SaffronCity_PokemonTrainerFanClub_Text_EveryoneTalksAboutYou::
@@ -233,30 +233,29 @@ SaffronCity_PokemonTrainerFanClub_Text_EveryoneTalksAboutYou::
 SaffronCity_PokemonTrainerFanClub_Text_YouReallyAreAmazing::
     .string "Tuyệt vời!\n"
     .string "{PLAYER}, cậu thật sự tuyệt vời!\p"
-    .string "Thay vì đứng xem, hay là\n"
-    .string "tớ cũng đi làm huấn luyện\l"
-    .string "viên luôn nhỉ?$"
+    .string "Thay vì chỉ đứng xem, hay tớ\n"
+    .string "cũng làm HUẤN LUYỆN VIÊN nhỉ?$"
 
 SaffronCity_PokemonTrainerFanClub_Text_ImYourOnlyFan::
     .string "Tớ là fan duy nhất của cậu…\n"
     .string "Haizz… Cô đơn quá…\p"
-    .string "Cậu cố thêm chút nữa cho\n"
-    .string "người ta chú ý tới cậu đi?$"
+    .string "Cậu cố thêm chút nữa để ai cũng\n"
+    .string "chú ý tới cậu được không?$"
 
 SaffronCity_PokemonTrainerFanClub_Text_WhyCantOthersSeeMastersDignity::
-    .string "Sư phụ {STR_VAR_1} uy nghi quá…\n"
+    .string "Ngài {STR_VAR_1} uy nghi quá…\n"
     .string "Đúng gu của tớ.\p"
     .string "Sao người khác không thấy\n"
-    .string "khí chất toát ra từ anh ấy?$"
+    .string "khí chất toát ra từ ngài ấy?$"
 
 SaffronCity_PokemonTrainerFanClub_Text_BelieveInMasterWithAllMyHeart::
-    .string "Tớ tin tưởng Sư phụ {STR_VAR_1}\n"
+    .string "Tớ tin tưởng ngài {STR_VAR_1}\n"
     .string "bằng cả trái tim.\p"
     .string "Dù cho tớ là người duy nhất\n"
-    .string "tin tưởng anh ấy.\p"
+    .string "tin tưởng ngài ấy.\p"
     .string "Nhưng tớ chẳng hề cô đơn.\p"
     .string "Miễn là tớ cứ nghĩ về\n"
-    .string "Sư phụ {STR_VAR_1}.$"
+    .string "ngài {STR_VAR_1}.$"
 
 SaffronCity_PokemonTrainerFanClub_Text_YourBattleStyleIsEducational::
     .string "Hiyah!\p"
@@ -272,11 +271,11 @@ SaffronCity_PokemonTrainerFanClub_Text_WontStopBeingYourFan::
     .string "mắng tớ như vậy đó…\p"
     .string "Nhưng tớ sẽ không vì thế mà\n"
     .string "thôi làm fan của cậu!\p"
-    .string "Tớ chẳng thể thôi mê cậu!$"
+    .string "Tớ không thể thôi hâm mộ cậu!$"
 
 SaffronCity_PokemonTrainerFanClub_Text_OnlyMasterHasMyRespect::
-    .string "Hiyah! Chỉ có một huấn luyện\n"
-    .string "viên khiến tớ kính trọng.\p"
+    .string "Hiyah! Tớ chỉ kính trọng một\n"
+    .string "HUẤN LUYỆN VIÊN duy nhất.\p"
     .string "Và đó không ai khác chính\n"
     .string "là SƯ PHỤ tớ ở VÕ ĐƯỜNG.\p"
     .string "Cậu nên thành fan SƯ PHỤ tớ\n"

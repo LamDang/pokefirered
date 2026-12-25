@@ -27,7 +27,7 @@ CinnabarIsland_Text_GymSign::
 
 CinnabarIsland_Text_HeyIfItIsntPlayer::
     .string "Ủa?\n"
-    .string "Này, có phải {PLAYER} không!$"
+    .string "A, {PLAYER} đấy à!$"
 
 CinnabarIsland_Text_ComeWithMeToOneIsland::
     .string "Tôi đây, LÉO đây mà.\n"
@@ -65,7 +65,7 @@ CinnabarIsland_Text_MyPalsBoatArrived::
 CinnabarIsland_Text_IfYouHaveTriPassYouCanGoAgain::
     .string "Chà, chuyến đi dài thật nhỉ?\p"
     .string "Anh bạn CILÉO của tôi có vẻ\n"
-    .string "thích có cậu đồng hành lắm.\p"
+    .string "rất vui khi được gặp cậu.\p"
     .string "Tôi chắc anh ấy sẽ chào đón\n"
     .string "nếu cậu ghé thăm lần nữa.\p"
     .string "Có VÉ BA ĐẢO thì cậu luôn\n"

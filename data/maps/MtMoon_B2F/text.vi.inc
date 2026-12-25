@@ -1,6 +1,6 @@
 MtMoon_B2F_Text_MiguelIntro::
     .string "Này, đứng lại!\p"
-    .string "Tớ tìm ra hóa thạch này!\n"
+    .string "Tớ tìm ra hai hóa thạch này!\n"
     .string "Cả hai đều là của tớ!$"
 
 MtMoon_B2F_Text_MiguelDefeat::
@@ -33,8 +33,8 @@ MtMoon_B2F_Text_Grunt1Defeat::
 
 MtMoon_B2F_Text_Grunt1PostBattle::
     .string "Mày làm tao điên tiết!\p"
-    .string "TEAM ROCKET sẽ ghi sổ đen\n"
-    .string "tên mày!$"
+    .string "TEAM ROCKET sẽ ghi tên mày\n"
+    .string "vào sổ đen!$"
 
 MtMoon_B2F_Text_Grunt2Intro::
     .string "TEAM ROCKET tụi tao là\n"
@@ -50,7 +50,7 @@ MtMoon_B2F_Text_Grunt2PostBattle::
     .string "Đồng bọn tao không để yên đâu!$"
 
 MtMoon_B2F_Text_Grunt3Intro::
-    .string "Tụi tao làm vố lớn ở đây!\n"
+    .string "Tụi tao đang làm vố lớn ở đây!\n"
     .string "Biến đi, nhóc!$"
 
 MtMoon_B2F_Text_Grunt3Defeat::

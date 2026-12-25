@@ -4,13 +4,13 @@ FourIsland_Text_IslandSign::
 
 FourIsland_Text_LoreleiHasReturned::
     .string "OLGA đã trở về.\p"
-    .string "Không biết có phải cô ấy thấy\n"
-    .string "cuộc sống thành phố quá áp lực?$"
+    .string "Có phải cô ấy thấy cuộc sống\n"
+    .string "thành phố quá áp lực không nhỉ?$"
 
 FourIsland_Text_LoreleiMetLaprasAsChild::
     .string "OLGA lại đi rồi.\p"
-    .string "Con LOKHLASS của cô ấy, tôi đoán\n"
-    .string "là con cô gặp hồi còn nhỏ.\p"
+    .string "Tôi đoán LOKHLASS của cô ấy\n"
+    .string "chính là con mà cô gặp hồi bé.\p"
     .string "Tôi tin là cô ấy đã bắt nó\n"
     .string "trong GROTTE DE GLACE.\p"
     .string "Có lẽ POKéMON đó đã ở bên cô\n"
@@ -27,23 +27,23 @@ FourIsland_Text_RivalAlreadyGotEggBeSmellingYa::
     .string "rồi, xong việc ở đảo này.\p"
     .string "Hề, cá là mày còn chẳng biết\n"
     .string "gì về TRỨNG POKéMON.\p"
-    .string "Thế thì mày chẳng bao giờ hoàn\n"
-    .string "thành POKéDEX TOÀN QUỐC đâu.\p"
-    .string "À này, tao thấy một người\n"
-    .string "cả hai ta đều quen ở đảo này.\p"
+    .string "Thế thì mày chẳng bao giờ\n"
+    .string "hoàn thành POKéDEX TOÀN QUỐC đâu.\p"
+    .string "À này, trên đảo này tao thấy\n"
+    .string "một người mà tao với mày đều quen.\p"
     .string "Tò mò thì sao mày không\n"
     .string "đi loanh quanh xem thử?\p"
-    .string "Còn tao thì chẳng có thời\n"
-    .string "gian để phí đâu.\p"
+    .string "Còn tao thì chẳng có thời gian\n"
+    .string "để phí đâu.\p"
     .string "Bái bai!$"
 
 FourIsland_Text_LoreleiHasLotsOfStuffedDolls::
-    .string "Ồ, cậu tìm ra tôi rồi!\n"
-    .string "Đừng nói cho OLGA nhé.\p"
-    .string "Cậu biết OLGA có rất nhiều\n"
-    .string "búp bê nhồi bông không?\p"
-    .string "Mỗi lần cô ấy về ÎLE 4, bộ\n"
-    .string "sưu tập lại nhiều thêm!$"
+    .string "Ồ, cậu tìm ra tớ rồi!\n"
+    .string "Đừng mách chị OLGA nhé.\p"
+    .string "Cậu có biết chị OLGA có rất\n"
+    .string "nhiều thú nhồi bông không?\p"
+    .string "Mỗi lần chị ấy về ÎLE 4,\n"
+    .string "bộ sưu tập lại nhiều thêm!$"
 
 FourIsland_Text_MadeSlushieUsingIcefallCaveIce::
     .string "Úi, lạnh buốt!\p"

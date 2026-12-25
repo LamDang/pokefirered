@@ -1,8 +1,8 @@
 SevenIsland_Mart_Text_MonHavePersonalitiesOfTheirOwn::
     .string "POKéMON có tính cách riêng,\n"
     .string "giống như con người vậy.\p"
-    .string "PIKACHU của tôi có tính VỘI\n"
-    .string "VÀNG, nên nó rất nhanh nhẹn.$"
+    .string "PIKACHU của tôi có tính\n"
+    .string "VỘI VÀNG, nên nó rất nhanh nhẹn.$"
 
 SevenIsland_Mart_Text_PreparationsCompleteForRuins::
     .string "Rồi, tôi đã chuẩn bị xong\n"

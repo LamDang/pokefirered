@@ -1,6 +1,6 @@
 FiveIsland_LostCave_Room4_Text_LauraIntro::
     .string "Tôi nghĩ có một sức mạnh bí ẩn\n"
-    .string "nào đó đang ẩn trong hang này.$"
+    .string "đang chi phối hang động này.$"
 
 FiveIsland_LostCave_Room4_Text_LauraDefeat::
     .string "Đi sai đường hầm thì\n"

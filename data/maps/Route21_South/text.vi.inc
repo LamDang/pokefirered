@@ -55,14 +55,14 @@ Route21_South_Text_NolanPostBattle::
 
 Route21_North_Text_LilIntro::
 	.string "LIL: Hả? Đấu à?\n"
-	.string "IAN, anh tự đấu không được à?$"
+	.string "IAN, em tự đấu không được à?$"
 
 Route21_North_Text_LilDefeat::
 	.string "LIL: Ồ, thấy chưa?\n"
 	.string "Thua rồi. Vui chưa?$"
 
 Route21_North_Text_LilPostBattle::
-	.string "LIL: Em mệt rồi.\n"
+	.string "LIL: Chị mệt rồi.\n"
 	.string "Mình về nhà được chưa?$"
 
 Route21_North_Text_LilNotEnoughMons::
@@ -71,16 +71,16 @@ Route21_North_Text_LilNotEnoughMons::
 	.string "Mang hai POKéMON đến nhé?$"
 
 Route21_North_Text_IanIntro::
-	.string "IAN: Em gái tớ ít vận động,\n"
-	.string "nên tớ bắt nó đi cùng.$"
+	.string "IAN: Chị tớ ít vận động,\n"
+	.string "nên tớ bắt chị ấy đi cùng.$"
 
 Route21_North_Text_IanDefeat::
-	.string "IAN: Ôi, em gái ơi!\n"
+	.string "IAN: Ôi, chị ơi!\n"
 	.string "Cố lên chứ!$"
 
 Route21_North_Text_IanPostBattle::
-	.string "IAN: Thôi nào, em ơi!\p"
-	.string "Cứ thế này thì em không\n"
+	.string "IAN: Thôi nào, chị ơi!\p"
+	.string "Cứ thế này thì chị không\n"
 	.string "giảm cân được đâu!$"
 
 Route21_North_Text_IanNotEnoughMons::

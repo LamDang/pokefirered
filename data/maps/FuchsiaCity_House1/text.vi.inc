@@ -11,6 +11,6 @@ FuchsiaCity_House1_Text_BillIsMyGrandson::
     .string "đủ thứ rồi!$"
 
 FuchsiaCity_House1_Text_BillFilesHisOwnMonData::
-    .string "LÉO tự lưu dữ liệu POKéMON\n"
+    .string "Anh LÉO tự lưu dữ liệu POKéMON\n"
     .string "vào PC của mình.\p"
-    .string "Nó cho cháu xem chưa?$"
+    .string "Anh ấy cho cậu xem chưa?$"

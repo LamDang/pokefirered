@@ -6,7 +6,7 @@ VSSeeker_Text_BatteryNotChargedNeedXSteps::
 VSSeeker_Text_NoTrainersWithinRange::
 	.string "Không có huấn luyện viên nào\n"
 	.string "gần đây có thể đấu…\p"
-	.string "BỘ TÌM KIẾM đã tắt.{PAUSE_UNTIL_PRESS}$"
+	.string "MÁY DÒ VS đã tắt.{PAUSE_UNTIL_PRESS}$"
 
 VSSeeker_Text_TrainersNotReady::
 	.string "Các huấn luyện viên khác có\n"
@@ -14,62 +14,62 @@ VSSeeker_Text_TrainersNotReady::
 	.string "Để lúc khác vậy.{PAUSE_UNTIL_PRESS}$"
 
 Route3_Text_ColtonRematchIntro::
-	.string "Này! Tôi gặp cậu ở\n"
+	.string "Này! Tớ thấy cậu ở\n"
 	.string "FORÊT DE JADE rồi!$"
 
 Route3_Text_BenRematchIntro::
-	.string "Chào! Tôi thích quần đùi!\n"
-	.string "Mặc thoải mái lắm!\p"
+	.string "Chào! Tớ thích quần đùi!\n"
+	.string "Vừa thoải mái vừa dễ mặc!\p"
 	.string "Cậu cũng nên mặc đi!$"
 
 Route3_Text_JaniceRematchIntro::
-	.string "Xin lỗi!\n"
-	.string "Cậu cứ nhìn tôi mãi nhỉ?$"
+	.string "Này!\n"
+	.string "Cậu cứ nhìn tớ mãi, phải không?$"
 
 Route3_Text_GregRematchIntro::
 	.string "Cậu là huấn luyện viên nhỉ?\n"
 	.string "Mình vào việc ngay thôi!$"
 
 Route3_Text_SallyRematchIntro::
-	.string "Ánh mắt cậu nhìn tôi…\n"
-	.string "Khiến tôi tò mò ghê!$"
+	.string "Ánh mắt cậu nhìn tớ…\n"
+	.string "Khiến tớ tò mò ghê!$"
 
 Route3_Text_CalvinRematchIntro::
 	.string "Này! Cậu bị sao vậy?\n"
 	.string "Vẫn chưa mặc quần đùi à!$"
 
 Route3_Text_JamesRematchIntro::
-	.string "Tôi sẽ đấu bằng những POKéMON\n"
-	.string "tôi mới bắt đầu nuôi.$"
+	.string "Tớ sẽ đấu với cậu bằng mấy con\n"
+	.string "POKéMON tớ mới bắt đầu nuôi.$"
 
 Route3_Text_RobinRematchIntro::
 	.string "Á!\n"
-	.string "Cậu xô tôi à?$"
+	.string "Cậu xô tớ à?$"
 
 Route4_Text_CrissyRematchIntro::
-	.string "Tôi luôn bắt POKéMON nấm\n"
+	.string "Tớ luôn bắt POKéMON dạng nấm\n"
 	.string "ở MONT SÉLÉNITE.$"
 
 Route6_Text_RickyRematchIntro::
-	.string "Ồ! Cậu là đứa tò mò đã\n"
-	.string "nghe lén bọn tôi đấy!$"
+	.string "Ồ! Cậu là đứa tọc mạch\n"
+	.string "đã nghe lén bọn này đây mà!$"
 
 Route6_Text_NancyRematchIntro::
-	.string "Xin lỗi! Tôi đã bảo đây là\n"
-	.string "chuyện riêng tư mà?\p"
+	.string "Xin lỗi nhé! Mình đã bảo đây là\n"
+	.string "chuyện riêng tư rồi mà!\p"
 	.string "Cậu không nên nghe lén,\n"
 	.string "đồ vô duyên!$"
 
 Route6_Text_KeigoRematchIntro::
-	.string "Tôi đang tìm POKéMON nào hay ho\n"
+	.string "Mình đang tìm POKéMON nào hay ho\n"
 	.string "mà không phải hệ SÂU, nhưng…$"
 
 Route6_Text_JeffRematchIntro::
 	.string "Hả?\n"
-	.string "Cậu muốn đấu với tôi nữa à?$"
+	.string "Cậu muốn đấu với mình nữa à?$"
 
 Route6_Text_IsabelleRematchIntro::
-	.string "Tôi á?\n"
+	.string "Mình á?\n"
 	.string "Thôi được. Chơi một lần thôi đấy.$"
 
 Route6_Text_ElijahRematchIntro::
@@ -90,8 +90,8 @@ Route8_Text_GlennRematchIntro::
 	.string "Cậu có làm theo lời tôi khuyên không?$"
 
 Route8_Text_PaigeRematchIntro::
-	.string "Tôi gom được nhiều NIDORAN.\n"
-	.string "Tôi không muốn chúng tiến hóa, nhưng…$"
+	.string "Tớ sưu tầm được nhiều NIDORAN.\n"
+	.string "Tớ không muốn chúng tiến hóa, nhưng…$"
 
 Route8_Text_LeslieRematchIntro::
 	.string "Đi học vui, nhưng tôi vẫn\n"
@@ -102,11 +102,11 @@ Route8_Text_AndreaRematchIntro::
 	.string "meo, meo, meo!$"
 
 Route8_Text_MeganRematchIntro::
-	.string "Đứng đây thế này trông hơi ngố,\n"
-	.string "nhưng tôi vẫn đấu được nhé.$"
+	.string "Bọn mình đứng đây thế này trông hơi ngố,\n"
+	.string "nhưng mình vẫn đấu được nhé.$"
 
 Route8_Text_RichRematchIntro::
-	.string "Tôi là gã ham mê game!\n"
+	.string "Tôi là dân chơi game lang bạt!\n"
 	.string "Đang thắng một lèo đây!$"
 
 Route8_Text_JuliaRematchIntro::
@@ -115,15 +115,16 @@ Route8_Text_JuliaRematchIntro::
 	.string "Cậu biết rồi nhỉ?$"
 
 Route8_Text_RicardoRematchIntro::
-	.string "Xe đạp tôi vẫn dở chứng.$"
+	.string "Xe tao vẫn còn giở chứng,\n"
+	.string "chán ghê.$"
 
 Route8_Text_JarenRematchIntro::
 	.string "Được rồi, nhóc!\n"
-	.string "Lần này đừng mong tôi nương tay!$"
+	.string "Lần này đừng mong tao nương tay!$"
 
 Route8_Text_EliRematchIntro::
 	.string "ELI: Sức mạnh song sinh của\n"
-	.string "bọn tôi còn lợi hại hơn!$"
+	.string "bọn mình lợi hại hơn rồi đó!$"
 
 Route8_Text_AnneRematchIntro::
 	.string "ANNE: Sức mạnh song sinh\n"
@@ -153,10 +154,10 @@ Route9_Text_JeremyRematchIntro::
 
 Route9_Text_BriceRematchIntro::
 	.string "Hahaha!\n"
-	.string "Vẫn cứng cỏi như mọi khi!$"
+	.string "Nhóc vẫn cứng cựa như mọi khi!$"
 
 Route9_Text_BrentRematchIntro::
-	.string "Tôi dậy sớm mỗi ngày luyện\n"
+	.string "Ngày nào tớ cũng dậy sớm luyện\n"
 	.string "POKéMON từ lúc còn là kén!$"
 
 Route9_Text_AlanRematchIntro::
@@ -164,16 +165,16 @@ Route9_Text_AlanRematchIntro::
 	.string "Lần này tôi sẽ thắng!$"
 
 Route9_Text_ConnerRematchIntro::
-	.string "Thắng đi, các POKéMON SÂU\n"
-	.string "siêu cấp của tôi!$"
+	.string "Thắng đi nào, POKéMON hệ SÂU\n"
+	.string "siêu đẳng của tớ!$"
 
 Route10_Text_MarkRematchIntro::
 	.string "Ồ, cậu lại tới à?\n"
-	.string "Cậu cũng là POKéMANIAC à?\l"
+	.string "Cậu cũng là dân MÊ POKéMON à?\l"
 	.string "Xem bộ sưu tập của tôi nhé?$"
 
 Route10_Text_ClarkRematchIntro::
-	.string "Ha-hatxi-i-ha!\n"
+	.string "Ha-hahah-ah-ha!\n"
 	.string "Tôi hắt hơi mãi không dứt!$"
 
 Route10_Text_HermanRematchIntro::
@@ -186,8 +187,8 @@ Route10_Text_HeidiRematchIntro::
 
 Route10_Text_TrentRematchIntro::
 	.string "A!\n"
-	.string "Không khí núi thật tuyệt!\l"
-	.string "Hay quá, tôi không nỡ đi!$"
+	.string "Không khí núi ngon lành thật!\l"
+	.string "Ngon quá, tôi không nỡ đi!$"
 
 Route10_Text_CarolRematchIntro::
 	.string "Đầu tôi bắt đầu choáng.\n"
@@ -198,12 +199,12 @@ Route11_Text_HugoRematchIntro::
 	.string "Giờ đấu lại nào!$"
 
 Route11_Text_JasperRematchIntro::
-	.string "Thi đấu là cảm giác phấn\n"
-	.string "khích nhất. Tôi vẫn chưa đã!$"
+	.string "Không gì phấn khích bằng thi đấu!\n"
+	.string "Tôi vẫn chưa thấy đã đâu!$"
 
 Route11_Text_EddieRematchIntro::
 	.string "Cậu biết rồi nhỉ?\n"
-	.string "Đi nào, mà đừng gian lận!$"
+	.string "Đấu thôi, đừng gian lận đấy!$"
 
 Route11_Text_BraxtonRematchIntro::
 	.string "Chào cậu!\p"
@@ -211,8 +212,8 @@ Route11_Text_BraxtonRematchIntro::
 	.string "Tôi vẫn đang đi dây cáp!$"
 
 Route11_Text_DillonRematchIntro::
-	.string "Tôi làm huấn luyện viên chưa\n"
-	.string "lâu, nhưng chắc là thắng được.$"
+	.string "Tớ thành huấn luyện viên được ít lâu rồi.\n"
+	.string "Tớ nghĩ tớ thắng được.$"
 
 Route11_Text_DirkRematchIntro::
 	.string "Phahaha!\n"
@@ -226,14 +227,14 @@ Route11_Text_DarianRematchIntro::
 	.string "như vậy thôi…$"
 
 Route11_Text_YasuRematchIntro::
-	.string "Tôi giỏi nhất lớp.\n"
-	.string "Tôi luyện tập sáng tối đó!$"
+	.string "Tớ giỏi nhất lớp đấy.\n"
+	.string "Sáng tối nào tớ cũng luyện tập!$"
 
 Route11_Text_BernieRematchIntro::
 	.string "Coi chừng dây điện trần!$"
 
 Route11_Text_DaveRematchIntro::
-	.string "Tôi nuôi POKéMON rất kỹ.\n"
+	.string "Tớ nuôi POKéMON rất kỹ.\n"
 	.string "Giờ chắc chúng sẵn sàng rồi.\l"
 	.string "Lần này chắc chúng sẽ thắng.$"
 
@@ -271,8 +272,8 @@ Route12_Text_AndrewRematchIntro::
 	.string "hẵng biết!$"
 
 Route12_Text_JesRematchIntro::
-	.string "JES: Hôm nay tôi sẽ thắng rồi\n"
-	.string "cầu hôn GIA của tôi.$"
+	.string "JES: Hôm nay tớ sẽ thắng rồi\n"
+	.string "cầu hôn GIA của tớ.$"
 
 Route12_Text_GiaRematchIntro::
 	.string "GIA: Này, JES…\n"
@@ -280,8 +281,8 @@ Route12_Text_GiaRematchIntro::
 	.string "Hôm nay mà thắng, em sẽ lấy anh!$"
 
 Route13_Text_SebastianRematchIntro::
-	.string "POKéMON chim của tôi\n"
-	.string "vẫn nhớ cậu đấy!$"
+	.string "Lũ POKéMON chim của tôi\n"
+	.string "vẫn nhớ mặt cậu đấy!$"
 
 Route13_Text_SusieRematchIntro::
 	.string "Tôi muốn thành huấn luyện viên\n"
@@ -292,8 +293,8 @@ Route13_Text_ValerieRematchIntro::
 	.string "Cậu lại có thêm HUY HIỆU xịn kìa!$"
 
 Route13_Text_GwenRematchIntro::
-	.string "POKéMON đáng yêu của tôi\n"
-	.string "muốn làm quen lại với cậu.$"
+	.string "Lũ POKéMON đáng yêu của tôi lớn rồi.\n"
+	.string "Chúng muốn làm quen lại với cậu.$"
 
 Route13_Text_AlmaRematchIntro::
 	.string "Tôi dốc hết tiền dành dụm\n"
@@ -301,7 +302,7 @@ Route13_Text_AlmaRematchIntro::
 
 Route13_Text_PerryRematchIntro::
 	.string "Lần này tôi sẽ không thua.\n"
-	.string "Gió đang thổi về phía tôi!$"
+	.string "Gió đang thuận chiều tôi mà!$"
 
 Route13_Text_LolaRematchIntro::
 	.string "Ồ, cậu quay lại à?\p"
@@ -313,7 +314,7 @@ Route13_Text_SheilaRematchIntro::
 	.string "đã đấu với tôi sao?$"
 
 Route13_Text_JaredRematchIntro::
-	.string "Cậu nhìn cái gì thế?$"
+	.string "Nhìn chằm chằm cái gì thế hả?$"
 
 Route13_Text_RobertRematchIntro::
 	.string "Tôi luôn chọn POKéMON chim.\n"
@@ -324,8 +325,8 @@ Route14_Text_CarterRematchIntro::
 	.string "cho POKéMON của mình.$"
 
 Route14_Text_MitchRematchIntro::
-	.string "POKéMON chim của tôi lần\n"
-	.string "này chắc sẵn sàng để đấu.$"
+	.string "Lần này POKéMON chim của tôi\n"
+	.string "chắc sẵn sàng chiến đấu rồi.$"
 
 Route14_Text_BeckRematchIntro::
 	.string "Cậu dùng TM cho POKéMON chưa?\n"
@@ -342,22 +343,22 @@ Route14_Text_DonaldRematchIntro::
 	.string "có cánh… Cậu nghe rồi chứ?$"
 
 Route14_Text_BennyRematchIntro::
-	.string "Tôi không hứng thú lắm,\n"
-	.string "nhưng thôi. Đi nào!$"
+	.string "Tôi chẳng hứng thú chút nào,\n"
+	.string "nhưng thôi được. Đấu nào!$"
 
 Route14_Text_LukasRematchIntro::
 	.string "Này!\n"
-	.string "Tôi nhớ cậu!\p"
+	.string "Tôi nhớ ra cậu rồi!\p"
 	.string "Nào, nào.\n"
-	.string "Đi thôi, đi thôi, đi thôi!$"
+	.string "Đấu thôi, đấu thôi, đấu thôi!$"
 
 Route14_Text_IsaacRematchIntro::
 	.string "Cậu lại tới đây hả?\n"
-	.string "Im đi và đấu thôi.$"
+	.string "Im mồm mà đấu đi.$"
 
 Route14_Text_GeraldRematchIntro::
-	.string "Bọn tôi đạp xe ở đây vì\n"
-	.string "không gian rộng thoáng.$"
+	.string "Bọn tôi hay phóng xe ở đây vì\n"
+	.string "chỗ này rộng thênh thang.$"
 
 Route14_Text_MalikRematchIntro::
 	.string "Đấu POKéMON hả?\n"
@@ -369,16 +370,16 @@ Route14_Text_KiriRematchIntro::
 
 Route14_Text_JanRematchIntro::
 	.string "JAN: KIRI, bắt đầu nào!\n"
-	.string "Lần này thắng cho chắc!$"
+	.string "Lần này nhất định phải thắng!$"
 
 Route15_Text_KindraRematchIntro::
-	.string "Tôi sẽ tiếp tục đấu với\n"
-	.string "POKéMON tôi trao đổi được.$"
+	.string "Tớ sẽ tiếp tục chiến đấu bằng\n"
+	.string "mấy POKéMON nhận qua trao đổi.$"
 
 Route15_Text_BeckyRematchIntro::
-	.string "Cậu trông hiền, nên chắc\n"
-	.string "tôi đánh bại được.\p"
-	.string "Tôi sẽ thử thêm lần nữa!$"
+	.string "Cậu trông hiền, nên tớ nghĩ\n"
+	.string "mình thắng được.\p"
+	.string "Tớ sẽ thử thêm lần nữa!$"
 
 Route15_Text_EdwinRematchIntro::
 	.string "Khi tôi huýt sáo, POKéMON\n"
@@ -387,7 +388,8 @@ Route15_Text_EdwinRematchIntro::
 
 Route15_Text_ChesterRematchIntro::
 	.string "Hửm? Chim của tôi run rẩy!\n"
-	.string "Khoan, cậu là huấn luyện viên…$"
+	.string "Khoan, cậu chẳng phải là\l"
+	.string "huấn luyện viên hôm nọ sao…$"
 
 Route15_Text_GraceRematchIntro::
 	.string "Ồ, cậu dễ thương quá!\n"
@@ -401,52 +403,52 @@ Route15_Text_OliviaRematchIntro::
 
 Route15_Text_ErnestRematchIntro::
 	.string "Này, nhóc! Lại đây!\n"
-	.string "Tôi vừa lột mớ này của kẻ thua!$"
+	.string "Tao cuỗm lũ này từ thằng thua cuộc!$"
 
 Route15_Text_AlexRematchIntro::
-	.string "Thua tôi thì nộp hết tiền\n"
+	.string "Thua tao thì nộp hết tiền\n"
 	.string "ra đấy, nhóc!$"
 
 Route15_Text_CeliaRematchIntro::
-	.string "Có gì ngầu và đang hot?\n"
-	.string "Trao đổi POKéMON, chứ gì.$"
+	.string "Trò gì đang hot nhất nào?\n"
+	.string "Trao đổi POKéMON chứ còn gì nữa!$"
 
 Route15_Text_YazminRematchIntro::
 	.string "Muốn chơi với POKéMON của\n"
-	.string "tôi lần nữa không?$"
+	.string "tớ lần nữa không?$"
 
 Route15_Text_MyaRematchIntro::
 	.string "MYA: Chào, mình cứ gặp\n"
 	.string "nhau hoài nhỉ?\p"
-	.string "Giúp tôi luyện em trai\n"
+	.string "Giúp tớ luyện thằng em\n"
 	.string "lần nữa nhé?$"
 
 Route15_Text_RonRematchIntro::
-	.string "RON: Chị tôi ngày càng\n"
-	.string "mạnh hơn rồi…$"
+	.string "RON: Chị tớ còn mạnh hơn\n"
+	.string "trước nữa rồi…$"
 
 Route16_Text_LaoRematchIntro::
-	.string "Cậu muốn gì?$"
+	.string "Mày muốn gì hả?$"
 
 Route16_Text_KojiRematchIntro::
-	.string "Xe đạp đẹp đấy!\n"
+	.string "XE ĐẠP đẹp đấy!\n"
 	.string "Giao ra mau!$"
 
 Route16_Text_LukeRematchIntro::
-	.string "Ra chơi nào, chú chuột nhỏ.\n"
-	.string "Tôi sẽ đối tốt với cậu!$"
+	.string "Ra đây chơi nào, chuột nhắt!\n"
+	.string "Tao sẽ đối xử tử tế với mày!$"
 
 Route16_Text_HideoRematchIntro::
 	.string "Này, khoan đã!\n"
-	.string "Đừng gọi tôi rồi bỏ chạy!$"
+	.string "Đừng gọi tao rồi bỏ chạy chứ!$"
 
 Route16_Text_CamronRematchIntro::
-	.string "Tôi đang đói và cáu kỉnh!\n"
-	.string "Tôi cần bao cát để đấm!$"
+	.string "Tao đang đói và cáu lắm đây!\n"
+	.string "Tao rất cần một bao cát để đấm!$"
 
 Route16_Text_RubenRematchIntro::
-	.string "Chào cậu!\n"
-	.string "Mình sẽ vui vẻ lắm đây!$"
+	.string "Ê, chào nhé!\n"
+	.string "Tụi mình sẽ vui ra trò đây!$"
 
 Route16_Text_JedRematchIntro::
 	.string "JED: Cậu tới xem tình yêu\n"
@@ -454,46 +456,46 @@ Route16_Text_JedRematchIntro::
 
 Route16_Text_LeaRematchIntro::
 	.string "LEA: Đôi khi tình yêu nồng cháy\n"
-	.string "của bọn tôi làm tôi sợ.$"
+	.string "của tụi mình làm em thấy sợ.$"
 
 Route17_Text_RaulRematchIntro::
-	.string "Tôi bảo rồi, đấu với mấy\n"
-	.string "nhóc chẳng giàu nhanh đâu.$"
+	.string "Tao bảo rồi, đấu với tụi nhóc\n"
+	.string "thì làm sao giàu nhanh được.$"
 
 Route17_Text_IsaiahRematchIntro::
-	.string "Tôi tự hào về thân hình\n"
-	.string "này lắm, nhóc à. Lên nào!$"
+	.string "Tao tự hào về thân hình này\n"
+	.string "lắm, nhóc. Lại đây!$"
 
 Route17_Text_VirgilRematchIntro::
-	.string "Cậu đi dạo à?$"
+	.string "Mày đi dạo đấy à?$"
 
 Route17_Text_BillyRematchIntro::
-	.string "Bọn tôi là BIKER!\n"
-	.string "Bọn tôi làm chủ con đường!$"
+	.string "Tụi tao là QUÁI XẾ!\n"
+	.string "Tụi tao làm chủ đường này!$"
 
 Route17_Text_NikolasRematchIntro::
 	.string "Hôm nay VOLTORBE sẽ giật\n"
-	.string "điện cậu cho coi!$"
+	.string "điện mày ra trò cho coi!$"
 
 Route17_Text_ZeekRematchIntro::
-	.string "Tôi tăng cấp POKéMON, mà nó\n"
+	.string "POKéMON của tao lên cấp rồi mà\n"
 	.string "nhất quyết không tiến hóa.\l"
-	.string "Tại sao thế nhỉ?$"
+	.string "Sao vậy ta?$"
 
 Route17_Text_JamalRematchIntro::
-	.string "Gaah! Tôi cần tập luyện\n"
-	.string "và giảm mỡ nghiêm túc!$"
+	.string "Gaah! Tao phải tập thể dục\n"
+	.string "và giảm mỡ nghiêm túc thôi!$"
 
 Route17_Text_CoreyRematchIntro::
 	.string "Hãy nổi loạn đi!$"
 
 Route17_Text_JaxonRematchIntro::
-	.string "Ừ, xe đạp đẹp đấy!\n"
+	.string "Ừ, XE ĐẠP đẹp đấy!\n"
 	.string "Chạy có êm không?$"
 
 Route17_Text_WilliamRematchIntro::
 	.string "Biến đi, nhóc!\n"
-	.string "Tôi mệt rã rời rồi!$"
+	.string "Tao mệt rã rời rồi!$"
 
 Route18_Text_WiltonRematchIntro::
 	.string "Tôi đã lùng mọi bãi cỏ để\n"
@@ -520,7 +522,7 @@ Route19_Text_ReeceRematchIntro::
 
 Route19_Text_MatthewRematchIntro::
 	.string "Tôi mê bơi lội!\n"
-	.string "Còn cậu chắc mê lướt sóng nhỉ.$"
+	.string "Còn bạn chắc mê lướt sóng nhỉ.$"
 
 Route19_Text_DouglasRematchIntro::
 	.string "Bên kia chân trời là gì?\n"
@@ -536,7 +538,7 @@ Route19_Text_TonyRematchIntro::
 	.string "…Như vụ thua cậu lần trước!$"
 
 Route19_Text_AnyaRematchIntro::
-	.string "Cậu lúc nào cũng được cưỡi\n"
+	.string "Bạn lúc nào cũng được cưỡi\n"
 	.string "POKéMON…\p"
 	.string "Trông thư thái thật.\n"
 	.string "Tôi thắng thì cho tôi nhé?$"
@@ -555,15 +557,15 @@ Route19_Text_ConnieRematchIntro::
 	.string "Mình phải đấu lại thật à?$"
 
 Route19_Text_LiaRematchIntro::
-	.string "LIA: Cậu biết em trai tôi mới\n"
-	.string "làm huấn luyện viên rồi chứ?\p"
+	.string "LIA: Bạn biết em trai tôi mới\n"
+	.string "làm HUẤN LUYỆN VIÊN rồi chứ?\p"
 	.string "Tôi muốn nó giỏi hơn, nên\n"
-	.string "cần cậu giúp lần nữa.$"
+	.string "cần bạn giúp lần nữa.$"
 
 Route19_Text_LucRematchIntro::
-	.string "LUC: Chị tôi dạy tôi mọi\n"
-	.string "thứ về POKéMON.\p"
-	.string "Tôi giỏi lên chưa nhỉ?$"
+	.string "LUC: Chị tớ dạy tớ mọi thứ\n"
+	.string "về POKéMON.\p"
+	.string "Tớ giỏi lên chưa nhỉ?$"
 
 Route20_Text_BarryRematchIntro::
 	.string "Nước ở đây nông.\n"
@@ -593,8 +595,8 @@ Route20_Text_RogerRematchIntro::
 	.string "Tôi cưỡi POKéMON chim tới.$"
 
 Route20_Text_NoraRematchIntro::
-	.string "Bạn trai tặng tôi ngọc trai.\n"
-	.string "Và chúng còn lớn hơn nữa!$"
+	.string "Bạn trai tặng tôi ngọc trai to.\n"
+	.string "Giờ chúng còn to hơn nữa rồi!$"
 
 Route20_Text_MissyRematchIntro::
 	.string "Tôi bơi từ CRAMOIS’ÎLE tới.\n"
@@ -602,8 +604,8 @@ Route20_Text_MissyRematchIntro::
 
 Route20_Text_MelissaRematchIntro::
 	.string "CRAMOIS’ÎLE ở phía tây có\n"
-	.string "PHÒNG THÍ NGHIỆM POKéMON.\p"
-	.string "Ba tôi làm việc ở đó.$"
+	.string "VIỆN NGHIÊN CỨU POKéMON.\p"
+	.string "Bố tôi làm việc ở đó.$"
 
 Route21_North_Text_RonaldRematchIntro::
 	.string "Cậu muốn biết cá có cắn\n"
@@ -626,8 +628,8 @@ Route21_South_Text_JackRematchIntro::
 	.string "Và tôi luyện chúng ngay đó.$"
 
 Route21_South_Text_JeromeRematchIntro::
-	.string "Ngay lúc này, tôi đang dự\n"
-	.string "một giải ba môn phối hợp!$"
+	.string "Ngay lúc này, tôi lại đang thi\n"
+	.string "một giải ba môn phối hợp nữa!$"
 
 Route21_South_Text_RolandRematchIntro::
 	.string "A!\n"
@@ -646,14 +648,15 @@ Route21_North_Text_LilRematchIntro::
 	.string "IAN, em tự đấu được không?$"
 
 Route21_North_Text_IanRematchIntro::
-	.string "IAN: Chị tôi vẫn lười nhác.\n"
-	.string "Giúp tôi rèn chị ấy nhé!$"
+	.string "IAN: Chị tớ vẫn lười nhác.\n"
+	.string "Giúp tớ rèn chị ấy nhé!$"
 
 Route25_Text_JoeyRematchIntro::
-	.string "Còn ở đây, tôi không thua!$"
+	.string "Chừng nào còn ở đây,\n"
+	.string "tớ sẽ không thua đâu!$"
 
 Route25_Text_DanRematchIntro::
-	.string "Ba dẫn tôi dự tiệc xịn trên\n"
+	.string "Bố dẫn tớ đi dự tiệc xịn trên tàu\n"
 	.string "OCÉANE ở CARMIN SUR MER.$"
 
 Route25_Text_FlintRematchIntro::
@@ -668,53 +671,53 @@ Route25_Text_KelseyRematchIntro::
 	.string "Hôm nay tôi đang sung sức!$"
 
 Route25_Text_ChadRematchIntro::
-	.string "Tôi có linh cảm…\n"
-	.string "Phải đấu lại với cậu thôi!$"
+	.string "Tớ có linh cảm…\n"
+	.string "Tớ biết là phải đấu lại với cậu mà!$"
 
 Route25_Text_HaleyRematchIntro::
-	.string "Bạn tôi có nhiều POKéMON\n"
-	.string "đáng yêu. Tôi ghen tị quá!$"
+	.string "Bạn tớ có nhiều POKéMON\n"
+	.string "dễ thương, tớ ghen tị quá!$"
 
 Route25_Text_FranklinRematchIntro::
-	.string "Tôi vừa luyện ở MONT\n"
-	.string "SÉLÉNITE, mà vẫn sung lắm!$"
+	.string "Tôi vừa luyện ở MONT SÉLÉNITE,\n"
+	.string "mà vẫn còn sung sức lắm!$"
 
 Route25_Text_NobRematchIntro::
-	.string "Trên mũi đất có một POKéMANIAC.\p"
-	.string "Cậu xem bộ sưu tập của ổng chưa?$"
+	.string "Có một tay MÊ POKéMON sống ở mũi đất.\n"
+	.string "Cậu xem bộ sưu tập của anh ta chưa?$"
 
 Route25_Text_WayneRematchIntro::
 	.string "Cậu lại đi gặp LÉO à?\n"
 	.string "Trước hết, mình đấu đã!$"
 
 Route24_Text_ShaneRematchIntro::
-	.string "Tôi thấy chiến tích của cậu\n"
-	.string "từ trong bụi cỏ rồi!$"
+	.string "Tớ thấy hết chiến công của\n"
+	.string "cậu từ trong bụi cỏ đấy!$"
 
 Route24_Text_EthanRematchIntro::
 	.string "Được rồi!\n"
-	.string "Tôi sẽ giẫm bẹp cậu!$"
+	.string "Tớ sẽ đè bẹp cậu!$"
 
 Route24_Text_ReliRematchIntro::
 	.string "Trông cậu lúc nào cũng bận…\n"
 	.string "Cậu không thấy mệt à?$"
 
 Route24_Text_TimmyRematchIntro::
-	.string "Cậu hẳn thích tới CẦU\n"
-	.string "NUGGET lắm nhỉ.$"
+	.string "Chắc cậu thích tới\n"
+	.string "PONT PÉPITE lắm nhỉ.$"
 
 Route24_Text_AliRematchIntro::
 	.string "Lần mình đấu nhau…\p"
 	.string "Dù đứng thứ hai trong hàng,\n"
-	.string "nhưng tôi giỏi nhất, phải không?$"
+	.string "nhưng tớ giỏi nhất, phải không?$"
 
 Route24_Text_CaleRematchIntro::
-	.string "Người ta gọi đây là CẦU\n"
-	.string "NUGGET!\p"
-	.string "Cậu đã hạ bọn tôi rồi, nên\n"
+	.string "Người ta gọi đây là\n"
+	.string "PONT PÉPITE!\p"
+	.string "Cậu đã hạ bọn tớ rồi, nên\n"
 	.string "không được thử thách nữa…\p"
 	.string "…Nhưng cậu cứ thoải mái\n"
-	.string "đấu với bọn tôi lần nữa.$"
+	.string "đấu với bọn tớ lần nữa.$"
 
 OneIsland_TreasureBeach_Text_AmaraRematchIntro::
 	.string "Ngả lưng, đu đưa theo sóng…\n"
@@ -722,7 +725,7 @@ OneIsland_TreasureBeach_Text_AmaraRematchIntro::
 
 OneIsland_KindleRoad_Text_MariaRematchIntro::
 	.string "Thời tiết đẹp tuyệt!\n"
-	.string "Tôi sẽ cố không làm hỏng nó.$"
+	.string "Tôi sẽ cố không làm mất vui.$"
 
 OneIsland_KindleRoad_Text_AbigailRematchIntro::
 	.string "Vết cháy nắng của tôi\n"
@@ -738,10 +741,10 @@ OneIsland_KindleRoad_Text_GarrettRematchIntro::
 
 OneIsland_KindleRoad_Text_TommyRematchIntro::
 	.string "Khoan! Khoan đã!\n"
-	.string "Tôi chắc dính con to rồi!$"
+	.string "Chắc chắn là dính con to rồi!$"
 
 OneIsland_KindleRoad_Text_SharonRematchIntro::
-	.string "Cậu sẽ giúp tôi luyện tập\n"
+	.string "Bạn sẽ giúp tôi luyện tập\n"
 	.string "lần nữa chứ?$"
 
 OneIsland_KindleRoad_Text_TanyaRematchIntro::
@@ -749,17 +752,17 @@ OneIsland_KindleRoad_Text_TanyaRematchIntro::
 	.string "luyện tập nào cả!$"
 
 OneIsland_KindleRoad_Text_SheaRematchIntro::
-	.string "Mỗi sáng, trước bữa ăn,\n"
-	.string "tôi bơi quanh đảo này…\l"
-	.string "Ba vòng!$"
+	.string "Sáng nào trước khi ăn sáng,\n"
+	.string "tôi cũng bơi quanh đảo này…\l"
+	.string "Tận ba vòng!$"
 
 OneIsland_KindleRoad_Text_HughRematchIntro::
-	.string "Ăn mặc cho hợp để đấu!\n"
-	.string "Bỏ bộ đồ phù phiếm đó đi!$"
+	.string "Ăn mặc tử tế mà đấu chứ!\n"
+	.string "Đã bảo bỏ bộ đồ phù phiếm đó đi mà!$"
 
 OneIsland_KindleRoad_Text_BryceRematchIntro::
-	.string "Cậu biết đấy, mọi thứ đều\n"
-	.string "ngon khi giữa thiên nhiên.$"
+	.string "Bạn biết đấy, giữa thiên nhiên\n"
+	.string "thì ăn gì cũng ngon tuyệt.$"
 
 OneIsland_KindleRoad_Text_ClaireRematchIntro::
 	.string "Tôi lại ăn quá nhiều, nên\n"
@@ -773,7 +776,8 @@ OneIsland_KindleRoad_Text_KiaRematchIntro::
 OneIsland_KindleRoad_Text_MikRematchIntro::
 	.string "MIK: Cùng với KIA, bọn tôi\n"
 	.string "chẳng sợ gì cả!\p"
-	.string "Lần này sẽ chứng minh cho cậu thấy!$"
+	.string "Lần này bọn tôi sẽ chứng minh\n"
+	.string "cho bạn thấy!$"
 
 ThreeIsland_BondBridge_Text_NikkiRematchIntro::
 	.string "Mình lại đấu nữa à?$"
@@ -783,8 +787,8 @@ ThreeIsland_BondBridge_Text_VioletRematchIntro::
 	.string "đi về đâu?$"
 
 ThreeIsland_BondBridge_Text_AmiraRematchIntro::
-	.string "Tôi muốn sớm bơi mà không\n"
-	.string "cần phao nữa.$"
+	.string "Tớ muốn sớm bơi được mà\n"
+	.string "không cần phao nữa.$"
 
 ThreeIsland_BondBridge_Text_AlexisRematchIntro::
 	.string "Vui quá, vui quá!\n"
@@ -795,8 +799,8 @@ ThreeIsland_BondBridge_Text_TishaRematchIntro::
 	.string "Làm ơn tránh xa tôi ra!$"
 
 ThreeIsland_BondBridge_Text_JoyRematchIntro::
-	.string "JOY: Bọn tôi mạnh hơn rồi!\n"
-	.string "Rất nhiều, rất nhiều!$"
+	.string "JOY: Bọn mình mạnh hơn rồi!\n"
+	.string "Mạnh hơn nhiều, nhiều lắm!$"
 
 ThreeIsland_BondBridge_Text_MegRematchIntro::
 	.string "MEG: Hôm nay cậu thua chắc!$"
@@ -820,8 +824,8 @@ FiveIsland_ResortGorgeous_Text_RaynaRematchIntro::
 	.string "Vẫn chưa căn đúng góc…$"
 
 FiveIsland_ResortGorgeous_Text_JackiRematchIntro::
-	.string "Ồ, cậu cho tôi thêm cơ hội\n"
-	.string "đọ trí với cậu à?$"
+	.string "Ồ, bạn cho tôi thêm cơ hội\n"
+	.string "đọ trí với bạn à?$"
 
 FiveIsland_ResortGorgeous_Text_GillianRematchIntro::
 	.string "Họ sắp làm xong hồ bơi cho\n"
@@ -843,8 +847,8 @@ FiveIsland_MemorialPillar_Text_MiloRematchIntro::
 	.string "mỏ chim đấy!$"
 
 FiveIsland_MemorialPillar_Text_ChazRematchIntro::
-	.string "Tôi là con thứ hai của ANH EM\n"
-	.string "NHÀ CHIM.\p"
+	.string "Tôi là anh thứ hai trong\n"
+	.string "ANH EM NHÀ CHIM.\p"
 	.string "Tôi là người mê cánh chim.\n"
 	.string "Đấu lại nào!$"
 
@@ -859,26 +863,26 @@ SixIsland_OutcastIsland_Text_TylorRematchIntro::
 	.string "Đấu một trận đổi gió nào!$"
 
 SixIsland_OutcastIsland_Text_MymoRematchIntro::
-	.string "Hổn… Hổn…\p"
+	.string "Hộc… Hộc…\p"
 	.string "Tôi lại bơi một mạch từ\n"
 	.string "cảng ÎLE 6 tới đây.$"
 
 SixIsland_OutcastIsland_Text_NicoleRematchIntro::
-	.string "Cậu luôn xuất hiện trong\n"
-	.string "khi tôi đang bơi.$"
+	.string "Lần nào cậu cũng xuất hiện\n"
+	.string "đúng lúc tớ đang bơi.$"
 
 SixIsland_OutcastIsland_Text_AvaRematchIntro::
 	.string "AVA: Hôm nay mình lại đấu đôi\n"
 	.string "trên biển nhé!$"
 
 SixIsland_OutcastIsland_Text_GebRematchIntro::
-	.string "GEB: Chị tôi và tôi giờ\n"
-	.string "cứng cỏi hơn trước nhiều!$"
+	.string "GEB: Tớ với chị tớ giờ mạnh\n"
+	.string "hơn trước nhiều rồi!$"
 
 SixIsland_GreenPath_Text_JaclynRematchIntro::
 	.string "…Hả?\p"
-	.string "Tôi nghĩ tới nhà mình, mà\n"
-	.string "DỊCH CHUYỂN cứ đưa về đây!$"
+	.string "Mình nghĩ tới nhà, vậy mà\n"
+	.string "DỊCH CHUYỂN cứ đưa tới đây!$"
 
 SixIsland_WaterPath_Text_RoseRematchIntro::
 	.string "Ồ, chào cậu.\n"
@@ -889,8 +893,8 @@ SixIsland_WaterPath_Text_EdwardRematchIntro::
 	.string "luyện tập lén lút đây.$"
 
 SixIsland_WaterPath_Text_SamirRematchIntro::
-	.string "Gì, cậu chán nhìn mấy\n"
-	.string "dân bơi lội như tôi à?\p"
+	.string "Gì, cậu chán nhìn dân BƠI LỘI\n"
+	.string "như tôi rồi à?\p"
 	.string "Thôi mà, đừng ghét bỏ thế!\n"
 	.string "Đấu với tôi lần nữa đi.$"
 
@@ -932,7 +936,8 @@ SixIsland_RuinValley_Text_HectorRematchIntro::
 	.string "quanh đây.$"
 
 SevenIsland_TrainerTower_Text_DarioRematchIntro::
-	.string "Tôi đã cảm nhận được cậu tới.$"
+	.string "Ta đã cảm nhận được\n"
+	.string "cậu đang tới.$"
 
 SevenIsland_TrainerTower_Text_RodetteRematchIntro::
 	.string "Đâu đó trên đảo này, có\n"
@@ -940,12 +945,12 @@ SevenIsland_TrainerTower_Text_RodetteRematchIntro::
 
 SevenIsland_SevaultCanyon_Entrance_Text_MiahRematchIntro::
 	.string "Kyahaha!\p"
-	.string "Quay lại cũng chẳng đổi gì.\n"
-	.string "Tôi sẽ búng cậu đi dễ ợt!$"
+	.string "Quay lại thì cũng thế thôi.\n"
+	.string "Tớ sẽ hất cậu bay đi dễ ợt!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MasonRematchIntro::
 	.string "Chào! Cậu là thành viên\n"
-	.string "câu lạc bộ hâm mộ tôi nhỉ?$"
+	.string "câu lạc bộ fan của tớ nhỉ?$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_NicolasRematchIntro::
 	.string "Đảo này trải rộng quá…\n"
@@ -956,21 +961,21 @@ SevenIsland_SevaultCanyon_Entrance_Text_MadelineRematchIntro::
 	.string "ngược đãi POKéMON!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_EveRematchIntro::
-	.string "EVE: Tôi sẽ lại sát cánh cùng\n"
-	.string "JON để chiến đấu.$"
+	.string "EVE: Tớ sẽ lại bắt cặp với\n"
+	.string "JON để cùng chiến đấu.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_JonRematchIntro::
-	.string "JON: Có EVE bên cạnh, tôi thấy\n"
-	.string "bọn tôi sẽ chẳng bao giờ thua.$"
+	.string "JON: Có EVE bên cạnh, tớ thấy\n"
+	.string "bọn tớ sẽ chẳng bao giờ thua.$"
 
 SevenIsland_SevaultCanyon_Text_CyndyRematchIntro::
 	.string "Mình đấu lại nào.\n"
-	.string "Tôi đang ở đỉnh phong độ!$"
+	.string "Tớ đang ở đỉnh cao phong độ!$"
 
 SevenIsland_SevaultCanyon_Text_EvanRematchIntro::
-	.string "Dù cho cậu tình cờ có\n"
+	.string "Dù bạn tình cờ có những\n"
 	.string "POKéMON mạnh nhất đi nữa…\p"
-	.string "Cũng vô nghĩa nếu cậu không\n"
+	.string "Cũng vô nghĩa nếu bạn không\n"
 	.string "biết dùng chúng cho đúng!$"
 
 SevenIsland_SevaultCanyon_Text_JacksonRematchIntro::
@@ -978,12 +983,12 @@ SevenIsland_SevaultCanyon_Text_JacksonRematchIntro::
 	.string "đổi lại, thiên nhiên che chở tôi!$"
 
 SevenIsland_SevaultCanyon_Text_KatelynRematchIntro::
-	.string "Mỗi lần gặp, cậu đều mang\n"
-	.string "đôi giày bảnh bao đó.$"
+	.string "Lần nào gặp, bạn cũng mang\n"
+	.string "đôi giày sành điệu đó.$"
 
 SevenIsland_SevaultCanyon_Text_LeroyRematchIntro::
-	.string "Cậu hẳn đã cứng cỏi hơn.\n"
-	.string "Cho tôi đấu với cậu nhé!$"
+	.string "Hẳn là bạn đã mạnh hơn rồi.\n"
+	.string "Cho tôi đấu với bạn nhé!$"
 
 SevenIsland_SevaultCanyon_Text_MichelleRematchIntro::
 	.string "Tôi được học hành tốt nhất\n"
@@ -992,15 +997,15 @@ SevenIsland_SevaultCanyon_Text_MichelleRematchIntro::
 	.string "Tuyệt đối không!$"
 
 SevenIsland_SevaultCanyon_Text_LexRematchIntro::
-	.string "LEX: NYA yêu dấu của tôi ơi,\n"
-	.string "cùng nhau mình sẽ thắng!$"
+	.string "LEX: NYA yêu dấu, cùng nhau\n"
+	.string "ta chắc chắn sẽ thắng!$"
 
 SevenIsland_SevaultCanyon_Text_NyaRematchIntro::
-	.string "NYA: Tôi sẽ không kéo chân\n"
-	.string "sư phụ LEX! Mình sẽ thắng!$"
+	.string "NYA: Mình sẽ không làm liên lụy\n"
+	.string "thầy LEX! Bọn mình sẽ thắng!$"
 
 SevenIsland_TanobyRuins_Text_BrandonRematchIntro::
-	.string "Cậu có phát hiện gì về căn\n"
+	.string "Bạn có phát hiện gì về căn\n"
 	.string "phòng đá này chưa?$"
 
 SevenIsland_TanobyRuins_Text_BenjaminRematchIntro::
@@ -1012,5 +1017,5 @@ SevenIsland_TanobyRuins_Text_EdnaRematchIntro::
 	.string "về cách vẽ tranh.$"
 
 SevenIsland_TanobyRuins_Text_CliffordRematchIntro::
-	.string "Hôm nay, ngoài bài học, bọn\n"
-	.string "tôi lại tới xem căn phòng.$"
+	.string "Hôm nay, ngoài buổi học,\n"
+	.string "bọn ta lại đến xem căn phòng đá.$"

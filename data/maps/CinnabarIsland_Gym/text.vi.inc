@@ -10,14 +10,14 @@ CinnabarIsland_Gym_Text_BlaineIntro::
     .string "Liệu mà mang theo TRỊ BỎNG đi!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
 CinnabarIsland_Gym_Text_BlaineDefeat::
-    .string "Ta đã cháy rụi thành tro!\n"
-    .string "Chẳng còn cả tro tàn nữa!\p"
+    .string "Ta đã cháy rụi, chẳng còn gì!\n"
+    .string "Đến tro tàn cũng không sót lại!\p"
     .string "Cháu xứng đáng nhận\n"
     .string "HUY HIỆU VOLCAN.$"
 
 CinnabarIsland_Gym_Text_FireBlastIsUltimateFireMove::
-    .string "NỔ LỬA là chiêu lửa tối\n"
-    .string "thượng.\p"
+    .string "NỔ LỬA là chiêu lửa\n"
+    .string "tối thượng.\p"
     .string "Đừng phí nó vào POKéMON hệ NƯỚC.$"
 
 CinnabarIsland_Gym_Text_ExplainVolcanoBadge::
@@ -133,7 +133,7 @@ CinnabarIsland_Gym_Text_GymGuyAdvice::
     .string "cao thủ POKéMON hệ LỬA.\p"
     .string "Dội nước cho ông ta hạ hỏa đi!\p"
     .string "Cậu nên mang theo vài\n"
-    .string "TRỊ BỎNG nữa.$"
+    .string "lọ TRỊ BỎNG nữa.$"
 
 CinnabarIsland_Gym_Text_GymGuyPostVictory::
     .string "{PLAYER}!\n"
@@ -179,13 +179,13 @@ CinnabarIsland_Gym_Text_QuizQuestion4::
 
 CinnabarIsland_Gym_Text_QuizQuestion5::
     .string "POKéMON cùng loài, cùng cấp\n"
-    .string "thì không hề giống nhau?$"
+    .string "vẫn không giống hệt nhau?$"
 
 CinnabarIsland_Gym_Text_QuizQuestion6::
     .string "TM28 chứa chiêu ĐÀO MỘ?$"
 
 CinnabarIsland_Gym_Text_CorrectGoOnThrough::
-    .string "Cậu hoàn toàn chính xác!\p"
+    .string "Hoàn toàn chính xác!\p"
     .string "Đi tiếp đi!$"
 
 CinnabarIsland_Gym_Text_SorryBadCall::

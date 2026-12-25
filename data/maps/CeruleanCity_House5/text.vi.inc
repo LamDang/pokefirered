@@ -23,10 +23,10 @@ CeruleanCity_House1_Text_GoCrushBerriesAtDirectCorner::
     .string "bằng cỗ máy đó được chứ?\p"
     .string "Nhớ nhé, cỗ máy ở DIRECT CORNER\n"
     .string "của TRUNG TÂM POKéMON.\p"
-    .string "Tôi sẽ điều chế thuốc nếu\n"
-    .string "cháu đem cho ít BỘT QUẢ.\p"
+    .string "Tôi sẽ điều chế thuốc cho cháu\n"
+    .string "nếu cháu mang BỘT QUẢ tới.\p"
     .string "Đừng quên, nghiền QUẢ thành\n"
-    .string "BỘT QUẢ rồi đem cho tôi.$"
+    .string "BỘT QUẢ rồi mang tới cho tôi.$"
 
 CeruleanCity_House1_Text_WhyMustYouLieNoBerries::
     .string "Sao cháu lại nói dối tôi?\p"
@@ -39,8 +39,8 @@ CeruleanCity_House1_Text_TakeInterestInAllSortsOfThings::
     .string "đến đủ mọi thứ trên đời chứ.$"
 
 CeruleanCity_House1_Text_HaveYouBroughtBerryPowder::
-    .string "Khụ-khụ! Cháu đem cho tôi\n"
-    .string "ít BỘT QUẢ chưa?$"
+    .string "E hèm! Cháu đã mang BỘT QUẢ\n"
+    .string "đến cho tôi chưa?$"
 
 CeruleanCity_House5_Text_ExchangeWithWhat::
     .string "Cháu muốn đổi nó\n"
@@ -48,7 +48,7 @@ CeruleanCity_House5_Text_ExchangeWithWhat::
 
 CeruleanCity_House1_Text_YoullExchangeBerryPowderForItem::
     .string "Vậy cháu đổi BỘT QUẢ\n"
-    .string "lấy một {STR_VAR_1} nhé?$"
+    .string "lấy một liều {STR_VAR_1} nhé?$"
 
 CeruleanCity_House1_Text_DontHaveEnoughBerryPowder::
     .string "Hử? Cháu không có đủ\n"

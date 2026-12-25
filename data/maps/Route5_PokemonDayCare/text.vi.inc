@@ -26,8 +26,8 @@ Route5_PokemonDayCare_Text_MonNeedsToSpendMoreTime::
 	.string "với tôi thêm chút nữa.$"
 
 Route5_PokemonDayCare_Text_OweMeXForMonsReturn::
-	.string "Cháu nợ tôi ¥{STR_VAR_2} để nhận\n"
-	.string "lại con POKéMON này.$"
+	.string "Muốn nhận lại con POKéMON này\n"
+	.string "thì cháu trả tôi ¥{STR_VAR_2} nhé.$"
 
 Route5_PokemonDayCare_Text_ThankYouHeresMon::
 	.string "Cảm ơn cháu!\n"
@@ -35,7 +35,7 @@ Route5_PokemonDayCare_Text_ThankYouHeresMon::
 
 Route5_PokemonDayCare_Text_PlayerGotMonBack::
 	.string "{PLAYER} đã nhận lại {STR_VAR_1}\n"
-	.string "từ ông chủ NHÀ TRẺ.$"
+	.string "từ ÔNG GIỮ TRẺ POKéMON.$"
 
 Route5_PokemonDayCare_Text_OnlyHaveOneMonWithYou::
 	.string "Ơ? Cháu chỉ mang theo một\n"

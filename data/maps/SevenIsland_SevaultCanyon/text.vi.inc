@@ -1,5 +1,5 @@
 SevenIsland_SevaultCanyon_Text_CyndyIntro::
-    .string "Thể lực tớ đang đỉnh cao!$"
+    .string "Thể lực tớ đang ở đỉnh cao!$"
 
 SevenIsland_SevaultCanyon_Text_CyndyDefeat::
     .string "Hả?\n"
@@ -22,8 +22,8 @@ SevenIsland_SevaultCanyon_Text_EvanPostBattle::
     .string "Thỉnh thoảng lại gặp những\n"
     .string "huấn luyện viên có POKéMON\l"
     .string "cực mạnh mà chẳng biết dùng.\p"
-    .string "Trước khi rèn POKéMON, huấn\n"
-    .string "luyện viên phải tự trưởng thành.$"
+    .string "Trước khi rèn POKéMON, bản thân\n"
+    .string "họ phải trưởng thành đã.$"
 
 SevenIsland_SevaultCanyon_Text_JacksonIntro::
     .string "Tôi bảo vệ môi trường.\n"
@@ -48,7 +48,7 @@ SevenIsland_SevaultCanyon_Text_KatelynDefeat::
     .string "lại lợi hại ghê.$"
 
 SevenIsland_SevaultCanyon_Text_KatelynPostBattle::
-    .string "Mẹ bạn mua đôi GIÀY CHẠY BỘ\n"
+    .string "Mẹ bạn mua đôi GIÀY CHẠY\n"
     .string "sành điệu đó cho bạn à?\p"
     .string "Chắc mẹ cưng bạn lắm.$"
 
@@ -86,21 +86,21 @@ SevenIsland_SevaultCanyon_Text_LexIntro::
     .string "ta nhất định sẽ thắng!$"
 
 SevenIsland_SevaultCanyon_Text_LexDefeat::
-    .string "LEX: Hình như ta đã quá\n"
+    .string "LEX: Hình như tôi đã quá\n"
     .string "bất cẩn rồi…$"
 
 SevenIsland_SevaultCanyon_Text_LexPostBattle::
-    .string "LEX: Ta nghĩ đây là bài học\n"
+    .string "LEX: Tôi nghĩ đây là bài học\n"
     .string "tốt cho NYA.\p"
-    .string "Ta xin cảm ơn bạn.$"
+    .string "Tôi xin cảm ơn bạn.$"
 
 SevenIsland_SevaultCanyon_Text_LexNotEnoughMons::
     .string "LEX: Bạn có thể đấu với cả\n"
-    .string "hai chúng ta cùng lúc chứ?$"
+    .string "hai chúng tôi cùng lúc chứ?$"
 
 SevenIsland_SevaultCanyon_Text_NyaIntro::
     .string "NYA: Mình sẽ cố hết sức để\n"
-    .string "không làm liên lụy thầy LEX!$"
+    .string "không kéo chân thầy LEX!$"
 
 SevenIsland_SevaultCanyon_Text_NyaDefeat::
     .string "NYA: Ôi không…\n"

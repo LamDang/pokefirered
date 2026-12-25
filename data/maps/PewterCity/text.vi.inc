@@ -23,8 +23,8 @@ Text_DreamEaterTaught::
 PewterCity_Text_ClefairyCameFromMoon::
     .string "Người ta đồn MÉLOFÉE\n"
     .string "đến từ mặt trăng đấy.\p"
-    .string "Chúng xuất hiện sau khi ĐÁ\n"
-    .string "MẶT TRĂNG rơi xuống MONT SÉLÉNITE.$"
+    .string "Chúng xuất hiện sau khi\n"
+    .string "ĐÁ MẶT TRĂNG rơi xuống MONT SÉLÉNITE.$"
 
 PewterCity_Text_BrockOnlySeriousTrainerHere::
     .string "Ở đây ít HUẤN LUYỆN VIÊN\n"
@@ -78,8 +78,8 @@ PewterCity_Text_TrainerTipsEarningEXP::
 
 PewterCity_Text_CallPoliceIfInfoOnThieves::
     .string "THÔNG BÁO!\p"
-    .string "Có kẻ trộm đang lấy cắp hóa\n"
-    .string "thạch POKéMON ở MONT SÉLÉNITE.\p"
+    .string "Có kẻ trộm đang lấy cắp\n"
+    .string "hóa thạch POKéMON ở MONT SÉLÉNITE.\p"
     .string "Hãy báo CẢNH SÁT ARGENTA\n"
     .string "nếu bạn biết thông tin gì.$"
 
@@ -140,15 +140,15 @@ PewterCity_Text_ExplainRunningShoes::
 
 PewterCity_Text_MustBeGoingBackToLab::
     .string "Thôi, tôi phải quay về\n"
-    .string "PHÒNG THÍ NGHIỆM đây.\p"
+    .string "PHÒNG NGHIÊN CỨU đây.\p"
     .string "Tạm biệt!$"
 
 PewterCity_Text_RunningShoesLetterFromMom::
     .string "Có một lá thư đính kèm…\p"
     .string "Gửi {PLAYER},\p"
     .string "Đây là đôi GIÀY CHẠY tặng\n"
-    .string "đứa con yêu quý của mẹ.\p"
+    .string "nhà thách đấu yêu quý của mẹ.\p"
     .string "Nhớ nhé, mẹ luôn cổ vũ cho\n"
     .string "con! Đừng bao giờ bỏ cuộc!\p"
-    .string "Từ Mẹ$"
+    .string "Mẹ của con$"
 

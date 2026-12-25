@@ -18,7 +18,7 @@ FuchsiaCity_Gym_Text_KogaDefeat::
     .string "Hãy nhận lấy HUY HIỆU ÂME!$"
 
 FuchsiaCity_Gym_Text_KogaPostBattle::
-    .string "Khi trúng chiêu ĐỘC, POKéMON\n"
+    .string "Khi trúng chiêu KỊCH ĐỘC, POKéMON\n"
     .string "sẽ ngày càng khổ sở hơn.\p"
     .string "Nó chịu sát thương tăng dần\n"
     .string "khi trận đấu kéo dài!\p"
@@ -27,7 +27,7 @@ FuchsiaCity_Gym_Text_KogaPostBattle::
 FuchsiaCity_Gym_Text_KogaExplainSoulBadge::
     .string "Có HUY HIỆU ÂME rồi, chỉ số THỦ\n"
     .string "của POKéMON ngươi sẽ tăng.\p"
-    .string "Nó còn cho phép dùng SÓNG\n"
+    .string "Nó còn cho phép dùng LƯỚT SÓNG\n"
     .string "ngoài trận đấu.\p"
     .string "À!\n"
     .string "Nhận luôn cái này nữa!$"
@@ -38,7 +38,7 @@ FuchsiaCity_Gym_Text_ReceivedTM06FromKoga::
 
 FuchsiaCity_Gym_Text_KogaExplainTM06::
     .string "Ẩn bên trong TM06 đó\n"
-    .string "chính là chiêu ĐỘC!\p"
+    .string "chính là chiêu KỊCH ĐỘC!\p"
     .string "Đây là tuyệt kỹ bí truyền\n"
     .string "từ bốn trăm năm trước.$"
 
@@ -76,8 +76,8 @@ FuchsiaCity_Gym_Text_KirkPostBattle::
     .string "dạy của KOGA, sư phụ tôi.$"
 
 FuchsiaCity_Gym_Text_NateIntro::
-    .string "Xem cậu phá được các tuyệt\n"
-    .string "kỹ đặc biệt của tôi không!$"
+    .string "Để xem cậu có phá được\n"
+    .string "các tuyệt kỹ của tôi không!$"
 
 FuchsiaCity_Gym_Text_NateDefeat::
     .string "Cậu đã lừa được tôi!$"
@@ -98,8 +98,8 @@ FuchsiaCity_Gym_Text_PhilDefeat::
 FuchsiaCity_Gym_Text_PhilPostBattle::
     .string "Cậu làm tôi ấn tượng!\n"
     .string "Đây là một gợi ý!\p"
-    .string "Hãy nhìn thật kỹ khe hở\n"
-    .string "trên các bức tường vô hình!$"
+    .string "Hãy nhìn thật kỹ để tìm khe hở\n"
+    .string "giữa các bức tường vô hình!$"
 
 FuchsiaCity_Gym_Text_EdgarIntro::
     .string "Tôi cũng học đạo ninja với\n"

@@ -34,5 +34,5 @@ PalletTown_PlayersHouse_1F_Text_MovieOnTVGirlOnBrickRoad::
     .string "…Mình cũng nên đi thôi.$"
 
 PalletTown_PlayersHouse_1F_Text_OopsWrongSide::
-    .string "Ối, nhầm mặt rồi…$"
+    .string "Ối, đứng nhầm phía rồi…$"
 

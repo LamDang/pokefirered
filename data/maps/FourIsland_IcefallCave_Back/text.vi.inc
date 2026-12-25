@@ -1,14 +1,14 @@
 FourIsland_IcefallCave_Back_Text_LoreleiKeepHandsOffMons::
-    .string "OLGA: Bỏ tay bẩn của ngươi\n"
-    .string "khỏi POKéMON trong hang ra!\p"
-    .string "Nghe lời ta, không thì liệu\n"
-    .string "hồn với ta!$"
+    .string "OLGA: Đừng động bàn tay bẩn thỉu\n"
+    .string "vào POKéMON trong hang này!\p"
+    .string "Nghe lời ta, không thì\n"
+    .string "liệu hồn đấy!$"
 
 FourIsland_IcefallCave_Back_Text_ShutItLadyLeaveUsBe::
-    .string "Ôi, im đi, bà cô, kệ bọn này\n"
-    .string "đi.\p"
-    .string "Coi chừng cặp kính bốc hơi\n"
-    .string "mờ hết bây giờ!$"
+    .string "Thôi im đi, bà cô,\n"
+    .string "để bọn này yên.\p"
+    .string "Coi chừng nổi nóng quá\n"
+    .string "mờ hết cả kính bây giờ!$"
 
 FourIsland_IcefallCave_Back_Text_LoreleiPlayerHelpMeKickPoachersOut::
     .string "OLGA: {PLAYER}?!\n"
@@ -55,12 +55,12 @@ FourIsland_IcefallCave_Back_Text_LoreleiWellDeepFreezeYou::
 FourIsland_IcefallCave_Back_Text_OkayRocketWareHouseFiveIsland::
     .string "Oáaa! Được rồi!\n"
     .string "Tao khai!\p"
-    .string "Đám POKéMON ở trong NHÀ KHO\n"
+    .string "Đám POKéMON ở trong ENTREPÔT\n"
     .string "ROCKET tại ÎLE 5.\p"
     .string "Đó! Tao nói rồi!\n"
     .string "Bọn tao đi đây!\p"
     .string "…Nhưng tao cá mày đời nào\n"
-    .string "vào nổi NHÀ KHO ROCKET đâu!\p"
+    .string "vào nổi ENTREPÔT ROCKET đâu!\p"
     .string "Hê hê hê hê!$"
 
 FourIsland_IcefallCave_Back_Text_ThankYouThisIsAwful::

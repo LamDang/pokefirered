@@ -1,5 +1,5 @@
 SafariZone_North_Text_RestHouse::
-    .string "NHÀ NGHỈ$"
+    .string "TRẠM NGHỈ$"
 
 SafariZone_North_Text_SecretHouseStillAhead::
     .string "MẸO HUẤN LUYỆN VIÊN\p"

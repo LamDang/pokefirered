@@ -5,6 +5,6 @@ ThreeIsland_House4_Text_GhostsInBerryForest::
     .string "Vì ở đó có ma đấy.$"
 
 ThreeIsland_House4_Text_PapaKeepsLyingToMe::
-    .string "Bố cứ nói dối, chẳng cho\n"
-    .string "con ra ngoài chơi!$"
+    .string "Bố cứ nói dối tớ,\n"
+    .string "chẳng cho tớ ra ngoài chơi!$"
 

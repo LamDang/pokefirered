@@ -9,8 +9,8 @@ Text_FillOutQuestionnaire::
 Text_QuestionnaireThankYou::
 	.string "Cảm ơn bạn đã bỏ thời gian\n"
 	.string "điền vào bảng khảo sát.\p"
-	.string "Ý kiến của bạn sẽ được ghi\n"
-	.string "nhận để tham khảo về sau.$"
+	.string "Ý kiến của bạn sẽ được\n"
+	.string "ghi nhận để tham khảo về sau.$"
 
 Text_YouKnowThoseWords::
 	.string "Ồ, xin chào!\n"

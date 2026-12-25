@@ -13,15 +13,15 @@ Route4_PokemonCenter_1F_Text_TeamRocketAttacksCerulean::
 Route4_PokemonCenter_1F_Text_LaddieBuyMagikarpForJust500::
     .string "ÔNG: Chào cháu trai!\n"
     .string "Bác có món hời cho cháu nè!\p"
-    .string "Bác nhượng cháu POKéMON lạ\n"
-    .string "MAGICARPE - chỉ ¥500 thôi!\p"
+    .string "Bác nhượng cháu POKéMON bí mật\n"
+    .string "- MAGICARPE - chỉ ¥500 thôi!\p"
     .string "Vậy cháu mua nhé, chịu chứ?$"
 
 Route4_PokemonCenter_1F_Text_SweetieBuyMagikarpForJust500::
     .string "ÔNG: Chào cháu gái!\n"
     .string "Bác có món hời cho cháu nè!\p"
-    .string "Bác nhượng cháu POKéMON lạ\n"
-    .string "MAGICARPE - chỉ ¥500 thôi!\p"
+    .string "Bác nhượng cháu POKéMON bí mật\n"
+    .string "- MAGICARPE - chỉ ¥500 thôi!\p"
     .string "Vậy cháu mua nhé, chịu chứ?$"
 
 Route4_PokemonCenter_1F_Text_PaidOutrageouslyForMagikarp::
@@ -45,10 +45,10 @@ Route4_PokemonCenter_1F_Text_IDontGiveRefunds::
     .string "tiền đâu. Cháu tự chọn mà!$"
 
 Route4_PokemonCenter_1F_Text_ShouldStoreMonsUsingPC::
-    .string "Đôi khi cháu mang quá nhiều\n"
+    .string "Đôi khi cậu mang quá nhiều\n"
     .string "POKéMON nên không thêm nổi.\p"
-    .string "Khi đó, cháu cứ cất bớt\n"
-    .string "vào một PC nào đó.$"
+    .string "Khi đó, cậu cứ cất bớt\n"
+    .string "vào PC nào cũng được.$"
 
 Route4_PokemonCenter_1F_Text_ItsANewspaper::
     .string "Đây là một tờ báo.$"

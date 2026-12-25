@@ -16,7 +16,7 @@ Route12_NorthEntrance_2F_Text_ReceivedTM27FromLittleGirl::
     .string "từ cô bé.$"
 
 Route12_NorthEntrance_2F_Text_ExplainTM27::
-    .string "TM27 là chiêu thức TRỞ VỀ…\p"
+    .string "TM27 là chiêu thức BÁO ĐÁP…\p"
     .string "Nếu đối tốt với POKéMON, nó sẽ\n"
     .string "đáp lại tình cảm bằng cách\l"
     .string "chiến đấu hết mình.$"

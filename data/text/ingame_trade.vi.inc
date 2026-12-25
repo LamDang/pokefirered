@@ -19,24 +19,24 @@ Trade_Text_IsntMyOldMonGreat::
 	.string "Con {STR_VAR_2} cũ của mình tuyệt nhỉ?$"
 
 Trade_Text_DoYouHaveMonWouldYouTradeForMon::
-	.string "Chào cậu! Không biết cậu có\n"
+	.string "Chào cháu! Không biết cháu có\n"
 	.string "con {STR_VAR_1} nào không?\p"
-	.string "Cậu chịu đổi nó lấy con\n"
-	.string "{STR_VAR_2} của mình chứ?$"
+	.string "Cháu chịu đổi nó lấy con\n"
+	.string "{STR_VAR_2} của tôi chứ?$"
 
 Trade_Text_WellIfYouDontWantTo::
-	.string "Thôi, nếu cậu không muốn…$"
+	.string "Thôi, nếu cháu không muốn…$"
 
 Trade_Text_ThisIsntMon::
 	.string "Hửm?\n"
 	.string "Đây đâu phải {STR_VAR_1}.\p"
-	.string "Nếu có thì nhớ đến mình nhé.$"
+	.string "Nếu có thì nhớ đến tôi nhé.$"
 
 Trade_Text_Thanks::
 	.string "Cảm ơn nhé!$"
 
 Trade_Text_HasTradedMonGrownStronger::
-	.string "Con {STR_VAR_2} mình đổi cho cậu\n"
+	.string "Con {STR_VAR_2} tôi đổi cho cháu\n"
 	.string "đã mạnh lên chưa?$"
 
 Trade_Text_DoYouHaveMonWantToTradeForMon::

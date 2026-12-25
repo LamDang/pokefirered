@@ -1,10 +1,10 @@
 SSAnne_1F_Corridor_Text_LeStrongSilentType::
     .string "Bonjour!\n"
-    .string "Tôi là bồi bàn trên tàu!\p"
-    .string "Tôi rất vui lòng phục vụ\n"
-    .string "bất cứ thứ gì bạn muốn!\p"
+    .string "Tôi là le bồi bàn trên tàu này!\p"
+    .string "Tôi rất hân hạnh phục vụ\n"
+    .string "bất cứ thứ gì quý khách muốn!\p"
     .string "… … …\n"
-    .string "À! Kiểu lặng lẽ mà mạnh mẽ!$"
+    .string "À! Le kiểu lạnh lùng ít nói!$"
 
 SSAnne_1F_Corridor_Text_PassengersAreRestless::
     .string "Hành khách đều bồn chồn vì\n"

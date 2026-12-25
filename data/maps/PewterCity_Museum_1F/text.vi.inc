@@ -1,5 +1,5 @@
 PewterCity_Museum_1F_Text_Its50YForChildsTicket::
-    .string "Vâng, vâng.\n"
+    .string "Rồi, rồi.\n"
     .string "Vé trẻ em là ¥50.\p"
     .string "Cháu có muốn vào xem không?$"
 
@@ -25,9 +25,9 @@ PewterCity_Museum_1F_Text_DoYouKnowWhatAmberIs::
 PewterCity_Museum_1F_Text_AmberContainsGeneticMatter::
     .string "HỔ PHÁCH chứa vật chất\n"
     .string "di truyền của POKéMON xưa.\p"
-    .string "Ở đâu đó có một PHÒNG THÍ\n"
-    .string "NGHIỆM đang cố hồi sinh\l"
-    .string "POKéMON từ HỔ PHÁCH.$"
+    .string "Ở đâu đó có một VIỆN NGHIÊN CỨU\n"
+    .string "đang cố hồi sinh POKéMON\l"
+    .string "từ HỔ PHÁCH.$"
 
 PewterCity_Museum_1F_Text_AmberIsFossilizedSap::
     .string "HỔ PHÁCH thật ra là nhựa,\n"
@@ -46,18 +46,18 @@ PewterCity_Museum_1F_Text_ShouldBeGratefulForLongLife::
     .string "thấy bộ xương một con rồng!$"
 
 PewterCity_Museum_1F_Text_WantYouToGetAmberExamined::
-    .string "Suỵt! Nghe này, tôi cần chia\n"
-    .string "sẻ một bí mật với ai đó.\p"
+    .string "Suỵt! Nghe này, tôi cần chia sẻ\n"
+    .string "một bí mật với ai đó.\p"
     .string "Tôi nghĩ khối HỔ PHÁCH này\n"
     .string "chứa ADN của POKéMON!\p"
-    .string "Hồi sinh POKéMON từ nó sẽ\n"
-    .string "là đột phá khoa học chấn\l"
-    .string "động.\p"
-    .string "Nhưng đồng nghiệp cứ phớt\n"
-    .string "lờ điều tôi nói.\p"
+    .string "Nếu hồi sinh được POKéMON\n"
+    .string "từ nó thì sẽ là một đột phá\l"
+    .string "khoa học chấn động.\p"
+    .string "Nhưng đồng nghiệp cứ phớt lờ\n"
+    .string "điều tôi nói.\p"
     .string "Nên tôi có việc muốn nhờ!\p"
-    .string "Cháu hãy mang nó đến PHÒNG\n"
-    .string "THÍ NGHIỆM POKéMON nào đó\l"
+    .string "Cháu hãy mang nó đến một\n"
+    .string "VIỆN NGHIÊN CỨU POKéMON nào đó\l"
     .string "để kiểm tra giúp tôi.$"
 
 PewterCity_Museum_1F_Text_ReceivedOldAmberFromMan::
@@ -72,8 +72,8 @@ PewterCity_Museum_1F_Text_DontHaveSpaceForThis::
     .string "Cháu hết chỗ chứa cái này rồi.$"
 
 PewterCity_Museum_1F_Text_WeHaveTwoFossilsOnExhibit::
-    .string "Chúng tôi trưng bày hai hóa\n"
-    .string "thạch POKéMON tiền sử quý hiếm.$"
+    .string "Chúng tôi trưng bày hai\n"
+    .string "hóa thạch POKéMON tiền sử quý hiếm.$"
 
 PewterCity_Museum_1F_Text_BeautifulPieceOfAmber::
     .string "Một khối HỔ PHÁCH tuyệt đẹp\n"

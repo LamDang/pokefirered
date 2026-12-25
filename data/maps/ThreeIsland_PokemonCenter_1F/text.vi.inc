@@ -6,13 +6,13 @@ ThreeIsland_PokemonCenter_1F_Text_PCNetworkCanLinkWithKanto::
     .string "nhưng tuyệt quá đi!$"
 
 ThreeIsland_PokemonCenter_1F_Text_ImpossibleToSurfBetweenIslands::
-    .string "Không thể dùng SÓNG để đi\n"
+    .string "Không thể dùng LƯỚT SÓNG để đi\n"
     .string "giữa các đảo quanh đây đâu.\p"
-    .string "Thủy triều quá xiết và\n"
-    .string "đầy hiểm nguy.$"
+    .string "Dòng triều chảy quá xiết\n"
+    .string "và đầy hiểm nguy.$"
 
 ThreeIsland_PokemonCenter_1F_Text_AlwaysBerriesInBerryForest::
     .string "Nghiền quả mọng thôi nào!\n"
-    .string "…Mà vậy thì phí quá nhỉ?\p"
-    .string "Ở BOIS BAIES lúc nào cũng\n"
+    .string "…Làm vậy là phí quả mọng ư?\p"
+    .string "Ở BOIS BAIES lúc nào chẳng\n"
     .string "có quả mọng rơi dưới đất.$"

@@ -80,7 +80,7 @@ Route8_Text_MeganPostBattle::
     .string "Gác cổng SAFRANIA không cho\n"
     .string "bọn mình đi qua.\p"
     .string "Biết là ông ấy làm nhiệm vụ,\n"
-    .string "nhưng mình thấy khó chịu ghê.$"
+    .string "nhưng mình thấy ông ấy ác ghê.$"
 
 Route8_Text_RichIntro::
     .string "Tôi là dân chơi game lang bạt!$"

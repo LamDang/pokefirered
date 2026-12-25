@@ -17,4 +17,4 @@ CinnabarIsland_PokemonLab_ResearchRoom_Text_LegendaryBirdEmail::
     .string "POKéMON…$"
 
 CinnabarIsland_PokemonLab_ResearchRoom_Text_AnAmberPipe::
-    .string "Một ống dẫn hổ phách!$"
+    .string "Một cái tẩu bằng hổ phách!$"

@@ -7,12 +7,14 @@ SafariZone_Text_WouldYouLikeToExit::
 SafariZone_Text_TimesUp::
 	.string "LOA: Ding-dong!\p"
 	.string "Hết giờ rồi!\p"
-	.string "LOA: Trò SAFARI đã kết thúc!$"
+	.string "LOA: SAFARI GAME của bạn\n"
+	.string "đã kết thúc!$"
 
 SafariZone_Text_OutOfBalls::
 	.string "LOA: Ding-dong!\p"
 	.string "Bạn đã hết SAFARI BALL rồi!\p"
-	.string "LOA: Trò SAFARI đã kết thúc!$"
+	.string "LOA: SAFARI GAME của bạn\n"
+	.string "đã kết thúc!$"
 
 SafariZone_Text_WelcomeToSafariZone::
 	.string "サファリゾーンへ　ようこそ！\p"

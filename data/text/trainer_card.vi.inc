@@ -1,7 +1,7 @@
 CeladonCity_GameCorner_Text_TryPokemonPrinter::
 	.string "Đây là MÁY IN POKéMON!\p"
 	.string "Máy này in hình POKéMON của bạn\n"
-	.string "lên mặt sau THẺ HUẤN LUYỆN.\p"
+	.string "lên mặt sau THẺ HUẤN LUYỆN VIÊN.\p"
 	.string "Chỉ tốn ¥50 thôi.\n"
 	.string "Bạn có muốn thử không?$"
 
@@ -18,10 +18,10 @@ CeladonCity_GameCorner_Text_BigSmileForPhoto::
 
 CeladonCity_GameCorner_Text_PrintIsReadyCheckTrainerCard::
 	.string "Ảnh POKéMON của bạn in xong rồi!\n"
-	.string "Hãy xem THẺ HUẤN LUYỆN nhé.$"
+	.string "Hãy xem THẺ HUẤN LUYỆN VIÊN nhé.$"
 
 FourIsland_House2_Text_WishICouldShowOffStickers::
-	.string "Khúc khích…\n"
+	.string "Hi hi…\n"
 	.string "Tớ có cả đống NHÃN DÁN.\l"
 	.string "Ước gì được khoe cho ai xem…$"
 
@@ -51,31 +51,31 @@ FourIsland_House2_Text_BragAboutWhatToday::
 FourIsland_House2_Text_WowHoFLowest::
 	.string "Ồ, chà, bạn đã vào được\n"
 	.string "ĐẠI SẢNH DANH VỌNG.\p"
-	.string "Cũng khá lắm đấy, ừ!\n"
+	.string "Ừ, cũng khá lắm đấy!\n"
 	.string "Tớ sẽ tặng bạn một cái này.$"
 
 FourIsland_House2_Text_WowHoFLow::
-	.string "Ồ, chà, bạn vào ĐẠI SẢNH\n"
-	.string "DANH VỌNG nhiều lần rồi!\p"
-	.string "Ấn tượng thật đấy, ừ!\n"
+	.string "Ồ, chà, bạn đã vào\n"
+	.string "ĐẠI SẢNH DANH VỌNG nhiều lần rồi!\p"
+	.string "Ừ, ấn tượng thật đấy!\n"
 	.string "Tớ sẽ tặng bạn một cái này.$"
 
 FourIsland_House2_Text_WowHoFHigh::
-	.string "Ô! Bạn vào ĐẠI SẢNH DANH\n"
-	.string "VỌNG nhiều đến vậy sao?\l"
-	.string "Đáng kinh ngạc thật đấy, ừ!\p"
+	.string "Ô! Bạn vào ĐẠI SẢNH DANH VỌNG\n"
+	.string "nhiều đến vậy sao?\l"
+	.string "Đúng là đáng kinh ngạc thật!\p"
 	.string "LIGUE POKéMON là của bạn rồi!\n"
 	.string "Tớ sẽ tặng bạn một cái này.$"
 
 FourIsland_House2_Text_WowHoFHighest::
-	.string "Trời ơi! Bạn vào ĐẠI SẢNH\n"
-	.string "DANH VỌNG nhiều thế cơ á?\p"
-	.string "Đỉnh hơn cả đỉnh luôn, ừ!\n"
+	.string "Trời ơi! Bạn vào ĐẠI SẢNH DANH VỌNG\n"
+	.string "nhiều thế cơ á?\p"
+	.string "Ừ, đỉnh hơn cả đỉnh luôn!\n"
 	.string "Thôi, tớ phải tặng bạn cái này.$"
 
 FourIsland_House2_Text_HoFStickerApplied::
 	.string "NHÃN DÁN ĐẠI SẢNH DANH VỌNG\n"
-	.string "đã được dán lên THẺ HUẤN LUYỆN.$"
+	.string "đã được dán lên THẺ HUẤN LUYỆN VIÊN.$"
 
 FourIsland_House2_Text_ComeBackWithBetterStoryHoF::
 	.string "Hừm…\p"
@@ -91,13 +91,13 @@ FourIsland_House2_Text_LivingLegendHoF::
 FourIsland_House2_Text_WowEggsLowest::
 	.string "Ồ, chà, có TRỨNG POKéMON ư?\n"
 	.string "Tớ không hề biết điều đó!\p"
-	.string "Cũng khá lắm đấy, ừ!\n"
+	.string "Ừ, cũng khá lắm đấy!\n"
 	.string "Tớ sẽ tặng bạn một cái này.$"
 
 FourIsland_House2_Text_WowEggsLow::
 	.string "Bạn ấp nhiều TRỨNG vậy à?\n"
 	.string "Chắc bạn thích chúng lắm!\p"
-	.string "Ấn tượng thật đấy, ừ!\n"
+	.string "Ừ, ấn tượng thật đấy!\n"
 	.string "Tớ sẽ tặng bạn một cái này.$"
 
 FourIsland_House2_Text_WowEggsHigh::
@@ -109,13 +109,13 @@ FourIsland_House2_Text_WowEggsHigh::
 FourIsland_House2_Text_WowEggsHighest::
 	.string "Ơ… Bạn ấp nhiều TRỨNG thế cơ á?\p"
 	.string "Sao bạn mê TRỨNG đến vậy?\n"
-	.string "Đỉnh hơn cả đỉnh luôn, ừ!\p"
+	.string "Đúng là đỉnh hơn cả đỉnh luôn!\p"
 	.string "Bạn tuyệt quá đi, thật đấy.\n"
 	.string "Thôi, tớ phải tặng bạn cái này.$"
 
 FourIsland_House2_Text_EggStickerApplied::
 	.string "NHÃN DÁN TRỨNG đã được dán\n"
-	.string "lên THẺ HUẤN LUYỆN.$"
+	.string "lên THẺ HUẤN LUYỆN VIÊN.$"
 
 FourIsland_House2_Text_ComeBackWithBetterStoryEggs::
 	.string "Hừm…\p"
@@ -129,15 +129,15 @@ FourIsland_House2_Text_LivingLegendEggs::
 	.string "Tớ hết NHÃN DÁN để tặng mất rồi.$"
 
 FourIsland_House2_Text_WowLinkWinsLowest::
-	.string "Ồ, chà, bạn đã thành công\n"
-	.string "trong đấu kết nối à?\p"
-	.string "Bạn cũng mạnh đấy, ừ!\n"
+	.string "Ồ, chà, bạn từng thắng\n"
+	.string "đấu kết nối rồi à?\p"
+	.string "Ừ, bạn cũng mạnh đấy!\n"
 	.string "Tớ sẽ tặng bạn một cái này.$"
 
 FourIsland_House2_Text_WowLinkWinsLow::
 	.string "Bạn hạ bạn bè nhiều lần\n"
 	.string "trong đấu kết nối hả?\p"
-	.string "Mạnh đến mức ấn tượng, ừ!\n"
+	.string "Ừ, bạn mạnh đáng nể thật!\n"
 	.string "Tớ sẽ tặng bạn một cái này.$"
 
 FourIsland_House2_Text_WowLinkWinsHigh::
@@ -156,7 +156,7 @@ FourIsland_House2_Text_WowLinkWinsHighest::
 
 FourIsland_House2_Text_VictoryStickerApplied::
 	.string "NHÃN DÁN CHIẾN THẮNG đã được dán\n"
-	.string "lên THẺ HUẤN LUYỆN.$"
+	.string "lên THẺ HUẤN LUYỆN VIÊN.$"
 
 FourIsland_House2_Text_ComeBackWithBetterStoryLinkWins::
 	.string "Hừm…\p"

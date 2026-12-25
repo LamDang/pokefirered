@@ -1,10 +1,10 @@
 Route1_Text_WorkAtPokeMartTakeSample::
     .string "Chào bạn!\n"
     .string "Tôi làm ở CỬA HÀNG POKéMON.\p"
-    .string "Đây là chuỗi cửa hàng tiện\n"
-    .string "lợi bán đủ thứ vật phẩm.\p"
-    .string "Hãy ghé chúng tôi tại\n"
-    .string "JADIELLE nhé.\p"
+    .string "Đây là chuỗi cửa hàng tiện lợi\n"
+    .string "bán đủ thứ vật phẩm.\p"
+    .string "Mời bạn ghé cửa hàng chúng tôi\n"
+    .string "ở JADIELLE nhé.\p"
     .string "À, tôi tặng bạn một mẫu thử.\n"
     .string "Của bạn đây!$"
 

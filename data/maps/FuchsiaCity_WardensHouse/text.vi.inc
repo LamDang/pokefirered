@@ -1,15 +1,15 @@
 FuchsiaCity_WardensHouse_Text_HifFuffHefifoo::
-    .string "QUẢN LÝ: Hì fùf hêfìfu!\p"
-    .string "Ha lof ha fif i hafahi ho.\n"
-    .string "Hêf hi fwi!$"
+    .string "QUẢN LÝ: Hời ơi, hổ há!\p"
+    .string "Ha hàm hất hăng hở hạc hafahi.\n"
+    .string "Húp ha hới!$"
 
 FuchsiaCity_WardensHouse_Text_AhHowheeHoHoo::
-    .string "A haowi ho hu!\n"
-    .string "If i hafahi ho!$"
+    .string "Hảm hơn háu!\n"
+    .string "Hó hở hạc hafahi hó!$"
 
 FuchsiaCity_WardensHouse_Text_HeOhayHeHaHoo::
-    .string "Ha?\n"
-    .string "Hê ohay hê ha hu i hahêh!$"
+    .string "Hả?\n"
+    .string "Hao háu hại hói hậy!$"
 
 FuchsiaCity_WardensHouse_Text_GaveGoldTeethToWarden::
     .string "{PLAYER} đã đưa RĂNG VÀNG\n"
@@ -45,10 +45,10 @@ FuchsiaCity_WardensHouse_Text_ReceivedHM04FromWarden::
 FuchsiaCity_WardensHouse_Text_ExplainStrength::
     .string "QUẢN LÝ: Trong HM04 có\n"
     .string "chiêu SỨC LỰC.\p"
-    .string "Nó cho POKéMON đẩy tảng đá\n"
-    .string "khi cháu ở ngoài trận đấu.\p"
-    .string "À đúng rồi, cháu thấy NHÀ\n"
-    .string "BÍ MẬT ở PARC SAFARI chưa?$"
+    .string "Ngoài trận đấu, nó giúp\n"
+    .string "POKéMON đẩy được đá tảng.\p"
+    .string "À đúng rồi, cháu đã tìm ra\n"
+    .string "NGÔI NHÀ BÍ MẬT ở PARC SAFARI chưa?$"
 
 @ Unused
 FuchsiaCity_WardensHouse_Text_YouHaveTooMuchStuff::

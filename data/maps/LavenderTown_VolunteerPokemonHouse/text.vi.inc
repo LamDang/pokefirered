@@ -4,11 +4,11 @@ LavenderTown_PokemonCenter_1F_Text_HearMrFujiNotFromAroundHere::
     .string "không phải người ở đây.$"
 
 LavenderTown_VolunteerPokemonHouse_Text_WhereDidMrFujiGo::
-    .string "Lạ thật, ÔNG FUJI đâu rồi.\n"
+    .string "Lạ thật, ÔNG FUJI không ở đây.\n"
     .string "Ông ấy đi đâu nhỉ?$"
 
 LavenderTown_VolunteerPokemonHouse_Text_MrFujiWasPrayingForCubonesMother::
-    .string "ÔNG FUJI lặng lẽ cầu nguyện\n"
+    .string "ÔNG FUJI đã một mình cầu nguyện\n"
     .string "cho mẹ của OSSELAIT.$"
 
 LavenderTown_VolunteerPokemonHouse_Text_MrFujiLooksAfterOrphanedMons::

@@ -12,6 +12,8 @@ Checks:
   3. Font glyphs stay inside the renderer's bounds
        - small font: ink only in the left 8px / top 13 rows
        - normal/male/female: ink only within 16x16 (always true, sanity)
+  4. Easy Chat words fit their cell and easy_chat_vi.h is up to date.
+  5. Braille messages fit on one line (16px per letter, no wrapping).
 
 Exit 0 = clean. Run from repo root:  python3 tools/loc/verify_vi.py
 """
@@ -31,10 +33,14 @@ WIDTH_GROUPS = [
     (208, [f"{ROOT}/data/event_scripts.s",
            f"{ROOT}/data/scripts/repel.inc",
            f"{ROOT}/data/scripts/field_moves.inc",
-           f"{ROOT}/data/scripts/cable_club.inc"]),
+           f"{ROOT}/data/scripts/cable_club.inc",
+           f"{ROOT}/data/scripts/mystery_event_club.inc",
+           f"{ROOT}/data/mystery_event_msg.s",
+           f"{ROOT}/src/data/text/teachy_tv_vi.h",
+           f"{ROOT}/src/data/trainer_tower_speech_vi.h"]),
     (208, [f"{ROOT}/src/battle_message_vi.h"]),
     (224, [f"{ROOT}/src/data/pokemon/pokedex_text_vi.h"]),  # dex flavor box: 240px-wide, centered, 3 lines
-    (118, [f"{ROOT}/src/move_descriptions_vi.h"]),       # move-learn box, <=4 lines
+    (108, [f"{ROOT}/src/move_descriptions_vi.h"]),       # summary moves panel (x=7..114), <=4 lines
     (230, [f"{ROOT}/src/data/text/abilities_vi.h"]),     # summary skills box
     (200, [f"{ROOT}/src/data/items_vi.json"]),           # bag description box, <=3 lines
 ]
@@ -57,8 +63,38 @@ def run_width():
     return fails
 
 
+# Macros that are arguments of a control code ({PLAY_BGM}{MUS_..}, {COLOR RED}), never drawn.
+ARGUMENT = re.compile(r"(MUS|SE)_|(LIGHT_|DARK_|DYNAMIC_COLOR|WHITE|RED|GREEN|BLUE|TRANSPARENT)")
+
+
+def reused_code_macros():
+    """charmap macros such as {PK}, {LV} or {UP_ARROW}: the Vietnamese font draws
+    letters at those codes, so they print garbage in a VI string."""
+    letters = set()
+    for line in open(f"{ROOT}/tools/loc/vi_glyph_layout.tsv", encoding="utf-8"):
+        p = line.rstrip("\n").split("\t")
+        if not line.startswith("#") and len(p) >= 2 and len(p[0]) == 1:
+            letters.add(int(p[1], 16))
+    names = set()
+    for line in open(f"{ROOT}/charmap_vi.txt", encoding="utf-8"):
+        m = re.match(r"^(\w+)\s*=\s*((?:[0-9A-Fa-f]{2}\s*)+)$", line.split("@")[0].rstrip())
+        if m:
+            codes = [int(x, 16) for x in m.group(2).split()]
+            if codes[0] < 0xF0 and letters & set(codes) and not ARGUMENT.match(m.group(1)):
+                names.add(m.group(1))
+    return names
+
+
+def run_easy_chat():
+    """Word lengths, duplicates, and easy_chat_vi.h in step with its sources."""
+    r = subprocess.run([sys.executable, f"{ROOT}/tools/loc/build_vi_easy_chat.py", "--check"],
+                       capture_output=True, text=True)
+    return [] if r.returncode == 0 else [(0, (r.stdout + r.stderr).strip())]
+
+
 def run_patterns():
     fails = []
+    macros = reused_code_macros()
     esc_quote = re.compile(r'(?:\.string\s+"|_\(")(?:[^"\\]|\\.)*\\"')
     curly_open = re.compile(r'_\(“')
     curly_close = re.compile(r'”\)')
@@ -68,6 +104,9 @@ def run_patterns():
             fails.append(f'{f}: escaped straight quote \\" in text (use curly “ ”)')
         if curly_open.search(txt) or curly_close.search(txt):
             fails.append(f"{f}: curly quote used as string delimiter")
+        used = sorted(macros & set(re.findall(r"\{(\w+)\}", txt)))
+        if used:
+            fails.append(f"{f}: macro(s) whose codes the VI font reuses for letters: {', '.join(used)}")
     js = f"{ROOT}/src/data/items_vi.json"
     if glob.os.path.exists(js) and re.search(r"\\\\\\\\n", open(js, encoding="utf-8").read()):
         fails.append(f"{js}: double-escaped newline \\\\\\\\n (use \\\\n)")
@@ -100,9 +139,20 @@ def run_fonts():
     return fails
 
 
+BRAILLE_CELLS = 208 // 16
+
+
+def run_braille():
+    path = "data/text/braille.vi.inc"
+    return [f"{path}:{i}: {len(m[1])} letters, at most {BRAILLE_CELLS} fit: {m[1]}"
+            for i, line in enumerate(open(f"{ROOT}/{path}", encoding="utf-8"), 1)
+            for m in re.finditer(r'\.braille\s+"([^"$]*)\$?"', line) if len(m[1]) > BRAILLE_CELLS]
+
+
 def main():
     ok = True
-    for name, fn in [("width/glyphs", run_width), ("forbidden patterns", run_patterns), ("font bounds", run_fonts)]:
+    for name, fn in [("width/glyphs", run_width), ("forbidden patterns", run_patterns),
+                     ("Easy Chat words", run_easy_chat), ("braille", run_braille), ("font bounds", run_fonts)]:
         fails = fn()
         if fails:
             ok = False

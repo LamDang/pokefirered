@@ -1,6 +1,6 @@
 VermilionCity_PokemonFanClub_Text_AdmirePikachusTail::
-    .string "Cậu ngắm cái đuôi dễ thương\n"
-    .string "của PIKACHU tớ đi chứ?$"
+    .string "Cậu ngắm thử cái đuôi dễ thương\n"
+    .string "của PIKACHU nhà tớ đi!$"
 
 VermilionCity_PokemonFanClub_Text_PikachuTwiceAsCute::
     .string "Hừm!\p"
@@ -25,20 +25,20 @@ VermilionCity_PokemonFanClub_Text_Seel::
     .string "OTARIA: Kyuoo!$"
 
 VermilionCity_PokemonFanClub_Text_DidYouComeToHearAboutMyMons::
-    .string "Tôi là chủ tịch FAN CLUB\n"
-    .string "POKéMON này đấy!\p"
-    .string "Tôi nuôi hơn một trăm con\n"
+    .string "Ta là chủ tịch CÂU LẠC BỘ\n"
+    .string "FAN POKéMON này đấy!\p"
+    .string "Ta nuôi hơn một trăm con\n"
     .string "POKéMON cơ!\p"
-    .string "Tôi rất kỹ tính khi nói đến\n"
-    .string "POKéMON đấy! Thật mà!\p"
+    .string "Về POKéMON thì ta kỹ tính\n"
+    .string "lắm đấy! Thật mà!\p"
     .string "Vậy nên…\p"
     .string "Cháu đến để nghe về POKéMON\n"
-    .string "của tôi à?$"
+    .string "của ta à?$"
 
 VermilionCity_PokemonFanClub_Text_ChairmansStory::
     .string "Tốt lắm!\n"
     .string "Vậy thì nghe đây!\p"
-    .string "Con GALOPA yêu quý của tôi…\p"
+    .string "Con GALOPA yêu quý của ta…\p"
     .string "Nó…dễ thương…đáng yêu…\n"
     .string "khôn…tuyệt…cháu thấy chứ…\l"
     .string "ồ phải…nó…lộng lẫy…\l"
@@ -47,9 +47,9 @@ VermilionCity_PokemonFanClub_Text_ChairmansStory::
     .string "và êm ái…ngoạn mục…\l"
     .string "mê hồn…\l"
     .string "…Ôi! Nhìn giờ kìa!\l"
-    .string "Tôi giữ cháu lâu quá rồi!\p"
+    .string "Ta giữ cháu lâu quá rồi!\p"
     .string "Cảm ơn cháu đã lắng nghe!\n"
-    .string "Tôi muốn tặng cháu cái này!$"
+    .string "Ta muốn tặng cháu cái này!$"
 
 VermilionCity_PokemonFanClub_Text_ReceivedBikeVoucherFromChairman::
     .string "{PLAYER} đã nhận PHIẾU XE ĐẠP\n"
@@ -57,22 +57,22 @@ VermilionCity_PokemonFanClub_Text_ReceivedBikeVoucherFromChairman::
 
 VermilionCity_PokemonFanClub_Text_ExplainBikeVoucher::
     .string "Hãy mang PHIẾU XE ĐẠP đó\n"
-    .string "đến CỬA HÀNG XE ĐẠP AZURIA.\p"
+    .string "đến TIỆM XE ĐẠP ở AZURIA.\p"
     .string "Đổi nó lấy một chiếc XE ĐẠP\n"
     .string "hoàn toàn miễn phí!\p"
     .string "Đừng lo, RAPASDEPIC yêu quý\n"
-    .string "sẽ BAY đưa tôi đi khắp nơi.\p"
-    .string "Nên tôi chẳng cần XE ĐẠP.\p"
+    .string "sẽ BAY đưa ta đi khắp nơi.\p"
+    .string "Nên ta chẳng cần XE ĐẠP.\p"
     .string "Mong cháu thích đạp xe!$"
 
 VermilionCity_PokemonFanClub_Text_ComeBackToHearStory::
     .string "Ồ. Khi nào muốn nghe chuyện\n"
-    .string "của tôi thì quay lại nhé!$"
+    .string "của ta thì quay lại nhé!$"
 
 VermilionCity_PokemonFanClub_Text_DidntComeToSeeAboutMonsAgain::
     .string "Chào {PLAYER}!\p"
-    .string "Cháu lại đến nghe tôi kể về\n"
-    .string "POKéMON của tôi à?\p"
+    .string "Cháu lại đến nghe ta kể về\n"
+    .string "POKéMON của ta à?\p"
     .string "Không à?\n"
     .string "Tiếc thật!$"
 

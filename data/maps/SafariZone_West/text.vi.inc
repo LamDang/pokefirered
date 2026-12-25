@@ -1,5 +1,5 @@
 SafariZone_West_Text_RestHouse::
-    .string "NHÀ NGHỈ$"
+    .string "TRẠM NGHỈ$"
 
 SafariZone_West_Text_PleaseFindWardensLostTeeth::
     .string "THÔNG BÁO TÌM ĐỒ\p"

@@ -18,8 +18,8 @@ PalletTown_Text_RaisingMonsToo::
 PalletTown_Text_CanStoreItemsAndMonsInPC::
     .string "Công nghệ thật tuyệt vời!\p"
     .string "Giờ có thể lưu trữ và lấy ra\n"
-    .string "đồ vật lẫn POKéMON dưới dạng\l"
-    .string "dữ liệu qua PC đấy.$"
+    .string "vật phẩm lẫn POKéMON\l"
+    .string "dưới dạng dữ liệu qua PC đấy.$"
 
 PalletTown_Text_OakPokemonResearchLab::
     .string "PHÒNG NGHIÊN CỨU POKéMON\n"
@@ -44,14 +44,14 @@ PalletTown_Text_OakLetMeSeePokedex::
     .string "Để xem nào…$"
 
 PalletTown_Text_CaughtXPuttingInHonestEffort::
-    .string "Cháu đã bắt được {STR_VAR_2}…\p"
+    .string "Cháu đã bắt được {STR_VAR_2} loài…\p"
     .string "Hừm, có vẻ cháu đang thật\n"
     .string "sự nỗ lực rồi đấy.\p"
     .string "Khi điền thêm được nữa,\n"
     .string "nhớ đến cho ta xem nhé.$"
 
 PalletTown_Text_CaughtXImpressiveFollowMe::
-    .string "Cháu đã bắt được… {STR_VAR_2}!?\n"
+    .string "Cháu đã bắt được… {STR_VAR_2} loài!?\n"
     .string "Chà, ấn tượng thật đấy!\p"
     .string "Có một việc ta muốn nhờ\n"
     .string "cháu, {PLAYER}.\p"

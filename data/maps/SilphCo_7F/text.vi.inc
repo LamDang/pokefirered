@@ -12,10 +12,10 @@ SilphCo_7F_Text_ObtainedLaprasFromEmployee::
 SilphCo_7F_Text_ExplainLapras::
     .string "Đó là một LOKHLASS.\n"
     .string "Một POKéMON rất thông minh.\p"
-    .string "Bọn tôi nuôi nó trong phòng thí\n"
-    .string "nghiệm, nhưng theo cậu sẽ hơn.\p"
-    .string "Tôi nghĩ cậu sẽ là huấn luyện\n"
-    .string "viên tốt của LOKHLASS!\p"
+    .string "Chúng tôi nuôi nó ở phòng thí nghiệm,\n"
+    .string "nhưng theo cậu thì tốt hơn nhiều.\p"
+    .string "Tôi nghĩ cậu sẽ là một\n"
+    .string "huấn luyện viên tốt của LOKHLASS!\p"
     .string "Nó bơi rất giỏi.\n"
     .string "Nó sẽ chở cậu qua mặt nước!$"
 
@@ -50,7 +50,7 @@ SilphCo_7F_Text_WowYouChasedOffTeamRocket::
     .string "TEAM ROCKET đi à?$"
 
 SilphCo_7F_Text_ReallyDangerousHere::
-    .string "Cậu kìa!\n"
+    .string "Này cậu!\n"
     .string "Ở đây nguy hiểm lắm!\p"
     .string "Cậu đến cứu tôi à?\n"
     .string "Không được đâu!$"
@@ -86,7 +86,7 @@ SilphCo_7F_Text_Grunt1Intro::
 
 SilphCo_7F_Text_Grunt1Defeat::
     .string "Á á!\n"
-    .string "Các anh em ơi, em thua rồi!$"
+    .string "Anh em ơi, tao thua rồi!$"
 
 SilphCo_7F_Text_Grunt1PostBattle::
     .string "Chẳng sao cả.\n"

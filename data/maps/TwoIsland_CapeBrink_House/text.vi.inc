@@ -1,6 +1,6 @@
 Text_UltimateMoveThatMon::
-    .string "Ta đã luyện thành tuyệt\n"
-    .string "chiêu của hệ này…\p"
+    .string "Ta đã luyện thành tuyệt chiêu\n"
+    .string "mạnh nhất trong hệ của nó…\p"
     .string "Vậy mà chẳng ai chịu học để\n"
     .string "truyền lại về sau sao?\p"
     .string "…Hử? Hừmmm!\p"
@@ -25,9 +25,9 @@ Text_YouRejectIt::
     .string "Không, ta không bỏ cuộc đâu!$"
 
 Text_LetMeConferUltimateMove::
-    .string "Cháu cho phép chứ?\p"
-    .string "Vậy hãy để ta truyền tuyệt\n"
-    .string "chiêu {STR_VAR_2} cho {STR_VAR_1}.\p"
+    .string "Cháu đồng ý thật ư?\p"
+    .string "Vậy hãy để ta truyền tuyệt chiêu\n"
+    .string "{STR_VAR_2} cho {STR_VAR_1}.\p"
     .string "Ggggrah-awooo!$"
 
 Text_TaughtMove::

@@ -13,7 +13,7 @@ RockTunnel_B1F_Text_SofiaPostBattle::
 
 RockTunnel_B1F_Text_DudleyIntro::
     .string "Hahaha!\n"
-    .string "Cậu địch nổi sức mạnh tôi không?$"
+    .string "Cậu địch nổi sức mạnh của tôi không?$"
 
 RockTunnel_B1F_Text_DudleyDefeat::
     .string "Ối!\n"

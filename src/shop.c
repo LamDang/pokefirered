@@ -564,6 +564,13 @@ static void PokeMartWriteNameAndIdAt(struct ListMenuItem *list, u16 index, u8 *d
     list->index = index;
 }
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+// 15px pitch instead of 16: the four lines of a move description must fit in the window.
+#define TM_DESCRIPTION_LINE_SPACING ((u8)-1)
+#else
+#define TM_DESCRIPTION_LINE_SPACING 0
+#endif
+
 static void BuyMenuPrintItemDescriptionAndShowItemIcon(s32 item, bool8 onInit, struct ListMenu *list)
 {
     const u8 *description;
@@ -592,7 +599,7 @@ static void BuyMenuPrintItemDescriptionAndShowItemIcon(s32 item, bool8 onInit, s
     {
         FillWindowPixelBuffer(6, PIXEL_FILL(0));
         LoadTmHmNameInMart(item);
-        BuyMenuPrint(5, FONT_NORMAL, description, 2, 3, 1, 0, 0, 0);
+        BuyMenuPrint(5, FONT_NORMAL, description, 2, 3, 1, TM_DESCRIPTION_LINE_SPACING, 0, 0);
     }
 }
 

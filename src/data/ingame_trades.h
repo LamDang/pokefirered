@@ -185,12 +185,21 @@ static const u16 sInGameTradeMailMessages[][10] = {
     {
         EC_WORD_THAT_S,
         EC_WORD_A,
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+        EC_POKEMON(JYNX),
+        EC_WORD_HEALTHY,
+        EC_WORD_EXCL,
+        EC_WORD_BE,
+        EC_WORD_KIND,
+        EC_WORD_WITH,
+#else
         EC_WORD_HEALTHY,
         EC_POKEMON(JYNX),
         EC_WORD_EXCL,
         EC_WORD_BE,
         EC_WORD_KIND,
         EC_WORD_TO,
+#endif
         EC_WORD_IT
     }
 };

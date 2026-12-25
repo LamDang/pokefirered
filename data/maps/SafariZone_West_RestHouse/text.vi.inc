@@ -12,8 +12,8 @@ SafariZone_West_Text_RocksMakeMonRunButEasierCatch::
     .string "chúng sẽ dễ bắt hơn.$"
 
 SafariZone_West_Text_BaitMakesMonStickAround::
-    .string "Dùng MỒI thì POKéMON sẽ mải\n"
-    .string "ăn mà nán lại lâu hơn.$"
+    .string "Dùng MỒI thì POKéMON dễ\n"
+    .string "nán lại hơn nếu chúng mải ăn.$"
 
 SafariZone_West_Text_HikedLotsDidntSeeMonIWanted::
     .string "Tôi đi bộ mỏi cả chân mà\n"

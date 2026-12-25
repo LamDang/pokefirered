@@ -21,8 +21,8 @@ RockTunnel_1F_Text_OliverDefeat::
     .string "Lối ra đâu nhỉ?$"
 
 RockTunnel_1F_Text_OliverPostBattle::
-    .string "Con POKéMON nằm ngủ ở đường\n"
-    .string "12 làm tôi phải đi đường vòng.$"
+    .string "Con POKéMON nằm ngủ ở đường 12\n"
+    .string "làm tôi phải đi đường vòng.$"
 
 RockTunnel_1F_Text_LucasIntro::
     .string "Dân ngoài như cậu phải biết\n"
@@ -65,7 +65,7 @@ RockTunnel_1F_Text_DanaDefeat::
     .string "Tôi hết POKéMON rồi!$"
 
 RockTunnel_1F_Text_DanaPostBattle::
-    .string "Trông cậu hiền lành vô hại.\n"
+    .string "Trông cậu dễ thương, hiền lành.\n"
     .string "Tôi nhầm to rồi!$"
 
 RockTunnel_1F_Text_ArianaIntro::

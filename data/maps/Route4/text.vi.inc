@@ -40,35 +40,35 @@ Text_MegaPunchWhichMon::
     .string "POKéMON nào sẽ học nó?$"
 
 Text_MegaPunchTaught::
-    .string "Giờ ta là đồng chí trên con\n"
-    .string "đường đấm!\p"
-    .string "Cậu nên đi trước khi bị gã\n"
-    .string "ngốc lạc lối đằng kia thấy,\l"
-    .string "kẻ chỉ luyện đá ngớ ngẩn.$"
+    .string "Giờ chúng ta là đồng chí trên\n"
+    .string "con đường luyện quyền!\p"
+    .string "Đi mau kẻo bị gã ngốc lạc lối\n"
+    .string "đằng kia bắt gặp. Hắn chỉ biết\l"
+    .string "tập mấy cú đá ngớ ngẩn thôi.$"
 
 Text_MegaKickTeach::
     .string "Một cú đá tàn bạo dữ dội!\p"
     .string "Chứa đầy sức mạnh hủy diệt!\p"
     .string "Xét cho cùng thì,\n"
-    .string "ĐÁ MẠNH là chiêu tối thượng!\l"
+    .string "ĐÁ CỰC MẠNH là chiêu tối thượng!\l"
     .string "Cậu không đồng ý sao?\p"
     .string "Được rồi!\n"
     .string "Tôi sẽ dạy cho POKéMON của cậu!$"
 
 Text_MegaKickDeclined::
     .string "Cậu sẽ lết về khi nhận ra\n"
-    .string "giá trị của ĐÁ MẠNH.$"
+    .string "giá trị của ĐÁ CỰC MẠNH.$"
 
 Text_MegaKickWhichMon::
     .string "Được rồi!\n"
     .string "POKéMON nào muốn học nó?$"
 
 Text_MegaKickTaught::
-    .string "Giờ ta là tri kỷ trên con\n"
-    .string "đường đá!\p"
-    .string "Đi đi trước khi bị gã\n"
-    .string "khờ ảo tưởng đằng kia thấy,\l"
-    .string "kẻ chỉ luyện đấm đơn giản.$"
+    .string "Giờ chúng ta là tri kỷ trên\n"
+    .string "con đường luyện cước!\p"
+    .string "Chạy mau kẻo bị gã khờ ảo tưởng\n"
+    .string "đằng kia bắt gặp. Hắn chỉ biết\l"
+    .string "tập mấy cú đấm đơn giản thôi.$"
 
 Route4_Text_PeopleLikeAndRespectBrock::
     .string "Ồ, chà, HUY HIỆU ROCHE kìa!\n"

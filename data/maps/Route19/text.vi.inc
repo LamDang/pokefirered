@@ -63,11 +63,11 @@ Route19_Text_TonyDefeat::
 
 Route19_Text_TonyPostBattle::
     .string "Tôi ngắm biển để quên đi\n"
-    .string "chuyện không hay đã xảy ra!$"
+    .string "chuyện buồn vừa xảy ra!$"
 
 Route19_Text_AnyaIntro::
-    .string "Ồ, tôi mê con bạn cưỡi quá!\n"
-    .string "Thắng thì cho tôi nhé?$"
+    .string "Ồ, tôi mê POKéMON bạn đang cưỡi!\n"
+    .string "Tôi thắng thì cho tôi nhé?$"
 
 Route19_Text_AnyaDefeat::
     .string "Ôi! Tôi thua rồi!$"
@@ -108,8 +108,8 @@ Route19_Text_ConnieDefeat::
     .string "Tôi kiệt sức rồi…$"
 
 Route19_Text_ConniePostBattle::
-    .string "Nếu cưỡi POKéMON trên biển,\n"
-    .string "tôi thích LOKHLASS lắm.\p"
+    .string "Nếu được cưỡi POKéMON trên\n"
+    .string "biển, tôi muốn cưỡi LOKHLASS.\p"
     .string "LOKHLASS to lắm, chắc sẽ\n"
     .string "giúp tôi khô ráo trên nước.$"
 
@@ -126,8 +126,7 @@ Route19_Text_LiaDefeat::
     .string "như vậy chứ!$"
 
 Route19_Text_LiaPostBattle::
-    .string "LIA: Bạn có em trai\n"
-    .string "không?\p"
+    .string "LIA: Bạn có em trai không?\p"
     .string "Mong bạn dạy nó đủ thứ\n"
     .string "điều hay nhé.$"
 
@@ -150,5 +149,5 @@ Route19_Text_LucPostBattle::
 
 Route19_Text_LucNotEnoughMons::
     .string "LUC: Tớ không muốn đấu nếu\n"
-    .string "không có chị tớ cùng.\p"
+    .string "không có chị tớ đấu cùng.\p"
     .string "Cậu không có hai POKéMON sao?$"

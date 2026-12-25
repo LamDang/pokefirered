@@ -27,7 +27,7 @@ Pokedude_Text_UhOhRattataPoisoned::
 	.string "mất MÁU dần dần.$"
 
 Pokedude_Text_HealStatusRightAway::
-	.string "Nếu POKéMON gặp trạng thái xấu,\n"
+	.string "Nếu POKéMON bị trạng thái xấu,\n"
 	.string "hãy chữa ngay lập tức nhé.$"
 
 Pokedude_Text_UsingItemTakesTurn::
@@ -46,9 +46,9 @@ Pokedude_Text_WaterNotVeryEffectiveAgainstGrass::
 	.string "POKéMON hệ CỎ/ĐỘC.\p"
 	.string "Đòn hệ NƯỚC bị POKéMON\n"
 	.string "hệ CỎ hấp thụ…\p"
-	.string "Vì vậy, chiêu này không hiệu\n"
-	.string "quả lắm, chỉ gây một nửa\l"
-	.string "sát thương thông thường.$"
+	.string "Vì vậy, chiêu này\n"
+	.string "không hiệu quả lắm, chỉ gây\l"
+	.string "một nửa sát thương thông thường.$"
 
 Pokedude_Text_GrassEffectiveAgainstWater::
 	.string "Ôi, không ổn rồi!\p"
@@ -71,20 +71,20 @@ Pokedude_Text_ShiftingUsesTurn::
 Pokedude_Text_ButterfreeDoubleResistsGrass::
 	.string "PAPILUSION là POKéMON\n"
 	.string "hệ SÂU/BAY.\p"
-	.string "Đối với POKéMON này, đòn\n"
-	.string "tấn công hệ CỎ…\p"
+	.string "Đối với POKéMON này,\n"
+	.string "đòn tấn công hệ CỎ…\p"
 	.string "…chỉ gây nửa sát thương\n"
 	.string "lên POKéMON hệ SÂU…\p"
-	.string "…và cũng chỉ gây nửa sát\n"
-	.string "thương lên POKéMON hệ BAY.\p"
-	.string "Vì vậy, PAPILUSION hệ\n"
-	.string "SÂU/BAY chỉ nhận một phần tư\l"
-	.string "sát thương thông thường.$"
+	.string "…và cũng chỉ gây nửa sát thương\n"
+	.string "lên POKéMON hệ BAY.\p"
+	.string "Vì vậy, PAPILUSION hệ SÂU/BAY\n"
+	.string "chỉ nhận một phần tư sát thương\l"
+	.string "thông thường.$"
 
 Pokedude_Text_ButterfreeGoodAgainstOddish::
 	.string "MYSTHERBE là POKéMON\n"
 	.string "hệ CỎ/ĐỘC.\p"
-	.string "Đòn hệ BAY hoặc SIÊU LINH\n"
+	.string "Đòn hệ BAY hoặc hệ SIÊU\n"
 	.string "cực kỳ hiệu quả với nó.\p"
 	.string "Những đòn thuộc hai hệ đó sẽ\n"
 	.string "gây gấp đôi sát thương.\p"
@@ -102,21 +102,20 @@ Pokedude_Text_WeakenMonBeforeCatching::
 	.string "đi bằng cách giảm MÁU của nó.$"
 
 Pokedude_Text_BestIfTargetStatused::
-	.string "Được rồi, thế là đủ rồi.\p"
-	.string "Nhưng nếu được thì tốt nhất\n"
-	.string "là mục tiêu đang gặp trạng\l"
-	.string "thái xấu.\p"
+	.string "Được rồi, thế này chắc là đủ.\p"
+	.string "Nhưng nếu được thì tốt nhất là\n"
+	.string "mục tiêu đang gặp trạng thái xấu.\p"
 	.string "Ví dụ, nó sẽ dễ bắt hơn nếu\n"
 	.string "đang ngủ hoặc bị tê liệt.$"
 
 Pokedude_Text_CantDoubleUpOnStatus::
-	.string "Thế này thì POKéMON sẽ dễ\n"
-	.string "bắt hơn nhiều!\p"
+	.string "Thế này thì POKéMON sẽ\n"
+	.string "dễ bắt hơn nhiều!\p"
 	.string "À đúng rồi. Khi POKéMON đã\n"
 	.string "bị tê liệt, bạn không thể làm\l"
 	.string "nó ngủ thêm nữa.\p"
 	.string "Nói cách khác, không thể chồng\n"
-	.string "hai trạng thái xấu lên nhau, nhé?$"
+	.string "hai trạng thái xấu lên nhau đâu nhé!$"
 
 Pokedude_Text_LetMeThrowBall::
 	.string "Được rồi!\n"

@@ -20,7 +20,7 @@ PokemonTower_3F_Text_CarlyDefeat::
 
 PokemonTower_3F_Text_CarlyPostBattle::
     .string "Xin lỗi!\n"
-    .string "Mình bị nhập rồi!$"
+    .string "Lúc nãy mình bị ma nhập!$"
 
 PokemonTower_3F_Text_PatriciaIntro::
     .string "Biến đi!\n"

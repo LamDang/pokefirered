@@ -1,5 +1,5 @@
 SafariZone_Center_Text_RestHouse::
-    .string "NHÀ NGHỈ$"
+    .string "TRẠM NGHỈ$"
 
 SafariZone_Center_Text_PressStartToCheckTime::
     .string "MẸO HUẤN LUYỆN VIÊN\p"

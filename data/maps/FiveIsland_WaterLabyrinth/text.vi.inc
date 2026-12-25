@@ -1,6 +1,5 @@
 FiveIsland_WaterLabyrinth_Text_LetMeTakeLookAtMons::
-    .string "Cháu đi khắp nơi\n"
-    .string "nhỉ?\p"
+    .string "Cháu đi khắp nơi nhỉ?\p"
     .string "Cháu không bắt POKéMON\n"
     .string "làm việc quá sức chứ?\p"
     .string "Để ta xem một chút nào.\n"
@@ -15,7 +14,7 @@ FiveIsland_WaterLabyrinth_Text_TreatMonRightHaveThis::
     .string "Cháu chăm POKéMON rất tốt.\p"
     .string "Ta nghĩ có thể tin tưởng\n"
     .string "giao cho cháu thứ này.\p"
-    .string "Nào, ta muốn tặng cháu nó.$"
+    .string "Nào, cháu hãy nhận lấy nhé.$"
 
 FiveIsland_WaterLabyrinth_Text_ReceivedEggFromMan::
     .string "{PLAYER} đã nhận một quả TRỨNG\n"
@@ -42,8 +41,8 @@ FiveIsland_WaterLabyrinth_Text_GladIMetSomeoneLikeYou::
 FiveIsland_WaterLabyrinth_Text_CuteMonRemindsMeOfDaisy::
     .string "Ồ, xin chào.\n"
     .string "Chú {STR_VAR_2} dễ thương quá.\p"
-    .string "Nhìn nó làm ta nhớ đến một cô\n"
-    .string "bé đáng yêu ta gặp khi đi xa.\p"
+    .string "Nhìn nó, ta nhớ đến một cô bé\n"
+    .string "đáng yêu ta gặp khi đi xa.\p"
     .string "Cô bé dịu dàng chải lông cho\n"
     .string "POKéMON… Như một thiên thần nhỏ.\p"
     .string "Tên của cô bé đó…\n"
@@ -54,9 +53,9 @@ FiveIsland_WaterLabyrinth_Text_AlizeIntro::
     .string "để nuôi dưỡng POKéMON.$"
 
 FiveIsland_WaterLabyrinth_Text_AlizeDefeat::
-    .string "POKéMON của cháu lớn lên\n"
-    .string "thật đáng ngưỡng mộ!$"
+    .string "POKéMON của cậu lớn lên\n"
+    .string "khỏe mạnh, đáng nể thật!$"
 
 FiveIsland_WaterLabyrinth_Text_AlizePostBattle::
-    .string "Cháu biết không, ta nghĩ cháu\n"
+    .string "Cậu biết không, tôi nghĩ cậu\n"
     .string "có tài nhân giống POKéMON đấy.$"

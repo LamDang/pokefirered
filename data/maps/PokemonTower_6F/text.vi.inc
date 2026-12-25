@@ -40,4 +40,4 @@ PokemonTower_6F_Text_GhostWasCubonesMother::
 PokemonTower_6F_Text_MothersSpiritWasCalmed::
     .string "Linh hồn người mẹ đã được\n"
     .string "xoa dịu.\p"
-    .string "Bà ấy đã về với thế giới bên kia…$"
+    .string "Linh hồn ấy đã về thế giới bên kia…$"

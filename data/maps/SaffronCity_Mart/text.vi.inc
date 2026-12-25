@@ -5,5 +5,5 @@ SaffronCity_Mart_Text_MaxRepelMoreEffectiveThanSuper::
     .string "hơn XUA ĐUỔI SIÊU.$"
 
 SaffronCity_Mart_Text_ReviveIsCostly::
-    .string "PHỤC HỒI hơi đắt, nhưng nó hồi\n"
-    .string "sinh được POKéMON đã gục!$"
+    .string "Thuốc HỒI SINH khá đắt, nhưng\n"
+    .string "giúp POKéMON đã gục sống lại!$"

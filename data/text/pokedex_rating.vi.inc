@@ -6,8 +6,8 @@ PokedexRating_Text_HowIsPokedexComingAlong::
 PokedexRating_Text_SeenXOwnedY::
 	.string "Tiến độ POKéDEX của cháu\n"
 	.string "hiện giờ là:\p"
-	.string "đã thấy {STR_VAR_1} POKéMON và\n"
-	.string "đã có {STR_VAR_2} POKéMON.\p"
+	.string "đã thấy {STR_VAR_1} loài POKéMON\n"
+	.string "và đã có {STR_VAR_2} loài.\p"
 	.string "{FONT_NORMAL}Đánh giá của GS. CHEN:$"
 
 PokedexRating_Text_LessThan10::
@@ -19,7 +19,7 @@ PokedexRating_Text_LessThan20::
 	.string "Có vẻ cháu đang đi\n"
 	.string "đúng hướng rồi đấy!\p"
 	.string "Ta đã gửi HM LÓE SÁNG cho\n"
-	.string "một trợ lý. Nhớ đi lấy nhé!$"
+	.string "một TRỢ LÝ. Nhớ đi lấy nhé!$"
 
 PokedexRating_Text_LessThan30::
 	.string "POKéDEX của cháu vẫn còn\n"
@@ -30,20 +30,20 @@ PokedexRating_Text_LessThan30::
 PokedexRating_Text_LessThan40::
 	.string "Tốt lắm, rõ ràng cháu\n"
 	.string "đang rất cố gắng!\p"
-	.string "Ta đã gửi ITEMFINDER cho\n"
-	.string "một trợ lý. Nhớ đi lấy nhé!$"
+	.string "Ta đã gửi THIẾT BỊ TÌM cho\n"
+	.string "một TRỢ LÝ. Nhớ đi lấy nhé!$"
 
 PokedexRating_Text_LessThan50::
-	.string "POKéDEX của cháu đang tiến\n"
-	.string "triển khá tốt đấy!\p"
-	.string "Ta đã gửi AMULET COIN cho\n"
-	.string "một trợ lý. Nhớ đi lấy nhé!$"
+	.string "POKéDEX của cháu đang\n"
+	.string "tiến triển khá tốt đấy!\p"
+	.string "Ta đã gửi XU HỘ MỆNH cho\n"
+	.string "một TRỢ LÝ. Nhớ đi lấy nhé!$"
 
 PokedexRating_Text_LessThan60::
 	.string "À, cuối cùng cháu đã vượt\n"
 	.string "mốc 50 loài rồi!\p"
-	.string "Ta đã gửi EXP. SHARE cho\n"
-	.string "một trợ lý. Nhớ đi lấy nhé!$"
+	.string "Ta đã gửi CHIA EXP cho\n"
+	.string "một TRỢ LÝ. Nhớ đi lấy nhé!$"
 
 PokedexRating_Text_LessThan70::
 	.string "Hô hô! Cuốn POKéDEX này đang\n"
@@ -83,24 +83,24 @@ PokedexRating_Text_LessThan150::
 	.string "Giờ cháu mới là GIÁO SƯ POKéMON!$"
 
 PokedexRating_Text_Complete::
-	.string "POKéDEX của cháu đã hoàn\n"
-	.string "thành trọn vẹn!\p"
-	.string "Xin chúc mừng!!$"
+	.string "POKéDEX của cháu đã\n"
+	.string "hoàn thành trọn vẹn!\p"
+	.string "Chúc mừng cháu!!$"
 
 PokedexRating_Text_NationalDexSeenXOwnedY::
-	.string "Còn NATIONAL POKéDEX của\n"
+	.string "Còn POKéDEX TOÀN QUỐC của\n"
 	.string "cháu là:\p"
-	.string "đã thấy {STR_VAR_1} POKéMON và\n"
-	.string "đã có {STR_VAR_2} POKéMON.$"
+	.string "đã thấy {STR_VAR_1} loài POKéMON\n"
+	.string "và đã có {STR_VAR_2} loài.$"
 
 PokedexRating_Text_LookForwardToFilledNationalDex::
-	.string "Ta mong ngày cháu lấp đầy\n"
-	.string "cuốn NATIONAL POKéDEX!$"
+	.string "Ta mong ngày cháu hoàn thành\n"
+	.string "POKéDEX TOÀN QUỐC!$"
 
 PokedexRating_Text_YouveCompletedDex::
 	.string "Cuối cùng…\p"
-	.string "Cuối cùng cháu đã hoàn\n"
-	.string "thành POKéDEX rồi!\p"
+	.string "Cuối cùng cháu đã\n"
+	.string "hoàn thành POKéDEX rồi!\p"
 	.string "Thật tuyệt vời!\n"
 	.string "Đây thực sự là một kỳ tích!$"
 

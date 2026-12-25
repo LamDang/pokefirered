@@ -9,7 +9,7 @@ PokemonMansion_Text_GaveUpOnPressingSwitch::
     .string "Bạn từ bỏ việc nhấn nó.$"
 
 PokemonMansion_1F_Text_SimonIntro::
-    .string "Chỗ này, kiểu, rộng kinh khủng!$"
+    .string "Chỗ này rộng kinh khủng luôn!$"
 
 PokemonMansion_1F_Text_SimonDefeat::
     .string "Á a!$"

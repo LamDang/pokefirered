@@ -5,7 +5,8 @@ SaffronCity_Gym_Text_SabrinaIntro::
     .string "Mọi chuyện bắt đầu khi chiếc\n"
     .string "thìa ta lỡ tay ném đi bị cong.\p"
     .string "Ta không ưa giao đấu, nhưng nếu\n"
-    .string "ngươi muốn, ta sẽ cho ngươi thấy!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+    .string "ngươi muốn, ta sẽ cho ngươi thấy\l"
+    .string "năng lực của ta!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
 SaffronCity_Gym_Text_SabrinaDefeat::
     .string "Trận thua này khiến ta sững sờ!\n"
@@ -68,8 +69,8 @@ SaffronCity_Gym_Text_JohanPostBattle::
     .string "hệ MA và hệ SÂU thôi!$"
 
 SaffronCity_Gym_Text_StacyIntro::
-    .string "POKéMON thường mang dáng vẻ\n"
-    .string "của HUẤN LUYỆN VIÊN chúng.\p"
+    .string "POKéMON thường có dáng vẻ giống\n"
+    .string "HUẤN LUYỆN VIÊN của mình.\p"
     .string "Vậy hẳn POKéMON của ngươi\n"
     .string "cứng cỏi lắm!$"
 
@@ -153,11 +154,11 @@ SaffronCity_Gym_Text_GymGuyPostVictory::
 SaffronCity_Gym_Text_GymStatue::
     .string "PHÒNG GYM SAFRANIA\n"
     .string "THỦ LĨNH: MORGANE\p"
-    .string "HUẤN LUYỆN VIÊN THẮNG:\n"
+    .string "NGƯỜI THẮNG CUỘC:\n"
     .string "{RIVAL}$"
 
 SaffronCity_Gym_Text_GymStatuePlayerWon::
     .string "PHÒNG GYM SAFRANIA\n"
     .string "THỦ LĨNH: MORGANE\p"
-    .string "HUẤN LUYỆN VIÊN THẮNG:\n"
+    .string "NGƯỜI THẮNG CUỘC:\n"
     .string "{RIVAL}, {PLAYER}$"

@@ -1,4 +1,5 @@
 #include "global.h"
+#include "data.h"
 #include "gflib.h"
 #include "util.h"
 #include "event_data.h"
@@ -628,9 +629,30 @@ static void SetTrainerTowerNPCGraphics(void)
     }
 }
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#include "data/trainer_tower_speech_vi.h"
+#endif
+
 static void TT_ConvertEasyChatMessageToString(u16 *ecWords, u8 *dest)
 {
     s32 i;
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    s32 j;
+
+    for (i = 0; i < NELEMS(sTrainerTowerSpeeches); i++)
+    {
+        for (j = 0; j < NELEMS(sTrainerTowerSpeeches[i].words); j++)
+        {
+            if (sTrainerTowerSpeeches[i].words[j] != ecWords[j])
+                break;
+        }
+        if (j == NELEMS(sTrainerTowerSpeeches[i].words))
+        {
+            StringCopy(dest, sTrainerTowerSpeeches[i].text);
+            return;
+        }
+    }
+#endif
     ConvertEasyChatWordsToString(dest, ecWords, 3, 2);
     if ((unsigned)GetStringWidth(FONT_NORMAL, dest, -1) > 196)
     {
@@ -985,6 +1007,17 @@ static void HasSpokenToOwner(void)
     gSpecialVar_Result = TRAINER_TOWER.spokeToOwner;
 }
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+// The floor data stores the English species name as nickname.
+static void CreateTrainerTowerMon(struct Pokemon *mon, struct BattleTowerPokemon *src)
+{
+    CreateBattleTowerMon(mon, src);
+    SetMonData(mon, MON_DATA_NICKNAME, gSpeciesNames[src->species]);
+}
+#else
+#define CreateTrainerTowerMon CreateBattleTowerMon
+#endif
+
 static void BuildEnemyParty(void)
 {
     u16 trainerIdx = VarGet(VAR_TEMP_1);
@@ -1003,22 +1036,22 @@ static void BuildEnemyParty(void)
         {
             monIdx = sSingleBattleChallengeMonIdxs[floorIdx][i];
             CURR_FLOOR.trainers[trainerIdx].mons[monIdx].level = level;
-            CreateBattleTowerMon(&gEnemyParty[i], &CURR_FLOOR.trainers[trainerIdx].mons[monIdx]);
+            CreateTrainerTowerMon(&gEnemyParty[i], &CURR_FLOOR.trainers[trainerIdx].mons[monIdx]);
         }
         break;
     case CHALLENGE_TYPE_DOUBLE:
         monIdx = sDoubleBattleChallengeMonIdxs[floorIdx][0];
         CURR_FLOOR.trainers[0].mons[monIdx].level = level;
-        CreateBattleTowerMon(&gEnemyParty[0], &CURR_FLOOR.trainers[0].mons[monIdx]);
+        CreateTrainerTowerMon(&gEnemyParty[0], &CURR_FLOOR.trainers[0].mons[monIdx]);
 
         monIdx = sDoubleBattleChallengeMonIdxs[floorIdx][1];
         CURR_FLOOR.trainers[1].mons[monIdx].level = level;
-        CreateBattleTowerMon(&gEnemyParty[1], &CURR_FLOOR.trainers[1].mons[monIdx]);
+        CreateTrainerTowerMon(&gEnemyParty[1], &CURR_FLOOR.trainers[1].mons[monIdx]);
         break;
     case CHALLENGE_TYPE_KNOCKOUT:
         monIdx = sKnockoutChallengeMonIdxs[floorIdx][trainerIdx];
         CURR_FLOOR.trainers[trainerIdx].mons[monIdx].level = level;
-        CreateBattleTowerMon(&gEnemyParty[0], &CURR_FLOOR.trainers[trainerIdx].mons[monIdx]);
+        CreateTrainerTowerMon(&gEnemyParty[0], &CURR_FLOOR.trainers[trainerIdx].mons[monIdx]);
         break;
     }
 }

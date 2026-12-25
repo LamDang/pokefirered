@@ -1,5 +1,5 @@
 FiveIsland_MemorialPillar_Text_MiloIntro::
-    .string "Tớ là anh cả của ANH EM\n"
+    .string "Tôi là anh cả của ANH EM\n"
     .string "NHÀ CHIM.\p"
     .string "Điều hay nhất ở loài chim…\n"
     .string "Chắc chắn là cái mỏ.$"
@@ -12,7 +12,7 @@ FiveIsland_MemorialPillar_Text_MiloPostBattle::
     .string "ÎLE 4.$"
 
 FiveIsland_MemorialPillar_Text_ChazIntro::
-    .string "Tớ là con giữa của ANH EM\n"
+    .string "Tôi là con giữa trong ANH EM\n"
     .string "NHÀ CHIM.\p"
     .string "Điều hay nhất ở loài chim…\n"
     .string "Chắc chắn là đôi cánh.$"
@@ -25,18 +25,18 @@ FiveIsland_MemorialPillar_Text_ChazPostBattle::
     .string "trông buồn rầu lắm.$"
 
 FiveIsland_MemorialPillar_Text_HaroldIntro::
-    .string "Tớ là con út của ANH EM\n"
+    .string "Tôi là em út của ANH EM\n"
     .string "NHÀ CHIM.\p"
     .string "Điều hay nhất ở loài chim…\n"
     .string "Chắc chắn là bộ lông tơ.$"
 
 FiveIsland_MemorialPillar_Text_HaroldDefeat::
     .string "Lông tơ êm quá…\n"
-    .string "Khiến tớ buồn ngủ…$"
+    .string "Khiến tôi buồn ngủ…$"
 
 FiveIsland_MemorialPillar_Text_HaroldPostBattle::
     .string "Được POKéMON chim nũng nịu\n"
-    .string "đòi chơi là tớ thấy vui lắm…$"
+    .string "đòi chơi là tôi thấy vui lắm…$"
 
 FiveIsland_MemorialPillar_Text_ScrubScrub::
     .string "Kỳ cọ… kỳ cọ…$"
@@ -56,8 +56,8 @@ FiveIsland_MemorialPillar_Text_HereLiesTectonixLemonadeOffering::
     .string "làm lễ vật trước ngôi mộ.$"
 
 FiveIsland_MemorialPillar_Text_LeaveAnotherLemonadeOffering::
-    .string "Cậu muốn dâng thêm một lon\n"
-    .string "NƯỚC CHANH làm lễ vật chứ?$"
+    .string "Bạn có muốn dâng thêm một lon\n"
+    .string "NƯỚC CHANH làm lễ vật không?$"
 
 FiveIsland_MemorialPillar_Text_PlacedCanOfLemonade::
     .string "{PLAYER} đã đặt một lon NƯỚC CHANH\n"

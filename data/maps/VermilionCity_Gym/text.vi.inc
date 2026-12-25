@@ -28,7 +28,7 @@ VermilionCity_Gym_Text_ReceivedTM34FromLtSurge::
     .string "từ MAJOR BOB.$"
 
 VermilionCity_Gym_Text_ExplainTM34::
-    .string "TM34 chứa SÓNG ĐIỆN!\p"
+    .string "TM34 chứa XUNG ĐIỆN!\p"
     .string "Dạy nó cho POKéMON hệ ĐIỆN!$"
 
 VermilionCity_Gym_Text_MakeRoomInYourBag::
@@ -104,13 +104,13 @@ VermilionCity_Gym_Text_GymGuyPostVictory::
 VermilionCity_Gym_Text_GymStatue::
     .string "PHÒNG GYM CARMIN SUR MER\n"
     .string "THỦ LĨNH: MAJOR BOB\p"
-    .string "HUẤN LUYỆN VIÊN THẮNG:\n"
+    .string "NGƯỜI THẮNG CUỘC:\n"
     .string "{RIVAL}$"
 
 VermilionCity_Gym_Text_GymStatuePlayerWon::
     .string "PHÒNG GYM CARMIN SUR MER\n"
     .string "THỦ LĨNH: MAJOR BOB\p"
-    .string "HUẤN LUYỆN VIÊN THẮNG:\n"
+    .string "NGƯỜI THẮNG CUỘC:\n"
     .string "{RIVAL}, {PLAYER}$"
 
 VermilionCity_Gym_Text_NopeOnlyTrashHere::
@@ -130,7 +130,7 @@ VermilionCity_Gym_Text_AnotherSwitchInTrash::
 
 VermilionCity_Gym_Text_SecondLockOpened::
     .string "Khóa điện thứ hai đã mở!\n"
-    .string "Cánh cửa cơ giới đã mở!$"
+    .string "Cánh cửa tự động đã mở!$"
 
 VermilionCity_Gym_Text_OnlyTrashLocksWereReset::
     .string "Không có gì!\n"

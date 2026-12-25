@@ -35,11 +35,11 @@ VermilionCity_PokemonCenter_1F_Text_UseDeviceForRematches::
     .string "thì mới dùng được nhé.$"
 
 VermilionCity_PokemonCenter_1F_Text_ExplainVSSeeker::
-    .string "Dùng BỘ TÌM KIẾM thế nào ư?\n"
+    .string "Dùng MÁY DÒ VS thế nào ư?\n"
     .string "Chẳng có gì khó đâu.\p"
-    .string "Bấm nó kêu bíp-bíp-bíp, là\n"
-    .string "các huấn luyện viên quanh\l"
-    .string "đó sẽ để ý.\p"
+    .string "Cứ bấm bíp-bíp-bíp là các\n"
+    .string "huấn luyện viên quanh đó\l"
+    .string "sẽ để ý.\p"
     .string "Nếu ai muốn tái đấu, nó sẽ\n"
     .string "báo cho cậu biết ngay.\p"
     .string "Sạc pin cho nó rồi dùng khi\n"

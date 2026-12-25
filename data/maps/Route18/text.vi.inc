@@ -10,7 +10,7 @@ Route18_Text_WiltonPostBattle::
 
 Route18_Text_RamiroIntro::
     .string "Kurukkoo!\n"
-    .string "Tiếng giả chim của tôi hay chứ?$"
+    .string "Tôi giả tiếng chim hay chứ?$"
 
 Route18_Text_RamiroDefeat::
     .string "Xin lỗi đã làm phiền cậu nhé!$"

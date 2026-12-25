@@ -27,13 +27,13 @@ SilphCo_5F_Text_BeauDefeat::
     .string "Khốn kiếp!$"
 
 SilphCo_5F_Text_BeauPostBattle::
-    .string "Bọn tôi đang chế tạo POKéBALL\n"
+    .string "Bọn tôi đã chế tạo POKéBALL\n"
     .string "tối thượng, bắt được mọi thứ.$"
 
 SilphCo_5F_Text_DaltonIntro::
     .string "Cááái gì?\p"
-    .string "Lẽ ra không được có đứa trẻ\n"
-    .string "nào ở đây!$"
+    .string "Sao ở đây lại có trẻ con\n"
+    .string "được chứ!$"
 
 SilphCo_5F_Text_DaltonDefeat::
     .string "Ôi, trời ơi!$"
@@ -56,7 +56,7 @@ SilphCo_5F_Text_Grunt2PostBattle::
 
 SilphCo_5F_Text_PorygonFirstVRMon::
     .string "Một BÁO CÁO POKéMON!\p"
-    .string "PHÒNG THÍ NGHIỆM POKéMON\n"
+    .string "VIỆN NGHIÊN CỨU POKéMON\n"
     .string "đã tạo ra PORYGON, POKéMON\l"
     .string "thực tế ảo đầu tiên.$"
 
@@ -79,5 +79,5 @@ SilphCo_5F_Text_RocketBossLookingForStrongMons::
     .string "chúng tôi…\p"
     .string "TRÙM của chúng nói hắn đang\n"
     .string "tìm POKéMON mạnh.\p"
-    .string "Mong CHỦ TỊCH của bọn tôi\n"
+    .string "Mong CHỦ TỊCH của chúng tôi\n"
     .string "tránh được rắc rối…$"

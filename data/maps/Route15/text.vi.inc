@@ -75,7 +75,8 @@ Route15_Text_OliviaPostBattle::
 
 Route15_Text_ErnestIntro::
     .string "Này, nhóc! Lại đây!\n"
-    .string "Tao vừa cuỗm chúng từ thằng thua!$"
+    .string "Tao vừa cuỗm mấy con này\l"
+    .string "của một thằng gà đấy!$"
 
 Route15_Text_ErnestDefeat::
     .string "Sao lại không chứ?$"
@@ -86,8 +87,8 @@ Route15_Text_ErnestPostBattle::
     .string "TEAM ROCKET MUÔN NĂM!$"
 
 Route15_Text_AlexIntro::
-    .string "Nộp hết tiền cho tao khi\n"
-    .string "mày thua đi, nhóc!$"
+    .string "Thua tao thì nộp hết tiền\n"
+    .string "ra đây, nghe chưa nhóc!$"
 
 Route15_Text_AlexDefeat::
     .string "Không thể nào!$"

@@ -3,14 +3,14 @@ PokemonMansion_Text_PressSecretSwitch::
     .string "Có nhấn không?$"
 
 PokemonMansion_Text_WhoWouldnt::
-    .string "Ai mà không chứ?$"
+    .string "Ai mà không nhấn chứ?$"
 
 PokemonMansion_Text_NotQuiteYet::
     .string "Chưa vội đâu!$"
 
 PokemonMansion_1F_Text_ArnieIntro::
     .string "Tôi không ra được!\n"
-    .string "Chốn cũ này đúng là mê cung.$"
+    .string "Tòa nhà cũ này đúng là mê cung.$"
 
 PokemonMansion_1F_Text_ArnieDefeat::
     .string "Ôi không!\n"

@@ -7,7 +7,7 @@ FourIsland_Mart_Text_LoreleiGrewUpOnThisIsland::
     .string "dạy cô ấy về POKéMON.$"
 
 FourIsland_Mart_Text_IcefallCaveIsFrigid::
-    .string "Quần đảo SEVII nhìn chung\n"
+    .string "QUẦN ĐẢO SEVII nhìn chung\n"
     .string "có khí hậu ấm áp.\p"
     .string "Nhưng có một ngoại lệ mà\n"
     .string "cậu cần biết đấy.\p"

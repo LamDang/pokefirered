@@ -344,8 +344,10 @@ ifneq ($(NODEP),1)
 -include $(addprefix $(OBJ_DIR)/,$(C_ASM_SRCS:.s=.d))
 endif
 
+# The first pass sees both languages (CPP drops the other one afterwards), so it
+# needs charmap_vi.txt: a superset of charmap.txt that also has the VI letters.
 $(DATA_ASM_BUILDDIR)/%.o: $(DATA_ASM_SUBDIR)/%.s
-	$(PREPROC) $< $(CHARMAP) | $(CPP) $(INCLUDE_SCANINC_ARGS) -D$(GAME_LANGUAGE) - | $(PREPROC) -ie $< $(CHARMAP) | $(AS) $(ASFLAGS) -o $@
+	$(PREPROC) $< charmap_vi.txt | $(CPP) $(INCLUDE_SCANINC_ARGS) -D$(GAME_LANGUAGE) - | $(PREPROC) -ie $< $(CHARMAP) | $(AS) $(ASFLAGS) -o $@
 
 $(DATA_ASM_BUILDDIR)/%.d: $(DATA_ASM_SUBDIR)/%.s
 	$(SCANINC) -M $@ $(INCLUDE_SCANINC_ARGS) -I "" $<

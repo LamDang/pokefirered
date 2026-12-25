@@ -3,8 +3,8 @@ TwoIsland_House_Text_TeachMonMoveForMushroom::
     .string "Tôi biết mọi chiêu thức mà\n"
     .string "POKéMON học khi lớn lên.\p"
     .string "Tôi cũng mê nấm lắm.\p"
-    .string "Mang cho tôi hai NẤM NHỎ\n"
-    .string "hoặc một NẤM LỚN.\p"
+    .string "Mang cho tôi hai cây NẤM NHỎ\n"
+    .string "hoặc một cây NẤM LỚN.\p"
     .string "Giúp tôi vậy thì tôi sẽ dạy\n"
     .string "một chiêu cho một POKéMON.$"
 
@@ -30,12 +30,12 @@ TwoIsland_House_Text_IllNeedMushroomOrTwo::
     .string "Bạn sẽ đưa tôi loại nào?$"
 
 TwoIsland_House_Text_HandedOverTwoTinyMushrooms::
-    .string "{PLAYER} đã đưa hai\n"
-    .string "NẤM NHỎ để đổi.$"
+    .string "{PLAYER} đã đưa hai cây\n"
+    .string "NẤM NHỎ để trao đổi.$"
 
 TwoIsland_House_Text_HandedOverOneBigMushroom::
-    .string "{PLAYER} đã đưa một\n"
-    .string "NẤM LỚN để đổi.$"
+    .string "{PLAYER} đã đưa một cây\n"
+    .string "NẤM LỚN để trao đổi.$"
 
 TwoIsland_House_Text_NeedMushroomOrTwoToLearnMove::
     .string "Muốn POKéMON học chiêu thì\n"

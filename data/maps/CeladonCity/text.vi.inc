@@ -1,8 +1,8 @@
 CeladonCity_Text_GotMyKoffingInCinnabar::
-    .string "Tôi bắt SMOGO này\n"
-    .string "ở CRAMOIS’ÎLE.\p"
-    .string "Thường nó hiền, nhưng nổi\n"
-    .string "giận thì phun độc.$"
+    .string "Tớ bắt con SMOGO này ở\n"
+    .string "CRAMOIS’ÎLE đấy.\p"
+    .string "Bình thường nó hiền lắm, nhưng\n"
+    .string "hễ nổi giận là phun độc.$"
 
 CeladonCity_Text_GymIsGreatFullOfWomen::
     .string "Hề hề! PHÒNG GYM này tuyệt lắm!\n"
@@ -36,9 +36,9 @@ CeladonCity_Text_KeepOutOfTeamRocketsWay::
     .string "Đừng có cản đường TEAM ROCKET!$"
 
 CeladonCity_Text_ExplainXAccuracyDireHit::
-    .string "MẸO HUẤN LUYỆN\p"
-    .string "X CHÍNH XÁC tăng độ chính\n"
-    .string "xác cho các chiêu thức.\p"
+    .string "MẸO HUẤN LUYỆN VIÊN\p"
+    .string "X CHÍNH XÁC tăng độ chính xác\n"
+    .string "cho các chiêu thức.\p"
     .string "ĐÒN CHÍ MẠNG giúp dễ tung\n"
     .string "đòn chí mạng hơn.\p"
     .string "Mua vật phẩm tại\n"
@@ -61,19 +61,19 @@ CeladonCity_Text_DeptStoreSign::
     .string "GALERIE CÉLADOPOLE!$"
 
 CeladonCity_Text_GuardSpecProtectsFromStatus::
-    .string "MẸO HUẤN LUYỆN\p"
-    .string "BẢO VỆ giúp POKéMON tránh các\n"
-    .string "chiêu làm giảm chỉ số\l"
+    .string "MẸO HUẤN LUYỆN VIÊN\p"
+    .string "BẢO VỆ CHỈ SỐ giúp POKéMON tránh\n"
+    .string "các chiêu làm giảm chỉ số\l"
     .string "trong trận đấu.\p"
     .string "Mua vật phẩm tại\n"
     .string "GALERIE CÉLADOPOLE nhé!$"
 
 CeladonCity_Text_PrizeExchangeSign::
     .string "Đổi XU lấy phần thưởng!\n"
-    .string "ĐỔI PHẦN THƯỞNG$"
+    .string "QUẦY ĐỔI THƯỞNG$"
 
 CeladonCity_Text_GameCornerSign::
-    .string "ROCKET CASINO\n"
+    .string "CASINO ROCKET\n"
     .string "Sân chơi cho người lớn!$"
 
 CeladonCity_Text_ScaldedTongueOnTea::
@@ -91,7 +91,7 @@ Text_SoftboiledTeach::
     .string "Cuối cùng cũng gặp nhau,\n"
     .string "hẳn là nhờ may mắn đấy.\p"
     .string "Để ăn mừng, bác sẽ dạy cháu\n"
-    .string "chiêu HỒI MÁU.$"
+    .string "chiêu TRỨNG LUỘC.$"
 
 Text_SoftboiledDeclined::
     .string "Bác sẽ luôn dõi theo cháu.\p"
@@ -99,7 +99,7 @@ Text_SoftboiledDeclined::
 
 Text_SoftboiledWhichMon::
     .string "Vậy POKéMON nào sẽ được\n"
-    .string "học HỒI MÁU đây?$"
+    .string "học TRỨNG LUỘC đây?$"
 
 Text_SoftboiledTaught::
     .string "Chúc cháu nhiều may mắn!$"

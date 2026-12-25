@@ -28,8 +28,8 @@ CeladonCity_DepartmentStore_Roof_Text_YaySodaPopHaveThis::
     .string "Cái này em tặng nè!$"
 
 CeladonCity_DepartmentStore_Roof_Text_ExplainTM20::
-    .string "TM20 chứa chiêu BẢO VỆ.\p"
-    .string "Chiêu này giúp POKéMON của bạn\n"
+    .string "TM20 chứa chiêu MÀN BẢO HỘ.\p"
+    .string "Chiêu này giúp POKéMON phe mình\n"
     .string "không bị trạng thái xấu.$"
 
 CeladonCity_DepartmentStore_Roof_Text_YayLemonadeHaveThis::
@@ -44,7 +44,8 @@ CeladonCity_DepartmentStore_Roof_Text_ExplainTM33::
     .string "các đòn vật lý của đối thủ.$"
 
 CeladonCity_DepartmentStore_Roof_Text_DontHaveSpaceForThis::
-    .string "Bạn hết chỗ chứa cái này rồi!$"
+    .string "Ơ, túi hết chỗ chứa\n"
+    .string "cái này mất rồi!$"
 
 CeladonCity_DepartmentStore_Roof_Text_ImNotThirstyAfterAll::
     .string "Thôi, em cảm ơn!\n"
@@ -61,7 +62,7 @@ CeladonCity_DepartmentStore_Roof_Text_ImThirstyIWantDrink::
     .string "Em muốn uống gì đó cơ!$"
 
 CeladonCity_DepartmentStore_Roof_Text_FloorSign::
-    .string "QUẢNG TRƯỜNG SÂN THƯỢNG:\n"
+    .string "SÂN THƯỢNG:\n"
     .string "MÁY BÁN NƯỚC TỰ ĐỘNG$"
 
 CeladonCity_DepartmentStore_Roof_Text_VendingMachineWhatDoesItHave::

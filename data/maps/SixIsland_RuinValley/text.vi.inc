@@ -38,8 +38,8 @@ SixIsland_RuinValley_Text_FosterIntro::
     .string "đến tận nơi này vậy?$"
 
 SixIsland_RuinValley_Text_FosterDefeat::
-    .string "Lâu rồi tôi không đấu, phản\n"
-    .string "xạ của tôi cùn mất rồi.$"
+    .string "Lâu rồi không đấu, phản xạ\n"
+    .string "của tôi cùn mất rồi.$"
 
 SixIsland_RuinValley_Text_FosterPostBattle::
     .string "Có vài tàn tích trên\n"

@@ -32,7 +32,7 @@ LavenderTown_Text_SilphScopeNotice::
     .string "SYLPHE SARL$"
 
 LavenderTown_Text_VolunteerPokemonHouse::
-    .string "NHÀ TÌNH NGUYỆN POKéMON\n"
+    .string "MAISON POKéMON TÌNH NGUYỆN\n"
     .string "LAVANVILLE$"
 
 LavenderTown_Text_PokemonTowerSign::

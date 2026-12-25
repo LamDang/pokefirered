@@ -2,7 +2,7 @@ SevenIsland_PokemonCenter_1F_Text_EventsDependingOnConnections::
     .string "Trên đảo này, có những sự kiện\n"
     .string "khác nhau tùy vào kết nối.\p"
     .string "Kết nối đó là gì ư?\p"
-    .string "Điều đó bạn phải tự mình\n"
+    .string "Điều đó cháu phải tự mình\n"
     .string "khám phá thôi.$"
 
 SevenIsland_PokemonCenter_1F_Text_DidYouRideSeagallopHere::

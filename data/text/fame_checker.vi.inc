@@ -25,41 +25,40 @@ gFameCheckerFlavorText_ProfOak3:: @ 0x81AD258
 
 gFameCheckerFlavorText_ProfOak4:: @ 0x81AD2B9
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Gia đình và bạn bè?\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Nghe nói CHEN rất để ý đến\n"
-	.string "cháu đấy, nhóc.\p"
-	.string "Lão già đó từng rất mạnh mẽ\n"
-	.string "và đẹp trai.\p"
-	.string "Nhưng đó là chuyện của\n"
-	.string "hàng chục năm trước.\l"
-	.string "Giờ chỉ còn là cái bóng của\l"
-	.string "chính mình ngày xưa.$"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Nghe nói CHEN rất để mắt\n"
+	.string "tới con đấy, nhóc à.\p"
+	.string "Lão già đó từng mạnh mẽ và\n"
+	.string "bảnh trai lắm.\p"
+	.string "Nhưng đó là mấy chục năm trước.\n"
+	.string "Giờ lão chỉ còn là cái bóng\l"
+	.string "của chính mình ngày xưa.$"
 
 gFameCheckerFlavorText_ProfOak5:: @ 0x81AD377
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này làm nghề gì?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}GS. CHEN sắp có chương\n"
 	.string "trình phát thanh riêng đấy.\p"
-	.string "Chương trình tên là\n"
-	.string "HỘI THẢO POKéMON GS. CHEN.$"
+	.string "Chương trình có tên là\n"
+	.string "HỘI THẢO POKéMON CỦA GS. CHEN.$"
 
 gFameCheckerFlavorText_Daisy0:: @ 0x81AD40C
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này làm nghề gì?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Nếu cho NINA xem POKéMON\n"
 	.string "của bạn, cô ấy sẽ biết nó\l"
 	.string "quý bạn đến mức nào.\p"
-	.string "Đôi khi cô ấy còn chải\n"
-	.string "chuốt POKéMON cho bạn nữa.$"
+	.string "Đôi khi cô ấy còn chải lông\n"
+	.string "cho POKéMON của bạn nữa.$"
 
 gFameCheckerFlavorText_Daisy1:: @ 0x81AD4AE
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này thế nào?\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Nhưng người được POKéMON\n"
-	.string "yêu quý nhất là NINA.$"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Nhưng tôi nghĩ người được\n"
+	.string "POKéMON yêu quý nhất là NINA.$"
 
 gFameCheckerFlavorText_Daisy2:: @ 0x81AD516
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này thế nào?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Cô ấy nhẹ nhàng chải chuốt\n"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Cô bé dịu dàng chải lông cho\n"
 	.string "POKéMON…\l"
 	.string "Như một thiên thần nhỏ vậy.\p"
-	.string "Tên của cô gái nhỏ ấy…\n"
+	.string "Tên của cô bé đó…\n"
 	.string "Ta nghĩ là NINA.$"
 
 gFameCheckerFlavorText_Daisy3:: @ 0x81AD5A7
@@ -85,8 +84,7 @@ gFameCheckerFlavorText_Brock0:: @ 0x81AD705
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này làm nghề gì?\p"
 	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}PHÒNG GYM ARGENTA\n"
 	.string "THỦ LĨNH GYM: PIERRE\l"
-	.string "Huấn luyện viên POKéMON\l"
-	.string "vững như đá!$"
+	.string "HLV POKéMON Cứng Như Đá!$"
 
 gFameCheckerFlavorText_Brock1:: @ 0x81AD771
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Thích loại POKéMON nào?\p"
@@ -144,7 +142,7 @@ gFameCheckerFlavorText_Misty2:: @ 0x81ADB5A
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}ONDINE là huấn luyện viên\n"
 	.string "sẽ còn tiến bộ không ngừng.\p"
 	.string "Cô ấy sẽ không thua\n"
-	.string "kẻ như bạn đâu!$"
+	.string "kẻ như cậu đâu!$"
 
 gFameCheckerFlavorText_Misty3:: @ 0x81ADBD9
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Có một tin đồn…\p"
@@ -156,8 +154,8 @@ gFameCheckerFlavorText_Misty3:: @ 0x81ADBD9
 
 gFameCheckerFlavorText_Misty4:: @ 0x81ADC72
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Có một tin đồn…\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Mũi đất này là điểm hẹn\n"
-	.string "hò nổi tiếng.\p"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Mũi đất này nổi tiếng\n"
+	.string "là chỗ hẹn hò.\p"
 	.string "ONDINE, THỦ LĨNH GYM, đặt\n"
 	.string "nhiều kỳ vọng vào nơi này.$"
 
@@ -175,8 +173,8 @@ gFameCheckerFlavorText_LtSurge0:: @ 0x81ADD3C
 
 gFameCheckerFlavorText_LtSurge1:: @ 0x81ADDA7
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Thích loại POKéMON nào?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Nói thật nhé nhóc, POKéMON hệ\n"
-	.string "ĐIỆN đã cứu mạng tôi thời chiến!$"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Nghe đây nhóc, POKéMON hệ\n"
+	.string "ĐIỆN đã cứu tao thời chiến đó!$"
 
 gFameCheckerFlavorText_LtSurge2:: @ 0x81ADE0B
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này thế nào?\p"
@@ -188,9 +186,8 @@ gFameCheckerFlavorText_LtSurge2:: @ 0x81ADE0B
 
 gFameCheckerFlavorText_LtSurge3:: @ 0x81ADE82
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này thế nào?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}MAJOR BOB luôn nổi tiếng\n"
-	.string "vì bản tính thận trọng\l"
-	.string "trong quân đội.$"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Hồi trong quân ngũ, MAJOR BOB\n"
+	.string "nổi tiếng là rất cẩn trọng.$"
 
 gFameCheckerFlavorText_LtSurge4:: @ 0x81ADEEC
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này thế nào?\p"
@@ -203,7 +200,7 @@ gFameCheckerFlavorText_LtSurge5:: @ 0x81ADF6A
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Có một tin đồn…\p"
 	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Đồn rằng MAJOR BOB từng\n"
 	.string "là phi công khi còn ở\l"
-	.string "quê nhà nước Mỹ.\p"
+	.string "quê nhà bên Mỹ.\p"
 	.string "Ông dùng điện do POKéMON\n"
 	.string "tạo ra để chạy máy bay.$"
 
@@ -266,16 +263,17 @@ gFameCheckerFlavorText_Koga2:: @ 0x81AE37D
 gFameCheckerFlavorText_Koga3:: @ 0x81AE407
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Gia đình và bạn bè?\p"
 	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Cha tôi là THỦ LĨNH GYM của\n"
-	.string "thị trấn này.\p"
-	.string "Tôi đang luyện tập để dùng POKéMON\n"
-	.string "hệ ĐỘC giỏi như cha.$"
+	.string "thành phố này.\p"
+	.string "Tôi đang luyện tập để dùng\n"
+	.string "POKéMON hệ ĐỘC giỏi như cha.$"
 
 gFameCheckerFlavorText_Koga4:: @ 0x81AE48D
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Có một tin đồn…\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Nghe nói KOGA hiểu cặn kẽ\n"
-	.string "về dược liệu.\p"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Nghe nói KOGA hiểu biết\n"
+	.string "sâu rộng về y dược.\p"
 	.string "Ông còn tự bào chế thuốc\n"
-	.string "để chăm POKéMON khỏe mạnh.$"
+	.string "để chữa trị cho POKéMON\l"
+	.string "của mình.$"
 
 gFameCheckerFlavorText_Koga5:: @ 0x81AE51B
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này làm nghề gì?\p"
@@ -290,27 +288,27 @@ gFameCheckerFlavorText_Sabrina0:: @ 0x81AE5E8
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này làm nghề gì?\p"
 	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}PHÒNG GYM SAFRANIA\n"
 	.string "THỦ LĨNH GYM: MORGANE\l"
-	.string "Bậc Thầy POKéMON SIÊU LINH!$"
+	.string "Bậc Thầy POKéMON hệ SIÊU!$"
 
 gFameCheckerFlavorText_Sabrina1:: @ 0x81AE656
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Thích loại POKéMON nào?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Bạn biết nữ THỦ LĨNH GYM\n"
 	.string "ở SAFRANIA chứ?\p"
 	.string "Cô ấy dùng POKéMON\n"
-	.string "hệ SIÊU LINH, đúng không?$"
+	.string "hệ SIÊU, đúng không?$"
 
 gFameCheckerFlavorText_Sabrina2:: @ 0x81AE6D7
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này thế nào?\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Tôi có năng lực siêu linh\n"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ta có năng lực ngoại cảm\n"
 	.string "từ khi còn nhỏ.\p"
 	.string "Mọi chuyện bắt đầu khi chiếc\n"
-	.string "thìa tôi tiện tay ném đi bị cong.$"
+	.string "thìa ta tiện tay ném đi bị cong.$"
 
 gFameCheckerFlavorText_Sabrina3:: @ 0x81AE762
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này thế nào?\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Tôi không thích đấu, nhưng\n"
-	.string "nếu bạn muốn, tôi sẽ cho\l"
-	.string "xem sức mạnh của tôi!$"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ta không ưa giao đấu, nhưng\n"
+	.string "nếu ngươi muốn, ta sẽ cho\l"
+	.string "ngươi thấy sức mạnh của ta!$"
 
 gFameCheckerFlavorText_Sabrina4:: @ 0x81AE7CB
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Có một tin đồn…\p"
@@ -332,29 +330,27 @@ gFameCheckerFlavorText_Blaine0:: @ 0x81AE89E
 
 gFameCheckerFlavorText_Blaine1:: @ 0x81AE90A
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Thích loại POKéMON nào?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}POKéMON lửa của tôi đều\n"
-	.string "cứng cỏi, rực lửa dữ dội!\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}POKéMON lửa của ta đều dữ dằn\n"
+	.string "và bừng bừng sức nóng!\p"
 	.string "Chúng thiêu rụi mọi\n"
-	.string "kẻ thách đấu!$"
+	.string "kẻ dám thách đấu!$"
 
 gFameCheckerFlavorText_Blaine2:: @ 0x81AE990
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Thích loại POKéMON nào?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}THỦ LĨNH GYM AUGUSTE\n"
-	.string "của chúng tôi từng lạc\l"
-	.string "trong núi rất thảm.\p"
-	.string "Đêm buông xuống thì\n"
-	.string "một POKéMON chim lửa\l"
-	.string "xuất hiện.\p"
-	.string "Ánh sáng của nó giúp\n"
-	.string "AUGUSTE tìm đường xuống\l"
-	.string "an toàn.$"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}THỦ LĨNH AUGUSTE của chúng tôi\n"
+	.string "từng bị lạc trong núi,\l"
+	.string "mất hẳn phương hướng.\p"
+	.string "Đêm xuống thì một POKéMON\n"
+	.string "chim lửa xuất hiện.\p"
+	.string "Ánh sáng của nó giúp ông ấy\n"
+	.string "tìm đường xuống núi an toàn.$"
 
 gFameCheckerFlavorText_Blaine3:: @ 0x81AEA59
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này thế nào?\p"
 	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}AUGUSTE ở PHÒNG GYM\n"
-	.string "CRAMOIS’ÎLE khá kỳ lạ.\p"
-	.string "Ông sống trên đảo từ lâu\n"
-	.string "trước khi xây PHÒNG THÍ NGHIỆM.$"
+	.string "CRAMOIS’ÎLE lập dị lắm.\p"
+	.string "Ông ấy sống ở đảo từ rất lâu,\n"
+	.string "trước cả khi xây VIỆN NGHIÊN CỨU.$"
 
 gFameCheckerFlavorText_Blaine4:: @ 0x81AEAEE
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Gia đình và bạn bè?\p"
@@ -371,27 +367,27 @@ gFameCheckerFlavorText_Blaine5:: @ 0x81AEB69
 
 gFameCheckerFlavorText_Lorelei0:: @ 0x81AEBDF
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này làm nghề gì?\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Tôi là OLGA\n"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ta là OLGA\n"
 	.string "của TỨ THIÊN VƯƠNG.$"
 
 gFameCheckerFlavorText_Lorelei1:: @ 0x81AEC28
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Thích loại POKéMON nào?\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Không ai sánh bằng tôi\n"
-	.string "về POKéMON băng giá.$"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Về POKéMON hệ BĂNG thì\n"
+	.string "không ai qua được ta.$"
 
 gFameCheckerFlavorText_Lorelei2:: @ 0x81AEC82
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này sinh ra ở đâu?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Có một huấn luyện viên tài\n"
 	.string "giỏi đã lớn lên ở đảo này.\p"
-	.string "Cá là bạn cũng biết cô ấy.\n"
+	.string "Cá là cậu cũng biết cô ấy.\n"
 	.string "Là OLGA của\l"
 	.string "TỨ THIÊN VƯƠNG!$"
 
 gFameCheckerFlavorText_Lorelei3:: @ 0x81AED27
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này thế nào?\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Nổi tiếng với lối đấu\n"
-	.string "logic, lạnh lùng, OLGA\l"
-	.string "có một bí mật kinh ngạc!$"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Nổi tiếng với lối đấu lý trí,\n"
+	.string "tính toán và lạnh lùng, OLGA\l"
+	.string "có một bí mật đầy bất ngờ!$"
 
 gFameCheckerFlavorText_Lorelei4:: @ 0x81AEDAA
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này thế nào?\p"
@@ -412,13 +408,13 @@ gFameCheckerFlavorText_Lorelei5:: @ 0x81AEE51
 
 gFameCheckerFlavorText_Bruno0:: @ 0x81AEF25
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này làm nghề gì?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Tôi là ALDO\n"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ta là ALDO\n"
 	.string "của TỨ THIÊN VƯƠNG!$"
 
 gFameCheckerFlavorText_Bruno1:: @ 0x81AEF6C
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Thích loại POKéMON nào?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Tôi đã sống và luyện tập\n"
-	.string "cùng POKéMON võ thuật!$"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ta đã sống và luyện tập cùng\n"
+	.string "các POKéMON hệ ĐẤU của mình!$"
 
 gFameCheckerFlavorText_Bruno2:: @ 0x81AEFC6
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này thế nào?\p"
@@ -429,27 +425,25 @@ gFameCheckerFlavorText_Bruno2:: @ 0x81AEFC6
 
 gFameCheckerFlavorText_Bruno3:: @ 0x81AF04C
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này thế nào?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}ALDO, đàn anh đi trước tôi,\n"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}ALDO, đàn anh của tôi,\n"
 	.string "thỉnh thoảng ghé SPA.\p"
-	.string "Anh ấy đến để chữa chấn\n"
-	.string "thương cho cả mình lẫn\l"
-	.string "POKéMON của mình.$"
+	.string "Anh ấy đến để chữa chấn thương\n"
+	.string "cho cả mình lẫn POKéMON.$"
 
 gFameCheckerFlavorText_Bruno4:: @ 0x81AF0F0
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Có một tin đồn…\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ông là một trong\n"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Anh ấy là một trong\n"
 	.string "TỨ THIÊN VƯƠNG.\l"
-	.string "Tên ông là ALDO.\p"
-	.string "Ông thất vọng bỏ đi khi\n"
-	.string "biết ở đó đã bán hết sạch\l"
-	.string "Kẹo Thanh Cuồng Nộ.$"
+	.string "Tên anh ấy là ALDO.\p"
+	.string "Anh ấy thất vọng bỏ về khi\n"
+	.string "biết người ta đã bán hết sạch\l"
+	.string "BONBON RAGE.$"
 
 gFameCheckerFlavorText_Bruno5:: @ 0x81AF19A
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Gia đình và bạn bè?\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ngay cả ALDO…\n"
-	.string "Ông từng luyện tập với\l"
-	.string "một người tên BASTIEN\l"
-	.string "trước kia.$"
+	.string "Ngày xưa anh ấy từng tập\l"
+	.string "cùng một người tên BASTIEN.$"
 
 gFameCheckerFlavorText_Agatha0:: @ 0x81AF200
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này làm nghề gì?\p"
@@ -463,28 +457,26 @@ gFameCheckerFlavorText_Agatha1:: @ 0x81AF248
 
 gFameCheckerFlavorText_Agatha2:: @ 0x81AF2B7
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này thế nào?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Bà lão đó còn rất nóng\n"
-	.string "tính nữa.\p"
-	.string "Chẳng cần gì cũng khiến\n"
-	.string "bà già đáng sợ ấy la hét.$"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Bà lão đó còn nóng tính\n"
+	.string "kinh khủng nữa.\p"
+	.string "Động chút là bà lão đáng sợ\n"
+	.string "đó la hét om sòm.$"
 
 gFameCheckerFlavorText_Agatha3:: @ 0x81AF34E
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Có một tin đồn…\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Thời trẻ, AGATHA và\n"
-	.string "GS. CHEN là kỳ phùng\l"
-	.string "địch thủ, tranh ngôi\l"
-	.string "cao thủ huấn luyện viên.$"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Thời trẻ, AGATHA và GS. CHEN\n"
+	.string "là kỳ phùng địch thủ, tranh nhau\l"
+	.string "ngôi huấn luyện viên số một.$"
 
 gFameCheckerFlavorText_Agatha4:: @ 0x81AF3BE
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Gia đình và bạn bè?\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Nghe nói CHEN rất để ý đến\n"
-	.string "cháu đấy, nhóc.\p"
-	.string "Lão già đó từng rất mạnh mẽ\n"
-	.string "và đẹp trai.\p"
-	.string "Nhưng đó là chuyện của\n"
-	.string "hàng chục năm trước.\l"
-	.string "Giờ chỉ còn là cái bóng của\l"
-	.string "chính mình ngày xưa.$"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Nghe nói CHEN rất để mắt\n"
+	.string "tới con đấy, nhóc à.\p"
+	.string "Lão già đó từng mạnh mẽ và\n"
+	.string "bảnh trai lắm.\p"
+	.string "Nhưng đó là mấy chục năm trước.\n"
+	.string "Giờ lão chỉ còn là cái bóng\l"
+	.string "của chính mình ngày xưa.$"
 
 gFameCheckerFlavorText_Agatha5:: @ 0x81AF47C
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này thế nào?\p"
@@ -502,13 +494,12 @@ gFameCheckerFlavorText_Lance0:: @ 0x81AF4FD
 
 gFameCheckerFlavorText_Lance1:: @ 0x81AF567
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Thích loại POKéMON nào?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Bạn biết rồng là POKéMON\n"
-	.string "huyền thoại chứ.\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ngươi biết rồng là loài\n"
+	.string "POKéMON huyền thoại chứ?\p"
 	.string "Chúng khó bắt và khó nuôi,\n"
 	.string "nhưng sức mạnh vượt trội.\p"
-	.string "Chúng gần như bất khả\n"
-	.string "chiến bại.\l"
-	.string "Khó lòng qua mặt chúng.$"
+	.string "Chúng gần như không thể bị hạ.\n"
+	.string "Mưu mẹo chẳng ăn thua đâu.$"
 
 gFameCheckerFlavorText_Lance2:: @ 0x81AF641
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này thế nào?\p"
@@ -518,12 +509,13 @@ gFameCheckerFlavorText_Lance2:: @ 0x81AF641
 
 gFameCheckerFlavorText_Lance3:: @ 0x81AF6BA
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Có một tin đồn…\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Chúng tôi có một khách,\n"
-	.string "PETER, thỉnh thoảng ghé.\p"
-	.string "Anh ấy luôn mua áo choàng.\p"
-	.string "Không biết… Anh ấy có\n"
-	.string "nhiều áo choàng giống hệt\l"
-	.string "nhau ở nhà không?$"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Có một khách quen tên PETER\n"
+	.string "thỉnh thoảng lại ghé qua.\p"
+	.string "Lần nào anh ấy cũng mua\n"
+	.string "áo choàng.\p"
+	.string "Không biết ở nhà anh ấy có\n"
+	.string "cả đống áo choàng giống hệt\l"
+	.string "nhau không nhỉ?$"
 
 gFameCheckerFlavorText_Lance4:: @ 0x81AF758
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Gia đình và bạn bè?\p"
@@ -540,10 +532,10 @@ gFameCheckerFlavorText_Lance5:: @ 0x81AF7CB
 
 gFameCheckerFlavorText_Bill0:: @ 0x81AF83E
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này làm nghề gì?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dù sao, LÉO cũng nổi\n"
-	.string "tiếng thế giới như một\l"
-	.string "POKéMANIAC.\p"
-	.string "Anh ấy còn phát minh ra\n"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Dù gì LÉO cũng là dân\n"
+	.string "MÊ POKéMON nổi tiếng\l"
+	.string "khắp thế giới mà.\p"
+	.string "Anh ta còn phát minh ra\n"
 	.string "Hệ thống Lưu trữ POKéMON\l"
 	.string "trên PC nữa.$"
 
@@ -555,16 +547,16 @@ gFameCheckerFlavorText_Bill1:: @ 0x81AF8CA
 
 gFameCheckerFlavorText_Bill2:: @ 0x81AF929
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này thế nào?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Đó là cháu trai của ta!\p"
-	.string "Nó luôn thích sưu tầm\n"
-	.string "đồ đạc, ngay từ khi còn bé!$"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Nó là cháu trai của ta đấy!\p"
+	.string "Từ nhỏ nó đã thích sưu tầm\n"
+	.string "đủ thứ rồi!$"
 
 gFameCheckerFlavorText_Bill3:: @ 0x81AF998
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Thích loại POKéMON nào?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}LÉO là POKéMANIAC, nên\n"
-	.string "anh ấy yêu mọi loại.\p"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}LÉO là dân MÊ POKéMON nên\n"
+	.string "loài nào cậu ấy cũng thích.\p"
 	.string "Hình như con đầu tiên\n"
-	.string "anh bắt được là một ABRA.$"
+	.string "cậu ấy bắt được là ABRA.$"
 
 gFameCheckerFlavorText_Bill4:: @ 0x81AFA20
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Gia đình và bạn bè?\p"
@@ -587,21 +579,20 @@ gFameCheckerFlavorText_MrFuji0:: @ 0x81AFB0C
 
 gFameCheckerFlavorText_MrFuji1:: @ 0x81AFB76
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này thế nào?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Lão già này đi thẳng vào\n"
-	.string "SÀO HUYỆT của bọn ta.\p"
-	.string "Rồi lão bắt đầu càm ràm\n"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Lão già này xông thẳng vào\n"
+	.string "SÀO HUYỆT của tụi tao.\p"
+	.string "Rồi lão bắt đầu lải nhải\n"
 	.string "rằng TEAM ROCKET\l"
 	.string "ngược đãi POKéMON.\p"
-	.string "Nên bọn ta chỉ đang\n"
-	.string "nói chuyện như người lớn.$"
+	.string "Nên tụi tao chỉ đang nói chuyện\n"
+	.string "phải trái kiểu người lớn thôi.$"
 
 gFameCheckerFlavorText_MrFuji2:: @ 0x81AFC38
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này thế nào?\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}TẠP CHÍ FAN POKéMON\n"
-	.string "Rút Thăm Giải Lớn\l"
-	.string "Hàng Tháng!\p"
-	.string "Mẫu đăng ký thì…\p"
-	.string "Mất rồi! Bị cắt đi mất.\n"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}TẠP CHÍ POKéMON FAN\n"
+	.string "Rút Thưởng Lớn Hàng Tháng!\p"
+	.string "Phiếu đăng ký thì…\p"
+	.string "Mất rồi! Bị ai cắt mất rồi.\n"
 	.string "Chắc ai đó đã đăng ký rồi.$"
 
 gFameCheckerFlavorText_MrFuji3:: @ 0x81AFCE9
@@ -619,9 +610,9 @@ gFameCheckerFlavorText_MrFuji4:: @ 0x81AFD49
 
 gFameCheckerFlavorText_MrFuji5:: @ 0x81AFDC4
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này thế nào?\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Biên tập: ÔNG FUJI\n"
-	.string "nhút nhát đã từ chối\l"
-	.string "lời mời phỏng vấn.\p"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Ban biên tập: Vốn nhút nhát,\n"
+	.string "ÔNG FUJI đã từ chối lời mời\l"
+	.string "phỏng vấn của chúng tôi.\p"
 	.string "Ông là người hiền hậu,\n"
 	.string "được yêu mến và kính\l"
 	.string "trọng ở LAVANVILLE.$"
@@ -659,12 +650,12 @@ gFameCheckerFlavorText_Giovanni3:: @ 0x81B0022
 
 gFameCheckerFlavorText_Giovanni4:: @ 0x81B00A6
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Người này làm nghề gì?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Sửng sốt quá! GIOVANNI là\n"
-	.string "THỦ LĨNH GYM của JADIELLE?$"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Trời ơi! GIOVANNI là\n"
+	.string "THỦ LĨNH GYM JADIELLE sao?$"
 
 gFameCheckerFlavorText_Giovanni5:: @ 0x81B0106
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Gia đình và bạn bè?\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Cậu… Cậu không phải con của\n"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Mày… Mày không phải con của\n"
 	.string "GIOVANNI chứ?\p"
 	.string "Không, không thể nào.\n"
 	.string "Con của GIOVANNI tóc đỏ cơ.$"
@@ -689,11 +680,11 @@ gFameCheckerPersonName_Daisy:: @ 0x81B0251
 gFameCheckerPersonQuote_Daisy:: @ 0x81B025D
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Từ: NINA\n"
 	.string "Gửi: {PLAYER}\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Trong lúc tôi thảnh thơi\n"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Trong lúc mình thảnh thơi\n"
 	.string "thưởng thức trà, bạn đã\l"
 	.string "trở nên rất giỏi và mạnh.\p"
 	.string "Mong bạn vẫn là đối thủ tốt\n"
-	.string "của em trai tôi.$"
+	.string "của em trai mình.$"
 
 gFameCheckerPersonName_Brock:: @ 0x81B030F
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}PIERRE$"
@@ -725,13 +716,13 @@ gFameCheckerPersonQuote_LtSurge:: @ 0x81B0456
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Từ: MAJOR BOB\n"
 	.string "Gửi: {PLAYER}\p"
 	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Này nhóc!\n"
-	.string "Trận đấu với cháu làm ta\l"
-	.string "tê tái như bị điện giật!\p"
-	.string "Ta không ngờ lại có\n"
+	.string "Trận đấu với nhóc làm tao\l"
+	.string "phấn khích như bị điện giật!\p"
+	.string "Tao không ngờ lại có\n"
 	.string "những huấn luyện viên\l"
-	.string "gan dạ như cháu.\p"
-	.string "Nó khiến ta phải nhìn\n"
-	.string "cháu bằng con mắt khác!$"
+	.string "gan dạ như nhóc.\p"
+	.string "Giờ tao phải nhìn nhóc\n"
+	.string "bằng con mắt khác rồi!$"
 
 gFameCheckerPersonName_Erika:: @ 0x81B0504
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}ERIKA$"
@@ -767,11 +758,11 @@ gFameCheckerPersonName_Sabrina:: @ 0x81B0667
 gFameCheckerPersonQuote_Sabrina:: @ 0x81B0675
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Từ: MORGANE\n"
 	.string "Gửi: {PLAYER}\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Tình yêu bạn dành cho\n"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Tình yêu ngươi dành cho\n"
 	.string "POKéMON…\p"
 	.string "Đó là sức mạnh chưa từng\n"
-	.string "bị năng lực siêu linh\l"
-	.string "của tôi đánh bại.$"
+	.string "bị năng lực ngoại cảm\l"
+	.string "của ta đánh bại.$"
 
 gFameCheckerPersonName_Blaine:: @ 0x81B06FB
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}AUGUSTE$"
@@ -791,11 +782,11 @@ gFameCheckerPersonName_Lorelei:: @ 0x81B079F
 gFameCheckerPersonQuote_Lorelei:: @ 0x81B07AD
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Từ: OLGA\n"
 	.string "Gửi: {PLAYER}\p"
-	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Tôi phải cảm ơn bạn\n"
+	.string "{FONT_FEMALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Tôi phải cảm ơn cậu\n"
 	.string "vì đã giúp đỡ tôi.\p"
 	.string "Nhưng chuyện đó chẳng\n"
-	.string "liên quan gì tới các\l"
-	.string "trận đấu của ta.\p"
+	.string "liên quan gì tới các trận đấu\l"
+	.string "giữa chúng ta.\p"
 	.string "Lần sau cẩn thận đấy nhé!$"
 
 gFameCheckerPersonName_Bruno:: @ 0x81B0845
@@ -842,13 +833,12 @@ gFameCheckerPersonName_Bill:: @ 0x81B0A45
 gFameCheckerPersonQuote_Bill:: @ 0x81B0A50
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Từ: LÉO\n"
 	.string "Gửi: {PLAYER}\p"
-	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Chào nhé! CILÉO khen bạn\n"
+	.string "{FONT_MALE}{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Chào cậu! CILÉO khen cậu\n"
 	.string "không ngớt lời.\p"
 	.string "Nghe vậy tôi thấy vui lắm.\p"
-	.string "Khi nào bắt được\n"
-	.string "POKéMON hiếm,\l"
-	.string "đến cho tôi xem nhé?\l"
-	.string "Hứa đấy!$"
+	.string "Khi nào bắt được POKéMON\n"
+	.string "hiếm, nhớ đến cho tôi xem.\l"
+	.string "Hứa nhé!$"
 
 gFameCheckerPersonName_MrFuji:: @ 0x81B0AFF
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}ÔNG FUJI$"
@@ -898,7 +888,7 @@ gFameCheckerFlavorTextOriginLocation_Daisy1::
 	.string "CARMIN SUR MER$"
 
 gFameCheckerFlavorTextOriginLocation_Daisy2::
-	.string "LABYRINTHE EAU$"
+	.string "LABYRINTHE D’O$"
 
 gFameCheckerFlavorTextOriginLocation_Daisy3::
 	.string "JADIELLE$"
@@ -1451,38 +1441,34 @@ gFameCheckerFlavorTextOriginObjectName_Giovanni5::
 
 PokemonJournal_Text_SpecialFeatureBrock::
 	.string "JOURNAL POKéMON\p"
-	.string "Chuyên đề:\n"
-	.string "PHÒNG GYM ARGENTA\l"
-	.string "THỦ LĨNH GYM PIERRE!\p"
+	.string "Chuyên đề: PIERRE,\n"
+	.string "THỦ LĨNH GYM ARGENTA!\p"
 	.string "PIERRE hiếm khi cười,\n"
 	.string "nhưng nghe nói đã cười\l"
 	.string "thì khó mà dừng lại.$"
 
 PokemonJournal_Text_SpecialFeatureMisty::
 	.string "JOURNAL POKéMON\p"
-	.string "Chuyên đề:\n"
-	.string "PHÒNG GYM AZURIA\l"
-	.string "THỦ LĨNH GYM ONDINE!\p"
+	.string "Chuyên đề: ONDINE,\n"
+	.string "THỦ LĨNH GYM AZURIA!\p"
 	.string "Nghe nói ONDINE rất\n"
 	.string "ngưỡng mộ OLGA của\l"
 	.string "TỨ THIÊN VƯƠNG.$"
 
 PokemonJournal_Text_SpecialFeatureLtSurge::
 	.string "JOURNAL POKéMON\p"
-	.string "Chuyên đề:\n"
-	.string "PHÒNG GYM CARMIN SUR MER\l"
-	.string "THỦ LĨNH GYM MAJOR BOB!\p"
+	.string "Chuyên đề: MAJOR BOB,\n"
+	.string "THỦ LĨNH GYM CARMIN SUR MER!\p"
 	.string "Đồn rằng MAJOR BOB từng\n"
 	.string "là phi công khi còn ở\l"
-	.string "quê nhà nước Mỹ.\p"
+	.string "quê nhà bên Mỹ.\p"
 	.string "Ông dùng điện do POKéMON\n"
 	.string "tạo ra để chạy máy bay.$"
 
 PokemonJournal_Text_SpecialFeatureErika::
 	.string "JOURNAL POKéMON\p"
-	.string "Chuyên đề:\n"
-	.string "PHÒNG GYM CÉLADOPOLE\l"
-	.string "THỦ LĨNH GYM ERIKA!\p"
+	.string "Chuyên đề: ERIKA,\n"
+	.string "THỦ LĨNH GYM CÉLADOPOLE!\p"
 	.string "Đồn rằng nếu lén nhìn vào\n"
 	.string "PHÒNG GYM CÉLADOPOLE,\l"
 	.string "bạn thường thấy ERIKA\l"
@@ -1490,29 +1476,26 @@ PokemonJournal_Text_SpecialFeatureErika::
 
 PokemonJournal_Text_SpecialFeatureKoga::
 	.string "JOURNAL POKéMON\p"
-	.string "Chuyên đề:\n"
-	.string "PHÒNG GYM PARMANIE\l"
-	.string "THỦ LĨNH GYM KOGA!\p"
+	.string "Chuyên đề: KOGA,\n"
+	.string "THỦ LĨNH GYM PARMANIE!\p"
 	.string "Nghe nói KOGA hiểu cặn kẽ\n"
 	.string "về dược liệu.\p"
-	.string "Ông còn tự bào chế thuốc\n"
-	.string "để chăm POKéMON khỏe mạnh.$"
+	.string "Ông còn tự bào chế thuốc để\n"
+	.string "chữa cho POKéMON khỏe lại.$"
 
 PokemonJournal_Text_SpecialFeatureSabrina::
 	.string "JOURNAL POKéMON\p"
-	.string "Chuyên đề:\n"
-	.string "PHÒNG GYM SAFRANIA\l"
-	.string "THỦ LĨNH GYM MORGANE!\p"
+	.string "Chuyên đề: MORGANE,\n"
+	.string "THỦ LĨNH GYM SAFRANIA!\p"
 	.string "Người ta nói MORGANE\n"
 	.string "có thể giao tiếp với\l"
-	.string "POKéMON của cô khi đấu\l"
+	.string "POKéMON của mình khi đấu\l"
 	.string "mà không cần nói.$"
 
 PokemonJournal_Text_SpecialFeatureBlaine::
 	.string "JOURNAL POKéMON\p"
-	.string "Chuyên đề:\n"
-	.string "PHÒNG GYM CRAMOIS’ÎLE\l"
-	.string "THỦ LĨNH GYM AUGUSTE!\p"
+	.string "Chuyên đề: AUGUSTE,\n"
+	.string "THỦ LĨNH GYM CRAMOIS’ÎLE!\p"
 	.string "Nghe nói AUGUSTE chỉ\n"
 	.string "tháo kính râm khi đang\l"
 	.string "nghĩ ra câu đố mới.$"
@@ -1520,11 +1503,10 @@ PokemonJournal_Text_SpecialFeatureBlaine::
 PokemonJournal_Text_SpecialFeatureLorelei::
 	.string "JOURNAL POKéMON\p"
 	.string "Chuyên đề:\n"
-	.string "OLGA của\l"
-	.string "TỨ THIÊN VƯƠNG!\p"
-	.string "Nổi tiếng với lối đấu\n"
-	.string "logic, lạnh lùng, OLGA\l"
-	.string "có một bí mật kinh ngạc!$"
+	.string "OLGA của TỨ THIÊN VƯƠNG!\p"
+	.string "Nổi tiếng với lối đấu logic,\n"
+	.string "tính toán và lạnh lùng, OLGA\l"
+	.string "có một bí mật bất ngờ!$"
 
 PokemonJournal_Text_SpecialFeatureBruno::
 	.string "JOURNAL POKéMON\p"
@@ -1539,21 +1521,18 @@ PokemonJournal_Text_SpecialFeatureBruno::
 PokemonJournal_Text_SpecialFeatureAgatha::
 	.string "JOURNAL POKéMON\p"
 	.string "Chuyên đề:\n"
-	.string "AGATHA của\l"
-	.string "TỨ THIÊN VƯƠNG!\p"
-	.string "Thời trẻ, AGATHA và\n"
-	.string "GS. CHEN là kỳ phùng\l"
-	.string "địch thủ, tranh ngôi\l"
-	.string "cao thủ huấn luyện viên.$"
+	.string "AGATHA của TỨ THIÊN VƯƠNG!\p"
+	.string "Thời trẻ, AGATHA và GS. CHEN\n"
+	.string "là kỳ phùng địch thủ, tranh\l"
+	.string "ngôi huấn luyện viên số một.$"
 
 PokemonJournal_Text_SpecialFeatureLance::
 	.string "JOURNAL POKéMON\p"
 	.string "Chuyên đề:\n"
-	.string "PETER của\l"
-	.string "TỨ THIÊN VƯƠNG!\p"
-	.string "Ông của PETER được cho\n"
-	.string "là trưởng lão một gia tộc\l"
-	.string "bậc thầy rồng nổi tiếng.$"
+	.string "PETER của TỨ THIÊN VƯƠNG!\p"
+	.string "Ông của PETER được cho là\n"
+	.string "trưởng lão của một gia tộc\l"
+	.string "luyện rồng nổi tiếng.$"
 
 PokemonJournal_Text_SpecialFeatureProfOak::
 	.string "JOURNAL POKéMON\p"
@@ -1563,9 +1542,8 @@ PokemonJournal_Text_SpecialFeatureProfOak::
 	.string "hai cháu NINA và {RIVAL}.$"
 
 PokemonJournal_Text_SpecialFeatureDaisyOak::
-	.string "Đây là một số TẠP CHÍ\n"
-	.string "POKéMON từ\l"
-	.string "nhiều năm trước…\p"
+	.string "Đây là số JOURNAL POKéMON\n"
+	.string "từ nhiều năm trước…\p"
 	.string "JOURNAL POKéMON\n"
 	.string "Số đặc biệt về CUỘC THI!\p"
 	.string "Quán quân CUỘC THI POKéMON\n"
@@ -1576,9 +1554,9 @@ PokemonJournal_Text_SpecialFeatureMrFuji::
 	.string "JOURNAL POKéMON\p"
 	.string "Chuyên đề:\n"
 	.string "ÔNG FUJI của MAISON POKéMON!\p"
-	.string "Biên tập: ÔNG FUJI\n"
-	.string "nhút nhát đã từ chối\l"
-	.string "lời mời phỏng vấn.\p"
+	.string "Lời tòa soạn: ÔNG FUJI vốn\n"
+	.string "nhút nhát nên đã từ chối lời\l"
+	.string "mời phỏng vấn của chúng tôi.\p"
 	.string "Ông là người hiền hậu,\n"
 	.string "được yêu mến và kính\l"
 	.string "trọng ở LAVANVILLE.$"

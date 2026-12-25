@@ -16,12 +16,13 @@ OneIsland_PokemonCenter_1F_Text_ThisIsMyBuddyCelio::
     .string "Cậu ấy là dân mê PC chính hiệu!$"
 
 OneIsland_PokemonCenter_1F_Text_PlayerIsRisingPokemonChamp::
-    .string "CILÉO, đây là {PLAYER}, ứng viên\n"
-    .string "cho ngôi NHÀ VÔ ĐỊCH POKéMON!$"
+    .string "CILÉO, đây là {PLAYER},\n"
+    .string "ứng viên sáng giá cho danh hiệu\l"
+    .string "NHÀ VÔ ĐỊCH POKéMON!$"
 
 OneIsland_PokemonCenter_1F_Text_PlayerIsReigningPokemonChamp::
     .string "CILÉO, đây là {PLAYER},\n"
-    .string "NHÀ VÔ ĐỊCH POKéMON đương nhiệm!$"
+    .string "đương kim VÔ ĐỊCH POKéMON!$"
 
 OneIsland_PokemonCenter_1F_Text_CelioThatsReallyImpressive::
     .string "CILÉO: Thật ấn tượng quá.\p"
@@ -55,7 +56,7 @@ OneIsland_PokemonCenter_1F_Text_CanYouDeliverThisMeteoritePlayer::
     .string "tên là ÎLE 2.\p"
     .string "Ở đó có người điều hành\n"
     .string "một CASINO.\p"
-    .string "Anh ta cực mê đá hiếm\n"
+    .string "Anh ấy cực mê đá hiếm\n"
     .string "và đá quý.\p"
     .string "Bọn tôi hay liên lạc, đều là\n"
     .string "dân mê sưu tầm mà.\p"
@@ -73,7 +74,7 @@ OneIsland_PokemonCenter_1F_Text_CelioPleaseTakeThis::
 OneIsland_PokemonCenter_1F_Text_PassLetsYouTravelBetweenIslands::
     .string "Đây là VÉ đi phà giữa\n"
     .string "các đảo quanh đây.\p"
-    .string "Nó cho cậu đi lại giữa\n"
+    .string "Có nó, cậu có thể đi lại giữa\n"
     .string "ÎLE 1, ÎLE 2 và ÎLE 3.\p"
     .string "À, cầm cả cái này nữa.$"
 
@@ -83,7 +84,7 @@ OneIsland_PokemonCenter_1F_Text_ReceivedExtraPageForTownMap::
 
 OneIsland_PokemonCenter_1F_Text_ReceivedTownMap::
     .string "{PLAYER} đã nhận\n"
-    .string "một BẢN ĐỒ!$"
+    .string "một tấm BẢN ĐỒ!$"
 
 OneIsland_PokemonCenter_1F_Text_BillCatchYouLater::
     .string "LÉO: Hẹn gặp lại cậu sau!\n"
@@ -94,7 +95,7 @@ OneIsland_PokemonCenter_1F_Text_HmmHowAboutLikeThis::
     .string "Hay là thử làm thế này xem…$"
 
 OneIsland_PokemonCenter_1F_Text_GotPCWorkingStrollAWhileMore::
-    .string "Ồ, chào, {PLAYER}!\p"
+    .string "Ồ, chào {PLAYER}!\p"
     .string "Cậu thấy chưa?\n"
     .string "Bọn tôi làm PC chạy được rồi!\p"
     .string "Tôi còn vài thứ muốn chỉ cho\n"
@@ -138,8 +139,8 @@ OneIsland_PokemonCenter_1F_Text_CelioOhReallyEhehe::
     .string "Hehe…$"
 
 OneIsland_PokemonCenter_1F_Text_BillWeShouldHeadBackToKanto::
-    .string "LÉO: Vậy là xong rồi.\n"
-    .string "Tớ đã làm xong việc.\l"
+    .string "LÉO: Đấy, thế là ổn cả.\n"
+    .string "Tôi xong việc ở đây rồi.\l"
     .string "Chúng ta về KANTO thôi.\p"
     .string "CILÉO, hẹn gặp lại cậu nhé.$"
 
@@ -153,8 +154,8 @@ OneIsland_PokemonCenter_1F_Text_CelioImModifyingMyNetworkMachine::
     .string "CILÉO: Chào!\n"
     .string "Trông cậu lúc nào cũng bận.\p"
     .string "Tớ thế nào à?\p"
-    .string "Ừm, tớ đang chỉnh sửa Máy\n"
-    .string "Mạng của tớ.\p"
+    .string "Ừm, tớ đang chỉnh sửa\n"
+    .string "Máy Mạng của tớ.\p"
     .string "Làm xong, tớ mong cậu là\n"
     .string "người đầu tiên dùng nó,\l"
     .string "{PLAYER}.$"
@@ -172,8 +173,8 @@ OneIsland_PokemonCenter_1F_Text_YoullBeTradingFromTrainersFarAway::
     .string "ngay lúc này.\p"
     .string "Tớ đang sửa nó để trao đổi\n"
     .string "được qua khoảng cách xa.\p"
-    .string "Xong rồi, cậu sẽ đổi được\n"
-    .string "những POKéMON lạ từ các\l"
+    .string "Khi tớ làm xong, cậu sẽ\n"
+    .string "đổi được POKéMON lạ với các\l"
     .string "huấn luyện viên ở xa.$"
 
 OneIsland_PokemonCenter_1F_Text_NeedsSpecialGemstone::
@@ -187,8 +188,8 @@ OneIsland_PokemonCenter_1F_Text_NeedsSpecialGemstone::
 OneIsland_PokemonCenter_1F_Text_TryingToFindGem::
     .string "Tớ vừa nghiên cứu vừa cố\n"
     .string "tìm viên đá đó.\p"
-    .string "Rốt cuộc cả tìm kiếm lẫn\n"
-    .string "nghiên cứu đều giậm chân…\p"
+    .string "Rốt cuộc cả hai việc\n"
+    .string "đều giậm chân tại chỗ…\p"
     .string "Nếu nhờ LÉO, chắc chắn việc\n"
     .string "nghiên cứu sẽ tiến triển nhanh.\p"
     .string "Nhưng lần này, tớ muốn tự\n"
@@ -214,16 +215,16 @@ OneIsland_PokemonCenter_1F_Text_PleaseINeedYourHelp::
     .string "Làm ơn, tớ cần cậu giúp.$"
 
 OneIsland_PokemonCenter_1F_Text_AnotherGemstoneInSeviiIslands::
-    .string "Khi nghiên cứu đá quý, tớ\n"
-    .string "phát hiện điều quan trọng.\p"
+    .string "Khi nghiên cứu đá quý, tớ đã\n"
+    .string "phát hiện một điều quan trọng.\p"
     .string "Có một viên đá khác kết\n"
     .string "cặp với HỒNG NGỌC này.\p"
     .string "Viên đá kia được cho là\n"
     .string "nằm ở QUẦN ĐẢO SEVII.\p"
     .string "{PLAYER}, làm ơn, tớ cần cậu đi\n"
     .string "tìm viên đá còn lại.\p"
-    .string "{PLAYER}, cho tớ mượn VÉ phà và\n"
-    .string "BẢN ĐỒ nhé?$"
+    .string "{PLAYER}, cậu đưa tớ VÉ phà\n"
+    .string "và BẢN ĐỒ nhé?$"
 
 OneIsland_PokemonCenter_1F_Text_ReturnedTriPassForRainbowPass::
     .string "{PLAYER} trả lại VÉ BA ĐẢO và\n"
@@ -235,7 +236,7 @@ OneIsland_PokemonCenter_1F_Text_ObtainedExtraMapPage::
 
 OneIsland_PokemonCenter_1F_Text_PassLetYouGetToAllIslands::
     .string "Đây là VÉ phà của riêng tớ.\p"
-    .string "Nó cho cậu tới được khắp\n"
+    .string "Có nó, cậu đi được khắp\n"
     .string "QUẦN ĐẢO SEVII.\p"
     .string "{PLAYER}, làm ơn, không có cậu\n"
     .string "giúp, tớ không làm nổi đâu.$"
@@ -289,10 +290,10 @@ OneIsland_PokemonCenter_1F_Text_CelioHearingRumorsAboutYou::
 OneIsland_PokemonCenter_1F_Text_BillsFirstMonWasAbra::
     .string "{PLAYER}, cậu thích loại\n"
     .string "POKéMON nào nhất?\p"
-    .string "LÉO là POKéMANIAC nên loài\n"
-    .string "nào cậu ấy cũng mê.\p"
+    .string "LÉO là dân MÊ POKéMON nên\n"
+    .string "loài nào cậu ấy cũng thích.\p"
     .string "Nghe nói con đầu tiên cậu ấy\n"
-    .string "bắt được là một ABRA.$"
+    .string "bắt được là ABRA.$"
 
 OneIsland_PokemonCenter_1F_Text_BillsHometownInGoldenrod::
     .string "À này, {PLAYER}, cậu đến từ\n"
@@ -312,7 +313,7 @@ OneIsland_PokemonCenter_1F_Text_BillCantStomachMilk::
     .string "uống nổi sữa.$"
 
 OneIsland_PokemonCenter_1F_Text_CameFromPalletDontKnowIt::
-    .string "Ồ, cậu là người lạ ở đây!\n"
+    .string "Ồ, cậu lạ mặt quá!\n"
     .string "Chào! Cậu từ đâu đến vậy?\p"
     .string "…BOURG PALETTE?\n"
     .string "Chưa nghe bao giờ!$"

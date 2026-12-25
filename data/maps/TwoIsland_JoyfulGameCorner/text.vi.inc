@@ -23,8 +23,8 @@ TwoIsland_JoyfulGameCorner_Text_IsThisOnlyThreeIsland::
     .string "Bọn hề đó…\p"
     .string "Chúng nói sẽ đợi ở đảo, vậy\n"
     .string "giờ chúng đâu rồi?\p"
-    .string "Này, mày! Đây có đúng là\n"
-    .string "ÎLE 3 không đấy?$"
+    .string "Này, mày! Quanh đây chỉ có\n"
+    .string "mỗi một ÎLE 3 này thôi hả?$"
 
 TwoIsland_JoyfulGameCorner_Text_ThisIsTwoIslandMoveIt::
     .string "Tỉnh ngủ rồi hẵng bò ra khỏi\n"
@@ -57,7 +57,7 @@ TwoIsland_JoyfulGameCorner_Text_PleaseGoToThreeIsland::
 
 TwoIsland_JoyfulGameCorner_Text_NotRunningAnyGamesToday::
     .string "Xin lỗi.\n"
-    .string "Hôm nay chúng tôi không mở trò.$"
+    .string "Hôm nay chúng tôi không mở trò chơi nào.$"
 
 TwoIsland_JoyfulGameCorner_Text_GetGamesGoingSoon::
     .string "Chúng tôi sẽ sớm mở trò chơi\n"
@@ -108,5 +108,5 @@ TwoIsland_JoyfulGameCorner_Text_IllGetGameCornerRunning::
 
 TwoIsland_JoyfulGameCorner_Text_PleaseShowMeYouBeingCool::
     .string "Nghe này, nghe này!\p"
-    .string "Hãy cho ta thấy cháu ngầu\n"
-    .string "thêm lần nữa nhé!$"
+    .string "Cậu thể hiện thật ngầu\n"
+    .string "cho tớ xem lần nữa đi!$"

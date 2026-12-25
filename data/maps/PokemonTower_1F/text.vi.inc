@@ -1,6 +1,6 @@
 PokemonTower_1F_Text_ErectedInMemoryOfDeadMons::
     .string "TOUR POKéMON được dựng lên\n"
-    .string "tưởng nhớ POKéMON đã khuất.$"
+    .string "để tưởng nhớ POKéMON đã khuất.$"
 
 PokemonTower_1F_Text_ComeToPayRespectsSon::
     .string "Cháu đến viếng à?\p"
@@ -24,7 +24,6 @@ PokemonTower_1F_Text_GrowlitheWhyDidYouDie::
 
 PokemonTower_1F_Text_SenseSpiritsUpToMischief::
     .string "Tôi là một BÀ ĐỒNG.\p"
-    .string "Có những linh hồn đang\n"
-    .string "quấy phá.\p"
-    .string "Tôi cảm nhận được chúng ở\n"
-    .string "các tầng trên của TOUR.$"
+    .string "Có những linh hồn đang quấy phá.\n"
+    .string "Tôi cảm nhận được chúng ở\l"
+    .string "các tầng trên của TOUR POKéMON.$"

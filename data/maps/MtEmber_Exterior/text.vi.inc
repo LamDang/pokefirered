@@ -4,7 +4,7 @@ Text_ExplosionTeach::
     .string "Vụ nổ sẽ kết liễu tất cả\n"
     .string "chúng ta. Đáng sợ chưa?\p"
     .string "Nhân lúc đang sợ, cậu có muốn\n"
-    .string "tôi dạy chiêu NỔ không?$"
+    .string "tôi dạy chiêu NỔ TUNG không?$"
 
 Text_ExplosionDeclined::
     .string "Ừ, cậu nói đúng.\n"
@@ -12,11 +12,11 @@ Text_ExplosionDeclined::
 
 Text_ExplosionWhichMon::
     .string "Cậu thật dũng cảm!\p"
-    .string "Tôi nên dạy NỔ cho\n"
+    .string "Tôi nên dạy NỔ TUNG cho\n"
     .string "POKéMON nào đây?$"
 
 Text_ExplosionTaught::
-    .string "Dùng NỔ trên ngọn\n"
+    .string "Dùng NỔ TUNG trên ngọn\n"
     .string "núi lửa này…\p"
     .string "Cảm giác mạnh đáng sợ ghê!$"
 
@@ -27,7 +27,7 @@ Text_ExplosionTeachJP::
     .string "thì t-tụi mình tiêu đời\l"
     .string "mất… Run cầm cập!\p"
     .string "N-nhân tiện đang sợ,\n"
-    .string "cậu muốn học NỔ không?$"
+    .string "cậu muốn học NỔ TUNG không?$"
 
 Text_ExplosionDeclinedJP::
     .string "Đ-đúng là đáng sợ thật\n"
@@ -38,13 +38,13 @@ Text_ExplosionWhichMonJP::
     .string "Vậy dạy cho POKéMON nào?$"
 
 Text_ExplosionTaughtJP::
-    .string "NỔ trên núi lửa…\n"
+    .string "NỔ TUNG trên núi lửa…\n"
     .string "C-cảm giác mạnh ghê!$"
 
 MtEmber_Exterior_Text_WellTryDiggingHere::
     .string "Chỗ này.\n"
     .string "Thử đào ở đây xem.\p"
-    .string "Cái kho báu mà mấy ADMIN cứ\n"
+    .string "Cái kho báu mà mấy CÁN BỘ cứ\n"
     .string "nhắc tới chắc là ở đây.$"
 
 MtEmber_Exterior_Text_YoureInTheWayGetLost::
@@ -59,7 +59,7 @@ MtEmber_Exterior_Text_WhatsPasswordAgain::
     .string "Kho báu tìm được thì khênh\n"
     .string "về NHÀ KHO, rõ chưa?\p"
     .string "…À, mật khẩu là gì ấy nhỉ?\n"
-    .string "Ý tôi là ở NHÀ KHO ROCKET.$"
+    .string "Ý tôi là ở ENTREPÔT ROCKET.$"
 
 MtEmber_Exterior_Text_FirstPasswordGoldeen::
     .string "Sao, cậu quên mật khẩu à?\n"
@@ -108,7 +108,7 @@ MtEmber_Exterior_Text_LoganIntro::
 
 MtEmber_Exterior_Text_LoganDefeat::
     .string "Phù… Nóng quá đi!\n"
-    .string "Mồ hôi tôi tuôn như suối!$"
+    .string "Mồ hôi tôi phun trào rồi đây!$"
 
 MtEmber_Exterior_Text_LoganPostBattle::
     .string "Nghe nói thế giới có hơn\n"

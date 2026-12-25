@@ -25,4 +25,4 @@ FourIsland_LoreleisHouse_Text_WillDoWhatICanHereAndNow::
     .string "tại đây, lúc này. Chỉ vậy thôi.$"
 
 FourIsland_LoreleisHouse_Text_StuffedMonDollsGalore::
-    .string "Toàn là búp bê POKéMON nhồi bông!$"
+    .string "Toàn là thú nhồi bông POKéMON!$"

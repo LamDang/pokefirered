@@ -15,7 +15,7 @@ SaffronCity_Text_SaffronBelongsToTeamRocket::
 
 SaffronCity_Text_CriminalLifeMakesMeFeelAlive::
     .string "Làm tội phạm khiến tao thấy\n"
-    .string "mình sống sung sức hẳn!$"
+    .string "mình thật sự đang sống!$"
 
 SaffronCity_Text_WatchWhereYoureWalking::
     .string "Á!\n"
@@ -27,24 +27,24 @@ SaffronCity_Text_WeCanExploitMonsAroundWorld::
     .string "Bọn ta sẽ giàu nứt vách, yeah!$"
 
 SaffronCity_Text_YouBeatTeamRocket::
-    .string "Cậu một mình hạ cả TEAM\n"
-    .string "ROCKET ư? Đáng nể thật!$"
+    .string "Cậu một mình hạ cả TEAM ROCKET ư?\n"
+    .string "Đáng nể thật!$"
 
 SaffronCity_Text_SafeToGoOutAgain::
     .string "Tuyệt! TEAM ROCKET đi rồi!\n"
     .string "Lại ra ngoài an toàn được rồi!$"
 
 SaffronCity_Text_PeopleComingBackToSaffron::
-    .string "Bọn ROCKET kéo đến là người\n"
-    .string "ta bỏ chạy hàng loạt.\p"
-    .string "Giờ chắc họ sẽ lũ lượt kéo\n"
-    .string "về SAFRANIA thôi.$"
+    .string "Bọn ROCKET kéo đến là\n"
+    .string "người ta bỏ chạy hàng loạt.\p"
+    .string "Giờ chắc họ sẽ lũ lượt\n"
+    .string "kéo về SAFRANIA thôi.$"
 
 SaffronCity_Text_FlewHereOnPidgeot::
     .string "Đọc tin về SYLPHE, tôi liền\n"
     .string "cưỡi ROUCARNAGE bay đến.\p"
     .string "Xong hết rồi sao?\n"
-    .string "Tôi lỡ mất tin nóng rồi…$"
+    .string "Lỡ mất lúc báo chí kéo đến rồi…$"
 
 SaffronCity_Text_Pidgeot::
     .string "ROUCARNAGE: Bi bibii!$"
@@ -76,7 +76,7 @@ SaffronCity_Text_GymSign::
 
 SaffronCity_Text_FullHealCuresStatus::
     .string "MẸO HUẤN LUYỆN VIÊN\p"
-    .string "CHỮA TRỊ TOÀN chữa mọi chứng:\n"
+    .string "TRỊ BÁCH BỆNH chữa mọi chứng:\n"
     .string "bỏng, tê liệt, trúng độc,\l"
     .string "đóng băng và ngủ.\p"
     .string "Hơi đắt hơn một chút, nhưng\n"
@@ -106,7 +106,7 @@ SaffronCity_Text_TrainerFanClubSign::
     .string "nguệch ngoạc tên lên biển này.$"
 
 SaffronCity_Text_HowCanClubNotRecognizeLance::
-    .string "Cái FAN CLUB này…\n"
+    .string "Cái CÂU LẠC BỘ FAN này…\n"
     .string "Chẳng ai ở đây biết gì cả!\p"
     .string "Sao họ lại không nhận ra\n"
     .string "sự xuất chúng của PETER chứ?\p"

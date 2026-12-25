@@ -32,8 +32,7 @@ FiveIsland_RocketWarehouse_Text_Grunt1PostBattle::
     .string "Bán POKéMON cho bọn tao đi!$"
 
 FiveIsland_RocketWarehouse_Text_Grunt3Intro::
-    .string "Tao nghe đám kia kể về mày\n"
-    .string "rồi.\p"
+    .string "Tao nghe đám kia kể về mày rồi.\p"
     .string "Nhưng nhóc như mày sao biết\n"
     .string "SẾP GIOVANNI của bọn tao!$"
 
@@ -64,7 +63,7 @@ FiveIsland_RocketWarehouse_Text_MadeItSoYouCanComeBackThrough::
     .string "quay lại qua chỗ đó.\p"
     .string "Sao cậu không nghỉ ngơi cho\n"
     .string "khỏe trước khi đi tiếp?\p"
-    .string "Tên ADMIN phía sau là một\n"
+    .string "Tên CÁN BỘ phía sau là một\n"
     .string "huấn luyện viên vượt xa tôi.\p"
     .string "Cậu nên chuẩn bị tinh thần\n"
     .string "cho một trận đấu cam go.$"
@@ -85,7 +84,7 @@ FiveIsland_RocketWarehouse_Text_Admin2Defeat::
     .string "Hự…\n"
     .string "Mày mạnh quá…\p"
     .string "…\n"
-    .string "Đ-đó là HUY HIỆU GIOVANNI!\p"
+    .string "Đ-đó là HUY HIỆU của GIOVANNI!\p"
     .string "Vậy là thật sao?\n"
     .string "TEAM ROCKET tan rã thật à?$"
 
@@ -96,7 +95,7 @@ FiveIsland_RocketWarehouse_Text_Admin2PostBattle::
     .string "Tao sẽ tìm ra GIOVANNI.\n"
     .string "Và hồi sinh TEAM ROCKET!\l"
     .string "Tao sẽ…\p"
-    .string "Cho đến lúc đó, vĩnh biệt!$"
+    .string "Cho đến lúc đó, tạm biệt!$"
 
 FiveIsland_RocketWarehouse_Text_ReportWithGraphsAndText::
     .string "Một báo cáo có biểu đồ và\n"

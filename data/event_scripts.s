@@ -1050,13 +1050,13 @@ Text_BigHoleInTheWall::
 
 #ifdef VIETNAMESE
 Text_WirelessClubUndergoingAdjustments::
-	.string "Mình rất xin lỗi.\n"
+	.string "Tôi rất xin lỗi.\n"
 	.string "CLB KHÔNG DÂY POKéMON đang\l"
 	.string "trong quá trình bảo trì.$"
 #else
 Text_WirelessClubUndergoingAdjustments::
 	.string "I'm terribly sorry.\n"
-	.string "The CLB KHÔNG DÂY POKéMON is\l"
+	.string "The POKéMON WIRELESS CLUB is\l"
 	.string "undergoing adjustments now.$"
 #endif
 
@@ -1583,7 +1583,11 @@ EventScript_NoMoreRoomForPokemon::
 	release
 	end
 
+#ifdef VIETNAMESE
+	.include "data/text/braille.vi.inc"
+#else
 	.include "data/text/braille.inc"
+#endif
 	.include "data/scripts/trainers.inc"
 
 @ Test message!

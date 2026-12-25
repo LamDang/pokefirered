@@ -1,6 +1,6 @@
 Route24_Text_JustEarnedFabulousPrize::
     .string "Chúc mừng! Cậu đã hạ cả năm\n"
-    .string "HUẤN LUYỆN VIÊN của bọn tớ!\p"
+    .string "HUẤN LUYỆN VIÊN của bọn tôi!\p"
     .string "Cậu đã giành được một phần\n"
     .string "thưởng tuyệt vời!$"
 
@@ -9,19 +9,19 @@ Route24_Text_ReceivedNuggetFromMysteryTrainer::
     .string "từ HUẤN LUYỆN VIÊN bí ẩn!$"
 
 Route24_Text_YouDontHaveAnyRoom::
-    .string "Nhóc hết chỗ chứa rồi!$"
+    .string "Cậu hết chỗ chứa rồi!$"
 
 Route24_Text_JoinTeamRocket::
     .string "Nhân tiện, nhóc có muốn vào\n"
     .string "TEAM ROCKET không?\p"
-    .string "Bọn ta là băng tội phạm\n"
+    .string "Bọn tao là băng tội phạm\n"
     .string "chuyên nghiệp về POKéMON!\p"
     .string "Muốn gia nhập chứ?\p"
     .string "Nhóc chắc chứ?\p"
     .string "Thôi nào, gia nhập đi!\p"
-    .string "Ta bảo nhóc gia nhập mà!\p"
+    .string "Tao bảo nhóc gia nhập mà!\p"
     .string "…Được, phải thuyết phục nhỉ!\p"
-    .string "Ta sẽ đưa ra lời đề nghị mà\n"
+    .string "Tao sẽ đưa ra lời đề nghị mà\n"
     .string "nhóc không thể từ chối!$"
 
 Route24_Text_RocketDefeat::
@@ -92,10 +92,10 @@ Route24_Text_AliPostBattle::
     .string "Không hối tiếc gì!$"
 
 Route24_Text_CaleIntro::
-    .string "Người ta gọi đây là CẦU\n"
-    .string "NUGGET!\p"
-    .string "Hạ cả năm HUẤN LUYỆN VIÊN bọn\n"
-    .string "tớ để giành thưởng lớn!\p"
+    .string "Người ta gọi đây là\n"
+    .string "PONT PÉPITE!\p"
+    .string "Hạ cả năm HUẤN LUYỆN VIÊN\n"
+    .string "bọn tớ để giành thưởng lớn!\p"
     .string "Nghĩ là cậu đủ sức chứ?$"
 
 Route24_Text_CaleDefeat::

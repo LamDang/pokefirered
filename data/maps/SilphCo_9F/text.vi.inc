@@ -16,8 +16,8 @@ SilphCo_9F_Text_Grunt1Defeat::
     .string "Ghaaah!$"
 
 SilphCo_9F_Text_Grunt1PostBattle::
-    .string "Giá mà tao bắt đầu làm huấn\n"
-    .string "luyện viên từ tuổi mày…$"
+    .string "Giá mà tao bắt đầu làm\n"
+    .string "HUẤN LUYỆN VIÊN từ tuổi mày…$"
 
 SilphCo_9F_Text_EdIntro::
     .string "POKéMON của mày có chỗ yếu!\n"

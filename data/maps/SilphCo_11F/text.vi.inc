@@ -26,7 +26,7 @@ SilphCo_11F_Text_ObtainedMasterBallFromPresident::
 
 SilphCo_11F_Text_ThatsOurSecretPrototype::
     .string "CHỦ TỊCH: Thứ đó cháu không\n"
-    .string "mua được ở đâu đâu.\p"
+    .string "thể mua được ở đâu cả.\p"
     .string "Đó là MASTER BALL mẫu thử\n"
     .string "tuyệt mật của bọn ta.\p"
     .string "Nó bắt được mọi POKéMON mà\n"

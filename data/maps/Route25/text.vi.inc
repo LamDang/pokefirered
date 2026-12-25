@@ -12,8 +12,8 @@ Route25_Text_JoeyPostBattle::
     .string "khác nhau là hay nhất.$"
 
 Route25_Text_DanIntro::
-    .string "Bố dẫn tớ dự tiệc trên tàu\n"
-    .string "OCÉANE ở CARMIN SUR MER.$"
+    .string "Bố dẫn tớ dự tiệc hoành tráng\n"
+    .string "trên tàu OCÉANE ở CARMIN SUR MER.$"
 
 Route25_Text_DanDefeat::
     .string "Tớ không giận đâu!$"
@@ -104,7 +104,7 @@ Route25_Text_WaynePostBattle::
     .string "đến AZURIA.$"
 
 Route25_Text_SeaCottageSign::
-    .string "NHÀ NGHỈ BIỂN\n"
+    .string "NHÀ VEN BIỂN\n"
     .string "LÉO sống ở đây!$"
 
 Route25_Text_MistyHighHopesAboutThisPlace::
@@ -116,4 +116,4 @@ Route25_Text_MistyHighHopesAboutThisPlace::
 Route25_Text_AreYouHereAlone::
     .string "Chào, cậu đi một mình à?\p"
     .string "Đã ra MŨI AZURIA thì…\n"
-    .string "phải đi theo cặp mới phải.$"
+    .string "nên đi có đôi có cặp chứ.$"

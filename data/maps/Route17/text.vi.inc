@@ -1,6 +1,6 @@
 Route17_Text_RaulIntro::
-    .string "Đánh nhau với mấy đứa nhỏ\n"
-    .string "thì làm sao mà giàu được.$"
+    .string "Đấu với mấy đứa nhóc thì\n"
+    .string "làm sao mà giàu nhanh được.$"
 
 Route17_Text_RaulDefeat::
     .string "Cháy túi rồi!$"
@@ -109,8 +109,8 @@ Route17_Text_WatchOutForDiscardedItems::
 Route17_Text_SameSpeciesGrowDifferentRates::
     .string "MẸO HUẤN LUYỆN VIÊN\p"
     .string "Mỗi POKéMON đều độc nhất.\p"
-    .string "Dù cùng loài, cùng cấp, mỗi\n"
-    .string "con vẫn lớn nhanh chậm khác.$"
+    .string "Dù cùng loài, cùng cấp, mỗi con\n"
+    .string "vẫn lớn nhanh chậm khác nhau.$"
 
 Route17_Text_PressBToStayInPlace::
     .string "MẸO HUẤN LUYỆN VIÊN\p"

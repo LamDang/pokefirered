@@ -5,7 +5,7 @@ VermilionCity_Text_GrimerMultipliesInSludge::
     .string "trong bùn độc hại.$"
 
 VermilionCity_Text_DidYouSeeSSAnneInHarbor::
-    .string "Cậu thấy tàu OCÉANE neo ở\n"
+    .string "Cháu thấy tàu OCÉANE neo ở\n"
     .string "bến cảng chưa?$"
 
 VermilionCity_Text_SSAnneHasDepartedForYear::
@@ -64,12 +64,12 @@ VermilionCity_Text_DoYouHaveATicket::
     .string "Xin lỗi, cậu có vé không?$"
 
 VermilionCity_Text_FlashedSSTicket::
-    .string "{FONT_NORMAL}{PLAYER} chìa VÉ S.S. ra!\p"
+    .string "{FONT_NORMAL}{PLAYER} chìa VÉ TÀU ra!\p"
     .string "{FONT_MALE}Tuyệt!\n"
     .string "Chào mừng đến tàu OCÉANE!$"
 
 VermilionCity_Text_DontHaveNeededSSTicket::
-    .string "{FONT_NORMAL}{PLAYER} không có VÉ S.S.\n"
+    .string "{FONT_NORMAL}{PLAYER} không có VÉ TÀU\n"
     .string "cần thiết.\p"
     .string "{FONT_MALE}Xin lỗi!\p"
     .string "Phải có vé mới lên tàu được.$"
@@ -95,14 +95,14 @@ VermilionCity_Text_BoardSeagallopRainbowPass::
 VermilionCity_Text_OhMysticTicketTakeYouToNavelRock::
     .string "Ồ! Đó là VÉ BÍ ẨN!\n"
     .string "Hiếm lắm đấy.\p"
-    .string "Lúc nào cậu muốn tới\n"
-    .string "ROC NOMBRI cũng được.$"
+    .string "Bọn tôi sẵn lòng chở cậu tới\n"
+    .string "ROC NOMBRI bất cứ lúc nào.$"
 
 VermilionCity_Text_OhAuroraTicketTakeYouToBirthIsland::
-    .string "Ồ! Đó là VÉ BÌNH MINH!\n"
+    .string "Ồ! Đó là VÉ CỰC QUANG!\n"
     .string "Hiếm lắm đấy.\p"
-    .string "Lúc nào cậu muốn tới\n"
-    .string "ÎLE AURORE cũng được.$"
+    .string "Bọn tôi sẵn lòng chở cậu tới\n"
+    .string "ÎLE AURORE bất cứ lúc nào.$"
 
 VermilionCity_Text_BoardSeagallopFerry::
     .string "Cậu có muốn lên phà\n"
@@ -123,9 +123,9 @@ VermilionCity_Text_Seagallop12Departing::
 VermilionCity_Text_Route2AideHasPackageForYou::
     .string "Ồ, chào {PLAYER}!\n"
     .string "Cậu khỏe không?\p"
-    .string "Là tôi đây, một trợ lý của\n"
+    .string "Là tôi đây, một TRỢ LÝ của\n"
     .string "GS. CHEN.\p"
-    .string "Cậu đã gặp trợ lý kia chưa?\p"
+    .string "Cậu đã gặp TRỢ LÝ kia chưa?\p"
     .string "Anh ấy có một gói hàng của\n"
     .string "GS. CHEN gửi cho cậu, {PLAYER}.\p"
     .string "Anh ấy nói sẽ tìm cậu quanh\n"

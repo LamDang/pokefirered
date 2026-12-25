@@ -23,7 +23,7 @@ FuchsiaCity_House3_Text_MonsMoveShouldBeForgotten::
 FuchsiaCity_House3_Text_MonHasForgottenMoveCompletely::
     .string "Hoàn hảo không tì vết!\p"
     .string "{STR_VAR_1} đã quên sạch\n"
-    .string "{STR_VAR_2} rồi.$"
+    .string "chiêu {STR_VAR_2} rồi.$"
 
 FuchsiaCity_House3_Text_ComeAgainToForgetOtherMoves::
     .string "Quay lại nếu còn chiêu thức\n"

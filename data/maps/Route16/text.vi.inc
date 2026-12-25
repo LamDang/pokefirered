@@ -80,12 +80,12 @@ Route16_Text_RouteSign::
     .string "CÉLADOPOLE - PARMANIE$"
 
 Route16_Text_JedIntro::
-    .string "JED: Tình yêu tụi tôi là vô bờ.\n"
+    .string "JED: Tình yêu của tụi tôi vô bờ bến.\n"
     .string "Yêu là phải cho cả thế giới biết!$"
 
 Route16_Text_JedDefeat::
     .string "JED: Ôi, không!\n"
-    .string "Người yêu thấy anh thua!$"
+    .string "Để người yêu thấy mình thua rồi!$"
 
 Route16_Text_JedPostBattle::
     .string "JED: Nghe này, LEA.\n"

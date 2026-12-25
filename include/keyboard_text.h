@@ -49,5 +49,9 @@ extern const u8 gText_NamingScreenKeyboard_01234[];
 extern const u8 gText_NamingScreenKeyboard_56789[];
 extern const u8 gText_NamingScreenKeyboard_Symbols1[];
 extern const u8 gText_NamingScreenKeyboard_Symbols2[];
+extern const u8 gText_NamingScreenKeyboard_Accents1[];
+extern const u8 gText_NamingScreenKeyboard_Accents2[];
+extern const u8 gText_NamingScreenKeyboard_Accents3[];
+extern const u8 gText_NamingScreenKeyboard_Tones[];
 
 #endif //GUARD_KEYBOARD_TEXT_H

@@ -1,7 +1,7 @@
 PewterCity_PokemonCenter_1F_Text_TeamRocketMtMoonImOnPhone::
     .string "Cái gì!?\p"
-    .string "TEAM ROCKET ở MONT\n"
-    .string "SÉLÉNITE? Hả?\p"
+    .string "TEAM ROCKET ở MONT SÉLÉNITE?\n"
+    .string "Hả?\p"
     .string "Tôi đang nghe điện thoại!\n"
     .string "Biến đi!$"
 
@@ -21,7 +21,7 @@ PewterCity_PokemonCenter_1F_Text_TradingMyClefairyForPikachu::
 
 PewterCity_PokemonCenter_1F_Text_TradingPikachuWithKid::
     .string "Tôi đang đổi POKéMON với\n"
-    .string "đứa nhỏ đằng kia.\p"
+    .string "cậu bạn đằng kia.\p"
     .string "Tôi có hai con PIKACHU, nên\n"
     .string "đổi bớt một con cũng được.$"
 

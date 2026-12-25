@@ -10,7 +10,7 @@ SaffronCity_MrPsychicsHouse_Text_ExplainTM29::
     .string "Cậu biết rồi phải không?\n"
     .string "TM29 là TÂM LINH.\p"
     .string "Chiêu này còn có thể làm giảm\n"
-    .string "chỉ số đặc biệt của đối thủ.$"
+    .string "ĐẶC THỦ của đối thủ.$"
 
 SaffronCity_MrPsychicsHouse_Text_YouveNoRoom::
     .string "Cậu định cất cái này vào đâu?\n"

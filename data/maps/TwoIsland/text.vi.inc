@@ -13,7 +13,7 @@ TwoIsland_Text_DangerFastCurrent::
 TwoIsland_Text_WelcomeToShopMerchandiseLimited::
     .string "Ồ!\n"
     .string "Chào, mời vào tiệm của tôi!\p"
-    .string "Chúng tôi mới mở gần đây.\p"
+    .string "Tiệm chúng tôi mới mở chưa lâu.\p"
     .string "Hàng còn ít, nhưng mong là\n"
     .string "đáp ứng được nhu cầu của bạn.$"
 
@@ -51,7 +51,7 @@ TwoIsland_Text_ShopkeepersBrotherWorksGameCorner::
     .string "Em trai chủ tiệm đã xin\n"
     .string "việc ở CASINO.\p"
     .string "Cậu ấy đang gom góp tiền để\n"
-    .string "họ mua thêm được hàng hóa.$"
+    .string "hai anh em nhập thêm hàng.$"
 
 TwoIsland_Text_BrunoCameToIslandWhileBack::
     .string "Nghe này, nghe này.\n"

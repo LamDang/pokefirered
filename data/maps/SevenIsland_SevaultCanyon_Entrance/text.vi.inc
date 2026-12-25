@@ -17,13 +17,13 @@ SevenIsland_SevaultCanyon_Entrance_Text_MasonIntro::
 
 SevenIsland_SevaultCanyon_Entrance_Text_MasonDefeat::
     .string "Ồ, vậy cậu không phải fan…\p"
-    .string "Được thôi, tớ sẽ đổi điều đó.\n"
+    .string "Không sao, rồi cậu sẽ thành fan.\n"
     .string "Để tớ hát cho cậu nghe!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MasonPostBattle::
     .string "Lalalah…\n"
-    .string "POKéMON của tớ vừa tung ra,\l"
-    .string "các cô gái hò reo vang trời!$"
+    .string "POKéMON tớ vừa tung ra,\l"
+    .string "các cô gái hò reo gần xa!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_NicolasIntro::
     .string "Đảo này rộng quá…\n"

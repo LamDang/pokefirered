@@ -48,8 +48,8 @@ MtMoon_1F_Text_JovanPostBattle::
 
 MtMoon_1F_Text_IrisIntro::
     .string "Gì cơ?\n"
-    .string "Tớ đang chờ bạn bè tìm\l"
-    .string "thấy tớ ở đây.$"
+    .string "Tớ đang ở đây chờ bạn bè\l"
+    .string "tới tìm tớ.$"
 
 MtMoon_1F_Text_IrisDefeat::
     .string "Tớ thua sao?$"
@@ -86,7 +86,7 @@ MtMoon_1F_Text_ZubatIsABloodsucker::
     .string "NOSFERAPTI là loài hút máu!$"
 
 MtMoon_1F_Text_BrockHelpsExcavateFossils::
-    .string "Chào, tớ đang đào hóa thạch\n"
+    .string "Chào, tôi đang đào hóa thạch\n"
     .string "dưới MONT SÉLÉNITE.\p"
     .string "Đôi khi PIERRE ở PHÒNG GYM\n"
-    .string "ARGENTA cũng đến giúp tớ.$"
+    .string "ARGENTA cũng đến giúp tôi.$"

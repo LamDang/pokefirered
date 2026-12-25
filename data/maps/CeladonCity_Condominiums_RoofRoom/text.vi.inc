@@ -7,7 +7,7 @@ CeladonCity_Condominiums_RoofRoom_Text_TheresNothingIDontKnow::
     .string "vui vẻ trao đổi POKéMON nhé!$"
 
 CeladonCity_Condominiums_RoofRoom_Text_ObtainedAnEevee::
-    .string "{PLAYER} đã nhận được một ÉVOLI!$"
+    .string "{PLAYER} đã nhận được một con ÉVOLI!$"
 
 CeladonCity_Condominiums_RoofRoom_Text_BoxIsFull::
     .string "POKéMON đã đầy rồi.\n"
@@ -31,8 +31,8 @@ CeladonCity_Condominiums_RoofRoom_Text_ExplainDirectCorner::
     .string "thì hãy đến DIRECT CORNER.\p"
     .string "Đó là quầy bên phải của\n"
     .string "CLB KHÔNG DÂY POKéMON.\p"
-    .string "Rồi cùng bạn ấy vào\n"
-    .string "TRADE CORNER hoặc COLOSSEUM.$"
+    .string "Rồi cùng bạn ấy vào ĐẤU TRƯỜNG\n"
+    .string "hoặc TRUNG TÂM TRAO ĐỔI.$"
 
 CeladonCity_Condominiums_RoofRoom_Text_ExplainUnionRoom::
     .string "Muốn kết nối, trò chuyện với\n"

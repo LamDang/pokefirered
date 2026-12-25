@@ -12,7 +12,7 @@ SaffronCity_House_Text_GettingCopycatPokeDoll::
     .string "Tớ sẽ tặng bạn ấy BÚP BÊ POKé.$"
 
 SaffronCity_House_Text_ExplainPPUp::
-    .string "Tôi được tặng một TĂNG LỰC.\p"
+    .string "Tôi được tặng một lọ TĂNG LỰC.\p"
     .string "Nó dùng để tăng LỰC cho một\n"
     .string "chiêu của POKéMON.\p"
     .string "Nên dùng nó cho chiêu mạnh\n"

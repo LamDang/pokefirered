@@ -730,7 +730,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_MANKEY] =
     {
-        .categoryName = _("KHỈ LỢN"),
+        .categoryName = _("KHỈ HEO"),
         .height = 5,
         .weight = 280,
         .description = gMankeyPokedexText,
@@ -743,7 +743,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_PRIMEAPE] =
     {
-        .categoryName = _("KHỈ LỢN"),
+        .categoryName = _("KHỈ HEO"),
         .height = 10,
         .weight = 320,
         .description = gPrimeapePokedexText,
@@ -1224,7 +1224,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_GENGAR] =
     {
-        .categoryName = _("BÓNG MA"),
+        .categoryName = _("BÓNG ĐEN"),
         .height = 15,
         .weight = 405,
         .description = gGengarPokedexText,
@@ -3083,7 +3083,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_HITMONTOP] =
     {
-        .categoryName = _("LỘN NGƯỢC"),
+        .categoryName = _("TRỒNG CHUỐI"),
         .height = 14,
         .weight = 480,
         .description = gHitmontopPokedexText,
@@ -4682,7 +4682,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_WYNAUT] =
     {
-        .categoryName = _("TƯƠI SÁNG"),
+        .categoryName = _("VUI TƯƠI"),
         .height = 6,
         .weight = 140,
         .description = gWynautPokedexText,
@@ -4734,7 +4734,7 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SEALEO] =
     {
-        .categoryName = _("LĂN TRÒN"),
+        .categoryName = _("LĂN BÓNG"),
         .height = 11,
         .weight = 876,
         .description = gSealeoPokedexText,

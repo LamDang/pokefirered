@@ -1,8 +1,8 @@
 IndigoPlateau_PokemonCenter_1F_Text_GymGuyAdvice::
     .string "Này!\n"
     .string "Nhà vô địch tương lai!\p"
-    .string "Tại LIGUE POKéMON, cậu sẽ lần\n"
-    .string "lượt đấu với TỨ THIÊN VƯƠNG.\p"
+    .string "Tại LIGUE POKéMON, cậu sẽ\n"
+    .string "lần lượt đấu với TỨ THIÊN VƯƠNG.\p"
     .string "Nếu thua, cậu phải làm lại\n"
     .string "từ đầu đấy!\p"
     .string "Đến lúc rồi đấy!\n"
@@ -11,16 +11,16 @@ IndigoPlateau_PokemonCenter_1F_Text_GymGuyAdvice::
 IndigoPlateau_PokemonCenter_1F_Text_FaceEliteFourGoodLuck::
     .string "Từ đây trở đi, cậu sẽ đối đầu\n"
     .string "TỨ THIÊN VƯƠNG từng người một.\p"
-    .string "Thắng thì cửa sẽ mở sang đối\n"
-    .string "thủ tiếp theo. Chúc may mắn!$"
+    .string "Thắng thì cửa sẽ mở sang\n"
+    .string "đối thủ tiếp theo. Chúc may mắn!$"
 
 IndigoPlateau_PokemonCenter_1F_Text_LoreleiIsAbsentClosedForTimeBeing::
-    .string "Rất tiếc, nhưng cậu đã phí\n"
-    .string "công đến đây rồi.\p"
+    .string "Rất tiếc, nhưng cậu đã\n"
+    .string "phí công đến đây rồi.\p"
     .string "OLGA của TỨ THIÊN VƯƠNG hiện\n"
     .string "đang vắng mặt.\p"
-    .string "Vì thế LIGUE POKéMON tạm\n"
-    .string "thời đóng cửa.$"
+    .string "Vì thế LIGUE POKéMON\n"
+    .string "tạm thời đóng cửa.$"
 
 IndigoPlateau_PokemonCenter_1F_Text_AgathaWhuppedUs::
     .string "POKéMON hệ MA của AGATHA\n"
@@ -35,8 +35,8 @@ IndigoPlateau_PokemonCenter_1F_Text_AgathaWhuppedUs::
     .string "đó la hét om sòm.$"
 
 IndigoPlateau_PokemonCenter_1F_Text_LancesCousinGymLeaderFarAway::
-    .string "Có lẽ vào TỨ THIÊN VƯƠNG là\n"
-    .string "chuyện di truyền trong máu.\p"
+    .string "Có lẽ vào được TỨ THIÊN VƯƠNG\n"
+    .string "là chuyện có sẵn trong máu.\p"
     .string "Nghe nói PETER có một người\n"
     .string "họ hàng là THỦ LĨNH GYM\l"
     .string "ở đâu đó rất xa.$"

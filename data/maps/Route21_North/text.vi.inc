@@ -22,8 +22,8 @@ Route21_North_Text_WadePostBattle::
 	.string "mỗi MAGICARPE thôi!$"
 
 Route21_North_Text_SpencerIntro::
-	.string "Biển cả thanh lọc thân và\n"
-	.string "tâm hồn tôi!$"
+	.string "Biển thanh lọc cả thể xác\n"
+	.string "lẫn tâm hồn tôi!$"
 
 Route21_North_Text_SpencerDefeat::
 	.string "Á á!$"

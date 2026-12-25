@@ -3,7 +3,7 @@ Route14_Text_CarterIntro::
     .string "hay cho POKéMON.$"
 
 Route14_Text_CarterDefeat::
-    .string "Vẫn chưa đủ giỏi đâu.$"
+    .string "Tôi vẫn chưa đủ giỏi.$"
 
 Route14_Text_CarterPostBattle::
     .string "Cậu có vài HM nhỉ? POKéMON\n"
@@ -125,7 +125,7 @@ Route14_Text_MalikPostBattle::
 
 Route14_Text_RouteSign::
     .string "ĐƯỜNG 14\n"
-    .string "Tây đến PARMANIE$"
+    .string "Hướng Tây: PARMANIE$"
 
 Route14_Text_KiriIntro::
     .string "KIRI: JAN ơi, mình cùng cố\n"

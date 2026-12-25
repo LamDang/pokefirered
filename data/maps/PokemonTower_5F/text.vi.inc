@@ -21,7 +21,7 @@ PokemonTower_5F_Text_RuthDefeat::
     .string "Đúng là ác mộng!$"
 
 PokemonTower_5F_Text_RuthPostBattle::
-    .string "Tôi đã bị nhập rồi.$"
+    .string "Lúc nãy tôi bị ma nhập.$"
 
 PokemonTower_5F_Text_KarinaIntro::
     .string "Thây ma!$"

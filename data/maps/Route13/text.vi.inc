@@ -27,7 +27,7 @@ Route13_Text_ValerieIntro::
     .string "HUY HIỆU của cậu ngầu quá!$"
 
 Route13_Text_ValerieDefeat::
-    .string "Chưa đủ đâu!$"
+    .string "Tôi vẫn chưa đủ sức!$"
 
 Route13_Text_ValeriePostBattle::
     .string "Cậu lấy đống HUY HIỆU đó từ\n"
@@ -98,7 +98,7 @@ Route13_Text_JaredIntro::
 
 Route13_Text_JaredDefeat::
     .string "Trời!\n"
-    .string "Hỏng bét rồi!$"
+    .string "Tuột xích rồi!$"
 
 Route13_Text_JaredPostBattle::
     .string "Biến đi!$"
@@ -126,4 +126,4 @@ Route13_Text_SelectToSwitchItems::
 
 Route13_Text_RouteSign::
     .string "ĐƯỜNG 13\n"
-    .string "Bắc tới PONT SILENCE$"
+    .string "Hướng Bắc: PONT SILENCE$"

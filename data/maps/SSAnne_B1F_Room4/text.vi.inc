@@ -1,6 +1,6 @@
 SSAnne_B1F_Room4_Text_LeonardIntro::
     .string "Cậu biết người ta nói gì về\n"
-    .string "thủy thủ và đấu trận chứ!$"
+    .string "thủy thủ và chuyện giao đấu chứ!$"
 
 SSAnne_B1F_Room4_Text_LeonardDefeat::
     .string "Đúng vậy!\n"

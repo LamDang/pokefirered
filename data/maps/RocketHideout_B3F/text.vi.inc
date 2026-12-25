@@ -8,16 +8,16 @@ RocketHideout_B3F_Text_Grunt1Defeat::
 
 RocketHideout_B3F_Text_Grunt1PostBattle::
     .string "KÍNH SYLPHE à?\n"
-    .string "À, cái máy mà TRÙM đã trộm.\p"
+    .string "À, cái máy mà SẾP đã trộm.\p"
     .string "Nó ở đâu đó quanh đây.$"
 
 RocketHideout_B3F_Text_Grunt2Intro::
-    .string "Cấp trên đã báo là\n"
-    .string "ngươi sắp tới!$"
+    .string "Tầng trên đã báo xuống là\n"
+    .string "mày sắp tới!$"
 
 RocketHideout_B3F_Text_Grunt2Defeat::
     .string "Cái gì?\n"
-    .string "Ta thua sao? Không!$"
+    .string "Tao thua sao? Không!$"
 
 RocketHideout_B3F_Text_Grunt2PostBattle::
     .string "Cứ đi đi!\p"

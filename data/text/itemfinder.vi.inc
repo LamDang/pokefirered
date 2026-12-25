@@ -6,5 +6,5 @@ Text_ItemfinderResponding::
 	.string "‥‥‥$"
 
 Text_DugUpItemFromGround::
-	.string "{PLAYER} đã đào được một {STR_VAR_2}\n"
+	.string "{PLAYER} đã đào được {STR_VAR_2}\n"
 	.string "từ sâu dưới lòng đất.$"

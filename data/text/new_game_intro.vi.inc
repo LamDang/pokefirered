@@ -163,17 +163,17 @@ gPikachuIntro_Text_Page1::
     .string "bạn sẽ là nhân vật chính của\n"
     .string "một cuộc phiêu lưu vĩ đại.\n"
     .string "\n"
-    .string "Hãy trò chuyện với mọi người, xem\n"
-    .string "xét mọi nơi, từ phố xá đến hang\n"
-    .string "động, và thu thập mọi manh mối.$"
+    .string "Ở phố xá, trên đường hay trong hang\n"
+    .string "động, hãy hỏi chuyện mọi người, xem xét\n"
+    .string "mọi thứ và thu thập thông tin, manh mối.$"
 
 gPikachuIntro_Text_Page2::
     .string "Lối đi mới sẽ mở ra khi bạn giúp\n"
     .string "người gặp khó, vượt qua thử thách\n"
     .string "và giải đáp những điều bí ẩn.\n"
     .string "\n"
-    .string "Đôi khi bạn sẽ bị người khác thách\n"
-    .string "đấu, hay bị sinh vật hoang tấn công.\n"
+    .string "Đôi khi bạn sẽ bị người khác thách đấu,\n"
+    .string "hay bị sinh vật hoang tấn công.\n"
     .string "Hãy dũng cảm và tiếp tục tiến bước.$"
 
 gPikachuIntro_Text_Page3::
@@ -229,7 +229,7 @@ gOakSpeech_Text_WhatWasHisName::
     .string "…Ờm, tên nó là gì nhỉ?$"
 
 gOakSpeech_Text_YourRivalsNameWhatWasIt::
-    .string "Tên đối thủ cháu là gì nhỉ?$"
+    .string "Tên đối thủ của cháu là gì nhỉ?$"
 
 gOakSpeech_Text_ConfirmRivalName::
     .string "…Ờ, có phải là {RIVAL} không?$"

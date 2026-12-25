@@ -1,8 +1,8 @@
 ThreeIsland_BerryForest_Text_HelpScaryPokemon::
     .string "LOSTELLE: Hức… Sụt sịt…\n"
     .string "Ôi! Làm ơn, cứu tớ với!\p"
-    .string "Hồi nãy có một POKéMON đáng\n"
-    .string "sợ xuất hiện ở đằng kia.\p"
+    .string "Hồi nãy có một POKéMON\n"
+    .string "đáng sợ xuất hiện ở đằng kia.\p"
     .string "Nó cứ dọa nạt hoài.\n"
     .string "Làm LOSTELLE sợ quá đi.\p"
     .string "Tớ sợ cứng đờ cả người!\n"
@@ -11,7 +11,7 @@ ThreeIsland_BerryForest_Text_HelpScaryPokemon::
 ThreeIsland_BerryForest_Text_HereItComesAgain::
     .string "Ôi! Nó lại tới kìa!\n"
     .string "Không! Đi đi! Sợ quá!\p"
-    .string "Oa aaaaaaa!\n"
+    .string "Oaaaaaaaa!\n"
     .string "Tớ muốn gặp ba cơ!$"
 
 ThreeIsland_BerryForest_Text_ThankYouHaveThis::
@@ -34,8 +34,8 @@ ThreeIsland_BerryForest_Text_BerryPouchIsFull::
 
 ThreeIsland_BerryForest_Text_WelcomeToBerryForest::
     .string "Chào mừng đến BOIS BAIES\p"
-    .string "Hãy thân thiện, chia sẻ quả\n"
-    .string "mọng với mọi người và POKéMON.$"
+    .string "Hãy thân thiện, chia sẻ\n"
+    .string "quả mọng với mọi người và POKéMON.$"
 
 ThreeIsland_BerryForest_Text_BewareWildBerryLovingMons::
     .string "Coi chừng POKéMON hoang dã\n"

@@ -73,7 +73,7 @@ SaffronCity_Dojo_Text_HitoshiPostBattle::
     .string "đều luyện tập ở đây.$"
 
 SaffronCity_Dojo_Text_YouWantHitmonlee::
-    .string "Cậu muốn KICKLEE với\n"
+    .string "Ngươi muốn KICKLEE với\n"
     .string "cú đá cực mạnh chứ?$"
 
 SaffronCity_Dojo_Text_ReceivedMonFromKarateMaster::
@@ -81,7 +81,7 @@ SaffronCity_Dojo_Text_ReceivedMonFromKarateMaster::
     .string "từ VÕ SƯ KARATE.$"
 
 SaffronCity_Dojo_Text_YouWantHitmonchan::
-    .string "Cậu muốn TYGNON với cú\n"
+    .string "Ngươi muốn TYGNON với cú\n"
     .string "đấm như pít-tông chứ?$"
 
 SaffronCity_Dojo_Text_ReceivedMonFromKarateMaster2::

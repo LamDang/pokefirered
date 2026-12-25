@@ -3,7 +3,7 @@ OneIsland_KindleRoad_EmberSpa_Text_WaterWarmsMeToCore::
     .string "Haaaaaaaaaaah!\p"
     .string "Aaaah! Tuyệt vời quá đi!\n"
     .string "Nước ấm thấu tận xương tủy!\p"
-    .string "Cậu cũng nhảy vào đi.\p"
+    .string "Cháu cũng nhảy vào đi.\p"
     .string "Bơi ra giữa, thư giãn, ngâm\n"
     .string "cho thật ấm người!$"
 
@@ -30,7 +30,7 @@ OneIsland_KindleRoad_EmberSpa_Text_SeeHowSmoothMySkinIs::
     .string "trẻ hơn tuổi thật.$"
 
 OneIsland_KindleRoad_EmberSpa_Text_BrunoVisitsSpaOnOccasion::
-    .string "Sau một ngày tập luyện,\n"
+    .string "Sau một ngày chăm chỉ tập luyện,\n"
     .string "chẳng gì bằng ngâm mình\l"
     .string "thư giãn ở suối nước nóng.\p"
     .string "ALDO, đàn anh của tôi,\n"
@@ -42,11 +42,11 @@ OneIsland_KindleRoad_EmberSpa_Text_UsedThisToMakeEmberSpa::
     .string "Suối nóng luôn đi liền\n"
     .string "với núi lửa.\p"
     .string "SOURCE BRAISE ở đây, à thì,\n"
-    .string "tôi làm ra nó lâu lắm rồi.\p"
-    .string "Tôi tự tay đục cái hồ này\n"
+    .string "ta làm ra nó lâu lắm rồi.\p"
+    .string "Ta tự tay đục cái hồ này\n"
     .string "ra từ một tảng đá khổng lồ.\p"
-    .string "Hồi đó tôi đã dùng cái này.\n"
-    .string "Chắc giờ tôi tặng cậu được rồi.$"
+    .string "Hồi đó ta đã dùng cái này.\n"
+    .string "Chắc giờ ta cho cháu được rồi.$"
 
 OneIsland_KindleRoad_EmberSpa_Text_ExplainHM06::
     .string "Nó đập vỡ đá cứ như chúng\n"

@@ -1,8 +1,9 @@
 CeladonCity_DepartmentStore_3F_Text_OTStandsForOriginalTrainer::
     .string "POKéMON bắt được sẽ được ghi\n"
     .string "kèm số ID và OT.\p"
-    .string "OT là “huấn luyện viên gốc” -\n"
-    .string "người đầu tiên bắt được nó.$"
+    .string "OT là “Original TRAINER”, tức\n"
+    .string "huấn luyện viên gốc: người\l"
+    .string "đầu tiên bắt được nó.$"
 
 CeladonCity_DepartmentStore_3F_Text_BuddyTradingKangaskhanForHaunter::
     .string "Tuyệt!\p"
@@ -10,7 +11,7 @@ CeladonCity_DepartmentStore_3F_Text_BuddyTradingKangaskhanForHaunter::
     .string "lấy con SPECTRUM của tớ!$"
 
 CeladonCity_DepartmentStore_3F_Text_HaunterEvolvedOnTrade::
-    .string "Cố lên nào, SPECTRUM!\p"
+    .string "Sang đây nào, SPECTRUM!\p"
     .string "Tớ mê SPECTRUM lắm!\n"
     .string "Tớ sưu tầm chúng đó!\p"
     .string "Hả?\p"
@@ -18,8 +19,8 @@ CeladonCity_DepartmentStore_3F_Text_HaunterEvolvedOnTrade::
     .string "khác trong lúc trao đổi!$"
 
 CeladonCity_DepartmentStore_3F_Text_CanIdentifyTradeMonsByID::
-    .string "Bạn có thể nhận ra POKéMON\n"
-    .string "đổi được qua số ID của nó.$"
+    .string "Cứ nhìn số ID là biết POKéMON\n"
+    .string "nào có được nhờ trao đổi.$"
 
 CeladonCity_DepartmentStore_3F_Text_ItsSuperNES::
     .string "Đây là máy Super NES.$"
@@ -44,18 +45,18 @@ CeladonCity_DepartmentStore_3F_Text_TVGameShop::
     .string "Tầng 3: CỬA HÀNG GAME TV$"
 
 CeladonCity_DepartmentStore_3F_Text_RedGreenBothArePokemon::
-    .string "Đỏ và Xanh!\n"
+    .string "Đỏ và Xanh Lá!\n"
     .string "Cả hai đều là POKéMON!$"
 
 Text_CounterTeach::
-    .string "Ồ, chào!\n"
-    .string "Tớ chơi xong POKéMON rồi.\p"
+    .string "Ồ, chào cậu! Cuối cùng tớ\n"
+    .string "cũng phá đảo POKéMON rồi.\p"
     .string "Cậu chưa xong à? Để tớ dạy\n"
     .string "cậu một chiêu hay nhé?\p"
     .string "Chiêu tớ định dạy là\n"
     .string "PHẢN ĐÒN.\p"
-    .string "Không phải cái quầy tớ đang\n"
-    .string "tựa đâu nhé!$"
+    .string "Không phải cái phản để nằm\n"
+    .string "đâu nhé!$"
 
 Text_CounterDeclined::
     .string "Cậu không thích à? Đổi ý\n"

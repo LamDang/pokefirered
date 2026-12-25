@@ -11,10 +11,10 @@ PokemonTower_7F_Text_Grunt1PostBattle::
 PokemonTower_7F_Text_Grunt2Intro::
     .string "Lão già này xông thẳng vào\n"
     .string "SÀO HUYỆT của tụi tao.\p"
-    .string "Rồi lão lải nhải rằng TEAM\n"
-    .string "ROCKET ngược đãi POKéMON.\p"
-    .string "Nên tụi tao đang nói chuyện\n"
-    .string "phải trái với nhau đây.$"
+    .string "Rồi lão lải nhải rằng\n"
+    .string "TEAM ROCKET ngược đãi POKéMON.\p"
+    .string "Nên tụi tao chỉ đang nói chuyện\n"
+    .string "như người lớn với nhau thôi.$"
 
 PokemonTower_7F_Text_Grunt2Defeat::
     .string "Xin mà!\n"
@@ -32,7 +32,7 @@ PokemonTower_7F_Text_Grunt3Defeat::
     .string "Đừng có gây sự với ROCKET!$"
 
 PokemonTower_7F_Text_Grunt3PostBattle::
-    .string "Mày sẽ phải trả giá vụ này!$"
+    .string "Mày sẽ phải trả giá cho vụ này!$"
 
 PokemonTower_7F_Text_MrFujiThankYouFollowMe::
     .string "ÔNG FUJI: Hửm?\n"
@@ -45,5 +45,5 @@ PokemonTower_7F_Text_MrFujiThankYouFollowMe::
     .string "cuối cùng đã siêu thoát.\p"
     .string "Cảm ơn cháu đã lo lắng\n"
     .string "cho ta.\p"
-    .string "Hãy theo ta về MAISON POKéMON,\n"
-    .string "dưới chân ngọn tháp này.$"
+    .string "Hãy theo ta về nhà, đó là\n"
+    .string "MAISON POKéMON dưới chân tháp này.$"

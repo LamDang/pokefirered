@@ -9,14 +9,15 @@ SilphCo_8F_Text_Grunt1Intro::
     .string "Mày chỉ tới được đây thôi!$"
 
 SilphCo_8F_Text_Grunt1Defeat::
-    .string "Còn non lắm!$"
+    .string "Tao chưa đủ gan lì!$"
 
 SilphCo_8F_Text_Grunt1PostBattle::
     .string "Nếu mày không quay lại…\n"
     .string "Tao sẽ gọi viện binh!$"
 
 SilphCo_8F_Text_ParkerIntro::
-    .string "Cậu đang gây rắc rối đấy!$"
+    .string "Cậu đang gây rắc rối\n"
+    .string "cho bọn tôi đấy!$"
 
 SilphCo_8F_Text_ParkerDefeat::
     .string "Hả?\n"

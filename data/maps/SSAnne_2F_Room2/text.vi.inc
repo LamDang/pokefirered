@@ -7,8 +7,8 @@ SSAnne_2F_Room2_Text_BrooksDefeat::
     .string "Chà, ta thấy trẻ lại rồi!$"
 
 SSAnne_2F_Room2_Text_BrooksPostBattle::
-    .string "Mười lăm năm trước, ta\n"
-    .string "đã thắng rồi!$"
+    .string "Nếu là mười lăm năm trước\n"
+    .string "thì ta đã thắng rồi!$"
 
 SSAnne_2F_Room2_Text_DaleIntro::
     .string "Xem tôi câu được gì này!$"

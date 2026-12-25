@@ -21,7 +21,10 @@ Pokémon and proper nouns are shown in French. Run all from the repo root.
 4. **`patch_text_c.py`** — one-time, idempotent edit of `src/text.c` to swap the
    font INCBINs and width tables under `#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE`.
 
-5. **`scan_charset.py`** — audits any translated file for glyphs missing from a
+5. **`build_vi_easy_chat.py`** → `src/data/easy_chat/easy_chat_vi.h`
+   Easy Chat words from `easy_chat_vi.json` (`--check` compares without writing).
+
+6. **`scan_charset.py`** — audits any translated file for glyphs missing from a
    charmap. Run per translation batch; must report `NEW (need a slot): 0`.
 
 ## Font cache (not committed — re-downloadable)

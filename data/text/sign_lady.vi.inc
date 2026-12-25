@@ -21,7 +21,7 @@ PalletTown_Text_SignsAreUsefulArentThey::
 
 PalletTown_Text_LookCopiedTrainerTipsSign::
 	.string "Nhìn này, nhìn này!\p"
-	.string "Tớ đã chép lại lời ghi trên\n"
+	.string "Tôi đã chép lại lời ghi trên\n"
 	.string "một tấm bảng MẸO HUẤN LUYỆN VIÊN!$"
 
 @ Used by NPC

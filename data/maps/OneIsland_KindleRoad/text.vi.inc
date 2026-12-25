@@ -39,12 +39,12 @@ OneIsland_KindleRoad_Text_GarrettDefeat::
     .string "Bạn giỏi đấy, bạn ơi!$"
 
 OneIsland_KindleRoad_Text_GarrettPostBattle::
-    .string "Thay vì cứ dùng SÓNG mãi,\n"
+    .string "Thay vì cứ dùng LƯỚT SÓNG mãi,\n"
     .string "bạn nên tự bơi đôi chút.$"
 
 OneIsland_KindleRoad_Text_TommyIntro::
     .string "Khoan! Khoan đã nào!\n"
-    .string "Tôi câu được con to rồi!$"
+    .string "Hình như cá lớn cắn câu rồi!$"
 
 OneIsland_KindleRoad_Text_TommyDefeat::
     .string "Tôi lại mất hết rồi…$"

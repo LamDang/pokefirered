@@ -2,11 +2,11 @@
 Text_BodySlamTeach::
     .string "Sẵn sàng chưa?\n"
     .string "Phịch!\p"
-    .string "Bọn tôi đang thi VỒ xem\n"
+    .string "Bọn tôi đang thi ĐÈ BẸP xem\n"
     .string "ai chịu thua trước đây.\p"
     .string "Cậu mà nhảy vào, chắc sẽ\n"
     .string "bị đè bẹp như con bọ thôi…\p"
-    .string "Hay là để tôi dạy VỒ cho\n"
+    .string "Hay là để tôi dạy ĐÈ BẸP cho\n"
     .string "một POKéMON của cậu nhé?$"
 
 Text_BodySlamDeclined::
@@ -15,7 +15,7 @@ Text_BodySlamDeclined::
 
 Text_BodySlamWhichMon::
     .string "POKéMON nào muốn học\n"
-    .string "cách dùng VỒ đây?$"
+    .string "cách dùng ĐÈ BẸP đây?$"
 
 Text_BodySlamTaught::
     .string "Phịch phịch!$"
@@ -31,10 +31,10 @@ FourIsland_PokemonCenter_1F_Text_RareIceMonsInCave::
     .string "được thấy POKéMON đó.$"
 
 FourIsland_PokemonCenter_1F_Text_DayCarePeopleFoundEggBefore::
-    .string "Ồ? Một TRỨNG POKéMON à?\n"
+    .string "Ồ? Một quả TRỨNG POKéMON à?\n"
     .string "…Tôi chẳng biết gì đâu.\p"
-    .string "…À, khoan. Mấy người ở NHÀ\n"
-    .string "TRẺ trên đảo có nói gì đó.\p"
+    .string "…À, khoan. Mấy người ở\n"
+    .string "NHÀ TRẺ trên đảo có nói gì đó.\p"
     .string "Họ bảo từng tìm thấy TRỨNG\n"
     .string "trong khuôn viên nhà mình.$"
 

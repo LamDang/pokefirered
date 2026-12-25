@@ -12,8 +12,8 @@ SixIsland_PatternBush_Text_BethanyPostBattle::
     .string "nuôi POKéMON như thế.$"
 
 SixIsland_PatternBush_Text_AllisonIntro::
-    .string "Tớ đang cố gìn giữ hệ sinh\n"
-    .string "thái tự nhiên của POKéMON.$"
+    .string "Tớ đang cố gìn giữ hệ sinh thái\n"
+    .string "tự nhiên của POKéMON ở đây.$"
 
 SixIsland_PatternBush_Text_AllisonDefeat::
     .string "Ồ, nhỏ tuổi vậy mà cậu thật\n"
@@ -108,19 +108,19 @@ SixIsland_PatternBush_Text_DaliaPostBattle::
 SixIsland_PatternBush_Text_JoanaIntro::
     .string "Tớ mê POKéMON hệ SÂU lắm.\n"
     .string "Nên tớ ở đây suốt ngày.\p"
-    .string "Không lẽ chỉ mình tớ là\n"
-    .string "con gái thế này à?$"
+    .string "Con gái mà như thế này,\n"
+    .string "chắc chỉ có mình tớ nhỉ?$"
 
 SixIsland_PatternBush_Text_JoanaDefeat::
     .string "Thua rồi, mà tớ vẫn cười.\n"
-    .string "Không lẽ chỉ mình tớ là\l"
-    .string "con gái thế này à?$"
+    .string "Con gái mà như thế này,\l"
+    .string "chắc chỉ có mình tớ nhỉ?$"
 
 SixIsland_PatternBush_Text_JoanaPostBattle::
     .string "Tớ sẽ tiếp tục sưu tầm\n"
     .string "POKéMON hệ SÂU.\p"
-    .string "Không lẽ chỉ mình tớ là\n"
-    .string "con gái thế này à?$"
+    .string "Con gái mà như thế này,\n"
+    .string "chắc chỉ có mình tớ nhỉ?$"
 
 SixIsland_PatternBush_Text_RileyIntro::
     .string "Đây là chỗ tốt đấy.\n"

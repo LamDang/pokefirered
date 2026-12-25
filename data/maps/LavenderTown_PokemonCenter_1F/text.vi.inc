@@ -1,8 +1,8 @@
 LavenderTown_PokemonCenter_1F_Text_RocketsDoAnythingForMoney::
-    .string "TEAM ROCKET sẵn sàng làm mọi\n"
-    .string "thứ chỉ vì tiền!\p"
-    .string "Việc bẩn thỉu nào, tội ác độc\n"
-    .string "địa nào chúng cũng dám làm!$"
+    .string "TEAM ROCKET sẵn sàng làm\n"
+    .string "mọi thứ chỉ vì tiền!\p"
+    .string "Dù là việc bẩn thỉu hay tội ác\n"
+    .string "tày trời, chúng đều dám làm!$"
 
 LavenderTown_PokemonCenter_1F_Text_CubonesMotherKilledByRockets::
     .string "Tôi thấy mẹ của OSSELAIT cố\n"

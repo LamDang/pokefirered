@@ -11,7 +11,7 @@ PalletTown_ProfessorOaksLab_Text_RivalNoFairWhatAboutMe::
     .string "Thế còn cháu thì sao?$"
 
 PalletTown_ProfessorOaksLab_Text_RivalGoChoosePlayer::
-    .string "{RIVAL}: Hề, tao đâu có tham lam\n"
+    .string "{RIVAL}: Hứ, tao đâu có tham lam\n"
     .string "như mày. Tao chững chạc mà!\p"
     .string "Cứ chọn trước đi, {PLAYER}!$"
 
@@ -65,7 +65,7 @@ PalletTown_ProfessorOaksLab_Text_RivalTellSisNotToGiveYouMap::
     .string "À phải! Tao sẽ mượn BẢN ĐỒ\n"
     .string "của chị tao!\p"
     .string "Tao sẽ bảo chị đừng cho mày\n"
-    .string "mượn đâu, {PLAYER}! Hahaha!\p"
+    .string "mượn, {PLAYER}! Hahaha!\p"
     .string "Từ giờ khỏi mò sang\n"
     .string "nhà tao nhé!$"
 
@@ -171,7 +171,7 @@ PalletTown_ProfessorOaksLab_Text_OakPokedexOnDesk::
 
 PalletTown_ProfessorOaksLab_Text_OakTakeTheseWithYou::
     .string "CHEN: {PLAYER} và {RIVAL}.\n"
-    .string "Mang theo các thứ này nhé.$"
+    .string "Hai cháu mang theo mấy thứ này nhé.$"
 
 PalletTown_ProfessorOaksLab_Text_ReceivedPokedexFromOak::
     .string "{PLAYER} đã nhận POKéDEX\n"
@@ -186,7 +186,7 @@ PalletTown_ProfessorOaksLab_Text_OakCatchMonsForDataTakeThese::
     .string "để bắt POKéMON hoang dã.$"
 
 PalletTown_ProfessorOaksLab_Text_ReceivedFivePokeBalls::
-    .string "{PLAYER} đã nhận năm POKéBALL.$"
+    .string "{PLAYER} đã nhận năm quả POKéBALL.$"
 
 PalletTown_ProfessorOaksLab_Text_OakExplainCatching::
     .string "Khi gặp POKéMON hoang dã,\n"
@@ -199,7 +199,7 @@ PalletTown_ProfessorOaksLab_Text_OakExplainCatching::
     .string "Phải gặp may mới được!$"
 
 PalletTown_ProfessorOaksLab_Text_OakCompleteMonGuideWasMyDream::
-    .string "Lập cuốn cẩm nang đầy đủ\n"
+    .string "Soạn một cuốn cẩm nang đầy đủ\n"
     .string "về mọi POKéMON trên đời…\p"
     .string "Đó là ước mơ của ta!\p"
     .string "Nhưng ta già quá rồi.\n"

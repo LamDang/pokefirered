@@ -51,7 +51,7 @@ CeruleanCity_House1_Text_DefenseStatSurf::
     .string "Chỉ số THỦ của mọi POKéMON\n"
     .string "của cháu sẽ tăng lên một chút.\p"
     .string "Nó còn cho cháu dùng chiêu\n"
-    .string "SÓNG ngoài trận đấu.$"
+    .string "LƯỚT SÓNG ngoài trận đấu.$"
 
 CeruleanCity_House1_Text_ObeyLv70RockSmash::
     .string "POKéMON đến Lv. 70 sẽ nghe\n"
@@ -61,7 +61,7 @@ CeruleanCity_House1_Text_ObeyLv70RockSmash::
     .string "Nhưng POKéMON cấp cao hơn sẽ\n"
     .string "không chịu nghe lời khi đấu.\p"
     .string "Nó còn cho cháu dùng chiêu\n"
-    .string "ĐẬP ĐÁ ngoài trận đấu.$"
+    .string "PHÁ ĐÁ ngoài trận đấu.$"
 
 CeruleanCity_House1_Text_SpStatsWaterfall::
     .string "Chỉ số ĐẶC CÔNG và ĐẶC THỦ\n"

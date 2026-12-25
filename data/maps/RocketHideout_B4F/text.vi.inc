@@ -22,30 +22,30 @@ RocketHideout_B4F_Text_GiovanniPostBattle::
     .string "Mong rằng ta còn gặp lại…$"
 
 RocketHideout_B4F_Text_Grunt2Intro::
-    .string "Ta biết ngươi! Kẻ đã phá\n"
-    .string "kế hoạch ở MONT SÉLÉNITE!$"
+    .string "Tao biết mày! Mày đã phá kế hoạch\n"
+    .string "của bọn tao ở MONT SÉLÉNITE!$"
 
 RocketHideout_B4F_Text_Grunt2Defeat::
     .string "Lại bị hạ nữa rồi!$"
 
 RocketHideout_B4F_Text_Grunt2PostBattle::
-    .string "Ngươi có thù oán gì với\n"
+    .string "Mày có thù oán gì với\n"
     .string "TEAM ROCKET à?$"
 
 RocketHideout_B4F_Text_Grunt3Intro::
-    .string "Sao ngươi không thấy được\n"
-    .string "vẻ đẹp của tội ác chúng ta?$"
+    .string "Sao mày không thấy được vẻ đẹp\n"
+    .string "trong tội ác của bọn tao?$"
 
 RocketHideout_B4F_Text_Grunt3Defeat::
     .string "Á á á!$"
 
 RocketHideout_B4F_Text_Grunt3PostBattle::
-    .string "TRÙM ơi!\n"
+    .string "SẾP ơi!\n"
     .string "Em xin lỗi đã làm hỏng việc!$"
 
 RocketHideout_B4F_Text_Grunt1Intro::
     .string "Thang máy không chạy à?\n"
-    .string "CHÌA THANG ở đâu?$"
+    .string "Ai giữ CHÌA THANG nhỉ?$"
 
 RocketHideout_B4F_Text_Grunt1Defeat::
     .string "Không!$"

@@ -1,11 +1,11 @@
 CeladonCity_GameCorner_Text_CanExchangeCoinsNextDoor::
-    .string "Chào mừng!\p"
-    .string "Bạn có thể đổi XU lấy phần\n"
-    .string "thưởng hấp dẫn ở phòng bên.$"
+    .string "Chào mừng bạn!\p"
+    .string "Bạn có thể đổi XU lấy quà thưởng\n"
+    .string "hấp dẫn ở tòa nhà bên cạnh.$"
 
 CeladonCity_GameCorner_Text_WelcomeBuySomeCoins::
     .string "Chào mừng đến với\n"
-    .string "ROCKET CASINO!\p"
+    .string "CASINO ROCKET!\p"
     .string "Bạn có cần XU để chơi không?\n"
     .string "Mua một ít nhé?$"
 
@@ -30,8 +30,8 @@ CeladonCity_GameCorner_Text_HereAreYourCoins::
 
 CeladonCity_GameCorner_Text_RumoredTeamRocketRunsThisPlace::
     .string "Giữ kín chuyện này nhé.\p"
-    .string "Nghe đồn nơi này do TEAM\n"
-    .string "ROCKET điều hành đấy.$"
+    .string "Nghe đồn nơi này do\n"
+    .string "TEAM ROCKET điều hành đấy.$"
 
 CeladonCity_GameCorner_Text_ThinkMachinesHaveDifferentOdds::
     .string "Tôi nghĩ mỗi máy có\n"
@@ -45,10 +45,10 @@ CeladonCity_GameCorner_Text_Received10CoinsFromMan::
     .string "từ người đàn ông.$"
 
 CeladonCity_GameCorner_Text_DontNeedMyCoins::
-    .string "Bạn đâu cần XU của tôi!$"
+    .string "Nhóc đâu cần XU của tôi!$"
 
 CeladonCity_GameCorner_Text_WinsComeAndGo::
-    .string "Thắng thua như con thoi.\n"
+    .string "Vận may lúc đến lúc đi.\n"
     .string "Chẳng có gì chắc chắn cả.$"
 
 CeladonCity_GameCorner_Text_WinOrLoseItsOnlyLuck::
@@ -116,9 +116,9 @@ CeladonCity_GameCorner_Text_GruntDefeat::
     .string "Chết tiệt!$"
 
 CeladonCity_GameCorner_Text_GruntPostBattle::
-    .string "HANG Ổ TEAM ROCKET có thể\n"
+    .string "REPAIRE ROCKET có thể\n"
     .string "bị phát hiện mất!\p"
-    .string "Tao phải báo BOSS thôi!$"
+    .string "Tao phải báo cho SẾP thôi!$"
 
 CeladonCity_GameCorner_Text_SwitchBehindPosterPushIt::
     .string "Ơ này!\p"

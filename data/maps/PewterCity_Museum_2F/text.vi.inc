@@ -7,7 +7,7 @@ Text_SeismicTossTeach::
     .string "chăm hơn, chứ đừng quăng khăn\l"
     .string "xin thua.\p"
     .string "Thứ duy nhất nên quăng là…\p"
-    .string "À, hay là chiêu QUĂNG ĐẤT?\n"
+    .string "À, hay là chiêu QUĂNG QUẬT?\n"
     .string "Tôi dạy nó cho POKéMON nhé?$"
 
 Text_SeismicTossDeclined::
@@ -16,7 +16,7 @@ Text_SeismicTossDeclined::
 
 Text_SeismicTossWhichMon::
     .string "POKéMON nào muốn học\n"
-    .string "QUĂNG ĐẤT?$"
+    .string "QUĂNG QUẬT?$"
 
 Text_SeismicTossTaught::
     .string "Mong cậu đừng quăng khăn\n"
@@ -28,7 +28,7 @@ PewterCity_Museum_1F_Text_WhatsSpecialAboutMoonStone::
     .string "Trông chỉ như hòn đá thường.$"
 
 PewterCity_Museum_1F_Text_BoughtColorTVForMoonLanding::
-    .string "Ngày 20 tháng 7, 1969!\p"
+    .string "Ngày 20 tháng 7 năm 1969!\p"
     .string "Hôm đó loài người lần đầu\n"
     .string "đặt chân lên mặt trăng.\p"
     .string "Tôi đã mua hẳn một TV màu\n"

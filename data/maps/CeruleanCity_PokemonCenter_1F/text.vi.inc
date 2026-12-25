@@ -8,8 +8,8 @@ CeruleanCity_PokemonCenter_1F_Text_BillDoesWhateverForRareMons::
 CeruleanCity_PokemonCenter_1F_Text_EveryoneCallsBillPokemaniac::
     .string "Bạn nghe nói về LÉO chưa?\p"
     .string "Ai cũng gọi anh ấy là\n"
-    .string "POKéMANIAC!\p"
-    .string "Nhưng tôi nghĩ họ chỉ ghen\n"
+    .string "dân MÊ POKéMON!\p"
+    .string "Nhưng tôi nghĩ họ chỉ ghen tị\n"
     .string "với LÉO thôi.\p"
     .string "Ai mà chẳng muốn khoe\n"
     .string "POKéMON của mình chứ?$"

@@ -16,7 +16,7 @@ VictoryRoad_2F_Text_DaisukeIntro::
     .string "huấn luyện viên!$"
 
 VictoryRoad_2F_Text_DaisukeDefeat::
-    .string "Hắt xì!$"
+    .string "Hây-da!$"
 
 VictoryRoad_2F_Text_DaisukePostBattle::
     .string "Nếu bị kẹt, thử đẩy vài\n"

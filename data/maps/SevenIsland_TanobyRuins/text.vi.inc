@@ -20,14 +20,14 @@ SevenIsland_TanobyRuins_Text_BenjaminDefeat::
     .string "Tôi đấu dở lắm.$"
 
 SevenIsland_TanobyRuins_Text_BenjaminPostBattle::
-    .string "Nghe nói còn có những tàn\n"
-    .string "tích khác giống nơi này.\p"
-    .string "Liệu đó có phải là nơi an nghỉ\n"
+    .string "Nghe nói còn có những\n"
+    .string "tàn tích khác giống nơi này.\p"
+    .string "Phải chăng đó là nơi say ngủ\n"
     .string "của các POKéMON huyền bí khác?$"
 
 SevenIsland_TanobyRuins_Text_EdnaIntro::
-    .string "CLIFFORD đang dạy tôi cách\n"
-    .string "vẽ tranh.$"
+    .string "Thầy CLIFFORD đang dạy tôi\n"
+    .string "cách vẽ tranh.$"
 
 SevenIsland_TanobyRuins_Text_EdnaDefeat::
     .string "Làm ồn ở đây khéo lại\n"
@@ -36,8 +36,8 @@ SevenIsland_TanobyRuins_Text_EdnaDefeat::
 SevenIsland_TanobyRuins_Text_EdnaPostBattle::
     .string "Tôi nói mình muốn vẽ một\n"
     .string "công trình cổ.\p"
-    .string "Thế là CLIFFORD đưa tôi\n"
-    .string "đến đây.$"
+    .string "Thế là thầy CLIFFORD đưa\n"
+    .string "tôi đến đây.$"
 
 SevenIsland_TanobyRuins_Text_CliffordIntro::
     .string "Hôm nay, ngoài buổi học, bọn\n"

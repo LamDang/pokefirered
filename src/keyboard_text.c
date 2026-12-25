@@ -1,7 +1,11 @@
 #include "global.h"
 
 // Easy Chat keyboard
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+const u8 gText_EasyChatKeyboard_ABCDEFothers[] = _("{CLEAR 11}A{CLEAR 6}B{CLEAR 6}C{CLEAR 26}D{CLEAR 6}E{CLEAR 6}F{CLEAR 26}khác");
+#else
 const u8 gText_EasyChatKeyboard_ABCDEFothers[] = _("{CLEAR 11}A{CLEAR 6}B{CLEAR 6}C{CLEAR 26}D{CLEAR 6}E{CLEAR 6}F{CLEAR 26}others");
+#endif
 const u8 gText_EasyChatKeyboard_GHIJKL[] = _("{CLEAR 11}G{CLEAR 6}H{CLEAR 6}I{CLEAR 26}J{CLEAR 6}K{CLEAR 6}L");
 const u8 gText_EasyChatKeyboard_MNOPQRS[] = _("{CLEAR 11}M{CLEAR 6}N{CLEAR 6}O{CLEAR 26}P{CLEAR 6}Q{CLEAR 6}R{CLEAR 6}S{CLEAR 26} ");
 const u8 gText_EasyChatKeyboard_TUVWXYZ[] = _("{CLEAR 11}T{CLEAR 6}U{CLEAR 6}V{CLEAR 26}W{CLEAR 6}X{CLEAR 6}Y{CLEAR 6}Z{CLEAR 26} ");
@@ -19,6 +23,13 @@ const u8 gText_NamingScreenKeyboard_01234[] = _("{CLEAR 11}0{CLEAR 16}1{CLEAR 16
 const u8 gText_NamingScreenKeyboard_56789[] = _("{CLEAR 11}5{CLEAR 16}6{CLEAR 16}7{CLEAR 16}8{CLEAR 16}9{CLEAR 16} ");
 const u8 gText_NamingScreenKeyboard_Symbols1[] = _("{CLEAR 11}!{CLEAR 16}?{CLEAR 16}♂{CLEAR 16}♀{CLEAR 16}/{CLEAR 16}-");
 const u8 gText_NamingScreenKeyboard_Symbols2[] = _("{CLEAR 11}…{CLEAR 16}“{CLEAR 16}”{CLEAR 18}‘{CLEAR 18}'{CLEAR 18} ");
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+// Accents page of the Vietnamese build. The last row sets the tone of the previous letter.
+const u8 gText_NamingScreenKeyboard_Accents1[] = _("{CLEAR_TO 11}Ă{CLEAR_TO 33}Â{CLEAR_TO 55}Đ{CLEAR_TO 77}Ê{CLEAR_TO 99}Ô{CLEAR_TO 121}Ơ");
+const u8 gText_NamingScreenKeyboard_Accents2[] = _("{CLEAR_TO 11}ă{CLEAR_TO 33}â{CLEAR_TO 55}đ{CLEAR_TO 77}ê{CLEAR_TO 99}ô{CLEAR_TO 121}ơ");
+const u8 gText_NamingScreenKeyboard_Accents3[] = _("{CLEAR_TO 11}Ư{CLEAR_TO 33}ư{CLEAR_TO 55}É{CLEAR_TO 77}é{CLEAR_TO 99}È{CLEAR_TO 121}è");
+const u8 gText_NamingScreenKeyboard_Tones[] = _("{CLEAR_TO 11}á{CLEAR_TO 33}à{CLEAR_TO 55}ả{CLEAR_TO 77}ã{CLEAR_TO 99}ạ{CLEAR_TO 121}a");
+#endif
 
 // Union Room Chat keyboard
 const u8 gText_UnionRoomChatKeyboard_ABCDE[] = _("ABCDE");

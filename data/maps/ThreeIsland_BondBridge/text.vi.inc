@@ -23,15 +23,15 @@ ThreeIsland_BondBridge_Text_VioletPostBattle::
     .string "đến được BOIS BAIES.$"
 
 ThreeIsland_BondBridge_Text_AmiraIntro::
-    .string "Mẹ dặn con không được bơi\n"
-    .string "khi chưa có phao.$"
+    .string "Mẹ dặn tớ không được bơi\n"
+    .string "nếu không có phao.$"
 
 ThreeIsland_BondBridge_Text_AmiraDefeat::
     .string "Oa oa!\n"
     .string "Oa oa!$"
 
 ThreeIsland_BondBridge_Text_AmiraPostBattle::
-    .string "Năm nay con sẽ học bơi\n"
+    .string "Năm nay tớ sẽ học bơi\n"
     .string "cho bằng được!$"
 
 ThreeIsland_BondBridge_Text_AlexisIntro::
@@ -42,8 +42,8 @@ ThreeIsland_BondBridge_Text_AlexisDefeat::
     .string "Giờ sao nữa đây?$"
 
 ThreeIsland_BondBridge_Text_AlexisPostBattle::
-    .string "Con vừa thắng à?\n"
-    .string "Hay là con thua?$"
+    .string "Tớ vừa thắng à?\n"
+    .string "Hay là tớ thua?$"
 
 ThreeIsland_BondBridge_Text_TishaIntro::
     .string "Ôi không, đừng lại đây!\n"
@@ -59,8 +59,8 @@ ThreeIsland_BondBridge_Text_TishaPostBattle::
     .string "Tôi không lên bờ được!$"
 
 ThreeIsland_BondBridge_Text_JoyIntro::
-    .string "JOY: Bọn em sẽ cho cậu biết\n"
-    .string "POKéMON bọn em thích nhất!$"
+    .string "JOY: Bọn tớ sẽ cho cậu biết\n"
+    .string "POKéMON bọn tớ thích nhất!$"
 
 ThreeIsland_BondBridge_Text_JoyDefeat::
     .string "JOY: Ôi…\n"
@@ -71,13 +71,13 @@ ThreeIsland_BondBridge_Text_JoyPostBattle::
     .string "Mong là mình lại được đấu!$"
 
 ThreeIsland_BondBridge_Text_JoyNotEnoughMons::
-    .string "JOY: Em rất muốn đấu cùng\n"
+    .string "JOY: Tớ rất muốn đấu cùng\n"
     .string "MEG.\p"
     .string "Một con POKéMON là chưa đủ.$"
 
 ThreeIsland_BondBridge_Text_MegIntro::
-    .string "MEG: Bọn em sẽ cho cậu xem\n"
-    .string "POKéMON bọn em thích nhất.$"
+    .string "MEG: Bọn tớ sẽ cho cậu xem\n"
+    .string "POKéMON bọn tớ thích nhất.$"
 
 ThreeIsland_BondBridge_Text_MegDefeat::
     .string "MEG: Ôi…\n"
@@ -88,7 +88,7 @@ ThreeIsland_BondBridge_Text_MegPostBattle::
     .string "đúng không?$"
 
 ThreeIsland_BondBridge_Text_MegNotEnoughMons::
-    .string "MEG: Em muốn đấu chung\n"
+    .string "MEG: Tớ muốn đấu chung\n"
     .string "với JOY.\p"
     .string "Một con POKéMON là chưa đủ.$"
 

@@ -13,7 +13,7 @@ FiveIsland_Meadow_Text_EnteredPasswordAnotherNeeded::
 FiveIsland_Meadow_Text_EnteredPasswordDoorOpened::
     .string "{PLAYER} đã nhập hai mật khẩu.\p"
     .string "“POISSIRÈNE cần khúc gỗ.”\n"
-    .string "“Phải, ờ, LEVEINARD.”\p"
+    .string "“Ừ, không, LEVEINARD.”\p"
     .string "… …  … …  … …\p"
     .string "Cửa NHÀ KHO đã mở ra!$"
 
@@ -22,37 +22,37 @@ FiveIsland_Meadow_Text_WarehouseDoorAlreadyOpen::
     .string "sẵn rồi.$"
 
 FiveIsland_Meadow_Text_Rocket1Intro::
-    .string "Khu này cấm vào tuyệt đối!\n"
-    .string "Ra ngoài, ra ngoài!$"
+    .string "Khu này tuyệt đối cấm vào!\n"
+    .string "Ra ngoài, ra ngoài ngay!$"
 
 FiveIsland_Meadow_Text_Rocket1Defeat::
-    .string "Thật thế này sao?$"
+    .string "Chuyện này là thật sao?$"
 
 FiveIsland_Meadow_Text_Rocket1PostBattle::
-    .string "Ngươi đâu có việc gì ở đây!\n"
+    .string "Mày đâu có việc gì ở đây!\n"
     .string "Về nhà đi!$"
 
 FiveIsland_Meadow_Text_Rocket2Intro::
-    .string "Qua đây chẳng còn gì ngoài\n"
-    .string "NHÀ KHO của bọn ta.\p"
-    .string "Vậy ngươi đến đây làm gì?$"
+    .string "Qua khỏi đây chẳng còn gì\n"
+    .string "ngoài NHÀ KHO của bọn tao.\p"
+    .string "Vậy mày đến đây làm gì?$"
 
 FiveIsland_Meadow_Text_Rocket2Defeat::
     .string "Lẽ ra đâu phải thế này…$"
 
 FiveIsland_Meadow_Text_Rocket2PostBattle::
-    .string "Ngươi muốn biết bên trong\n"
+    .string "Mày muốn biết bên trong\n"
     .string "NHÀ KHO này có gì à?\p"
-    .string "Tốt hơn là ngươi đừng biết.\n"
-    .string "Ta nói vậy là vì ngươi đấy.$"
+    .string "Tốt hơn là mày đừng biết.\n"
+    .string "Tao nói vậy là vì mày đấy.$"
 
 FiveIsland_Meadow_Text_Rocket3Intro::
-    .string "Vượt qua được ta thì ngươi\n"
+    .string "Vượt qua được tao thì mày\n"
     .string "cũng chỉ phí công thôi.$"
 
 FiveIsland_Meadow_Text_Rocket3Defeat::
     .string "Ôi, tức điên lên được!$"
 
 FiveIsland_Meadow_Text_Rocket3PostBattle::
-    .string "Không có mật khẩu thì ngươi\n"
+    .string "Không có mật khẩu thì mày\n"
     .string "cũng chẳng vào được đâu.$"

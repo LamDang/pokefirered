@@ -64,7 +64,7 @@ Help_Text_CantFindPersonIWant::
 	.string "Không thấy người cần gặp.$"
 
 Help_Text_TalkedToEveryoneNowWhat::
-	.string "Nói hết mọi người. Giờ sao?$"
+	.string "Tôi nói chuyện với mọi người rồi. Giờ sao?$"
 
 Help_Text_SomeoneBlockingMyWay::
 	.string "Có người chặn đường tôi!$"
@@ -79,25 +79,25 @@ Help_Text_WhatHappenedToItemIGot::
 	.string "Vật phẩm tôi nhận đâu rồi?$"
 
 Help_Text_WhatAreMyAdventureBasics::
-	.string "Cơ bản của cuộc phiêu lưu?$"
+	.string "Điều cơ bản khi phiêu lưu là gì?$"
 
 Help_Text_HowAreRoadsForestsDifferent::
-	.string "Đường và rừng khác gì?$"
+	.string "Đường và rừng khác gì nhau?$"
 
 Help_Text_HowAreCavesDifferent::
 	.string "Hang động khác chỗ nào?$"
 
 Help_Text_HowDoIProgress::
-	.string "Làm sao để tiến triển?$"
+	.string "Làm sao để tiến xa hơn?$"
 
 Help_Text_WhenCanIUseItem::
-	.string "Khi nào dùng vật phẩm?$"
+	.string "Khi nào dùng được vật phẩm?$"
 
 Help_Text_WhatsABattle::
 	.string "Trận đấu là gì?$"
 
 Help_Text_HowDoIPrepareForBattle::
-	.string "Chuẩn bị trận đấu thế nào?$"
+	.string "Chuẩn bị cho trận đấu thế nào?$"
 
 Help_Text_WhatIsAMonsVitality::
 	.string "Sinh lực của POKéMON là gì?$"
@@ -106,16 +106,16 @@ Help_Text_MyMonsAreHurt::
 	.string "POKéMON của tôi bị thương!$"
 
 Help_Text_WhatIsStatusProblem::
-	.string "Trạng thái bất lợi là gì?$"
+	.string "Trạng thái xấu là gì?$"
 
 Help_Text_WhatHappensIfAllMyMonsFaint::
-	.string "Nếu POKéMON gục hết?$"
+	.string "Nếu POKéMON gục hết thì sao?$"
 
 Help_Text_CantCatchMons::
 	.string "Không bắt được POKéMON!$"
 
 Help_Text_RanOutOfPotions::
-	.string "Tôi hết POTION rồi.$"
+	.string "Tôi hết THUỐC rồi.$"
 
 Help_Text_CanIBuyPokeBalls::
 	.string "Mua POKéBALL được không?$"
@@ -133,13 +133,13 @@ Help_Text_WhatAreMoves::
 	.string "Chiêu thức POKéMON là gì?$"
 
 Help_Text_WhatAreHiddenMoves::
-	.string "Chiêu thức ẩn là gì?$"
+	.string "Chiêu ẩn là gì?$"
 
 Help_Text_WhatMovesShouldIUse::
 	.string "Tôi nên dùng chiêu nào?$"
 
 Help_Text_WantToAddMoreMoves::
-	.string "Tôi muốn học thêm chiêu.$"
+	.string "Tôi muốn POKéMON học thêm chiêu.$"
 
 Help_Text_WantToMakeMonStronger::
 	.string "Tôi muốn POKéMON mạnh hơn.$"
@@ -181,7 +181,7 @@ Help_Text_WantToEndSafari::
 	.string "Tôi muốn dừng SAFARI GAME!$"
 
 Help_Text_WhatIsAGym::
-	.string "GYM là gì?$"
+	.string "PHÒNG GYM là gì?$"
 
 Help_Text_AnswerPlayingForFirstTime::
 	.string "Bạn là nhân vật chính, khám phá thế giới\n"
@@ -191,11 +191,11 @@ Help_Text_AnswerPlayingForFirstTime::
 	.string "lực tiến tới đích.$"
 
 Help_Text_AnswerWhatShouldIBeDoing::
-	.string "Khi gặp ai đó, hãy đến gần và bấm nút A. Họ\n"
-	.string "sẽ nói chuyện và tương tác với nhân vật\l"
-	.string "của bạn. Bạn cũng có thể xem xét các đồ\l"
-	.string "vật theo cách đó. Hãy thường xuyên nói\l"
-	.string "chuyện và kiểm tra mọi thứ để có thêm\l"
+	.string "Khi gặp ai đó, hãy đến gần và bấm nút A.\n"
+	.string "Họ sẽ nói chuyện và tương tác với nhân\l"
+	.string "vật của bạn. Bạn cũng có thể xem xét các\l"
+	.string "đồ vật theo cách đó. Hãy thường xuyên\l"
+	.string "nói chuyện và kiểm tra mọi thứ để có thêm\l"
 	.string "thông tin.$"
 
 Help_Text_AnswerCantGetOutOfRoom::
@@ -219,14 +219,14 @@ Help_Text_AnswerSomeoneBlockingMyWay::
 	.string "trấn hay trong một tòa nhà. Hãy thử nói\l"
 	.string "chuyện lại với người quanh đó. Nếu họ gặp\l"
 	.string "rắc rối, có thể bạn phải giúp. Sau đó, thử\l"
-	.string "nói lại với người đang chặn đường.$"
+	.string "nói chuyện lại với người đang chặn đường.$"
 
 Help_Text_AnswerICantGoOn::
-	.string "Hãy thử nói với mọi người bằng cách đến gần\n"
-	.string "và bấm nút A. Cũng thử kiểm tra những thứ\l"
-	.string "như cây lạ và đá lạ bằng nút A. Bấm {PLUS} và\l"
-	.string "thử đi tới những nơi trông như không\l"
-	.string "qua được.$"
+	.string "Hãy thử nói chuyện với mọi người bằng\n"
+	.string "cách đến gần và bấm nút A. Cũng thử\l"
+	.string "kiểm tra những thứ như cây lạ và đá lạ\l"
+	.string "bằng nút A. Bấm phím {PLUS} và thử đi tới\l"
+	.string "những nơi trông như không qua được.$"
 
 Help_Text_AnswerOutOfThingsToDo::
 	.string "Hãy thử đến những nơi bạn chưa từng ghé\n"
@@ -242,10 +242,11 @@ Help_Text_AnswerWhatHappenedToItemIGot::
 
 Help_Text_AnswerWhatAreMyAdventureBasics::
 	.string "Nếu POKéMON bị thương trong trận, hãy\n"
-	.string "đưa chúng đến TRUNG TÂM POKéMON để nhân\l"
-	.string "viên chữa trị. Hãy tập thói quen lưu game\l"
-	.string "để ghi lại tiến trình. Trữ sẵn vật phẩm hồi\l"
-	.string "phục ở CỬA HÀNG POKéMON trước khi đi xa.$"
+	.string "đưa chúng đến TRUNG TÂM POKéMON để\l"
+	.string "nhân viên chữa trị. Hãy tập thói quen lưu\l"
+	.string "game để ghi lại tiến trình. Nhớ mua sẵn\l"
+	.string "vật phẩm hồi phục ở CỬA HÀNG POKéMON\l"
+	.string "trước khi đi xa.$"
 
 Help_Text_AnswerHowAreRoadsForestsDifferent::
 	.string "Rừng về cơ bản giống đường nhưng có thể\n"
@@ -257,57 +258,57 @@ Help_Text_AnswerHowAreCavesDifferent::
 	.string "hoang dã có thể xuất hiện ở bất cứ đâu\l"
 	.string "trong hang. Nếu nguy cấp, hãy mau đến\l"
 	.string "TRUNG TÂM POKéMON hoặc dùng vật phẩm.\l"
-	.string "Có những thị trấn mới đang chờ phía sau vài\l"
-	.string "hang động, nên đừng bỏ cuộc.$"
+	.string "Có những thị trấn mới đang chờ phía sau\l"
+	.string "vài hang động, nên đừng bỏ cuộc.$"
 
 Help_Text_AnswerHowDoIProgress::
 	.string "Mục tiêu của trò chơi là rèn luyện\n"
 	.string "POKéMON và tiến lên phía trước. Bạn phải\l"
-	.string "thu thập thông tin và giải quyết vấn đề. Ví\l"
-	.string "dụ, cần gì để vượt qua chướng ngại? Làm\l"
-	.string "sao để người đang cản đường tránh ra?$"
+	.string "thu thập thông tin và giải quyết vấn đề.\l"
+	.string "Ví dụ, cần gì để vượt qua chướng ngại?\l"
+	.string "Làm sao để người cản đường tránh ra?$"
 
 Help_Text_AnswerWhenCanIUseItem::
 	.string "Có nhiều loại vật phẩm. Có loại chỉ dùng\n"
 	.string "được ngoài trận đấu, có loại chỉ dùng\l"
 	.string "trong trận, có loại dùng được mọi lúc. Cứ\l"
-	.string "thử dùng xem, nếu không dùng được, bạn sẽ\l"
-	.string "được báo.$"
+	.string "thử dùng xem, nếu không dùng được, bạn\l"
+	.string "sẽ được báo.$"
 
 Help_Text_AnswerWhatsABattle::
 	.string "Trong trận đấu, POKéMON cố giảm sinh lực\n"
 	.string "của nhau, thể hiện bằng MÁU. Nếu MÁU của\l"
-	.string "một POKéMON về không, nó gục, và\l"
-	.string "POKéMON kia thắng. Thắng trận, POKéMON\l"
-	.string "nhận Điểm EXP., giúp chúng lên cấp\l"
+	.string "một POKéMON về 0, nó gục và POKéMON\l"
+	.string "kia thắng. Thắng trận, POKéMON nhận\l"
+	.string "Điểm EXP., giúp chúng lên cấp\l"
 	.string "(mạnh hơn).$"
 
 Help_Text_AnswerHowDoIPrepareForBattle::
 	.string "Trước tiên, hãy hồi phục đầy đủ cho\n"
 	.string "POKéMON trong đội (các POKéMON đi cùng\l"
 	.string "bạn) tại TRUNG TÂM POKéMON bất kỳ. Bạn\l"
-	.string "cũng nên mua vật phẩm hồi phục ở CỬA HÀNG\l"
-	.string "POKéMON để dùng lúc khẩn cấp.$"
+	.string "cũng nên mua vật phẩm hồi phục ở CỬA\l"
+	.string "HÀNG POKéMON để dùng lúc khẩn cấp.$"
 
 Help_Text_AnswerWhatIsAMonsVitality::
 	.string "Sinh lực POKéMON thể hiện bằng MÁU. Nếu\n"
 	.string "POKéMON bị thương trong trận, MÁU sẽ bị\l"
-	.string "trừ. Nếu MÁU về không, POKéMON gục.\l"
+	.string "trừ. Nếu MÁU về 0, POKéMON sẽ gục.\l"
 	.string "Chữa POKéMON bị thương hay gục tại\l"
 	.string "TRUNG TÂM POKéMON hoặc dùng vật phẩm.$"
 
 Help_Text_AnswerMyMonsAreHurt::
 	.string "TRUNG TÂM POKéMON giống như nhà trọ cho\n"
 	.string "POKéMON. Ở đây có máy đặc biệt chữa\l"
-	.string "lành mọi trạng thái bất lợi và hồi phục hoàn\l"
-	.string "toàn MÁU. Dịch vụ miễn phí, nên hãy tập thói\l"
-	.string "quen thường xuyên chữa trị POKéMON.$"
+	.string "mọi trạng thái xấu và hồi phục hoàn toàn\l"
+	.string "MÁU. Dịch vụ miễn phí, nên hãy tập\l"
+	.string "thói quen chữa trị POKéMON thường xuyên.$"
 
 Help_Text_AnswerWhatIsStatusProblem::
-	.string "Trạng thái bất lợi là tình trạng xấu mà\n"
+	.string "Trạng thái xấu là tình trạng bất lợi mà\n"
 	.string "POKéMON mắc phải do đòn của đối thủ, gồm\l"
-	.string "bỏng, tê liệt, trúng độc, ngủ và đóng băng.\l"
-	.string "Có thể chữa bằng cách ghé TRUNG TÂM\l"
+	.string "bỏng, tê liệt, trúng độc, ngủ và đóng\l"
+	.string "băng. Chữa bằng cách ghé TRUNG TÂM\l"
 	.string "POKéMON hoặc dùng vật phẩm phù hợp.$"
 
 Help_Text_AnswerWhatHappensIfAllMyMonsFaint::
@@ -337,32 +338,32 @@ Help_Text_AnswerRanOutOfPotions::
 Help_Text_AnswerCanIBuyPokeBalls::
 	.string "Bạn có thể mua POKéBALL ở CỬA HÀNG\n"
 	.string "POKéMON của bất kỳ thị trấn nào. Bạn sẽ\l"
-	.string "không thấy CỬA HÀNG POKéMON trên đường,\l"
-	.string "trong rừng hay trong hang. Hãy trữ sẵn\l"
-	.string "POKéBALL khi ghé thị trấn có\l"
+	.string "không thấy CỬA HÀNG POKéMON trên\l"
+	.string "đường, trong rừng hay trong hang. Hãy\l"
+	.string "trữ sẵn POKéBALL khi ghé thị trấn có\l"
 	.string "CỬA HÀNG POKéMON.$"
 
 Help_Text_AnswerWhatsATrainer::
-	.string "Huấn luyện viên là người rèn luyện POKéMON\n"
-	.string "qua các trận đấu. Họ sẽ thách đấu bạn ở\l"
-	.string "bất cứ đâu: trên đường, trong rừng, trong\l"
-	.string "hang… Hễ chạm mắt nhau là bạn phải nhận lời\l"
-	.string "thách đấu. Hãy cẩn thận!$"
+	.string "Huấn luyện viên là người rèn luyện\n"
+	.string "POKéMON qua các trận đấu. Họ sẽ thách\l"
+	.string "đấu bạn ở bất cứ đâu: trên đường, trong\l"
+	.string "rừng, trong hang… Hễ chạm mắt nhau là\l"
+	.string "bạn phải nhận lời đấu. Hãy cẩn thận!$"
 
 Help_Text_AnswerHowDoIWinAgainstTrainer::
 	.string "Để thắng huấn luyện viên, hãy dùng\n"
 	.string "POKéMON có ưu thế về hệ trước POKéMON\l"
 	.string "của họ. Bạn cũng có thể dùng POKéMON\l"
-	.string "được rèn luyện kỹ, có sức mạnh áp đảo. Có\l"
-	.string "nhiều POKéMON hơn đối thủ cũng là một\l"
+	.string "được rèn luyện kỹ, có sức mạnh áp đảo.\l"
+	.string "Có nhiều POKéMON hơn đối thủ cũng là một\l"
 	.string "chiến thuật hiển nhiên.$"
 
 Help_Text_AnswerWhereDoMonsAppear::
 	.string "POKéMON hoang dã xuất hiện trong cỏ cao\n"
 	.string "trên đường và trong rừng. Trong hang tối,\l"
 	.string "chúng có thể xuất hiện ở bất cứ đâu.\l"
-	.string "Trong thị trấn không có POKéMON hoang dã\l"
-	.string "hay huấn luyện viên, nên đó là nơi an toàn.$"
+	.string "Thị trấn không có POKéMON hoang dã hay\l"
+	.string "huấn luyện viên, nên đó là nơi an toàn.$"
 
 Help_Text_AnswerWhatAreMoves::
 	.string "POKéMON học được tối đa bốn kỹ thuật,\n"
@@ -382,10 +383,11 @@ Help_Text_AnswerWhatAreHiddenMoves::
 
 Help_Text_AnswerWhatMovesShouldIUse::
 	.string "Chọn “ĐÁNH” để hiện danh sách chiêu. Hãy\n"
-	.string "cân nhắc tương khắc hệ và dùng chiêu hiệu\l"
-	.string "quả nhất. Có thể xem hiệu ứng chiêu bằng\l"
-	.string "cách mở “POKéMON”, chọn một POKéMON,\l"
-	.string "mở “TÓM TẮT” rồi mở “KỸ NĂNG POKéMON”.$"
+	.string "cân nhắc tương khắc hệ và dùng chiêu\l"
+	.string "hiệu quả nhất. Có thể xem hiệu ứng chiêu\l"
+	.string "bằng cách mở “POKéMON”, chọn một\l"
+	.string "POKéMON, mở “TÓM TẮT” rồi mở “KỸ NĂNG\l"
+	.string "POKéMON”.$"
 
 Help_Text_AnswerWantToAddMoreMoves::
 	.string "POKéMON học được tối đa bốn chiêu.\n"
@@ -395,19 +397,19 @@ Help_Text_AnswerWantToAddMoreMoves::
 	.string "dạy chiêu nữa.$"
 
 Help_Text_AnswerWantToMakeMonStronger::
-	.string "Bí quyết để POKéMON mạnh lên là chiến đấu\n"
-	.string "và thắng thật nhiều. Điểm EXP. (Kinh\l"
+	.string "Bí quyết để POKéMON mạnh lên là chiến\n"
+	.string "đấu và thắng thật nhiều. Điểm EXP. (Kinh\l"
 	.string "nghiệm) nhận được khi thắng sẽ tích lũy,\l"
 	.string "giúp các POKéMON tham gia trận lên cấp.\l"
 	.string "Hãy đấu POKéMON hoang dã thường xuyên\l"
 	.string "để cả đội lên cấp.$"
 
 Help_Text_AnswerFoeMonsTooStrong::
-	.string "Nếu đối thủ quá mạnh, hãy thử lên cấp\n"
-	.string "POKéMON thêm. Quay lại lối đã đi và đấu\l"
-	.string "POKéMON hoang dã để lên cấp cho đội. Bạn\l"
-	.string "cũng có thể đấu các huấn luyện viên chưa\l"
-	.string "từng đấu trước đây.$"
+	.string "Nếu đối thủ quá mạnh, hãy thử cho\n"
+	.string "POKéMON lên thêm vài cấp. Quay lại lối\l"
+	.string "đã đi và đấu POKéMON hoang dã để cả đội\l"
+	.string "lên cấp. Bạn cũng có thể đấu các huấn\l"
+	.string "luyện viên chưa từng đấu trước đây.$"
 
 Help_Text_AnswerWhatDoIDoInCave::
 	.string "Khác với đường và rừng, POKéMON hoang\n"
@@ -445,8 +447,8 @@ Help_Text_AnswerWantToEndGame::
 Help_Text_AnswerWhatsAMon::
 	.string "POKéMON là sinh vật còn nhiều bí ẩn chưa\n"
 	.string "giải đáp. Bạn có thể thấy chúng trong cỏ,\l"
-	.string "biển, và hang. Chúng dường như nghe lời\l"
-	.string "huấn luyện viên đã bắt chúng.$"
+	.string "dưới biển và trong hang. Chúng dường như\l"
+	.string "nghe lời huấn luyện viên đã bắt chúng.$"
 
 Help_Text_AnswerWhatIsThatPersonLike::
 	.string "Hãy dùng SỔ DANH NHÂN trong NGĂN\n"
@@ -455,10 +457,10 @@ Help_Text_AnswerWhatIsThatPersonLike::
 
 Help_Text_AnswerWhatDoesHiddenMoveDo::
 	.string "Chiêu ẩn được dạy cho POKéMON bằng HM\n"
-	.string "(Máy Ẩn). Chiêu ẩn rất quan trọng cho cuộc\l"
-	.string "phiêu lưu. Ví dụ, có chiêu chiếu sáng hang\l"
-	.string "tối, có chiêu chặt cây nhỏ, có chiêu giúp\l"
-	.string "đi trên mặt nước, v.v.$"
+	.string "(Máy Ẩn). Chiêu ẩn rất quan trọng cho\l"
+	.string "cuộc phiêu lưu. Ví dụ, có chiêu chiếu\l"
+	.string "sáng hang tối, có chiêu chặt cây nhỏ, có\l"
+	.string "chiêu giúp đi trên mặt nước, v.v.$"
 
 Help_Text_AnswerWhatDoIDoInSafari::
 	.string "Hãy ném SAFARI BALL đặc biệt để bắt\n"
@@ -473,14 +475,14 @@ Help_Text_AnswerWhatAreSafariRules::
 
 Help_Text_AnswerWantToEndSafari::
 	.string "Nếu muốn dừng SAFARI GAME sớm, mở MENU\n"
-	.string "và chọn “RÚT LUI” ở đầu danh sách.$"
+	.string "và chọn “BỎ CUỘC” ở đầu danh sách.$"
 
 Help_Text_AnswerWhatIsAGym::
 	.string "PHÒNG GYM do LIGUE POKéMON điều hành,\n"
 	.string "là nơi rèn luyện của các huấn luyện viên.\l"
 	.string "PHÒNG GYM có ở các thành phố, thị trấn\l"
-	.string "khắp vùng. Mỗi nơi do một THỦ LĨNH GYM tài\l"
-	.string "giỏi đứng đầu. Hạ THỦ LĨNH GYM để\l"
+	.string "khắp vùng. Mỗi nơi do một THỦ LĨNH GYM\l"
+	.string "tài giỏi đứng đầu. Hạ THỦ LĨNH GYM để\l"
 	.string "nhận HUY HIỆU.$"
 
 Help_Text_UsingPokedex::
@@ -502,13 +504,13 @@ Help_Text_UsingBag::
 	.string " Dùng “TÚI”$"
 
 Help_Text_UsingAnItem::
-	.string "  Dùng một vật phẩm$"
+	.string "  Dùng vật phẩm$"
 
 Help_Text_UsingKeyItem::
 	.string "  Dùng vật phẩm quan trọng$"
 
 Help_Text_UsingPokeBall::
-	.string "  Dùng một POKéBALL$"
+	.string "  Dùng POKéBALL$"
 
 Help_Text_UsingPlayer::
 	.string " Dùng “{PLAYER}”$"
@@ -520,16 +522,16 @@ Help_Text_UsingOption::
 	.string " Dùng “TÙY CHỌN”$"
 
 Help_Text_UsingPotion::
-	.string "    Dùng một POTION$"
+	.string "    Dùng THUỐC$"
 
 Help_Text_UsingTownMap::
 	.string "    Dùng BẢN ĐỒ$"
 
 Help_Text_UsingTM::
-	.string "    Dùng một TM$"
+	.string "    Dùng TM$"
 
 Help_Text_UsingHM::
-	.string "    Dùng một HM$"
+	.string "    Dùng HM$"
 
 Help_Text_UsingMoveOutsideOfBattle::
 	.string "Dùng chiêu ngoài trận đấu$"
@@ -630,19 +632,19 @@ Help_Text_UsingHallOfFame::
 Help_Text_HowToUsePokedex::
 	.string "{CIRCLE_1} Chọn “POKéDEX” trên MENU.\n"
 	.string "{CIRCLE_2} Chọn POKéMON bằng lệnh:\n"
-	.string "   “DANH SÁCH POKéMON,”\n"
-	.string "   “NƠI SỐNG POKéMON,” và\n"
-	.string "   “TÌM KIẾM.”\n"
-	.string "{CIRCLE_3} Chọn POKéMON để xem thông tin chi tiết.$"
+	.string "   “DANH SÁCH POKéMON”,\n"
+	.string "   “NƠI SỐNG POKéMON”, và\n"
+	.string "   “TÌM KIẾM”.\n"
+	.string "{CIRCLE_3} Chọn POKéMON để xem chi tiết.$"
 
 Help_Text_HowToUsePokemon::
 	.string "{CIRCLE_1} Chọn “POKéMON” trên MENU.\n"
 	.string "{CIRCLE_2} Chọn POKéMON trong đội.\n"
-	.string "{CIRCLE_3} Chọn “TÓM TẮT,” “ĐỔI,” hoặc\n"
-	.string "   “VẬT PHẨM.”$"
+	.string "{CIRCLE_3} Chọn “TÓM TẮT”, “ĐỔI”, hoặc\n"
+	.string "   “VẬT PHẨM”.$"
 
 Help_Text_HowToUseSummary::
-	.string "{CIRCLE_1} Chọn “TÓM TẮT.”\n"
+	.string "{CIRCLE_1} Chọn “TÓM TẮT”.\n"
 	.string "{CIRCLE_2} Bấm trái/phải phím {PLUS} để xem:\n"
 	.string "   “THÔNG TIN POKéMON”\n"
 	.string "   “KỸ NĂNG POKéMON”\n"
@@ -650,13 +652,13 @@ Help_Text_HowToUseSummary::
 
 Help_Text_HowToUseSwitch::
 	.string "{CIRCLE_1} Chọn POKéMON bạn muốn đổi chỗ.\n"
-	.string "{CIRCLE_2} Chọn “ĐỔI.”\n"
-	.string "{CIRCLE_3} Chọn POKéMON để đổi với con đầu tiên.\n"
+	.string "{CIRCLE_2} Chọn “ĐỔI”.\n"
+	.string "{CIRCLE_3} Chọn POKéMON để đổi với con vừa chọn.\n"
 	.string "POKéMON ở bên trái màn hình sẽ ra trận\n"
 	.string "đầu tiên.$"
 
 Help_Text_HowToUseItem::
-	.string "{CIRCLE_1} Chọn “VẬT PHẨM.”\n"
+	.string "{CIRCLE_1} Chọn “VẬT PHẨM”.\n"
 	.string "{CIRCLE_2} Chọn “ĐƯA” để cho POKéMON giữ đồ,\n"
 	.string "   hoặc “LẤY” để lấy đồ nó đang giữ.\n"
 	.string "Mỗi POKéMON chỉ giữ được tối đa\n"
@@ -680,7 +682,7 @@ Help_Text_HowToUseKeyItem::
 	.string "{CIRCLE_1} Chọn NGĂN “QUAN TRỌNG”.\n"
 	.string "{CIRCLE_2} Bấm lên hoặc xuống phím {PLUS} để chọn\n"
 	.string "   vật phẩm quan trọng.\n"
-	.string "{CIRCLE_3} Chọn “DÙNG” để dùng vật phẩm đã chọn.$"
+	.string "{CIRCLE_3} Chọn “DÙNG” để dùng vật phẩm đó.$"
 
 Help_Text_HowToUsePokeBall::
 	.string "{CIRCLE_1} Khi đấu POKéMON hoang dã, chọn NGĂN\n"
@@ -691,9 +693,9 @@ Help_Text_HowToUsePokeBall::
 
 Help_Text_HowToUsePlayer::
 	.string "{CIRCLE_1} Chọn “{PLAYER}” trên MENU.\n"
-	.string "{CIRCLE_2} THẺ huấn luyện viên hiện ra mặt trước\n"
-	.string "   với thông tin cơ bản. Bấm nút A để lật\n"
-	.string "   THẺ qua mặt sau.\n"
+	.string "{CIRCLE_2} THẺ HUẤN LUYỆN VIÊN hiện ra\n"
+	.string "   mặt trước với thông tin cơ bản. Bấm\n"
+	.string "   nút A để lật THẺ qua mặt sau.\n"
 	.string "{CIRCLE_3} Có nhiều dữ liệu khác ở mặt sau\n"
 	.string "   của THẺ.$"
 
@@ -713,14 +715,14 @@ Help_Text_HowToUseOption::
 
 Help_Text_HowToUsePotion::
 	.string "{CIRCLE_1} Mở MENU.\n"
-	.string "{CIRCLE_2} Bấm lên/xuống phím {PLUS}, chọn “TÚI.”\n"
-	.string "{CIRCLE_3} Chọn “POTION” trong NGĂN\n"
+	.string "{CIRCLE_2} Bấm lên/xuống phím {PLUS}, chọn “TÚI”.\n"
+	.string "{CIRCLE_3} Chọn “THUỐC” trong NGĂN\n"
 	.string "   “VẬT PHẨM”.\n"
-	.string "{CIRCLE_4} Chọn “DÙNG.”\n"
+	.string "{CIRCLE_4} Chọn “DÙNG”.\n"
 	.string "{CIRCLE_5} Chọn POKéMON cần chữa.$"
 
 Help_Text_HowToUseTownMap::
-	.string "{CIRCLE_1} Mở MENU và chọn “TÚI.”\n"
+	.string "{CIRCLE_1} Mở MENU và chọn “TÚI”.\n"
 	.string "{CIRCLE_2} Bấm trái/phải để mở NGĂN\n"
 	.string "   “QUAN TRỌNG”, rồi bấm lên/xuống\n"
 	.string "   để chọn “BẢN ĐỒ”.\n"
@@ -728,7 +730,7 @@ Help_Text_HowToUseTownMap::
 
 Help_Text_HowToUseTM::
 	.string "{CIRCLE_1} Mở MENU.\n"
-	.string "{CIRCLE_2} Mở NGĂN “QUAN TRỌNG” trong “TÚI.”\n"
+	.string "{CIRCLE_2} Mở NGĂN “QUAN TRỌNG” trong “TÚI”.\n"
 	.string "{CIRCLE_3} “MỞ” HỘP TM.\n"
 	.string "{CIRCLE_4} Chọn và “DÙNG” một TM.\n"
 	.string "{CIRCLE_5} Chọn POKéMON học được chiêu\n"
@@ -736,7 +738,7 @@ Help_Text_HowToUseTM::
 
 Help_Text_HowToUseHM::
 	.string "{CIRCLE_1} Mở MENU, mở NGĂN “QUAN TRỌNG” trong\n"
-	.string "   “TÚI.”\n"
+	.string "   “TÚI”.\n"
 	.string "{CIRCLE_2} “MỞ” HỘP TM.\n"
 	.string "{CIRCLE_3} Chọn và “DÙNG” một HM.\n"
 	.string "{CIRCLE_4} Chọn POKéMON học được nó.\n"
@@ -744,26 +746,26 @@ Help_Text_HowToUseHM::
 
 Help_Text_HowToUseMoveOutsideOfBattle::
 	.string "{CIRCLE_1} Mở MENU.\n"
-	.string "{CIRCLE_2} Chọn “POKéMON.”\n"
+	.string "{CIRCLE_2} Chọn “POKéMON”.\n"
 	.string "{CIRCLE_3} Chọn POKéMON biết một chiêu HM. Chiêu\n"
-	.string "   HM dùng được sẽ hiện màu xanh. Chọn và\n"
-	.string "   dùng chiêu muốn để phá chướng ngại, bay,\n"
-	.string "   lướt sóng, v.v.$"
+	.string "   HM dùng được sẽ hiện màu xanh dương.\n"
+	.string "   Chọn chiêu cần dùng để phá chướng\n"
+	.string "   ngại, bay, lướt sóng, v.v.$"
 
 Help_Text_HowToRideBicycle::
 	.string "{CIRCLE_1} Mở MENU. Mở NGĂN “QUAN TRỌNG” trong\n"
-	.string "   “TÚI” và chọn “XE ĐẠP.”\n"
+	.string "   “TÚI” và chọn “XE ĐẠP”.\n"
 	.string "{CIRCLE_2} Chọn “DÙNG” để đi XE ĐẠP. Bạn cũng có\n"
 	.string "   thể “ĐĂNG KÝ” nó để dùng nhanh bằng\n"
 	.string "   nút SELECT.$"
 
 Help_Text_HowToEnterName::
-	.string "{CIRCLE_1} Di con trỏ tới chữ bạn muốn bằng phím {PLUS},\n"
-	.string "   rồi bấm nút A để nhập.\n"
+	.string "{CIRCLE_1} Dùng phím {PLUS} đưa con trỏ tới chữ\n"
+	.string "   bạn muốn, rồi bấm nút A để nhập.\n"
 	.string "{CIRCLE_2} Bấm nút B để lùi lại.\n"
 	.string "{CIRCLE_3} Bấm SELECT để chuyển giữa chữ hoa và\n"
 	.string "   chữ thường.\n"
-	.string "{CIRCLE_4} Bấm nút A trên “OK.”$"
+	.string "{CIRCLE_4} Bấm nút A trên “OK”.$"
 
 Help_Text_HowToUsePC::
 	.string "{CIRCLE_1} Đến TRUNG TÂM POKéMON bất kỳ, lại gần\n"
@@ -773,58 +775,57 @@ Help_Text_HowToUseBillsPC::
 	.string "{CIRCLE_1} Chọn “PC CỦA {STR_VAR_1}” trên PC.\n"
 	.string "{CIRCLE_2} Chọn một trong ba mục đầu MENU để vào\n"
 	.string "   Hệ thống Lưu trữ POKéMON.\n"
-	.string "Nếu bắt POKéMON khi trong đội đã có sáu\n"
-	.string "con, nó sẽ tự động được gửi vào một HỘP\n"
+	.string "Nếu bắt POKéMON khi đội đã có sáu con,\n"
+	.string "nó sẽ tự động được gửi vào một HỘP\n"
 	.string "trong Hệ thống!$"
 
 Help_Text_HowToUseWithdraw::
 	.string "{CIRCLE_1} Chọn POKéMON trong HỘP đang mở bằng\n"
 	.string "   phím {PLUS}.\n"
-	.string "{CIRCLE_2} Chọn “RÚT POKéMON” để đưa POKéMON\n"
+	.string "{CIRCLE_2} Chọn “RÚT” để đưa POKéMON\n"
 	.string "   ra khỏi HỘP vào đội.\n"
 	.string "Không thể rút nếu bạn đã có sáu POKéMON\n"
 	.string "đi cùng!$"
 
 Help_Text_HowToUseDeposit::
 	.string "{CIRCLE_1} Chọn POKéMON trong đội bằng phím {PLUS}.\n"
-	.string "{CIRCLE_2} Chọn “GỬI POKéMON.”\n"
+	.string "{CIRCLE_2} Chọn “CẤT”.\n"
 	.string "{CIRCLE_3} Chọn HỘP, rồi bấm nút A để\n"
 	.string "   cất POKéMON.\n"
 	.string "Nếu chỉ có một POKéMON đi cùng, bạn\n"
-	.string "không thể gửi nó!$"
+	.string "không thể cất nó!$"
 
 Help_Text_HowToUseMove::
 	.string "{CIRCLE_1} Chọn POKéMON trong HỘP đang mở.\n"
-	.string "{CIRCLE_2} Chọn “CHUYỂN POKéMON” để nhấc\n"
-	.string "   POKéMON lên và đặt nó vào chỗ bất kỳ\n"
-	.string "   bằng phím {PLUS}.\n"
+	.string "{CIRCLE_2} Chọn “DI CHUYỂN” để nhấc POKéMON lên\n"
+	.string "   và đặt nó vào chỗ bất kỳ bằng phím {PLUS}.\n"
 	.string "{CIRCLE_3} Đưa POKéMON tới tên HỘP và bấm\n"
 	.string "   trái/phải để chuyển nó sang HỘP khác.$"
 
 Help_Text_HowToMoveItems::
-	.string "{CIRCLE_1} POKéMON hiện mờ có thể cho giữ đồ\n"
-	.string "   bằng cách chọn nó rồi bấm nút A.\n"
-	.string "{CIRCLE_2} POKéMON hiện rõ có thể trao đồ đang\n"
-	.string "   giữ cho POKéMON khác, hoặc trả đồ về\n"
-	.string "   TÚI bằng nút A.$"
+	.string "{CIRCLE_1} Muốn POKéMON hiện mờ giữ đồ, hãy\n"
+	.string "   chọn nó rồi bấm nút A.\n"
+	.string "{CIRCLE_2} Với POKéMON hiện rõ, bấm nút A để\n"
+	.string "   chuyển đồ nó đang giữ cho POKéMON\n"
+	.string "   khác, hoặc trả về TÚI.$"
 
 Help_Text_HowToUsePlayersPC::
 	.string "{CIRCLE_1} Chọn “PC CỦA {PLAYER}” trên PC.\n"
-	.string "{CIRCLE_2} Chọn “KHO VẬT PHẨM” hoặc “HÒM THƯ.”\n"
+	.string "{CIRCLE_2} Chọn “KHO VẬT PHẨM” hoặc “HÒM THƯ”.\n"
 	.string "Khi TÚI đầy, bạn có thể cất đồ vào PC\n"
 	.string "của mình, rồi rút ra lại sau.$"
 
 Help_Text_HowToUseWithdrawItem::
-	.string "{CIRCLE_1} Chọn “RÚT VẬT PHẨM.”\n"
+	.string "{CIRCLE_1} Chọn “RÚT VẬT PHẨM”.\n"
 	.string "{CIRCLE_2} Chọn vật phẩm cần rút.\n"
 	.string "{CIRCLE_3} Vật phẩm sẽ được đưa vào NGĂN\n"
 	.string "   VẬT PHẨM của TÚI, hoặc đưa thẳng cho\n"
 	.string "   POKéMON giữ.$"
 
 Help_Text_HowToUseDepositItem::
-	.string "{CIRCLE_1} Chọn “GỬI VẬT PHẨM.”\n"
+	.string "{CIRCLE_1} Chọn “GỬI VẬT PHẨM”.\n"
 	.string "{CIRCLE_2} Chọn đồ trong TÚI cần gửi bằng phím {PLUS}.\n"
-	.string "{CIRCLE_3} Nếu có nhiều hơn một món cần gửi, nhập số\n"
+	.string "{CIRCLE_3} Nếu gửi nhiều hơn một món, nhập số\n"
 	.string "   lượng bằng phím {PLUS}, rồi bấm nút A.$"
 
 Help_Text_HowToUseMailbox::
@@ -850,35 +851,35 @@ Help_Text_HowToOpenMenu::
 	.string "đang làm việc gì đó, đang đấu, v.v.$"
 
 Help_Text_HowToUseFight::
-	.string "{CIRCLE_1} Chọn “ĐÁNH.”\n"
+	.string "{CIRCLE_1} Chọn “ĐÁNH”.\n"
 	.string "{CIRCLE_2} Chọn một chiêu trong danh sách,\n"
 	.string "   POKéMON sẽ dùng chiêu đó!$"
 
 Help_Text_HowToUsePokemon2::
-	.string "{CIRCLE_1} Chọn “POKéMON.”\n"
+	.string "{CIRCLE_1} Chọn “POKéMON”.\n"
 	.string "{CIRCLE_2} Chọn POKéMON trong đội mà bạn\n"
 	.string "   muốn dùng.\n"
 	.string "{CIRCLE_3} Nếu bạn có hai POKéMON trở lên, có thể\n"
-	.string "   đổi chúng bằng cách chọn “ĐỔI VÀO.”\n"
-	.string "   Xem dữ liệu bằng cách chọn “TÓM TẮT.”$"
+	.string "   đổi chúng bằng cách chọn “ĐỔI VÀO”.\n"
+	.string "   Xem dữ liệu bằng cách chọn “TÓM TẮT”.$"
 
 Help_Text_HowToUseShift::
 	.string "Lệnh này đổi POKéMON đang đấu với một\n"
 	.string "con khác trong đội.\n"
 	.string "{CIRCLE_1} Chọn POKéMON muốn đưa ra.\n"
-	.string "{CIRCLE_2} Chọn “ĐỔI VÀO.”\n"
+	.string "{CIRCLE_2} Chọn “ĐỔI VÀO”.\n"
 	.string "{CIRCLE_3} POKéMON đã chọn sẽ thay chỗ POKéMON\n"
 	.string "   đang đấu!$"
 
 Help_Text_HowToUseSummary2::
-	.string "{CIRCLE_1} Chọn “TÓM TẮT.”\n"
+	.string "{CIRCLE_1} Chọn “TÓM TẮT”.\n"
 	.string "{CIRCLE_2} Bấm trái/phải phím {PLUS} để xem:\n"
 	.string "   “THÔNG TIN POKéMON”\n"
 	.string "   “KỸ NĂNG POKéMON”\n"
 	.string "   “CHIÊU ĐÃ BIẾT”$"
 
 Help_Text_HowToUseBag2::
-	.string "{CIRCLE_1} Chọn “TÚI.”\n"
+	.string "{CIRCLE_1} Chọn “TÚI”.\n"
 	.string "{CIRCLE_2} Bấm trái/phải phím {PLUS} để xem các ngăn:\n"
 	.string "   “VẬT PHẨM” “QUAN TRỌNG” “POKéBALL”\n"
 	.string "   Bấm lên/xuống để chọn vật phẩm.$"
@@ -899,7 +900,7 @@ Help_Text_HowToReadPokedex::
 Help_Text_HowToUseHomePC::
 	.string "{CIRCLE_1} Lại gần PC ở nhà, rồi bấm nút A.\n"
 	.string "{CIRCLE_2} PC sẽ bật lên.\n"
-	.string "{CIRCLE_3} Chọn “KHO VẬT PHẨM” hoặc “HÒM THƯ.”$"
+	.string "{CIRCLE_3} Chọn “KHO VẬT PHẨM” hoặc “HÒM THƯ”.$"
 
 Help_Text_HowToUseItemStorage::
 	.string "{CIRCLE_1} Chọn “RÚT VẬT PHẨM” để lấy đồ đã cất\n"
@@ -908,14 +909,14 @@ Help_Text_HowToUseItemStorage::
 	.string "   vào PC.$"
 
 Help_Text_HowToUseWithdrawItem2::
-	.string "{CIRCLE_1} Chọn “RÚT VẬT PHẨM.”\n"
+	.string "{CIRCLE_1} Chọn “RÚT VẬT PHẨM”.\n"
 	.string "{CIRCLE_2} Chọn vật phẩm cần rút.\n"
 	.string "{CIRCLE_3} Vật phẩm sẽ được đưa vào NGĂN\n"
 	.string "   VẬT PHẨM của TÚI, hoặc đưa thẳng cho\n"
 	.string "   POKéMON giữ.$"
 
 Help_Text_HowToUseDepositItem2::
-	.string "{CIRCLE_1} Chọn “GỬI VẬT PHẨM.”\n"
+	.string "{CIRCLE_1} Chọn “GỬI VẬT PHẨM”.\n"
 	.string "{CIRCLE_2} Chọn đồ trong TÚI cần gửi bằng phím {PLUS}.\n"
 	.string "{CIRCLE_3} Nếu TÚI trống rỗng, lệnh này không\n"
 	.string "   dùng được!$"
@@ -936,10 +937,10 @@ Help_Text_HowToUseRun::
 	.string "   dễ thoát.$"
 
 Help_Text_HowToRegisterKeyItem::
-	.string "Bạn có thể “ĐĂNG KÝ” vật phẩm quan trọng\n"
-	.string "để dùng nhanh bằng nút SELECT!\n"
+	.string "Bạn có thể “ĐĂNG KÝ” vật phẩm quan\n"
+	.string "trọng để dùng nhanh bằng nút SELECT!\n"
 	.string "{CIRCLE_1} Mở NGĂN “QUAN TRỌNG”.\n"
-	.string "{CIRCLE_2} Chọn vật phẩm, rồi chọn “ĐĂNG KÝ.”$"
+	.string "{CIRCLE_2} Chọn vật phẩm, rồi chọn “ĐĂNG KÝ”.$"
 
 Help_Text_HowToUseBall::
 	.string "{CIRCLE_1} Chọn để ném POKéBALL đặc biệt chỉ\n"
@@ -996,7 +997,7 @@ Help_Text_Type::
 	.string "HỆ$"
 
 Help_Text_OT::
-	.string "OT$"
+	.string "HLV GỐC$"
 
 Help_Text_Item::
 	.string "VẬT PHẨM$"
@@ -1080,7 +1081,7 @@ Help_Text_Evolution::
 	.string "TIẾN HÓA$"
 
 Help_Text_StatusProblem::
-	.string "TRẠNG THÁI BẤT LỢI$"
+	.string "TRẠNG THÁI XẤU$"
 
 Help_Text_Pokemon::
 	.string "POKéMON$"
@@ -1096,18 +1097,18 @@ Help_Text_Badges2::
 
 Help_Text_DefineHP::
 	.string "MÁU cho biết sinh lực của POKéMON. Khi\n"
-	.string "MÁU về không, POKéMON gục và không thể\l"
-	.string "chiến đấu. Mấu chốt trong trận là giảm MÁU\l"
-	.string "đối thủ về không. Hồi MÁU cho POKéMON bị\l"
+	.string "MÁU về 0, POKéMON gục và không thể\l"
+	.string "chiến đấu. Mấu chốt trong trận là giảm\l"
+	.string "MÁU đối thủ về 0. Hồi MÁU cho POKéMON bị\l"
 	.string "thương tại TRUNG TÂM POKéMON hoặc\l"
 	.string "bằng vật phẩm.$"
 
 Help_Text_DefineEXP::
 	.string "Điểm EXP. là “Điểm Kinh nghiệm”. POKéMON\n"
-	.string "nhận Điểm EXP. khi tham gia các trận thắng.\l"
-	.string "Khi tích đủ Điểm EXP., POKéMON sẽ lên\l"
-	.string "cấp. Thanh EXP. cho biết số Điểm EXP. đã\l"
-	.string "tích, và về không khi lên cấp.$"
+	.string "nhận Điểm EXP. khi tham gia các trận\l"
+	.string "thắng. Khi tích đủ Điểm EXP., POKéMON sẽ\l"
+	.string "lên cấp. Thanh EXP. cho biết số Điểm EXP.\l"
+	.string "đã tích, và trở về 0 khi lên cấp.$"
 
 Help_Text_DefineMoves::
 	.string "POKéMON có thể học tối đa bốn chiêu\n"
@@ -1118,22 +1119,22 @@ Help_Text_DefineMoves::
 
 Help_Text_DefineAttack::
 	.string "CÔNG (Tấn công) cho biết sức mạnh của\n"
-	.string "chiêu tấn công. Chỉ số này càng cao, chiêu\l"
-	.string "càng mạnh. Áp dụng cho các hệ chiêu:\l"
-	.string "THƯỜNG, ĐỘC, ĐẤT, BAY, SÂU, ĐẤU, ĐÁ, MA\l"
-	.string "và THÉP.$"
+	.string "chiêu tấn công. Chỉ số này càng cao,\l"
+	.string "chiêu càng mạnh. Áp dụng cho các hệ\l"
+	.string "chiêu: THƯỜNG, ĐỘC, ĐẤT, BAY, SÂU, ĐẤU,\l"
+	.string "ĐÁ, MA và THÉP.$"
 
 Help_Text_DefineDefense::
 	.string "THỦ (Phòng thủ) cho biết sức chống chịu\n"
 	.string "của POKéMON trước các đòn vật lý. Chỉ số\l"
-	.string "này càng cao, sát thương nhận từ đòn vật lý\l"
-	.string "của đối thủ càng ít.$"
+	.string "này càng cao, sát thương nhận từ đòn vật\l"
+	.string "lý của đối thủ càng ít.$"
 
 Help_Text_DefineSpAtk::
 	.string "ĐẶC CÔNG (Tấn công Đặc biệt) cho biết sức\n"
 	.string "mạnh của chiêu tấn công đặc biệt. Chỉ số\l"
-	.string "này càng cao, chiêu càng mạnh. Áp dụng cho\l"
-	.string "các hệ chiêu: LỬA, NƯỚC, ĐIỆN, CỎ,\l"
+	.string "này càng cao, chiêu càng mạnh. Áp dụng\l"
+	.string "cho các hệ chiêu: LỬA, NƯỚC, ĐIỆN, CỎ,\l"
 	.string "BĂNG, SIÊU, RỒNG và TỐI.$"
 
 Help_Text_DefineSpDef::
@@ -1152,9 +1153,9 @@ Help_Text_DefineSpeed::
 Help_Text_DefineLevel::
 	.string "Lv. (Cấp) cho biết mức trưởng thành và\n"
 	.string "sức mạnh của POKéMON. Thường thì khi\l"
-	.string "POKéMON lên cấp, các chỉ số như MÁU, CÔNG\l"
-	.string "và THỦ sẽ tăng, giúp nó mạnh hơn. POKéMON\l"
-	.string "có thể học chiêu mới khi lên cấp.$"
+	.string "POKéMON lên cấp, các chỉ số như MÁU,\l"
+	.string "CÔNG và THỦ sẽ tăng, giúp nó mạnh hơn.\l"
+	.string "POKéMON có thể học chiêu mới khi lên cấp.$"
 
 Help_Text_DefineType::
 	.string "POKéMON và chiêu thức được phân loại\n"
@@ -1164,10 +1165,10 @@ Help_Text_DefineType::
 	.string "hệ CỎ.$"
 
 Help_Text_DefineOT::
-	.string "OT là viết tắt của “Original TRAINER”,\n"
-	.string "tức huấn luyện viên gốc, người đầu tiên bắt\l"
-	.string "được POKéMON này. Dù POKéMON được\l"
-	.string "trao đổi, tên OT vẫn giữ nguyên.$"
+	.string "HLV GỐC là huấn luyện viên gốc,\n"
+	.string "tức người đầu tiên bắt được POKéMON\l"
+	.string "này. Dù POKéMON được trao đổi,\l"
+	.string "tên HLV GỐC vẫn giữ nguyên.$"
 
 Help_Text_DefineItem::
 	.string "Mỗi POKéMON có thể giữ một vật phẩm. Một\n"
@@ -1178,10 +1179,10 @@ Help_Text_DefineItem::
 
 Help_Text_DefineAbility::
 	.string "Mọi POKéMON đều có một NĂNG LỰC đặc\n"
-	.string "biệt. Có nhiều loại năng lực, loại dùng trong\l"
-	.string "trận, loại có tác dụng ở nơi khác. Năng lực\l"
-	.string "khác nhau theo từng loài; có loài có thể\l"
-	.string "có hơn một loại năng lực.$"
+	.string "biệt. Có nhiều loại năng lực, loại dùng\l"
+	.string "trong trận, loại có tác dụng ở nơi khác.\l"
+	.string "Năng lực khác nhau theo từng loài; có loài\l"
+	.string "có thể có hơn một loại năng lực.$"
 
 Help_Text_DefineMoney::
 	.string "Mỗi lần thắng một huấn luyện viên, bạn sẽ\n"
@@ -1204,9 +1205,9 @@ Help_Text_DefineNature::
 Help_Text_DefineIDNo::
 	.string "Số ID là con số đặc biệt dành riêng cho\n"
 	.string "bạn với tư cách huấn luyện viên. Cùng với\l"
-	.string "tên OT, Số ID dùng để xác định chính xác\l"
-	.string "huấn luyện viên gốc. Số ID không đổi dù\l"
-	.string "POKéMON được trao đổi.$"
+	.string "tên HLV GỐC, Số ID dùng để xác định\l"
+	.string "chính xác huấn luyện viên gốc. Số ID\l"
+	.string "không đổi dù POKéMON được trao đổi.$"
 
 Help_Text_DefinePP::
 	.string "LỰC, tức PP hay “Power Points”, cho biết\n"
@@ -1217,8 +1218,8 @@ Help_Text_DefinePP::
 
 Help_Text_DefinePower::
 	.string "SỨC MẠNH cho biết độ mạnh của đòn tấn\n"
-	.string "công. Con số này càng cao, sát thương gây\l"
-	.string "ra cho đối thủ càng lớn!$"
+	.string "công. Con số này càng cao, sát thương\l"
+	.string "gây ra cho đối thủ càng lớn!$"
 
 Help_Text_DefineAccuracy::
 	.string "ĐỘ CHÍNH XÁC cho biết xác suất chiêu\n"
@@ -1226,10 +1227,11 @@ Help_Text_DefineAccuracy::
 	.string "càng dễ trúng mục tiêu.$"
 
 Help_Text_DefineFNT::
-	.string "GỤC nghĩa là “bị hạ gục”. POKéMON gục\n"
-	.string "khi MÁU về không và không thể tham gia\l"
-	.string "chiến đấu. Hồi phục POKéMON gục tại\l"
-	.string "TRUNG TÂM POKéMON hoặc dùng vật phẩm.$"
+	.string "Biểu tượng “GỤC” nghĩa là đã hết sức.\n"
+	.string "POKéMON gục khi MÁU về 0 và không\l"
+	.string "thể tham gia chiến đấu. Hãy hồi phục nó\l"
+	.string "tại TRUNG TÂM POKéMON hoặc bằng\l"
+	.string "vật phẩm.$"
 
 Help_Text_DefineItems::
 	.string "Vật phẩm thông thường mua ở CỬA HÀNG\n"
@@ -1247,8 +1249,8 @@ Help_Text_DefineKeyItems::
 Help_Text_DefinePokeBalls::
 	.string "POKéBALL dùng để bắt POKéMON hoang dã,\n"
 	.string "được cất vào NGĂN POKéBALL. Có thể mua\l"
-	.string "POKéBALL ở CỬA HÀNG POKéMON. Chúng có\l"
-	.string "thể dùng, cho POKéMON giữ hoặc vứt bỏ.$"
+	.string "POKéBALL ở CỬA HÀNG POKéMON. Có thể\l"
+	.string "dùng, cho POKéMON giữ hoặc vứt bỏ.$"
 
 Help_Text_DefinePokedex::
 	.string "Đây là số loài POKéMON bạn đã bắt\n"
@@ -1267,8 +1269,8 @@ Help_Text_DefineBadges::
 	.string "THỦ LĨNH GYM ở nhiều thành phố, thị trấn.$"
 
 Help_Text_DefineTextSpeed::
-	.string "Bạn có thể chỉnh tốc độ hiển thị chữ. Chọn\n"
-	.string "một trong: CHẬM, VỪA hoặc NHANH.$"
+	.string "Bạn có thể chỉnh tốc độ hiển thị chữ.\n"
+	.string "Chọn một trong: CHẬM, VỪA hoặc NHANH.$"
 
 Help_Text_DefineBattleScene::
 	.string "Bạn có thể chọn BẬT hoặc TẮT hiệu ứng\n"
@@ -1285,10 +1287,10 @@ Help_Text_DefineSound::
 	.string "và STEREO.$"
 
 Help_Text_DefineButtonMode::
-	.string "Chọn “TRỢ GIÚP” để mở trợ giúp bằng nút L\n"
-	.string "hoặc R. Chọn “LR” để chuyển trang\l"
+	.string "Chọn “TRỢ GIÚP” để mở trợ giúp bằng nút\n"
+	.string "L hoặc R. Chọn “LR” để chuyển trang\l"
 	.string "POKéDEX và NGĂN TÚI bằng nút L và R.\l"
-	.string "Chọn “L=A” để nút L có tác dụng như nút A.$"
+	.string "Chọn “L=A” để nút L dùng như nút A.$"
 
 Help_Text_DefineFrame::
 	.string "Bạn có thể chọn kiểu khung viền quanh một\n"
@@ -1315,9 +1317,9 @@ Help_Text_DefineHMMove::
 	.string "Chiêu ẩn là những chiêu đặc biệt quan\n"
 	.string "trọng cho cuộc phiêu lưu. Để dùng ngoài\l"
 	.string "trận đấu, hãy mở mục “POKéMON” trên\l"
-	.string "MENU và cho POKéMON biết chiêu đó sử\l"
-	.string "dụng. POKéMON đã gục vẫn dùng được\l"
-	.string "chiêu ẩn ngoài trận đấu.$"
+	.string "MENU, chọn POKéMON biết chiêu đó rồi\l"
+	.string "cho nó dùng. POKéMON đã gục vẫn dùng\l"
+	.string "được chiêu ẩn ngoài trận đấu.$"
 
 Help_Text_DefineEvolution::
 	.string "Có những POKéMON trải qua thay đổi lớn\n"
@@ -1328,7 +1330,7 @@ Help_Text_DefineEvolution::
 	.string "khác ngoài lên cấp.$"
 
 Help_Text_DefineStatusProblem::
-	.string "Trạng thái bất lợi gồm:\n"
+	.string "Trạng thái xấu gồm:\n"
 	.string "Ngủ, Đóng băng: Không ra chiêu được.\l"
 	.string "Độc: Mất MÁU liên tục.\l"
 	.string "Tê liệt: Có thể không ra chiêu.\l"
@@ -1344,9 +1346,9 @@ Help_Text_DefinePokemon::
 Help_Text_DefineIDNo2::
 	.string "Số ID là con số đặc biệt dành riêng cho\n"
 	.string "bạn với tư cách huấn luyện viên. Cùng với\l"
-	.string "tên OT, Số ID dùng để xác định chính xác\l"
-	.string "huấn luyện viên gốc. Số ID không đổi dù\l"
-	.string "POKéMON được trao đổi.$"
+	.string "tên HLV GỐC, Số ID dùng để xác định\l"
+	.string "chính xác huấn luyện viên gốc. Số ID\l"
+	.string "không đổi dù POKéMON được trao đổi.$"
 
 Help_Text_DefineMoney2::
 	.string "Mỗi lần thắng một huấn luyện viên, bạn sẽ\n"
@@ -1355,9 +1357,9 @@ Help_Text_DefineMoney2::
 
 Help_Text_DefineBadges2::
 	.string "Đây là số HUY HIỆU LIGUE POKéMON bạn đã\n"
-	.string "giành được. Hãy giành HUY HIỆU bằng cách\l"
-	.string "hạ các THỦ LĨNH GYM ở nhiều thành phố,\l"
-	.string "thị trấn.$"
+	.string "giành được. Hãy giành HUY HIỆU bằng\l"
+	.string "cách hạ các THỦ LĨNH GYM ở nhiều thành\l"
+	.string "phố, thị trấn.$"
 
 Help_Text_TheHelpSystem::
 	.string "Hệ thống TRỢ GIÚP$"
@@ -1366,7 +1368,7 @@ Help_Text_TheGame::
 	.string "Trò chơi$"
 
 Help_Text_WirelessAdapter::
-	.string "Bộ chuyển không dây$"
+	.string "Wireless Adapter$"
 
 Help_Text_GameFundamentals1::
 	.string "Kiến thức cơ bản 1$"
@@ -1381,9 +1383,9 @@ Help_Text_WhatArePokemon::
 	.string "POKéMON là gì?$"
 
 Help_Text_DescTheHelpSystem::
-	.string "Lời trợ giúp thay đổi tùy theo tiến độ của\n"
-	.string "bạn trong trò chơi, để hỗ trợ bạn khi cần.\l"
-	.string "Nếu có điều gì chưa hiểu, hãy tra\l"
+	.string "Lời trợ giúp thay đổi tùy theo tiến độ\n"
+	.string "của bạn trong trò chơi, để hỗ trợ bạn khi\l"
+	.string "cần. Nếu có điều gì chưa hiểu, hãy tra\l"
 	.string "TRỢ GIÚP nhé!$"
 
 Help_Text_DescTheGame::
@@ -1394,17 +1396,17 @@ Help_Text_DescTheGame::
 	.string "mình nỗ lực tiến tới đích!$"
 
 Help_Text_DescWirelessAdapter::
-	.string "Trò chơi liên lạc không dây\n"
-	.string "bằng Bộ chuyển không dây.\p"
+	.string "Trò chơi này kết nối không dây\n"
+	.string "bằng Wireless Adapter.\p"
 	.string "Kết nối không dây mọi nơi,\n"
 	.string "mọi lúc, với bất cứ ai!\p"
-	.string "Hãy thử chơi với Bộ chuyển\n"
-	.string "không dây luôn gắn vào nhé!$"
+	.string "Hãy thử luôn gắn\n"
+	.string "Wireless Adapter khi chơi nhé!$"
 
 Help_Text_DescGameFundamentals1::
-	.string "Hãy ghé mọi thành phố, thị trấn, đi mọi con\n"
-	.string "đường, khám phá mọi hang động và vượt\l"
-	.string "qua mọi thử thách để trở thành\l"
+	.string "Hãy ghé mọi thành phố, thị trấn, đi mọi\n"
+	.string "con đường, khám phá mọi hang động và\l"
+	.string "vượt qua mọi thử thách để trở thành\l"
 	.string "huấn luyện viên POKéMON vĩ đại nhất!$"
 
 Help_Text_DescGameFundamentals2::
@@ -1415,16 +1417,16 @@ Help_Text_DescGameFundamentals2::
 	.string "xảy ra ở nơi xa.$"
 
 Help_Text_DescGameFundamentals3::
-	.string "Một số chướng ngại trên đường sẽ được dẹp\n"
-	.string "bỏ khi POKéMON của bạn học được những\l"
-	.string "chiêu nhất định.$"
+	.string "Một số chướng ngại trên đường sẽ được\n"
+	.string "dẹp bỏ khi POKéMON của bạn học được\l"
+	.string "những chiêu nhất định.$"
 
 Help_Text_DescWhatArePokemon::
 	.string "POKéMON là những sinh vật kỳ diệu ẩn chứa\n"
-	.string "nhiều bí ẩn. Bạn có thể gặp chúng khắp thế\l"
-	.string "giới…trong cỏ cao, trong hang, dưới biển,\l"
-	.string "v.v. Chúng dường như ngày càng nghe lời\l"
-	.string "huấn luyện viên đã bắt chúng.$"
+	.string "nhiều bí ẩn. Bạn có thể gặp chúng khắp\l"
+	.string "thế giới…trong cỏ cao, trong hang, dưới\l"
+	.string "biển, v.v. Chúng dường như ngày càng\l"
+	.string "nghe lời huấn luyện viên đã bắt chúng.$"
 
 Help_Text_UsingTypeMatchupList::
 	.string "Dùng Bảng tương khắc hệ$"

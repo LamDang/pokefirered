@@ -14,7 +14,7 @@ SafariZone_SecretHouse_Text_ReceivedHM03FromAttendant::
     .string "từ nhân viên!$"
 
 SafariZone_SecretHouse_Text_ExplainSurf::
-    .string "HM03 là chiêu SÓNG.\p"
+    .string "HM03 là chiêu LƯỚT SÓNG.\p"
     .string "Nhờ nó, POKéMON có thể chở\n"
     .string "cậu băng qua mặt nước.\p"
     .string "HM này không chỉ dùng một lần\n"

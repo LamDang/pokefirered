@@ -15,8 +15,8 @@ Route10_PokemonCenter_1F_Text_HeardGhostsHauntLavender::
 Route10_PokemonCenter_1F_Text_GiveEverstoneIfCaught20Mons::
     .string "Ồ… {PLAYER}!\n"
     .string "Tôi đã tìm bạn khắp nơi!\p"
-    .string "Là tôi đây, một trong những\n"
-    .string "TRỢ LÝ của GS. CHEN.\p"
+    .string "Là tôi đây, một trong những TRỢ LÝ\n"
+    .string "đi đâu cũng gặp của GS. CHEN.\p"
     .string "Nếu POKéDEX của bạn có đủ\n"
     .string "dữ liệu hai mươi loài, tôi sẽ\l"
     .string "trao bạn phần quà của GS. CHEN.\p"
@@ -37,11 +37,11 @@ Route10_PokemonCenter_1F_Text_ReceivedEverstoneFromAide::
     .string "từ TRỢ LÝ.$"
 
 Route10_PokemonCenter_1F_Text_ExplainEverstone::
-    .string "Cho POKéMON tiến hóa chắc\n"
-    .string "chắn giúp bổ sung POKéDEX.\p"
+    .string "Cho POKéMON tiến hóa chắc chắn\n"
+    .string "sẽ giúp bổ sung POKéDEX.\p"
     .string "Nhưng đôi khi bạn lại không\n"
     .string "muốn một POKéMON tiến hóa.\p"
-    .string "Khi đó, hãy đưa ĐÁ VĨNH\n"
-    .string "HẰNG cho POKéMON ấy.\p"
+    .string "Khi đó, hãy cho POKéMON ấy\n"
+    .string "cầm ĐÁ VĨNH HẰNG.\p"
     .string "Theo lời GIÁO SƯ, nó sẽ\n"
     .string "ngăn POKéMON tiến hóa.$"

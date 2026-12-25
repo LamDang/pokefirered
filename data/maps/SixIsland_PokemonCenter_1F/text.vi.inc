@@ -6,8 +6,8 @@ SixIsland_PokemonCenter_1F_Text_SomethingHiddenOnThisIsland::
     .string "ẩn giấu trên hòn đảo này.$"
 
 SixIsland_PokemonCenter_1F_Text_SomeMonsEvolveByTradingWithHeldItem::
-    .string "Cậu biết có POKéMON chỉ tiến\n"
-    .string "hóa khi được trao đổi chứ?\p"
+    .string "Cậu biết có POKéMON chỉ\n"
+    .string "tiến hóa khi được trao đổi chứ?\p"
     .string "Nhưng cậu có biết còn có\n"
     .string "loại khác nữa không?\p"
     .string "Có POKéMON chỉ tiến hóa khi\n"
@@ -25,8 +25,8 @@ SixIsland_PokemonCenter_1F_Text_RivalImpossibleToGetAllMonsAroundHere::
     .string "… … …  … … …  … … …\p"
     .string "Thôi, tao còn không làm nổi\n"
     .string "thì mày càng đừng hòng.\p"
-    .string "Tao chẳng việc gì phải cuống\n"
-    .string "cuồng vì chuyện này.\p"
+    .string "Tao chẳng việc gì phải\n"
+    .string "cuống cuồng vì chuyện này.\p"
     .string "Tao sẽ cứ thong thả thu thập\n"
     .string "và luyện POKéMON thôi.\p"
     .string "Thế đấy.\n"
