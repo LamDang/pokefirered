@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PewterCity_Museum_2F/text.vi.inc"
+#else
 Text_SeismicTossTeach::
     .string "The secrets of space…\n"
     .string "The mysteries of earth…\p"
@@ -51,4 +54,4 @@ PewterCity_Museum_1F_Text_SpaceShuttle::
 PewterCity_Museum_1F_Text_MeteoriteThatFellOnMtMoon::
     .string "A meteorite that fell on MT. MOON.\n"
     .string "It is thought to be a MOON STONE.$"
-
+#endif

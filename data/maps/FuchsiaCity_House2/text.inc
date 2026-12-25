@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FuchsiaCity_House2/text.vi.inc"
+#else
 FuchsiaCity_House2_Text_DoYouLikeToFish::
     .string "I'm the FISHING GURU's older\n"
     .string "brother.\p"
@@ -34,4 +37,4 @@ FuchsiaCity_House2_Text_YouHaveNoRoomForGift::
     .string "Oh, no!\p"
     .string "I had a gift for you, but you have\n"
     .string "no room for it!$"
-
+#endif

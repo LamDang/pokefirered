@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SaffronCity_MrPsychicsHouse/text.vi.inc"
+#else
 SaffronCity_MrPsychicsHouse_Text_YouWantedThis::
     .string "…Wait! Don't say a word!\p"
     .string "You wanted this!$"
@@ -15,4 +18,4 @@ SaffronCity_MrPsychicsHouse_Text_ExplainTM29::
 SaffronCity_MrPsychicsHouse_Text_YouveNoRoom::
     .string "Where do you plan to put this?\n"
     .string "You've no room.$"
-
+#endif

@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PokemonMansion_B1F/text.vi.inc"
+#else
 PokemonMansion_B1F_Text_LewisIntro::
     .string "Uh-oh…\n"
     .string "Where am I now?$"
@@ -25,4 +28,4 @@ PokemonMansion_B1F_Text_MewtwoIsFarTooPowerful::
     .string "MEWTWO is far too powerful.\p"
     .string "We have failed to curb its vicious\n"
     .string "tendencies…$"
-
+#endif

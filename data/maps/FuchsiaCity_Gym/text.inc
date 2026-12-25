@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FuchsiaCity_Gym/text.vi.inc"
+#else
 FuchsiaCity_Gym_Text_KogaIntro::
     .string "KOGA: Fwahahaha!\p"
     .string "A mere child like you dares to\n"
@@ -153,4 +156,4 @@ FuchsiaCity_Gym_Text_GymStatuePlayerWon::
     .string "LEADER: KOGA\p"
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}, {PLAYER}$"
-
+#endif

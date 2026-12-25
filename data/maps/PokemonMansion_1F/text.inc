@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PokemonMansion_1F/text.vi.inc"
+#else
 PokemonMansion_1F_Text_TedIntro::
     .string "Who are you?\n"
     .string "There shouldn't be anyone here.$"
@@ -21,4 +24,4 @@ PokemonMansion_1F_Text_JohnsonPostBattle::
     .string "I was exploring here by myself,\n"
     .string "but I feel spooked.\p"
     .string "I ought to go soon.$"
-
+#endif

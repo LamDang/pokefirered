@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/ViridianCity/text.vi.inc"
+#else
 ViridianCity_Text_CanCarryMonsAnywhere::
     .string "Those POKé BALLS at your waist!\n"
     .string "You have POKéMON, don't you?\p"
@@ -122,4 +125,4 @@ ViridianCity_Text_GymSign::
 
 ViridianCity_Text_GymDoorsAreLocked::
     .string "VIRIDIAN GYM's doors are locked…$"
-
+#endif

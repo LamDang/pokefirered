@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route5_PokemonDayCare/text.vi.inc"
+#else
 Route5_PokemonDayCare_Text_WantMeToRaiseMon::
 	.string "I run the DAY-CARE service.\p"
 	.string "Would you like me to raise one of\n"
@@ -66,3 +69,4 @@ Route5_PokemonDayCare_Text_WantMeToTakeALookAtYours::
 Route5_PokemonDayCare_Text_CantAcceptMonWithHM::
     .string "わるいけど　ひでんのわざを　もった\n"
     .string "ポケモンは　あずかれないなぁ$"
+#endif

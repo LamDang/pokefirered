@@ -32,10 +32,17 @@ MysteryEventScript_StampCard::
 	end
 
 sText_MysteryGiftStampCard:
+#ifdef VIETNAMESE
+	.string "Cảm ơn bạn đã sử dụng\n"
+	.string "hệ thống THẺ TEM.\p"
+	.string "Bạn còn thiếu {STR_VAR_1} TEM nữa\n"
+	.string "là đầy THẺ TEM.$"
+#else
 	.string "Thank you for using the STAMP CARD\n"
 	.string "System.\p"
 	.string "You have {STR_VAR_1} more to collect to\n"
 	.string "fill your STAMP CARD.$"
+#endif
 
 MysteryEventScript_SurfPichu::
 	setvaddress MysteryEventScript_SurfPichu
@@ -98,17 +105,32 @@ SurfPichu_Slot5:
 	return
 
 sText_MysteryGiftEgg:
+#ifdef VIETNAMESE
+	.string "Cảm ơn bạn đã sử dụng\n"
+	.string "hệ thống QUÀ BÍ ẨN.\p"
+	.string "TRUNG TÂM POKéMON chúng tôi có quà\n"
+	.string "cho bạn: một quả TRỨNG POKéMON!\p"
+	.string "Bạn hãy nuôi nấng nó bằng cả\n"
+	.string "tình yêu thương và sự dịu dàng nhé.$"
+#else
 	.string "Thank you for using the MYSTERY\n"
 	.string "GIFT System.\p"
 	.string "From the POKéMON CENTER we\n"
 	.string "have a gift - a POKéMON EGG!\p"
 	.string "Please raise it with love and\n"
 	.string "kindness.$"
+#endif
 
 sText_FullParty:
+#ifdef VIETNAMESE
+	.string "Ôi, đội của bạn hình như đã đầy.\p"
+	.string "Bạn hãy cất một POKéMON vào PC\n"
+	.string "rồi quay lại gặp tôi nhé.$"
+#else
 	.string "Oh, your party appears to be full.\p"
 	.string "Please come see me after storing\n"
 	.string "a POKéMON on a PC.$"
+#endif
 
 MysteryEventScript_VisitingTrainer::
 	setvaddress MysteryEventScript_VisitingTrainer
@@ -132,6 +154,22 @@ MysteryEventScript_VisitingTrainerArrived:
 	end
 
 sText_MysteryGiftVisitingTrainer:
+#ifdef VIETNAMESE
+	.string "Cảm ơn bạn đã sử dụng\n"
+	.string "hệ thống QUÀ BÍ ẨN.\p"
+	.string "Có THẺ KỲ DIỆU này, bạn có thể\n"
+	.string "tham gia khảo sát tại\l"
+	.string "CỬA HÀNG POKéMON.\p"
+	.string "Hãy dùng các bảng khảo sát đó để mời\n"
+	.string "HUẤN LUYỆN VIÊN đến QUẦN ĐẢO SEVII.\p"
+	.string "…Để tôi cho bạn biết một mật khẩu\n"
+	.string "bí mật dùng cho bảng khảo sát:\p"
+	.string "“CHO TÔI\n"
+	.string "TUYỆT VỜI HLV”\p"
+	.string "Bạn hãy điền câu đó vào bảng khảo sát\n"
+	.string "rồi gửi đến HỆ THỐNG LIÊN LẠC\l"
+	.string "KHÔNG DÂY.$"
+#else
 	.string "Thank you for using the MYSTERY\n"
 	.string "GIFT System.\p"
 	.string "By holding this WONDER CARD, you\n"
@@ -146,8 +184,22 @@ sText_MysteryGiftVisitingTrainer:
 	.string "Write that in on a survey and send\n"
 	.string "it to the WIRELESS\l"
 	.string "COMMUNICATION SYSTEM.$"
+#endif
 
 sText_MysteryGiftVisitingTrainer_2:
+#ifdef VIETNAMESE
+	.string "Cảm ơn bạn đã sử dụng\n"
+	.string "hệ thống QUÀ BÍ ẨN.\p"
+	.string "Một HUẤN LUYỆN VIÊN đã đến\n"
+	.string "QUẦN ĐẢO SEVII để tìm bạn.\p"
+	.string "Chúng tôi mong bạn sẽ thích trận đấu\n"
+	.string "với HUẤN LUYỆN VIÊN ghé thăm này.\p"
+	.string "Bạn có thể mời thêm\n"
+	.string "HUẤN LUYỆN VIÊN khác bằng cách\l"
+	.string "nhập những mật khẩu khác.\p"
+	.string "Bạn hãy thử tìm thêm các mật khẩu\n"
+	.string "khác có tác dụng nhé.$"
+#else
 	.string "Thank you for using the MYSTERY\n"
 	.string "GIFT System.\p"
 	.string "A TRAINER has arrived in the SEVII\n"
@@ -158,6 +210,7 @@ sText_MysteryGiftVisitingTrainer_2:
 	.string "entering other passwords.\p"
 	.string "Try looking for other passwords\n"
 	.string "that may work.$"
+#endif
 
 MysteryEventScript_BattleCard::
 	setvaddress MysteryEventScript_BattleCard
@@ -185,6 +238,19 @@ MysteryEventScript_BattleCardInfo:
 	end
 
 sText_MysteryGiftBattleCountCard:
+#ifdef VIETNAMESE
+	.string "Cảm ơn bạn đã sử dụng\n"
+	.string "hệ thống QUÀ BÍ ẨN.\p"
+	.string "THẺ ĐẾM TRẬN ghi lại thành tích\n"
+	.string "đấu của bạn với những\l"
+	.string "HUẤN LUYỆN VIÊN có cùng loại THẺ.\p"
+	.string "Bạn hãy tìm và thách đấu những\n"
+	.string "HUẤN LUYỆN VIÊN có cùng loại THẺ\l"
+	.string "với bạn.\p"
+	.string "Bạn có thể xem bảng xếp hạng chung\n"
+	.string "khi đọc TIN KỲ DIỆU.\p"
+	.string "Mong bạn hãy thử một lần nhé!$"
+#else
 	.string "Thank you for using the MYSTERY\n"
 	.string "GIFT System.\p"
 	.string "Your BATTLE COUNT CARD keeps\n"
@@ -195,8 +261,18 @@ sText_MysteryGiftBattleCountCard:
 	.string "You may check the overall rankings\n"
 	.string "by reading the NEWS.\p"
 	.string "Please do give it a try!$"
+#endif
 
 sText_MysteryGiftBattleCountCard_2:
+#ifdef VIETNAMESE
+	.string "Cảm ơn bạn đã sử dụng\n"
+	.string "hệ thống QUÀ BÍ ẨN.\p"
+	.string "Xin chúc mừng!\p"
+	.string "Bạn đã giành được phần thưởng\n"
+	.string "vì thắng ba trận đấu!\p"
+	.string "Chúng tôi mong bạn sẽ có thêm\n"
+	.string "hứng khởi để đấu tiếp.$"
+#else
 	.string "Thank you for using the MYSTERY\n"
 	.string "GIFT System.\p"
 	.string "Congratulations!\p"
@@ -204,6 +280,7 @@ sText_MysteryGiftBattleCountCard_2:
 	.string "three battles!\p"
 	.string "We hope you will be inspired to\n"
 	.string "battle some more.$"
+#endif
 
 MysteryEventScript_AuroraTicket::
 	setvaddress MysteryEventScript_AuroraTicket
@@ -242,26 +319,53 @@ AuroraTicket_Obtained:
 	end
 
 sText_AuroraTicket1:
+#ifdef VIETNAMESE
+	.string "Cảm ơn bạn đã sử dụng\n"
+	.string "hệ thống QUÀ BÍ ẨN.\p"
+	.string "Bạn hẳn là {PLAYER}.\n"
+	.string "Có một tấm vé dành cho bạn đây.$"
+#else
 	.string "Thank you for using the MYSTERY\n"
 	.string "GIFT System.\p"
 	.string "You must be {PLAYER}.\n"
 	.string "There is a ticket here for you.$"
+#endif
 
 sText_AuroraTicket2:
+#ifdef VIETNAMESE
+	.string "Có vẻ tấm vé này dùng được ở\n"
+	.string "cảng CARMIN SUR MER.\p"
+	.string "Bạn hãy thử đến đó xem\n"
+	.string "tấm vé này để làm gì nhé!$"
+#else
 	.string "It appears to be for use at the\n"
 	.string "VERMILION CITY port.\p"
 	.string "Why not give it a try and see what\n"
 	.string "it is about?$"
+#endif
 
 sText_AuroraTicketGot:
+#ifdef VIETNAMESE
+	.string "Cảm ơn bạn đã sử dụng\n"
+	.string "hệ thống QUÀ BÍ ẨN.$"
+#else
 	.string "Thank you for using the MYSTERY\n"
 	.string "GIFT System.$"
+#endif
 
 sText_AuroraTicketNoPlace:
+#ifdef VIETNAMESE
+	.string "Ôi, xin lỗi {PLAYER}.\n"
+	.string "NGĂN VẬT PHẨM QUAN TRỌNG\l"
+	.string "trong TÚI của bạn đã đầy.\p"
+	.string "Bạn hãy cất bớt đồ vào PC\n"
+	.string "rồi quay lại lấy vé nhé.$"
+#else
 	.string "Oh, I'm sorry, {PLAYER}. Your BAG's\n"
 	.string "KEY ITEMS POCKET is full.\p"
 	.string "Please store something on your PC,\n"
 	.string "then come back for this.$"
+#endif
 
 MysteryEventScript_MysticTicket::
 	setvaddress MysteryEventScript_MysticTicket
@@ -301,26 +405,53 @@ MysticTicket_Obtained:
 	end
 
 sText_MysticTicket2:
+#ifdef VIETNAMESE
+	.string "Cảm ơn bạn đã sử dụng\n"
+	.string "hệ thống QUÀ BÍ ẨN.\p"
+	.string "Bạn hẳn là {PLAYER}.\n"
+	.string "Có một tấm vé dành cho bạn đây.$"
+#else
 	.string "Thank you for using the MYSTERY\n"
 	.string "GIFT System.\p"
 	.string "You must be {PLAYER}.\n"
 	.string "There is a ticket here for you.$"
+#endif
 
 sText_MysticTicket1:
+#ifdef VIETNAMESE
+	.string "Có vẻ tấm vé này dùng được ở\n"
+	.string "cảng CARMIN SUR MER.\p"
+	.string "Bạn hãy thử đến đó xem\n"
+	.string "tấm vé này để làm gì nhé!$"
+#else
 	.string "It appears to be for use at the\n"
 	.string "VERMILION CITY port.\p"
 	.string "Why not give it a try and see what\n"
 	.string "it is about?$"
+#endif
 
 sText_MysticTicketGot:
+#ifdef VIETNAMESE
+	.string "Cảm ơn bạn đã sử dụng\n"
+	.string "hệ thống QUÀ BÍ ẨN.$"
+#else
 	.string "Thank you for using the MYSTERY\n"
 	.string "GIFT System.$"
+#endif
 
 sText_MysticTicketNoPlace:
+#ifdef VIETNAMESE
+	.string "Ôi, xin lỗi {PLAYER}.\n"
+	.string "NGĂN VẬT PHẨM QUAN TRỌNG\l"
+	.string "trong TÚI của bạn đã đầy.\p"
+	.string "Bạn hãy cất bớt đồ vào PC\n"
+	.string "rồi quay lại lấy vé nhé.$"
+#else
 	.string "Oh, I'm sorry, {PLAYER}. Your BAG's\n"
 	.string "KEY ITEMS POCKET is full.\p"
 	.string "Please store something on your PC,\n"
 	.string "then come back for this.$"
+#endif
 
 MysteryEventScript_AlteringCave::
 	setvaddress MysteryEventScript_AlteringCave
@@ -337,6 +468,16 @@ MysteryEventScript_AlteringCave_:
 	end
 
 sText_MysteryGiftAlteringCave:
+#ifdef VIETNAMESE
+	.string "Cảm ơn bạn đã sử dụng\n"
+	.string "hệ thống QUÀ BÍ ẨN.\p"
+	.string "Gần đây có tin đồn rằng POKéMON\n"
+	.string "hiếm đã xuất hiện.\p"
+	.string "Tin đồn nói về GROTTE MÉTAMO\n"
+	.string "trên ÎLE DU LOINTAIN.\p"
+	.string "Bạn hãy đến đó xem tin đồn\n"
+	.string "có thật hay không nhé!$"
+#else
 	.string "Thank you for using the MYSTERY\n"
 	.string "GIFT System.\p"
 	.string "Recently, there have been rumors\n"
@@ -345,3 +486,4 @@ sText_MysteryGiftAlteringCave:
 	.string "CAVE on OUTCAST ISLAND.\p"
 	.string "Why not visit there and check if\n"
 	.string "the rumors are indeed true?$"
+#endif

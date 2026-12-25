@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SilphCo_10F/text.vi.inc"
+#else
 SilphCo_10F_Text_GruntIntro::
     .string "Welcome to 10F!\n"
     .string "So good of you to join me!$"
@@ -30,4 +33,4 @@ SilphCo_10F_Text_KeepMeCryingASecret::
 SilphCo_10F_Text_FloorSign::
     .string "SILPH CO. HEAD OFFICE\n"
     .string "10F$"
-
+#endif

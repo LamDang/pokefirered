@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route15_WestEntrance_2F/text.vi.inc"
+#else
 Route15_WestEntrance_2F_Text_GiveItemIfCaughtEnough::
     .string "Hi! Remember me?\n"
     .string "I'm one of PROF. OAK's AIDES.\p"
@@ -38,4 +41,4 @@ Route15_WestEntrance_2F_Text_SmallIslandOnHorizon::
     .string "to show…\p"
     .string "It looks like a small island on\n"
     .string "the horizon!$"
-
+#endif

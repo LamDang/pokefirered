@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route15/text.vi.inc"
+#else
 Route15_Text_KindraIntro::
     .string "I just got some POKéMON in trades.\n"
     .string "Can I try them out on you?$"
@@ -152,3 +155,4 @@ Route15_Text_RonNotEnoughMons::
     .string "RON: Did you want to battle with\n"
     .string "my sister and me?\p"
     .string "You need two POKéMON, then.$"
+#endif

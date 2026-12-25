@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/OneIsland_KindleRoad_EmberSpa/text.vi.inc"
+#else
 OneIsland_KindleRoad_EmberSpa_Text_WaterWarmsMeToCore::
     .string "Hm!\n"
     .string "Haaaaaaaaaaah!\p"
@@ -51,4 +54,4 @@ OneIsland_KindleRoad_EmberSpa_Text_UsedThisToMakeEmberSpa::
 OneIsland_KindleRoad_EmberSpa_Text_ExplainHM06::
     .string "That shatters boulders as if they\n"
     .string "were made of crackers.$"
-
+#endif

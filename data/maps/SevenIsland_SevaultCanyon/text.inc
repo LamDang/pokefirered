@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SevenIsland_SevaultCanyon/text.vi.inc"
+#else
 SevenIsland_SevaultCanyon_Text_CyndyIntro::
     .string "My conditioning's in top form!$"
 
@@ -128,3 +131,4 @@ SevenIsland_SevaultCanyon_Text_BrunoTrainedWithBrawly::
     .string "Even BRUNO…\n"
     .string "He trained with a fellow by the\l"
     .string "name of BRAWLY before.$"
+#endif

@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route16_House/text.vi.inc"
+#else
 Route16_House_Text_FoundMySecretRetreat::
     .string "Oh, dear.\n"
     .string "You've found my secret retreat.\p"
@@ -18,4 +21,4 @@ Route16_House_Text_DontHaveAnyRoomForThis::
 
 Route16_House_Text_Fearow::
     .string "FEAROW: Kyueen!$"
-
+#endif

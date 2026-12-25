@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PewterCity/text.vi.inc"
+#else
 Text_DreamEaterTeach::
     .string "Yawn!\n"
     .string "I must have dozed off in the sun.\p"
@@ -151,4 +154,4 @@ PewterCity_Text_RunningShoesLetterFromMom::
     .string "Remember, I'll always cheer for\n"
     .string "you! Don't ever give up!\p"
     .string "From Mom$"
-
+#endif

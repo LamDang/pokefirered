@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PalletTown_PlayersHouse_1F/text.vi.inc"
+#else
 PalletTown_PlayersHouse_1F_Text_AllBoysLeaveOakLookingForYou::
     .string "MOM: …Right.\n"
     .string "All boys leave home someday.\l"
@@ -35,4 +38,4 @@ PalletTown_PlayersHouse_1F_Text_MovieOnTVGirlOnBrickRoad::
 
 PalletTown_PlayersHouse_1F_Text_OopsWrongSide::
     .string "Oops, wrong side…$"
-
+#endif

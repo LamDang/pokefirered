@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route8/text.vi.inc"
+#else
 Route8_Text_AidanIntro::
     .string "You look good at POKéMON, but how\n"
     .string "is your chemistry grade?$"
@@ -160,3 +163,4 @@ Route8_Text_JarenDefeat::
 Route8_Text_JarenPostBattle::
     .string "Don't think you're all special and\n"
     .string "all just because of this.$"
+#endif

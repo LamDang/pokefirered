@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FiveIsland_Meadow/text.vi.inc"
+#else
 @ Unused
 FiveIsland_Meadow_Text_DoorNeedsTwoPasswords::
     .string "とびらを　あけるには\n"
@@ -56,4 +59,4 @@ FiveIsland_Meadow_Text_Rocket3Defeat::
 FiveIsland_Meadow_Text_Rocket3PostBattle::
     .string "You won't be able to get in without\n"
     .string "the passwords anyway.$"
-
+#endif

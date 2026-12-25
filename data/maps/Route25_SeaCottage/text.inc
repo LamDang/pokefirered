@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route25_SeaCottage/text.vi.inc"
+#else
 Route25_SeaCottage_Text_ImBillHelpMeOutPal::
     .string "Hiya! I'm a POKéMON…\n"
     .string "…No I'm not!\p"
@@ -105,4 +108,4 @@ Route25_SeaCottage_Text_BillsFavoriteMonList::
 
 Route25_SeaCottage_Text_SeeWhichMon::
     .string "Which POKéMON do you want to see?$"
-
+#endif

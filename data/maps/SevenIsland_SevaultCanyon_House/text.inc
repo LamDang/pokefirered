@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SevenIsland_SevaultCanyon_House/text.vi.inc"
+#else
 SevenIsland_SevaultCanyon_House_Text_ChanseyDanceJoinIn::
     .string "Dance, dance!\n"
     .string "CHANSEY Dance!\p"
@@ -20,3 +23,4 @@ SevenIsland_SevaultCanyon_House_Text_YoureAllChipperNow::
 
 SevenIsland_SevaultCanyon_House_Text_Chansey::
     .string "CHANSEY: Chansi! Chansi!$"
+#endif

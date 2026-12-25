@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PokemonLeague_LancesRoom/text.vi.inc"
+#else
 PokemonLeague_LancesRoom_Text_Intro::
     .string "Ah! I've heard about you,\n"
     .string "{PLAYER}!\p"
@@ -49,4 +52,4 @@ PokemonLeague_LancesRoom_Text_PostBattle::
     .string "you.\p"
     .string "He is the real POKéMON LEAGUE\n"
     .string "CHAMPION.$"
-
+#endif

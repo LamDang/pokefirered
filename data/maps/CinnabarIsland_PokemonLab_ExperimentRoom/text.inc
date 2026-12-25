@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CinnabarIsland_PokemonLab_ExperimentRoom/text.vi.inc"
+#else
 Text_MetronomeTeach::
     .string "Tch-tch-tch!\n"
     .string "I'll teach you a nifty move.\p"
@@ -74,4 +77,4 @@ CinnabarIsland_PokemonLab_ExperimentRoom_Text_TakesTimeGoForWalk::
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_YouComeAgain::
     .string "Aiyah!\n"
     .string "You come again!$"
-
+#endif

@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route18_EastEntrance_1F/text.vi.inc"
+#else
 Route18_EastEntrance_1F_Text_NeedBicycleForCyclingRoad::
     .string "You need a BICYCLE to go out on\n"
     .string "CYCLING ROAD!$"
@@ -8,4 +11,4 @@ Route18_EastEntrance_1F_Text_CyclingRoadAllUphillFromHere::
 
 Route18_EastEntrance_1F_Text_ExcuseMe::
     .string "Excuse me!$"
-
+#endif

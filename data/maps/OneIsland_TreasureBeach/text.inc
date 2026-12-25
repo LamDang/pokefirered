@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/OneIsland_TreasureBeach/text.vi.inc"
+#else
 OneIsland_TreasureBeach_Text_AmaraIntro::
     .string "Lying back, rocked by the waves…\n"
     .string "It's exquisite.$"
@@ -15,4 +18,4 @@ OneIsland_TreasureBeach_Text_GoodThingsWashUpOnBeach::
     .string "ocean current onto this beach.\p"
     .string "That's why I often come here for\n"
     .string "some beachcombing.$"
-
+#endif

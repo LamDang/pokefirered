@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/ThreeIsland_House5/text.vi.inc"
+#else
 ThreeIsland_House5_Text_ImNotLostelle::
     .string "Me?\n"
     .string "I'm not LOSTELLE.\p"
@@ -9,4 +12,4 @@ ThreeIsland_House5_Text_ImNotLostelle::
 ThreeIsland_House5_Text_IllGoPlayWithLostelle::
     .string "I think I'll go play with LOSTELLE\n"
     .string "today.$"
-
+#endif

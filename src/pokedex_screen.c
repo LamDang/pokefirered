@@ -201,7 +201,11 @@ const u16 sBlitTiles_WideEllipse[] = INCBIN_U16("graphics/pokedex/blit_wide_elli
 static const u8 gExpandedPlaceholder_PokedexDescription[] = _("");
 
 #include "data/pokemon/pokedex_text.h"
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#include "data/pokemon/pokedex_entries_vi.h"
+#else
 #include "data/pokemon/pokedex_entries.h"
+#endif
 
 static const struct BgTemplate sBgTemplates[] = {
     {
@@ -2677,7 +2681,9 @@ void DexScreen_PrintMonCategory(u8 windowId, u16 species, u8 x, u8 y)
     index = 0;
     if (DexScreen_GetSetPokedexFlag(species, FLAG_GET_CAUGHT, FALSE))
     {
-#if REVISION == 0
+#if REVISION == 0 && GAME_LANGUAGE != LANGUAGE_VIETNAMESE
+        // VI categories are multi-word ("HẠT GIỐNG"); stopping at the
+        // first space would cut them, so VI always copies to EOS.
         while ((categoryName[index] != CHAR_SPACE) && (index < 11))
 #else
         while ((categoryName[index] != EOS) && (index < 11))
@@ -2698,15 +2704,26 @@ void DexScreen_PrintMonCategory(u8 windowId, u16 species, u8 x, u8 y)
 
     categoryStr[index] = EOS;
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    // Vietnamese puts the head noun first: "POKéMON HẠT GIỐNG", not
+    // "HẠT GIỐNG POKéMON". gText_PokedexPokemon is " POKéMON"; skip its
+    // leading space, and use its full width (space included) as the gap.
+    DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, &gText_PokedexPokemon[1], x, y, 0);
+    x += GetStringWidth(FONT_SMALL, gText_PokedexPokemon, 0);
+    DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, categoryStr, x, y, 0);
+#else
     DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, categoryStr, x, y, 0);
     x += GetStringWidth(FONT_SMALL, categoryStr, 0);
     DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, gText_PokedexPokemon, x, y, 0);
+#endif
 }
 
 void DexScreen_PrintMonHeight(u8 windowId, u16 species, u8 x, u8 y)
 {
     u16 height;
+#ifdef UNITS_IMPERIAL
     u32 inches, feet;
+#endif
     const u8 *labelText;
     u8 buffer[32];
     u8 i;
@@ -2721,6 +2738,28 @@ void DexScreen_PrintMonHeight(u8 windowId, u16 species, u8 x, u8 y)
     buffer[i++] = 5;
     buffer[i++] = CHAR_SPACE;
 
+#ifdef UNITS_METRIC
+    // gPokedexEntries stores the height in decimeters.
+    if (DexScreen_GetSetPokedexFlag(species, FLAG_GET_CAUGHT, FALSE))
+    {
+        if (height >= 100)
+            buffer[i++] = height / 100 + CHAR_0;
+        else
+            buffer[i++] = CHAR_SPACE;
+        buffer[i++] = (height / 10) % 10 + CHAR_0;
+        buffer[i++] = CHAR_COMMA;
+        buffer[i++] = height % 10 + CHAR_0;
+    }
+    else
+    {
+        buffer[i++] = CHAR_QUESTION_MARK;
+        buffer[i++] = CHAR_QUESTION_MARK;
+        buffer[i++] = CHAR_COMMA;
+        buffer[i++] = CHAR_QUESTION_MARK;
+    }
+    buffer[i++] = CHAR_SPACE;
+    buffer[i++] = CHAR_m;
+#else
     if (DexScreen_GetSetPokedexFlag(species, FLAG_GET_CAUGHT, FALSE))
     {
         inches = 10000 * height / 254; // actually tenths of inches here
@@ -2754,6 +2793,7 @@ void DexScreen_PrintMonHeight(u8 windowId, u16 species, u8 x, u8 y)
         buffer[i++] = CHAR_DBL_QUOTE_RIGHT;
     }
 
+#endif
     buffer[i++] = EOS;
     DexScreen_AddTextPrinterParameterized(windowId, FONT_SMALL, labelText, x, y, 0);
     x += 30;
@@ -2763,7 +2803,11 @@ void DexScreen_PrintMonHeight(u8 windowId, u16 species, u8 x, u8 y)
 void DexScreen_PrintMonWeight(u8 windowId, u16 species, u8 x, u8 y)
 {
     u16 weight;
+#ifdef UNITS_METRIC
+    u16 divisor;
+#else
     u32 lbs;
+#endif
     bool8 output;
     const u8 * labelText;
     const u8 * lbsText;
@@ -2783,6 +2827,25 @@ void DexScreen_PrintMonWeight(u8 windowId, u16 species, u8 x, u8 y)
 
     if (DexScreen_GetSetPokedexFlag(species, FLAG_GET_CAUGHT, FALSE))
     {
+#ifdef UNITS_METRIC
+        // gPokedexEntries stores the weight in hectograms.
+        output = FALSE;
+        for (divisor = 10000; divisor > 10; divisor /= 10)
+        {
+            if (weight / divisor != 0 || output)
+            {
+                output = TRUE;
+                buffer[i++] = (weight / divisor) % 10 + CHAR_0;
+            }
+            else
+            {
+                buffer[i++] = CHAR_SPACE;
+            }
+        }
+        buffer[i++] = (weight / 10) % 10 + CHAR_0;
+        buffer[i++] = CHAR_COMMA;
+        buffer[i++] = weight % 10 + CHAR_0;
+#else
         lbs = (weight * 100000) / 4536; // Convert to hundredths of lb
 
         // Round up to the nearest 0.1 lb
@@ -2828,6 +2891,7 @@ void DexScreen_PrintMonWeight(u8 windowId, u16 species, u8 x, u8 y)
         lbs %= 100;
         buffer[i++] = CHAR_PERIOD;
         buffer[i++] = (lbs / 10) + CHAR_0;
+#endif
     }
     else
     {
@@ -2835,7 +2899,11 @@ void DexScreen_PrintMonWeight(u8 windowId, u16 species, u8 x, u8 y)
         buffer[i++] = CHAR_QUESTION_MARK;
         buffer[i++] = CHAR_QUESTION_MARK;
         buffer[i++] = CHAR_QUESTION_MARK;
+#ifdef UNITS_METRIC
+        buffer[i++] = CHAR_COMMA;
+#else
         buffer[i++] = CHAR_PERIOD;
+#endif
         buffer[i++] = CHAR_QUESTION_MARK;
     }
     buffer[i++] = CHAR_SPACE;
@@ -2951,7 +3019,13 @@ static u8 DexScreen_DrawMonDexPage(bool8 justRegistered)
 
     // Dex entry
     FillWindowPixelBuffer(sPokedexScreenData->windowIds[2], PIXEL_FILL(0));
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    // VI lines are 16px tall vs 14px; start higher so 3 lines stay centered
+    // in the 56px window instead of crowding the bottom edge.
+    DexScreen_PrintMonFlavorText(sPokedexScreenData->windowIds[2], sPokedexScreenData->dexSpecies, 0, 4);
+#else
     DexScreen_PrintMonFlavorText(sPokedexScreenData->windowIds[2], sPokedexScreenData->dexSpecies, 0, 8);
+#endif
     PutWindowTilemap(sPokedexScreenData->windowIds[2]);
     CopyWindowToVram(sPokedexScreenData->windowIds[2], COPYWIN_GFX);
 

@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeruleanCity_House4/text.vi.inc"
+#else
 CeruleanCity_House4_Text_NothingEntertaining::
     .string "Sigh…\n"
     .string "Too much time, too little to do…\p"
@@ -59,4 +62,4 @@ CeruleanCity_House4_Text_EnjoyingMyselfWithAllSortsOfNews::
 CeruleanCity_House4_Text_YourBerryPouchIsFull::
     .string "Hm? Your BERRY POUCH is full.\n"
     .string "My gift remains ungiven, then.$"
-
+#endif

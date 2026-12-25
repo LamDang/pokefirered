@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeladonCity_Restaurant/text.vi.inc"
+#else
 CeladonCity_Restaurant_Text_TakingBreakRightNow::
     .string "Hi!\p"
     .string "Sorry, but we're taking a break\n"
@@ -34,4 +37,4 @@ CeladonCity_Restaurant_Text_MakeRoomForThis::
 CeladonCity_Restaurant_Text_ThoughtIdWinItBack::
     .string "I always thought I was going to\n"
     .string "win it back…$"
-
+#endif

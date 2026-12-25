@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/VermilionCity_Mart/text.vi.inc"
+#else
 VermilionCity_Mart_Text_TeamRocketAreWickedPeople::
     .string "There are wicked people who will\n"
     .string "use POKéMON for criminal acts.\p"
@@ -11,4 +14,4 @@ VermilionCity_Mart_Text_TeamRocketAreWickedPeople::
 VermilionCity_Mart_Text_MonsGoodOrBadDependingOnTrainer::
     .string "I think POKéMON can be good or\n"
     .string "bad. It depends on the TRAINER.$"
-
+#endif

@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FuchsiaCity_House3/text.vi.inc"
+#else
 FuchsiaCity_House3_Text_WouldYouLikeToForgetMove::
     .string "Uh…\n"
     .string "Oh, yes, I'm the MOVE DELETER.\p"
@@ -32,4 +35,4 @@ FuchsiaCity_House3_Text_ComeAgainToForgetOtherMoves::
 FuchsiaCity_House3_Text_NoEggShouldKnowMoves::
     .string "What?\n"
     .string "No EGG should know any moves.$"
-
+#endif

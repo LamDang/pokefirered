@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeladonCity_DepartmentStore_1F/text.vi.inc"
+#else
 CeladonCity_DepartmentStore_1F_Text_WelcomeToDeptStore::
     .string "Hello!\n"
     .string "Welcome to CELADON DEPT. STORE.\p"
@@ -14,4 +17,4 @@ CeladonCity_DepartmentStore_1F_Text_FloorDescriptions::
 
 CeladonCity_DepartmentStore_1F_Text_ServiceCounter::
     .string "1F: SERVICE COUNTER$"
-
+#endif

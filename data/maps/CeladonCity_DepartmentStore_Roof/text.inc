@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeladonCity_DepartmentStore_Roof/text.vi.inc"
+#else
 CeladonCity_DepartmentStore_Roof_Text_ImThirstyGiveHerDrink::
     .string "I'm thirsty!\n"
     .string "I want something to drink!\p"
@@ -79,4 +82,4 @@ CeladonCity_DepartmentStore_Roof_Text_NoMoreRoomForStuff::
 
 CeladonCity_DepartmentStore_Roof_Text_NotThirsty::
     .string "Not thirsty!$"
-
+#endif

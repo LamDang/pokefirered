@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FiveIsland_MemorialPillar/text.vi.inc"
+#else
 FiveIsland_MemorialPillar_Text_MiloIntro::
     .string "I'm the eldest of the BIRD\n"
     .string "BROTHERS.\p"
@@ -96,4 +99,4 @@ FiveIsland_MemorialPillar_Text_HereLiesTectonix::
     .string "up as a cairn.\p"
     .string "“Here lies TECTONIX” is engraved\n"
     .string "on a boulder.$"
-
+#endif

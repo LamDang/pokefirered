@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SilphCo_9F/text.vi.inc"
+#else
 SilphCo_9F_Text_YouShouldTakeQuickNap::
     .string "You look tired.\n"
     .string "You should take a quick nap.$"
@@ -44,4 +47,4 @@ SilphCo_9F_Text_Grunt2PostBattle::
 SilphCo_9F_Text_FloorSign::
     .string "SILPH CO. HEAD OFFICE\n"
     .string "9F$"
-
+#endif

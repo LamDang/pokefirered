@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/ThreeIsland_PokemonCenter_1F/text.vi.inc"
+#else
 ThreeIsland_PokemonCenter_1F_Text_PCNetworkCanLinkWithKanto::
     .string "Hey, did you hear the news?\p"
     .string "The PC network here can now link\n"
@@ -16,4 +19,4 @@ ThreeIsland_PokemonCenter_1F_Text_AlwaysBerriesInBerryForest::
     .string "…That'd be wasting BERRIES?\p"
     .string "You can always find some BERRIES\n"
     .string "on the ground in BERRY FOREST.$"
-
+#endif

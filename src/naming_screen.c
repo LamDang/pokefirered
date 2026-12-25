@@ -50,6 +50,9 @@ enum {
     GFXTAG_PAGE_SWAP_UPPER,
     GFXTAG_PAGE_SWAP_LOWER,
     GFXTAG_PAGE_SWAP_OTHERS,
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    GFXTAG_PAGE_SWAP_ACCENTS,
+#endif
     GFXTAG_CURSOR,
     GFXTAG_CURSOR_SQUISHED,
     GFXTAG_CURSOR_FILLED,
@@ -85,6 +88,9 @@ enum {
     KBPAGE_SYMBOLS,
     KBPAGE_LETTERS_UPPER,
     KBPAGE_LETTERS_LOWER,
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    KBPAGE_ACCENTS,
+#endif
     KBPAGE_COUNT,
 };
 
@@ -93,6 +99,9 @@ enum {
     KEYBOARD_LETTERS_LOWER,
     KEYBOARD_LETTERS_UPPER,
     KEYBOARD_SYMBOLS,
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    KEYBOARD_ACCENTS,
+#endif
 };
 
 // This set is used for getting the gfx/pal tags of the page's swap button
@@ -100,6 +109,9 @@ enum {
     PAGE_SWAP_UPPER,
     PAGE_SWAP_OTHERS,
     PAGE_SWAP_LOWER,
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    PAGE_SWAP_ACCENTS,
+#endif
 };
 
 enum {
@@ -393,19 +405,68 @@ static const u8 sKeyboardChars[KBPAGE_COUNT][KBROW_COUNT][KBCOL_COUNT] = {
         __("56789"),
         __("!?♂♀/-"),
         __("…“”‘'"),
+    },
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    [KEYBOARD_ACCENTS] = {
+        __("ĂÂĐÊÔƠ"),
+        __("ăâđêôơ"),
+        __("ƯưÉéÈè"),
+        // Tone row (KBROW_TONES): changes the tone of the last letter typed, see
+        // SetToneOfLastCharacter. Same order as the columns of sToneLetters.
+        __("áàảãạa"),
     }
+#endif
 };
+
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#define KBROW_TONES (KBROW_COUNT - 1)
+#define TONE_COUNT 6
+
+// Every vowel with each tone. The last column is the letter without tone.
+static const u8 sToneLetters[][TONE_COUNT] = {
+    __("ÁÀẢÃẠA"),
+    __("ẮẰẲẴẶĂ"),
+    __("ẤẦẨẪẬÂ"),
+    __("ÉÈẺẼẸE"),
+    __("ẾỀỂỄỆÊ"),
+    __("ÍÌỈĨỊI"),
+    __("ÓÒỎÕỌO"),
+    __("ỐỒỔỖỘÔ"),
+    __("ỚỜỞỠỢƠ"),
+    __("ÚÙỦŨỤU"),
+    __("ỨỪỬỮỰƯ"),
+    __("ÝỲỶỸỴY"),
+    __("áàảãạa"),
+    __("ắằẳẵặă"),
+    __("ấầẩẫậâ"),
+    __("éèẻẽẹe"),
+    __("ếềểễệê"),
+    __("íìỉĩịi"),
+    __("óòỏõọo"),
+    __("ốồổỗộô"),
+    __("ớờởỡợơ"),
+    __("úùủũụu"),
+    __("ứừửữựư"),
+    __("ýỳỷỹỵy"),
+};
+#endif
 
 static const u8 sPageColumnCounts[] = {
     [KEYBOARD_LETTERS_LOWER] = KBCOL_COUNT,
     [KEYBOARD_LETTERS_UPPER] = KBCOL_COUNT,
-    [KEYBOARD_SYMBOLS]       = 6
+    [KEYBOARD_SYMBOLS]       = 6,
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    [KEYBOARD_ACCENTS]       = 6
+#endif
 };
 
 static const u8 sPageColumnXPos[KBPAGE_COUNT][KBCOL_COUNT] = {
     [KEYBOARD_LETTERS_LOWER] = {0, 12, 24, 56, 68, 80, 92, 123},
     [KEYBOARD_LETTERS_UPPER] = {0, 12, 24, 56, 68, 80, 92, 123},
-    [KEYBOARD_SYMBOLS]       = {0, 22, 44, 66, 88, 110}
+    [KEYBOARD_SYMBOLS]       = {0, 22, 44, 66, 88, 110},
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    [KEYBOARD_ACCENTS]       = {0, 22, 44, 66, 88, 110}
+#endif
 };
 
 void DoNamingScreen(u8 templateNum, u8 *destBuffer, u16 monSpecies, u16 monGender, u32 monPersonality, MainCallback returnCallback)
@@ -600,21 +661,34 @@ static const u8 sPageToNextGfxId[KBPAGE_COUNT] =
 {
     [KBPAGE_SYMBOLS]       = PAGE_SWAP_UPPER,
     [KBPAGE_LETTERS_UPPER] = PAGE_SWAP_LOWER,
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    [KBPAGE_LETTERS_LOWER] = PAGE_SWAP_ACCENTS,
+    [KBPAGE_ACCENTS]       = PAGE_SWAP_OTHERS
+#else
     [KBPAGE_LETTERS_LOWER] = PAGE_SWAP_OTHERS
+#endif
 };
 
 static const u8 sPageToNextKeyboardId[KBPAGE_COUNT] =
 {
     [KBPAGE_SYMBOLS]       = KEYBOARD_LETTERS_UPPER,
     [KBPAGE_LETTERS_UPPER] = KEYBOARD_LETTERS_LOWER,
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    [KBPAGE_LETTERS_LOWER] = KEYBOARD_ACCENTS,
+    [KBPAGE_ACCENTS]       = KEYBOARD_SYMBOLS
+#else
     [KBPAGE_LETTERS_LOWER] = KEYBOARD_SYMBOLS
+#endif
 };
 
 static const u8 sPageToKeyboardId[KBPAGE_COUNT] =
 {
     [KBPAGE_SYMBOLS]       = KEYBOARD_SYMBOLS,
     [KBPAGE_LETTERS_UPPER] = KEYBOARD_LETTERS_UPPER,
-    [KBPAGE_LETTERS_LOWER] = KEYBOARD_LETTERS_LOWER
+    [KBPAGE_LETTERS_LOWER] = KEYBOARD_LETTERS_LOWER,
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    [KBPAGE_ACCENTS]       = KEYBOARD_ACCENTS
+#endif
 };
 
 static u8 PageToNextGfxId(u8 page)
@@ -792,6 +866,9 @@ static bool8 MainState_WaitPageSwap(void)
         sNamingScreen->state = STATE_HANDLE_INPUT;
         sNamingScreen->currentPage++;
         sNamingScreen->currentPage %= KBPAGE_COUNT;
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+        PrintControls(); // the accents page has its own help line
+#endif
 
         if (onLastColumn)
         {
@@ -1321,13 +1398,19 @@ static bool8 PageSwapSprite_SlideOn(struct Sprite *sprite)
 static const u16 sPageSwapPalTags[] = {
     [PAGE_SWAP_UPPER]  = PALTAG_PAGE_SWAP_UPPER,
     [PAGE_SWAP_OTHERS] = PALTAG_PAGE_SWAP_OTHERS,
-    [PAGE_SWAP_LOWER]  = PALTAG_PAGE_SWAP_LOWER
+    [PAGE_SWAP_LOWER]  = PALTAG_PAGE_SWAP_LOWER,
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    [PAGE_SWAP_ACCENTS] = PALTAG_PAGE_SWAP_UPPER
+#endif
 };
 
 static const u16 sPageSwapGfxTags[] = {
     [PAGE_SWAP_UPPER]  = GFXTAG_PAGE_SWAP_UPPER,
     [PAGE_SWAP_OTHERS] = GFXTAG_PAGE_SWAP_OTHERS,
-    [PAGE_SWAP_LOWER]  = GFXTAG_PAGE_SWAP_LOWER
+    [PAGE_SWAP_LOWER]  = GFXTAG_PAGE_SWAP_LOWER,
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    [PAGE_SWAP_ACCENTS] = GFXTAG_PAGE_SWAP_ACCENTS
+#endif
 };
 
 static void SetPageSwapButtonGfx(u8 page, struct Sprite *text, struct Sprite *button)
@@ -1711,12 +1794,23 @@ static void DrawNormalTextEntryBox(void)
     PutWindowTilemap(sNamingScreen->windows[WIN_TEXT_ENTRY_BOX]);
 }
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+static const u8 sText_NicknamePrefix[] = _("Biệt danh ");
+#endif
+
 static void DrawMonTextEntryBox(void)
 {
     u8 buffer[32];
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    // "Biệt danh PIKACHU?"
+    StringCopy(buffer, sText_NicknamePrefix);
+    StringAppend(buffer, gSpeciesNames[sNamingScreen->monSpecies]);
+    StringAppend(buffer, sNamingScreen->template->title);
+#else
     StringCopy(buffer, gSpeciesNames[sNamingScreen->monSpecies]);
     StringAppendN(buffer, sNamingScreen->template->title, 15);
+#endif
     FillWindowPixelBuffer(sNamingScreen->windows[WIN_TEXT_ENTRY_BOX], PIXEL_FILL(1));
     AddTextPrinterParameterized(sNamingScreen->windows[WIN_TEXT_ENTRY_BOX], FONT_NORMAL_COPY_1, buffer, 1, 1, 0, NULL);
     PutWindowTilemap(sNamingScreen->windows[WIN_TEXT_ENTRY_BOX]);
@@ -1824,6 +1918,31 @@ static void DeleteTextCharacter(void)
     PlaySE(SE_BALL);
 }
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+static void SetToneOfLastCharacter(u8 tone)
+{
+    u32 i, j;
+    u8 index = GetPreviousTextCaretPosition();
+    u8 ch = sNamingScreen->textBuffer[index];
+
+    for (i = 0; i < NELEMS(sToneLetters); i++)
+    {
+        for (j = 0; j < TONE_COUNT; j++)
+        {
+            if (sToneLetters[i][j] == ch)
+            {
+                sNamingScreen->textBuffer[index] = sToneLetters[i][tone];
+                DrawTextEntry();
+                CopyBgTilemapBufferToVram(3);
+                PlaySE(SE_SELECT);
+                return;
+            }
+        }
+    }
+    PlaySE(SE_FAILURE); // no vowel to put the tone on
+}
+#endif
+
 // Returns TRUE if the text entry is now full
 static bool8 AddTextCharacter(void)
 {
@@ -1831,6 +1950,13 @@ static bool8 AddTextCharacter(void)
     s16 y;
 
     GetCursorPos(&x, &y);
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    if (CurrentPageToKeyboardId() == KEYBOARD_ACCENTS && y == KBROW_TONES)
+    {
+        SetToneOfLastCharacter(x);
+        return FALSE;
+    }
+#endif
     BufferCharacter(GetCharAtKeyboardPos(x, y));
     DrawTextEntry();
     CopyBgTilemapBufferToVram(3);
@@ -1932,14 +2058,20 @@ static const u8 sFillValues[KBPAGE_COUNT] =
 {
     [KEYBOARD_LETTERS_LOWER] = PIXEL_FILL(14),
     [KEYBOARD_LETTERS_UPPER] = PIXEL_FILL(13),
-    [KEYBOARD_SYMBOLS]       = PIXEL_FILL(15)
+    [KEYBOARD_SYMBOLS]       = PIXEL_FILL(15),
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    [KEYBOARD_ACCENTS]       = PIXEL_FILL(13)
+#endif
 };
 
 static const u8 *const sKeyboardTextColors[KBPAGE_COUNT] =
 {
     [KEYBOARD_LETTERS_LOWER] = sTextColorStruct.colors[1],
     [KEYBOARD_LETTERS_UPPER] = sTextColorStruct.colors[0],
-    [KEYBOARD_SYMBOLS]       = sTextColorStruct.colors[2]
+    [KEYBOARD_SYMBOLS]       = sTextColorStruct.colors[2],
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    [KEYBOARD_ACCENTS]       = sTextColorStruct.colors[0]
+#endif
 };
 
 static void PrintKeyboardKeys(u8 window, u8 page)
@@ -1957,7 +2089,12 @@ static void PrintKeyboardKeys(u8 window, u8 page)
 static const u32 *const sNextKeyboardPageTilemaps[] = {
     [KBPAGE_SYMBOLS]       = gNamingScreenKeyboardUpper_Tilemap,
     [KBPAGE_LETTERS_UPPER] = gNamingScreenKeyboardLower_Tilemap,
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    [KBPAGE_LETTERS_LOWER] = gNamingScreenKeyboardUpper_Tilemap, // the accents page shares its colors
+    [KBPAGE_ACCENTS]       = gNamingScreenKeyboardSymbols_Tilemap
+#else
     [KBPAGE_LETTERS_LOWER] = gNamingScreenKeyboardSymbols_Tilemap
+#endif
 };
 
 static void DrawKeyboardPageOnDeck(void)
@@ -1989,10 +2126,15 @@ static void DrawKeyboardPageOnDeck(void)
 static void PrintControls(void)
 {
     const u8 color[3] = { TEXT_DYNAMIC_COLOR_6, TEXT_COLOR_WHITE, TEXT_COLOR_DARK_GRAY };
-    int strwidth = GetStringWidth(FONT_SMALL, gText_MoveOkBack, 0);
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    const u8 *text = (sNamingScreen->currentPage == KBPAGE_ACCENTS) ? gText_NamingScreenToneHelp : gText_MoveOkBack;
+#else
+    const u8 *text = gText_MoveOkBack;
+#endif
+    int strwidth = GetStringWidth(FONT_SMALL, text, 0);
 
     FillWindowPixelBuffer(sNamingScreen->windows[WIN_BANNER], PIXEL_FILL(15));
-    AddTextPrinterParameterized3(sNamingScreen->windows[WIN_BANNER], FONT_SMALL, DISPLAY_WIDTH - 4 - strwidth, 0, color, 0, gText_MoveOkBack);
+    AddTextPrinterParameterized3(sNamingScreen->windows[WIN_BANNER], FONT_SMALL, DISPLAY_WIDTH - 4 - strwidth, 0, color, 0, text);
     PutWindowTilemap(sNamingScreen->windows[WIN_BANNER]);
     CopyWindowToVram(sNamingScreen->windows[WIN_BANNER], COPYWIN_FULL);
 }
@@ -2323,7 +2465,10 @@ static const struct SubspriteTable sSubspriteTable_PageSwapFrame[] = {
 static const struct SubspriteTable sSubspriteTable_PageSwapText[] = {
     {ARRAY_COUNT(sSubsprites_PageSwapText), sSubsprites_PageSwapText},
     {ARRAY_COUNT(sSubsprites_PageSwapText), sSubsprites_PageSwapText},
+    {ARRAY_COUNT(sSubsprites_PageSwapText), sSubsprites_PageSwapText},
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
     {ARRAY_COUNT(sSubsprites_PageSwapText), sSubsprites_PageSwapText}
+#endif
 };
 
 static const struct SubspriteTable sSubspriteTable_Button[] = {
@@ -2478,6 +2623,14 @@ static const u8 *const sNamingScreenKeyboardText[KBPAGE_COUNT][KBROW_COUNT] = {
         gText_NamingScreenKeyboard_Symbols1,
         gText_NamingScreenKeyboard_Symbols2
     },
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    [KEYBOARD_ACCENTS] = {
+        gText_NamingScreenKeyboard_Accents1,
+        gText_NamingScreenKeyboard_Accents2,
+        gText_NamingScreenKeyboard_Accents3,
+        gText_NamingScreenKeyboard_Tones
+    }
+#endif
 };
 
 static const struct SpriteSheet sSpriteSheets[] = {
@@ -2488,6 +2641,9 @@ static const struct SpriteSheet sSpriteSheets[] = {
     {gNamingScreenPageSwapUpper_Gfx,  0x060,  GFXTAG_PAGE_SWAP_UPPER},
     {gNamingScreenPageSwapLower_Gfx,  0x060,  GFXTAG_PAGE_SWAP_LOWER},
     {gNamingScreenPageSwapOthers_Gfx, 0x060,  GFXTAG_PAGE_SWAP_OTHERS},
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    {gNamingScreenPageSwapAccents_Gfx, 0x060, GFXTAG_PAGE_SWAP_ACCENTS},
+#endif
     {gNamingScreenCursor_Gfx,         0x080,  GFXTAG_CURSOR},
     {gNamingScreenCursorSquished_Gfx, 0x080,  GFXTAG_CURSOR_SQUISHED},
     {gNamingScreenCursorFilled_Gfx,   0x080,  GFXTAG_CURSOR_FILLED},

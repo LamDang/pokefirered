@@ -128,6 +128,13 @@ struct Trainer
 };
 
 extern const struct Trainer gTrainers[];
+#ifdef NAMES_FR
+// Name to print. gTrainers[].trainerName keeps the English name because
+// CreateNPCTrainerParty hashes it into the personality of the trainer's POKéMON.
+const u8 *GetTrainerDisplayName(u16 trainerId);
+#else
+#define GetTrainerDisplayName(trainerId) (gTrainers[trainerId].trainerName)
+#endif
 
 struct ResourceFlags
 {

@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FourIsland_IcefallCave_Back/text.vi.inc"
+#else
 FourIsland_IcefallCave_Back_Text_LoreleiKeepHandsOffMons::
     .string "LORELEI: Keep your filthy hands\n"
     .string "off the POKéMON in the cave!\p"
@@ -70,4 +73,4 @@ FourIsland_IcefallCave_Back_Text_ThankYouThisIsAwful::
     .string "these islands.\p"
     .string "I had no idea that those horrible\n"
     .string "criminals were loose here…$"
-
+#endif

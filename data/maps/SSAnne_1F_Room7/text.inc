@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SSAnne_1F_Room7/text.vi.inc"
+#else
 SSAnne_1F_Room7_Text_ThomasIntro::
     .string "I am but a solitary traveler…\p"
     .string "My sole companions and friends are\n"
@@ -8,4 +11,4 @@ SSAnne_1F_Room7_Text_ThomasDefeat::
 
 SSAnne_1F_Room7_Text_ThomasPostBattle::
     .string "You should be nice to friends!$"
-
+#endif

@@ -623,7 +623,11 @@ static const u32 sStarObjTiles[] = INCBIN_U32( "graphics/summary_screen/shiny_st
 static const u32 sBgTilemap_MovesInfoPage[] = INCBIN_U32( "graphics/summary_screen/moves_info_page.bin.lz");
 static const u32 sBgTilemap_MovesPage[] = INCBIN_U32( "graphics/summary_screen/moves_page.bin.lz");
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#include "data/text/nature_names_vi.h"
+#else
 #include "data/text/nature_names.h"
+#endif
 
 static const u8 *const sEggHatchTimeTexts[] = {
     gText_PokeSum_EggHatch_LongTime,
@@ -2509,7 +2513,15 @@ static void PrintSkillsPage(void)
 }
 
 #define GetMoveNamePrinterYpos(x) ((x) * 28 + 5)
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+// The dots below the name (Ạ, Ẹ, Ậ) touched the PP line and read as part of it, and
+// the selection frame hid the accents above it: name 1px down, PP line 2px down.
+#define GetMoveNameTextYpos(x) (GetMoveNamePrinterYpos(x) + 1)
+#define GetMovePpPrinterYpos(x) ((x) * 28 + 18)
+#else
+#define GetMoveNameTextYpos(x) GetMoveNamePrinterYpos(x)
 #define GetMovePpPrinterYpos(x) ((x) * 28 + 16)
+#endif
 
 static void PrintMovesPage(void)
 {
@@ -2524,10 +2536,16 @@ static void PrintMovesPage(void)
             PokeSum_PrintMoveName(4);
         else
             AddTextPrinterParameterized3(sMonSummaryScreen->windowIds[POKESUM_WIN_RIGHT_PANE], FONT_NORMAL,
-                                         3, GetMoveNamePrinterYpos(4),
+                                         3, GetMoveNameTextYpos(4),
                                          sPrintMoveTextColors[0], TEXT_SKIP_DRAW, gFameCheckerText_Cancel);
     }
 }
+
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#define PP_LABEL_X 25
+#else
+#define PP_LABEL_X 36
+#endif
 
 static void PokeSum_PrintMoveName(u8 i)
 {
@@ -2540,7 +2558,7 @@ static void PokeSum_PrintMoveName(u8 i)
     if (i == 4)
         curPP = maxPP;
 
-    AddTextPrinterParameterized3(sMonSummaryScreen->windowIds[POKESUM_WIN_RIGHT_PANE], FONT_NORMAL, 3, GetMoveNamePrinterYpos(i), sPrintMoveTextColors[0], TEXT_SKIP_DRAW, sMonSummaryScreen->summary.moveNameStrBufs[i]);
+    AddTextPrinterParameterized3(sMonSummaryScreen->windowIds[POKESUM_WIN_RIGHT_PANE], FONT_NORMAL, 3, GetMoveNameTextYpos(i), sPrintMoveTextColors[0], TEXT_SKIP_DRAW, sMonSummaryScreen->summary.moveNameStrBufs[i]);
 
     if (sMonSummaryScreen->moveIds[i] == 0 || (curPP == maxPP))
       colorIdx = 0;
@@ -2566,7 +2584,7 @@ static void PokeSum_PrintMoveName(u8 i)
           colorIdx = 1;
     }
 
-    AddTextPrinterParameterized3(sMonSummaryScreen->windowIds[POKESUM_WIN_RIGHT_PANE], FONT_NORMAL, 36, GetMovePpPrinterYpos(i), sPrintMoveTextColors[colorIdx], TEXT_SKIP_DRAW,
+    AddTextPrinterParameterized3(sMonSummaryScreen->windowIds[POKESUM_WIN_RIGHT_PANE], FONT_NORMAL, PP_LABEL_X, GetMovePpPrinterYpos(i), sPrintMoveTextColors[colorIdx], TEXT_SKIP_DRAW,
         gText_PokeSum_PP);
     AddTextPrinterParameterized3(sMonSummaryScreen->windowIds[POKESUM_WIN_RIGHT_PANE], FONT_NORMAL, 46 + sMonSkillsPrinterXpos->curPp[i], GetMovePpPrinterYpos(i), sPrintMoveTextColors[colorIdx], TEXT_SKIP_DRAW, sMonSummaryScreen->summary.moveCurPpStrBufs[i]);
 
@@ -2852,6 +2870,13 @@ static void PokeSum_PrintExpPoints_NextLv(void)
                                  gText_PokeSum_NextLv);
 }
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+// 14px pitch instead of 16: four lines must fit in the window.
+#define MEMO_LINE_SPACING ((u8)-2)
+#else
+#define MEMO_LINE_SPACING 0
+#endif
+
 static void PokeSum_PrintSelectedMoveStats(void)
 {
     if (sMoveSelectionCursorPos < 5)
@@ -2871,7 +2896,7 @@ static void PokeSum_PrintSelectedMoveStats(void)
 
         AddTextPrinterParameterized4(sMonSummaryScreen->windowIds[POKESUM_WIN_TRAINER_MEMO], FONT_NORMAL,
                                      7, 42,
-                                     0, 0,
+                                     0, MEMO_LINE_SPACING,
                                      sLevelNickTextColors[0], TEXT_SKIP_DRAW,
                                      gMoveDescriptionPointers[sMonSummaryScreen->moveIds[sMoveSelectionCursorPos] - 1]);
     }
@@ -3894,7 +3919,7 @@ static void Task_InputHandler_SelectOrForgetMove(u8 taskId)
         FillWindowPixelBuffer(sMonSummaryScreen->windowIds[POKESUM_WIN_TRAINER_MEMO], 0);
         AddTextPrinterParameterized4(sMonSummaryScreen->windowIds[POKESUM_WIN_TRAINER_MEMO], FONT_NORMAL,
                                      7, 42,
-                                     0, 0,
+                                     0, MEMO_LINE_SPACING,
                                      sLevelNickTextColors[0], TEXT_SKIP_DRAW,
                                      gText_PokeSum_HmMovesCantBeForgotten);
         CopyWindowToVram(sMonSummaryScreen->windowIds[POKESUM_WIN_TRAINER_MEMO], 2);

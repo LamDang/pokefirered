@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PokemonLeague_BrunosRoom/text.vi.inc"
+#else
 PokemonLeague_BrunosRoom_Text_Intro::
     .string "I am BRUNO of the ELITE FOUR!\p"
     .string "Through rigorous training, people\n"
@@ -31,4 +34,4 @@ PokemonLeague_BrunosRoom_Text_Defeat::
 PokemonLeague_BrunosRoom_Text_PostBattle::
     .string "My job is done.\n"
     .string "Go face your next challenge.$"
-
+#endif

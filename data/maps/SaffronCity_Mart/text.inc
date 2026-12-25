@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SaffronCity_Mart/text.vi.inc"
+#else
 SaffronCity_Mart_Text_MaxRepelMoreEffectiveThanSuper::
     .string "MAX REPEL keeps weaker POKéMON\n"
     .string "from appearing.\p"
@@ -7,4 +10,4 @@ SaffronCity_Mart_Text_MaxRepelMoreEffectiveThanSuper::
 SaffronCity_Mart_Text_ReviveIsCostly::
     .string "REVIVE is costly, but it revives\n"
     .string "fainted POKéMON!$"
-
+#endif

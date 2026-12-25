@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PokemonMansion_2F/text.vi.inc"
+#else
 PokemonMansion_Text_PressSecretSwitch::
     .string "A secret switch!\p"
     .string "Press it?$"
@@ -30,4 +33,4 @@ PokemonMansion_1F_Text_ChristenedDiscoveredMonMew::
     .string "Diary: July 10\n"
     .string "We christened the newly discovered\l"
     .string "POKéMON, MEW.$"
-
+#endif

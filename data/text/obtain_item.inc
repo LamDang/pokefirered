@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/text/obtain_item.vi.inc"
+#else
 Text_ObtainedTheX::
 	.string "Obtained the {STR_VAR_2}!$"
 
@@ -45,3 +48,4 @@ Text_NoRoomForAnotherDecor::
 Text_DecorTransferredToPC::
 	.string "The {STR_VAR_2} was transferred\n"
 	.string "to the PC.$"
+#endif

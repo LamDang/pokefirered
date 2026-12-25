@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FuchsiaCity_Mart/text.vi.inc"
+#else
 FuchsiaCity_Mart_Text_DontTheyHaveSafariZonePennants::
     .string "Don't they have any pennants\n"
     .string "promoting the SAFARI ZONE?\p"
@@ -7,4 +10,4 @@ FuchsiaCity_Mart_Text_DontTheyHaveSafariZonePennants::
 FuchsiaCity_Mart_Text_DidYouTryXSpeed::
     .string "Did you try X SPEED?\n"
     .string "It speeds up a POKéMON in battle.$"
-
+#endif

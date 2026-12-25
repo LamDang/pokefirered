@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CinnabarIsland_PokemonLab_Entrance/text.vi.inc"
+#else
 CinnabarIsland_Gym_Text_PhotoOfBlaineAndFuji::
     .string "It's a photo of BLAINE and\n"
     .string "MR. FUJI.\p"
@@ -25,4 +28,4 @@ CinnabarIsland_PokemonLab_Entrance_Text_RAndDRoomSign::
 CinnabarIsland_PokemonLab_Entrance_Text_TestingRoomSign::
     .string "POKéMON LAB\n"
     .string "Testing Room$"
-
+#endif

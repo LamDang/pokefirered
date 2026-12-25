@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/RockTunnel_1F/text.vi.inc"
+#else
 RockTunnel_1F_Text_LennyIntro::
     .string "This tunnel goes a long way, kid!$"
 
@@ -80,4 +83,4 @@ RockTunnel_1F_Text_ArianaPostBattle::
 RockTunnel_1F_Text_RouteSign::
     .string "ROCK TUNNEL\n"
     .string "CERULEAN CITY - LAVENDER TOWN$"
-
+#endif

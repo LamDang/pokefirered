@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FourIsland_Mart/text.vi.inc"
+#else
 FourIsland_Mart_Text_LoreleiGrewUpOnThisIsland::
     .string "We've had a great and powerful\n"
     .string "TRAINER grow up on this island.\p"
@@ -13,4 +16,4 @@ FourIsland_Mart_Text_IcefallCaveIsFrigid::
     .string "need to know about.\p"
     .string "The ICEFALL CAVE is frigid because\n"
     .string "of the POKéMON that live in it.$"
-
+#endif

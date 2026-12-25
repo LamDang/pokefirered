@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SSAnne_1F_Corridor/text.vi.inc"
+#else
 SSAnne_1F_Corridor_Text_LeStrongSilentType::
     .string "Bonjour!\n"
     .string "I am le waiter on this ship!\p"
@@ -11,4 +14,4 @@ SSAnne_1F_Corridor_Text_PassengersAreRestless::
     .string "this long voyage.\p"
     .string "You might be challenged by the\n"
     .string "more bored ones!$"
-
+#endif

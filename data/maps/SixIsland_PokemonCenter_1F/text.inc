@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SixIsland_PokemonCenter_1F/text.vi.inc"
+#else
 SixIsland_PokemonCenter_1F_Text_SomethingHiddenOnThisIsland::
     .string "For ten years, I've searched for\n"
     .string "RUINS.\p"
@@ -33,4 +36,4 @@ SixIsland_PokemonCenter_1F_Text_RivalImpossibleToGetAllMonsAroundHere::
     .string "I may as well leave for home.\p"
     .string "That's that, then!\n"
     .string "Smell ya later!$"
-
+#endif

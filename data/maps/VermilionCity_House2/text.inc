@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/VermilionCity_House2/text.vi.inc"
+#else
 VermilionCity_House2_Text_DoYouHaveMonWantToTradeForMyMon::
 	.string "Hi!\n"
 	.string "Do you have a {STR_VAR_1}?\p"
@@ -18,3 +21,4 @@ VermilionCity_House2_Text_ThankYou::
 VermilionCity_House2_Text_HowIsMyOldMon::
 	.string "How is my old {STR_VAR_2}?\p"
 	.string "My {STR_VAR_1} is doing great!$"
+#endif

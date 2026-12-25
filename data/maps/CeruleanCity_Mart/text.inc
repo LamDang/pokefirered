@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeruleanCity_Mart/text.vi.inc"
+#else
 CeruleanCity_Mart_Text_RepelWorksOnWeakMons::
     .string "REPEL not only keeps bugs away,\n"
     .string "it also works on weak POKéMON.\p"
@@ -11,4 +14,4 @@ CeruleanCity_Mart_Text_DoYouKnowAboutRareCandy::
     .string "They don't sell it in shops.\p"
     .string "I think it makes POKéMON grow\n"
     .string "very quickly all of a sudden.$"
-
+#endif

@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FuchsiaCity_SafariZone_Office/text.vi.inc"
+#else
 FuchsiaCity_SafariZone_Office_Text_NicknamedWardenSlowpoke::
     .string "We nicknamed the WARDEN\n"
     .string "“SLOWPOKE.”\p"
@@ -22,4 +25,4 @@ FuchsiaCity_SafariZone_Office_Text_PrizeInSafariZone::
     .string "of the SAFARI ZONE.\p"
     .string "If you can make it, you'll win a\n"
     .string "very convenient prize.$"
-
+#endif

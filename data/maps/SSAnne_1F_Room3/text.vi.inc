@@ -1,0 +1,10 @@
+SSAnne_1F_Room3_Text_CruiseIsElegantAndCozy::
+    .string "Du thuyền quanh thế giới\n"
+    .string "vừa sang vừa ấm cúng!$"
+
+SSAnne_1F_Room3_Text_AlwaysTravelWithWigglytuff::
+    .string "Tớ luôn đi cùng GRODOUDOU.\n"
+    .string "Đi đâu cũng không rời nó.$"
+
+SSAnne_1F_Room3_Text_Wigglytuff::
+    .string "GRODOUDOU: Puup pupuu!$"

@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/VermilionCity_Gym/text.vi.inc"
+#else
 VermilionCity_Gym_Text_LtSurgeIntro::
     .string "Hey, kid! What do you think you're\n"
     .string "doing here?\p"
@@ -137,4 +140,4 @@ VermilionCity_Gym_Text_OnlyTrashLocksWereReset::
     .string "There's only trash here.\p"
     .string "Hey!\n"
     .string "The electric locks were reset!$"
-
+#endif

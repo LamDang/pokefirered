@@ -3334,12 +3334,15 @@ static bool32 ResetVineGfx(void)
     return TRUE;
 }
 
+#if GAME_LANGUAGE != LANGUAGE_VIETNAMESE
 static const u8 sPluralTxt[] = _("IES");
+#endif
 
 static void PrintPrizeMessage(u16 itemId, u16 quantity)
 {
     CopyItemName(itemId, sPokemonJumpGfx->itemName);
     ConvertIntToDecimalStringN(sPokemonJumpGfx->itemQuantityStr, quantity, STR_CONV_MODE_LEFT_ALIGN, 1);
+#if GAME_LANGUAGE != LANGUAGE_VIETNAMESE
     if (itemId >= FIRST_BERRY_INDEX && itemId < LAST_BERRY_INDEX)
     {
         if (quantity > 1)
@@ -3353,6 +3356,7 @@ static void PrintPrizeMessage(u16 itemId, u16 quantity)
             }
         }
     }
+#endif // Vietnamese nouns have no plural form
     DynamicPlaceholderTextUtil_Reset();
     DynamicPlaceholderTextUtil_SetPlaceholderPtr(0, sPokemonJumpGfx->itemName);
     DynamicPlaceholderTextUtil_SetPlaceholderPtr(1, sPokemonJumpGfx->itemQuantityStr);

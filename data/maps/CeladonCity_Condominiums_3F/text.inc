@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeladonCity_Condominiums_3F/text.vi.inc"
+#else
 CeladonCity_Condominiums_3F_Text_ImTheProgrammer::
     .string "Me?\n"
     .string "I'm the programmer!$"
@@ -39,4 +42,4 @@ CeladonCity_Condominiums_3F_Text_ItsScriptBetterNotLookAtEnding::
 
 CeladonCity_Condominiums_3F_Text_GameFreakDevelopmentRoom::
     .string "GAME FREAK Development Room$"
-
+#endif

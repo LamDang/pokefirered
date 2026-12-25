@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PalletTown_RivalsHouse/text.vi.inc"
+#else
 PalletTown_RivalsHouse_Text_HiBrothersAtLab::
     .string "DAISY: Hi, {PLAYER}!\p"
     .string "My brother, {RIVAL}, is out at\n"
@@ -123,4 +126,4 @@ PalletTown_RivalsHouse_Text_WhyWouldMonHateYouSoMuch::
 PalletTown_RivalsHouse_Text_LovelyAndSweetClefairy::
     .string "“The lovely and sweet\n"
     .string "CLEFAIRY”$"
-
+#endif

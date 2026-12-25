@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/VermilionCity/text.vi.inc"
+#else
 VermilionCity_Text_GrimerMultipliesInSludge::
     .string "We're careful about pollution here.\p"
     .string "We've heard GRIMER multiplies in\n"
@@ -128,4 +131,4 @@ VermilionCity_Text_Route2AideHasPackageForYou::
     .string "ROUTE 2, {PLAYER}.\p"
     .string "If you're in the ROUTE 2 area,\n"
     .string "please look for him.$"
-
+#endif

@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/VermilionCity_House1/text.vi.inc"
+#else
 VermilionCity_House1_Text_ImFishingGuruDoYouLikeToFish::
     .string "I'm the FISHING GURU!\p"
     .string "I simply looove fishing!\n"
@@ -31,4 +34,4 @@ VermilionCity_House1_Text_NoRoomForNiceGift::
     .string "Oh, no!\p"
     .string "I had a nice gift for you, but you\n"
     .string "have no room for it!$"
-
+#endif

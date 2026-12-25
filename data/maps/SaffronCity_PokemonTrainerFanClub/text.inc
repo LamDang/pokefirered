@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SaffronCity_PokemonTrainerFanClub/text.vi.inc"
+#else
 SaffronCity_PokemonTrainerFanClub_Text_HuhYou::
     .string "Huh?\n"
     .string "You…$"
@@ -287,4 +290,4 @@ SaffronCity_PokemonTrainerFanClub_Text_NeverBeFanOfAnyoneButMaster::
     .string "I will even sneak out of the DOJO\n"
     .string "to spread word of his greatness.\p"
     .string "Hiyah!$"
-
+#endif

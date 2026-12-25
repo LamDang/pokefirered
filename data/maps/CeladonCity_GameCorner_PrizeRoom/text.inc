@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeladonCity_GameCorner_PrizeRoom/text.vi.inc"
+#else
 CeladonCity_GameCorner_PrizeRoom_Text_FancyThatPorygon::
     .string "I sure do fancy that PORYGON!\n"
     .string "But, it's hard to win at slots!$"
@@ -34,4 +37,4 @@ CeladonCity_GameCorner_PrizeRoom_Text_OopsNotEnoughRoom::
 
 CeladonCity_GameCorner_PrizeRoom_Text_OhFineThen::
     .string "あっ そう$"
-
+#endif

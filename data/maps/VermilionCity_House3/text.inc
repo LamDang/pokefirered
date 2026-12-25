@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/VermilionCity_House3/text.vi.inc"
+#else
 VermilionCity_House3_Text_PidgeyFlyLetterToSaffron::
     .string "I'm getting my PIDGEY to fly a\n"
     .string "letter to SAFFRON in the north.$"
@@ -17,4 +20,4 @@ VermilionCity_House3_Text_SendMyPidgeyToUnionRoom::
     .string "sorts of people.\p"
     .string "I send my PIDGEY to a UNION ROOM\n"
     .string "to exchange MAIL for me.$"
-
+#endif

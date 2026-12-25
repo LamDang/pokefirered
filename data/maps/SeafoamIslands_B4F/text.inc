@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SeafoamIslands_B4F/text.vi.inc"
+#else
 Text_RockSlideTeach::
     .string "When you're up on a rocky mountain\n"
     .string "like this, rockslides are a threat.\p"
@@ -26,4 +29,4 @@ SeafoamIslands_B4F_Text_BouldersMightChangeWaterFlow::
 SeafoamIslands_B4F_Text_DangerFastCurrent::
     .string "DANGER\n"
     .string "Fast current!$"
-
+#endif

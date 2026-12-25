@@ -54,6 +54,18 @@ $(CASTFORMGFXDIR)/shiny.gbapal: $(CASTFORMGFXDIR)/normal/shiny.gbapal \
 $(FONTGFXDIR)/latin_small.latfont: $(FONTGFXDIR)/latin_small.png
 	$(GFX) $< $@
 
+$(FONTGFXDIR)/vietnamese_normal.latfont: $(FONTGFXDIR)/vietnamese_normal.png
+	$(GFX) $< $@
+
+$(FONTGFXDIR)/vietnamese_male.latfont: $(FONTGFXDIR)/vietnamese_male.png
+	$(GFX) $< $@
+
+$(FONTGFXDIR)/vietnamese_female.latfont: $(FONTGFXDIR)/vietnamese_female.png
+	$(GFX) $< $@
+
+$(FONTGFXDIR)/vietnamese_small.latfont: $(FONTGFXDIR)/vietnamese_small.png
+	$(GFX) $< $@
+
 $(FONTGFXDIR)/japanese_small.fwjpnfont: $(FONTGFXDIR)/japanese_small.png
 	$(GFX) $< $@
 
@@ -180,7 +192,7 @@ $(MASKSGFXDIR)/unused_level_up.4bpp: %.4bpp: %.png
 $(BATTRANSGFXDIR)/vs_frame.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -num_tiles 16 -Wnum_tiles
 
-$(PARTYMENUGFXDIR)/bg.4bpp: %.4bpp: %.png
+$(PARTYMENUGFXDIR)/bg.4bpp $(PARTYMENUGFXDIR)/bg_vi.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -num_tiles 62 -Wnum_tiles
 
 $(FIELDEFFECTSGFXDIR)/pics/underwater_bubbles.4bpp: %.4bpp: %.png
@@ -207,7 +219,7 @@ graphics/tm_case/tm_case.4bpp: %.4bpp: %.png
 $(FAMECHECKERGFXDIR)/spinning_pokeball.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -num_tiles 15 -Wnum_tiles
 
-$(FAMECHECKERGFXDIR)/bg.4bpp: %.4bpp: %.png
+$(FAMECHECKERGFXDIR)/bg.4bpp $(FAMECHECKERGFXDIR)/bg_vi.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -num_tiles 165 -Wnum_tiles
 
 graphics/seagallop/water.4bpp: %.4bpp: %.png
@@ -222,13 +234,13 @@ $(TEXTWINDOWGFXDIR)/signpost.4bpp: %.4bpp: %.png
 $(SLOTMACHINEGFXDIR)/firered/combos_window.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -num_tiles 66 -Wnum_tiles
 
-$(SLOTMACHINEGFXDIR)/firered/bg.4bpp: %.4bpp: %.png
+$(SLOTMACHINEGFXDIR)/firered/bg.4bpp $(SLOTMACHINEGFXDIR)/firered/bg_vi.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -num_tiles 138 -Wnum_tiles
 
-$(SLOTMACHINEGFXDIR)/leafgreen/bg.4bpp: %.4bpp: %.png
+$(SLOTMACHINEGFXDIR)/leafgreen/bg.4bpp $(SLOTMACHINEGFXDIR)/leafgreen/bg_vi.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -num_tiles 134 -Wnum_tiles
 
-$(TEACHYTVGFXDIR)/tiles.4bpp: %.4bpp: %.png
+$(TEACHYTVGFXDIR)/tiles.4bpp $(TEACHYTVGFXDIR)/tiles_vi.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -num_tiles 233 -Wnum_tiles
 
 $(SSANNEGFXDIR)/smoke.4bpp: %.4bpp: %.png

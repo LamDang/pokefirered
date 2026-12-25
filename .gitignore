@@ -66,3 +66,10 @@ build-cmake-*/
 .cache/
 CMakeLists.txt
 compile_commands.json
+
+# Localization: downloaded source fonts (re-downloadable, not committed)
+tools/loc/fonts/
+src/data/items_vi.h
+font_edit/
+*.ss[0-9]
+/font_*.png

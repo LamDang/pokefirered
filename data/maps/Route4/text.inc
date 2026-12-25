@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route4/text.vi.inc"
+#else
 Route4_Text_TrippedOverGeodude::
     .string "Ouch! I tripped over a rocky\n"
     .string "POKéMON, GEODUDE!$"
@@ -77,3 +80,4 @@ Route4_Text_PeopleLikeAndRespectBrock::
     .string "People like and respect him.\p"
     .string "I want to become a GYM LEADER\n"
     .string "like him.$"
+#endif

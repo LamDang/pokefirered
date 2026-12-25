@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SaffronCity_CopycatsHouse_1F/text.vi.inc"
+#else
 SaffronCity_CopycatsHouse_1F_Text_DaughterIsSelfCentered::
     .string "My daughter is so self-centered.\n"
     .string "She has but a few friends.$"
@@ -10,4 +13,4 @@ SaffronCity_CopycatsHouse_1F_Text_DaughterLikesToMimicPeople::
 
 SaffronCity_CopycatsHouse_1F_Text_Chansey::
     .string "CHANSEY: Chaan! Sii!$"
-
+#endif

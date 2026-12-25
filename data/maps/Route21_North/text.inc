@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route21_North/text.vi.inc"
+#else
 Route21_North_Text_RonaldIntro::
 	.string "You want to know if the fish are\n"
 	.string "biting?$"
@@ -48,3 +51,4 @@ Route21_North_Text_CueBallDefeat::
 Route21_North_Text_CueBallPostBattle::
 	.string "うきやすそう　だと？\n"
 	.string "うるせー　おおきな　おせわだッ！$"
+#endif

@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/RocketHideout_B1F/text.vi.inc"
+#else
 RocketHideout_B1F_Text_Grunt1Intro::
     .string "Who are you?\n"
     .string "How did you get here?$"
@@ -50,4 +53,4 @@ RocketHideout_B1F_Text_Grunt5Defeat::
 RocketHideout_B1F_Text_Grunt5PostBattle::
     .string "Uh-oh, that ruckus somehow opened\n"
     .string "the door!$"
-
+#endif

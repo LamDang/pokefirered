@@ -24,10 +24,25 @@
 #define LANGUAGE_GERMAN   5
 #define LANGUAGE_KOREAN   6 // 6 goes unused but the theory is it was meant to be Korean
 #define LANGUAGE_SPANISH  7
-#define NUM_LANGUAGES     7
+#define LANGUAGE_VIETNAMESE 8
+#define NUM_LANGUAGES     8
 
 #ifdef ENGLISH
 #define GAME_LANGUAGE (LANGUAGE_ENGLISH)
+#endif
+
+#ifdef VIETNAMESE
+#define GAME_LANGUAGE (LANGUAGE_VIETNAMESE)
+#endif
+
+// The Vietnamese font (Unifont) is one pixel taller than the native Latin font:
+// precomposed letters place the dấu nặng below-dot and descenders on glyph row
+// 14, so the engine must blit 15 rows and advance lines by 15px. English keeps
+// the original 14px metrics. See DecompressGlyph_* in src/text.c and gFontInfos.
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#define LATIN_GLYPH_HEIGHT 16
+#else
+#define LATIN_GLYPH_HEIGHT 14
 #endif
 
 // capacities of various saveblock objects

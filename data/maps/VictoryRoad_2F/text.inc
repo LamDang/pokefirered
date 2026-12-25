@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/VictoryRoad_2F/text.vi.inc"
+#else
 VictoryRoad_2F_Text_DawsonIntro::
     .string "If you can get through here,\n"
     .string "you can go meet the ELITE FOUR.$"
@@ -55,4 +58,4 @@ VictoryRoad_2F_Text_GregoryPostBattle::
 @ Unused, old text for Moltres
 VictoryRoad_2F_Text_Gyaoo::
     .string "ギヤーオ！$"
-
+#endif

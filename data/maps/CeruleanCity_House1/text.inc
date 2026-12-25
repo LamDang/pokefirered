@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeruleanCity_House1/text.vi.inc"
+#else
 CeruleanCity_House1_Text_BadgesHaveAmazingSecrets::
     .string "Only skilled TRAINERS can collect\n"
     .string "POKéMON BADGES.\p"
@@ -69,4 +72,4 @@ CeruleanCity_House1_Text_SpStatsWaterfall::
 
 CeruleanCity_House1_Text_AllMonsWillObeyYou::
     .string "All POKéMON will obey you!$"
-
+#endif

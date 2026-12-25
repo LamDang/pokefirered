@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CinnabarIsland_PokemonLab_ResearchRoom/text.vi.inc"
+#else
 CinnabarIsland_PokemonLab_ResearchRoom_Text_EeveeCanEvolveIntroThreeMons::
     .string "EEVEE can evolve into one of three\n"
     .string "kinds of POKéMON.$"
@@ -16,4 +19,4 @@ CinnabarIsland_PokemonLab_ResearchRoom_Text_LegendaryBirdEmail::
 
 CinnabarIsland_PokemonLab_ResearchRoom_Text_AnAmberPipe::
     .string "An amber pipe!$"
-
+#endif

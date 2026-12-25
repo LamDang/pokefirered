@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route1/text.vi.inc"
+#else
 Route1_Text_WorkAtPokeMartTakeSample::
     .string "Hi!\n"
     .string "I work at a POKéMON MART.\p"
@@ -25,4 +28,4 @@ Route1_Text_CanJumpFromLedges::
 Route1_Text_RouteSign::
     .string "ROUTE 1\n"
     .string "PALLET TOWN - VIRIDIAN CITY$"
-
+#endif

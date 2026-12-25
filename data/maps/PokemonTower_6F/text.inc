@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PokemonTower_6F/text.vi.inc"
+#else
 PokemonTower_6F_Text_AngelicaIntro::
     .string "Give…me…\n"
     .string "blood…$"
@@ -40,4 +43,4 @@ PokemonTower_6F_Text_GhostWasCubonesMother::
 PokemonTower_6F_Text_MothersSpiritWasCalmed::
     .string "The mother's spirit was calmed.\p"
     .string "It departed to the afterlife…$"
-
+#endif

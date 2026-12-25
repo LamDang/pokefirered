@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/TwoIsland_CapeBrink_House/text.vi.inc"
+#else
 Text_UltimateMoveThatMon::
     .string "I perfected the ultimate move of\n"
     .string "its type…\p"
@@ -51,3 +54,4 @@ Text_FeelRejuvenated::
     .string "you, I felt so much relief.\p"
     .string "In fact, I feel rejuvenated,\n"
     .string "as if I were younger again!$"
+#endif

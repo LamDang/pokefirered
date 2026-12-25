@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SilphCo_1F/text.vi.inc"
+#else
 SilphCo_1F_Text_WelcomePresidentInBoardroom::
     .string "Welcome.\p"
     .string "The PRESIDENT is in the boardroom\n"
@@ -11,4 +14,4 @@ SilphCo_1F_Text_DestroyedWontBeFixedForWhile::
 SilphCo_1F_Text_FloorSign::
     .string "SILPH CO. HEAD OFFICE\n"
     .string "1F$"
-
+#endif

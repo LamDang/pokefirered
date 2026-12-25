@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route13/text.vi.inc"
+#else
 Route13_Text_SebastianIntro::
     .string "My bird POKéMON want to battle\n"
     .string "with you!$"
@@ -125,4 +128,4 @@ Route13_Text_SelectToSwitchItems::
 Route13_Text_RouteSign::
     .string "ROUTE 13\n"
     .string "North to SILENCE BRIDGE$"
-
+#endif

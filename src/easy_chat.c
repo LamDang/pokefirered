@@ -35,8 +35,12 @@ static bool8 UnlockedECMonOrMove(u16, u8);
 static bool32 EC_IsDeoxys(u16 species);
 static bool8 IsWordUnlocked(u16 word);
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#include "data/easy_chat/easy_chat_vi.h"
+#else
 #include "data/easy_chat/easy_chat_groups.h"
 #include "data/easy_chat/easy_chat_words_by_letter.h"
+#endif
 
 static const u8 *const sEasyChatGroupNamePointers[] = {
     [EC_GROUP_POKEMON] = gEasyChatGroupName_Pokemon,
@@ -63,18 +67,35 @@ static const u8 *const sEasyChatGroupNamePointers[] = {
     [EC_GROUP_POKEMON_2] = gEasyChatGroupName_Pokemon2,
 };
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+// Same meaning as the English phrases, with the words in Vietnamese order.
+static const u16 sDefaultProfileWords[] = {
+    EC_WORD_I_AM,
+    EC_WORD_FRIEND,
+    EC_WORD_OF,
+    EC_WORD_POKEMON,
+};
+#else
 static const u16 sDefaultProfileWords[] = {
     EC_WORD_I_AM,
     EC_WORD_A,
     EC_WORD_POKEMON,
     EC_WORD_FRIEND,
 };
+#endif
 
 static const u16 sDefaultBattleStartWords[] = {
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    EC_WORD_YOU,
+    EC_WORD_READY,
+    EC_WORD_HAVEN_T,
+    EC_WORD_QUES,
+#else
     EC_WORD_ARE,
     EC_WORD_YOU,
     EC_WORD_READY,
     EC_WORD_QUES,
+#endif
     EC_WORD_HERE_I_COME,
     EC_WORD_EXCL,
 };

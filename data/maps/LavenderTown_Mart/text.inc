@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/LavenderTown_Mart/text.vi.inc"
+#else
 LavenderTown_Mart_Text_SearchingForStatRaiseItems::
     .string "I'm searching for items that raise\n"
     .string "the stats of POKéMON.\p"
@@ -23,3 +26,4 @@ LavenderTown_Mart_Text_SoldNuggetFromMountainsFor5000::
     .string "きんのたまを　ひろい　ましてね！\p"
     .string "つかえない　しなもの　ですが\n"
     .string "うったら　なんと　5000¥でした$"
+#endif

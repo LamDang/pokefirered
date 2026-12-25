@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SaffronCity_Gym/text.vi.inc"
+#else
 SaffronCity_Gym_Text_SabrinaIntro::
     .string "I had a vision of your arrival.\p"
     .string "I have had psychic powers since\n"
@@ -157,4 +160,4 @@ SaffronCity_Gym_Text_GymStatuePlayerWon::
     .string "LEADER: SABRINA\p"
     .string "WINNING TRAINERS:\n"
     .string "{RIVAL}, {PLAYER}$"
-
+#endif

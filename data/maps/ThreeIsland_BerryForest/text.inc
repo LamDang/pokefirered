@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/ThreeIsland_BerryForest/text.vi.inc"
+#else
 ThreeIsland_BerryForest_Text_HelpScaryPokemon::
     .string "LOSTELLE: Whimper… Sniff…\n"
     .string "Oh! Please, help!\p"
@@ -40,4 +43,4 @@ ThreeIsland_BerryForest_Text_WelcomeToBerryForest::
 ThreeIsland_BerryForest_Text_BewareWildBerryLovingMons::
     .string "Beware of wild, BERRY-loving\n"
     .string "POKéMON!$"
-
+#endif

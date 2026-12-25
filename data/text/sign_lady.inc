@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/text/sign_lady.vi.inc"
+#else
 @ For the NPC in Pallet Town that talks about the Trainer Tips sign
 
 PalletTown_Text_HmmIsThatRight::
@@ -28,3 +31,4 @@ PalletTown_Text_LookCopiedTrainerTipsSign::
 PalletTown_Text_PressStartToOpenMenuCopy::
 	.string "TRAINER TIPS!\p"
 	.string "Press START to open the MENU!$"
+#endif

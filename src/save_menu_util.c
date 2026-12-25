@@ -48,7 +48,9 @@ void SaveStatToString(u8 gameStatId, u8 *dest0, u8 color)
                 nBadges++;
         }
         *dest++ = nBadges + CHAR_0;
+#if GAME_LANGUAGE != LANGUAGE_VIETNAMESE
         *dest++ = 10; // 'こ'
+#endif // Vietnamese reuses this code for a letter
         *dest++ = EOS;
         break;
     }

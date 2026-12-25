@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PalletTown_ProfessorOaksLab/text.vi.inc"
+#else
 PalletTown_ProfessorOaksLab_Text_RivalGrampsIsntAround::
     .string "{RIVAL}: What, it's only {PLAYER}?\n"
     .string "Gramps isn't around.$"
@@ -354,4 +357,4 @@ PalletTown_ProfessorOaksLab_Text_RivalIllCompleteThePokedex::
     .string "I think I'll try looking around\n"
     .string "ONE ISLAND first…\p"
     .string "Anyways, I'm outta here!$"
-
+#endif

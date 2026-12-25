@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SafariZone_North_RestHouse/text.vi.inc"
+#else
 SafariZone_East_Text_KeepAnyItemFoundOnSafari::
     .string "You can keep any item you find in\n"
     .string "the SAFARI ZONE.\p"
@@ -12,4 +15,4 @@ SafariZone_East_Text_MyEeveeEvolvedIntoFlareon::
     .string "My EEVEE evolved into FLAREON.\p"
     .string "But, a friend's EEVEE turned into a\n"
     .string "VAPOREON. I wonder why?$"
-
+#endif

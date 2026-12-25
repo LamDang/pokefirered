@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CinnabarIsland/text.vi.inc"
+#else
 CinnabarIsland_Text_DoorIsLocked::
     .string "The door is locked…$"
 
@@ -72,4 +75,4 @@ CinnabarIsland_Text_IfYouHaveTriPassYouCanGoAgain::
     .string "always take a ferry there from\l"
     .string "VERMILION PORT.\p"
     .string "All right, thanks for your company!$"
-
+#endif

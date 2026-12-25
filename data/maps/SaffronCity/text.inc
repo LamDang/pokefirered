@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SaffronCity/text.vi.inc"
+#else
 SaffronCity_Text_WhatDoYouWantGetLost::
     .string "What do you want?\n"
     .string "Get lost!$"
@@ -112,4 +115,4 @@ SaffronCity_Text_HowCanClubNotRecognizeLance::
     .string "He stands for justice!\n"
     .string "He's cool, and yet passionate!\l"
     .string "He's the greatest, LANCE!$"
-
+#endif

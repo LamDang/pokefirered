@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SevenIsland_Mart/text.vi.inc"
+#else
 SevenIsland_Mart_Text_MonHavePersonalitiesOfTheirOwn::
     .string "POKéMON have personalities of their\n"
     .string "own, just like people.\p"
@@ -14,4 +17,4 @@ SevenIsland_Mart_Text_NeedToFishOnSevenIsland::
     .string "of the SEVII ISLANDS.\p"
     .string "I'd better stock up on some\n"
     .string "POKé BALLS first, though.$"
-
+#endif

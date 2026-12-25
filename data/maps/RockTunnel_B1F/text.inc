@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/RockTunnel_B1F/text.vi.inc"
+#else
 RockTunnel_B1F_Text_SofiaIntro::
     .string "Do you know how you can avoid\n"
     .string "getting lost in the mountains?\p"
@@ -92,4 +95,4 @@ RockTunnel_B1F_Text_WinstonDefeat::
 RockTunnel_B1F_Text_WinstonPostBattle::
     .string "I'm an artist, not a fighter.\n"
     .string "I'll go home to draw.$"
-
+#endif

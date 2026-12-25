@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeladonCity_DepartmentStore_4F/text.vi.inc"
+#else
 CeladonCity_DepartmentStore_4F_Text_GettingPokeDollAsPresent::
     .string "I'm getting a present for my\n"
     .string "girlfriend.\p"
@@ -16,3 +19,4 @@ CeladonCity_DepartmentStore_4F_Text_FloorSign::
     .string "4F: WISE MAN GIFTS\p"
     .string "Evolution Special!\n"
     .string "Element STONES on sale now!$"
+#endif

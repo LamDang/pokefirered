@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SafariZone_West_RestHouse/text.vi.inc"
+#else
 SafariZone_West_Text_KogaPatrolsSafariEverySoOften::
     .string "The SAFARI ZONE's huge, wouldn't\n"
     .string "you say?\p"
@@ -19,4 +22,4 @@ SafariZone_West_Text_BaitMakesMonStickAround::
 SafariZone_West_Text_HikedLotsDidntSeeMonIWanted::
     .string "I hiked a lot, but I didn't see any\n"
     .string "POKéMON I wanted.$"
-
+#endif

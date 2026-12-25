@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SixIsland/text.vi.inc"
+#else
 SixIsland_Text_IslandSign::
     .string "SIX ISLAND\n"
     .string "Fortune Island of Aged Wisdom$"
@@ -11,4 +14,4 @@ SixIsland_Text_ThatWayToWaterPathRuinValley::
 SixIsland_Text_SkyAtNightIsFantastic::
     .string "When you're this far away from the\n"
     .string "city, the sky at night is fantastic.$"
-
+#endif

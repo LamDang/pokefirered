@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route14/text.vi.inc"
+#else
 Route14_Text_CarterIntro::
     .string "You need to use TMs to teach good\n"
     .string "moves to POKéMON.$"
@@ -154,3 +157,4 @@ Route14_Text_JanPostBattle::
 Route14_Text_JanNotEnoughMons::
     .string "JAN: You want to battle?\n"
     .string "You don't have enough POKéMON.$"
+#endif

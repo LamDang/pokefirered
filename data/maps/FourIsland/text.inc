@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FourIsland/text.vi.inc"
+#else
 FourIsland_Text_IslandSign::
     .string "FOUR ISLAND\n"
     .string "The Warm, Blue, Floe Island$"
@@ -53,4 +56,4 @@ FourIsland_Text_MadeSlushieUsingIcefallCaveIce::
 
 FourIsland_Text_LoreleisHouse::
     .string "LORELEI'S HOUSE$"
-
+#endif

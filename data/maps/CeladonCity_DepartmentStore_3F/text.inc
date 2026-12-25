@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeladonCity_DepartmentStore_3F/text.vi.inc"
+#else
 CeladonCity_DepartmentStore_3F_Text_OTStandsForOriginalTrainer::
     .string "Captured POKéMON are registered\n"
     .string "with an ID No. and the OT.\p"
@@ -68,3 +71,4 @@ Text_CounterWhichMon::
 Text_CounterTaught::
     .string "Are you using that COUNTER move\n"
     .string "I taught your POKéMON?$"
+#endif

@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SevenIsland_TanobyRuins/text.vi.inc"
+#else
 SevenIsland_TanobyRuins_Text_BrandonIntro::
     .string "Do you know anything about this\n"
     .string "stone chamber?$"
@@ -50,3 +53,4 @@ SevenIsland_TanobyRuins_Text_CliffordPostBattle::
     .string "on your own…\p"
     .string "Yes, you certainly are quite the\n"
     .string "extraordinary person, indeed.$"
+#endif

@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/ViridianCity_School/text.vi.inc"
+#else
 ViridianCity_School_Text_TryingToMemorizeNotes::
     .string "Whew! I'm trying to memorize all my\n"
     .string "notes.$"
@@ -90,4 +93,4 @@ ViridianCity_School_Text_ExplainParalysis::
     .string "prevent the POKéMON from moving.\p"
     .string "Paralysis remains after battles.\n"
     .string "Use PARLYZ HEAL for treatment.$"
-
+#endif

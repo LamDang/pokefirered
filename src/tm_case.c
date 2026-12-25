@@ -732,6 +732,13 @@ static void List_ItemPrintFunc(u8 windowId, u32 itemIndex, u8 y)
     }
 }
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+// 15px pitch instead of 16: four lines must fit in the window.
+#define DESCRIPTION_LINE_SPACING ((u8)-1)
+#else
+#define DESCRIPTION_LINE_SPACING 0
+#endif
+
 static void PrintDescription(s32 itemIndex)
 {
     const u8 * str;
@@ -740,7 +747,7 @@ static void PrintDescription(s32 itemIndex)
     else
         str = gText_TMCaseWillBePutAway;
     FillWindowPixelBuffer(WIN_DESCRIPTION, 0);
-    TMCase_Print(WIN_DESCRIPTION, FONT_NORMAL, str, 2, 3, 1, 0, 0, COLOR_LIGHT);
+    TMCase_Print(WIN_DESCRIPTION, FONT_NORMAL, str, 2, 3, 1, DESCRIPTION_LINE_SPACING, 0, COLOR_LIGHT);
 }
 
 // Darkens (or subsequently lightens) the blue bg tiles around the description window when a TM/HM is selected.

@@ -3,6 +3,10 @@
 #include "text.h"
 #include "constants/items.h"
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#include "berry_vi.h"
+#else
+
 static const u8 sBerryDescriptionPart1_Cheri[] = _("とても かわいい はなが さく.");
 static const u8 sBerryDescriptionPart2_Cheri[] = _("まっかな みは とても からい.");
 static const u8 sBerryDescriptionPart1_Chesto[] = _("そとの かわの ぶぶんも なかみも すべてが");
@@ -923,6 +927,7 @@ const struct BerryTree gBlankBerryTree = {};
 
 static u32 GetEnigmaBerryChecksum(struct EnigmaBerry *);
 
+#endif
 void InitEnigmaBerry(void)
 {
     s32 i;

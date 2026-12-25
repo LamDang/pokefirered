@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/RocketHideout_B4F/text.vi.inc"
+#else
 RocketHideout_B4F_Text_GiovanniIntro::
     .string "So! I must say, I am impressed you\n"
     .string "got here.\p"
@@ -53,4 +56,4 @@ RocketHideout_B4F_Text_Grunt1Defeat::
 RocketHideout_B4F_Text_Grunt1PostBattle::
     .string "Oh, no!\n"
     .string "I dropped the LIFT KEY!$"
-
+#endif

@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/ThreeIsland_Port/text.vi.inc"
+#else
 ThreeIsland_Port_Text_WereKantoRiderFederation::
     .string "We're the KANTO RIDER FEDERATION!\n"
     .string "Vroom! Vavavavooom! Vroom!\p"
@@ -23,4 +26,4 @@ ThreeIsland_Port_Text_EverythingTurnedOutForBest::
     .string "Those BIKERS ran off, and\n"
     .string "LOSTELLE was found safe.\p"
     .string "Everything turned out for the best!$"
-
+#endif

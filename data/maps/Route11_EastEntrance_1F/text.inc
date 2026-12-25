@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route11_EastEntrance_1F/text.vi.inc"
+#else
 @ Unclear where this is originally from
 Route11_EastEntrance_1F_Text_BagIsFull::
     .string "{PLAYER}{KUN}の　バッグ\n"
@@ -18,4 +21,4 @@ Route11_EastEntrance_1F_Text_RockTunnelToReachLavender::
     .string "TOWN, take ROCK TUNNEL.\p"
     .string "You can get to ROCK TUNNEL from\n"
     .string "CERULEAN CITY.$"
-
+#endif

@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route18/text.vi.inc"
+#else
 Route18_Text_WiltonIntro::
     .string "I always check every grassy area\n"
     .string "for new POKéMON.$"
@@ -37,4 +40,4 @@ Route18_Text_RouteSign::
 Route18_Text_CyclingRoadSign::
     .string "CYCLING ROAD\n"
     .string "No pedestrians permitted!$"
-
+#endif

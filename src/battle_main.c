@@ -425,6 +425,9 @@ const u8 gTypeEffectiveness[336] =
     TYPE_ENDTABLE, TYPE_ENDTABLE, TYPE_MUL_NO_EFFECT
 };
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#include "data/text/type_names_vi.h"
+#else
 const u8 gTypeNames[NUMBER_OF_MON_TYPES][TYPE_NAME_LENGTH + 1] =
 {
     [TYPE_NORMAL] = _("NORMAL"),
@@ -446,6 +449,7 @@ const u8 gTypeNames[NUMBER_OF_MON_TYPES][TYPE_NAME_LENGTH + 1] =
     [TYPE_DRAGON] = _("DRAGON"),
     [TYPE_DARK] = _("DARK"),
 };
+#endif
 
 // This is a factor in how much money you get for beating a trainer.
 const struct TrainerMoney gTrainerMoneyTable[] =
@@ -557,7 +561,11 @@ const struct TrainerMoney gTrainerMoneyTable[] =
     { 0xFF, 5},
 };
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#include "data/text/abilities_vi.h"
+#else
 #include "data/text/abilities.h"
+#endif
 
 static void (*const sTurnActionsFuncsTable[])(void) =
 {

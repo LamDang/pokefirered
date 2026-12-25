@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PewterCity_House2/text.vi.inc"
+#else
 PewterCity_House2_Text_MonsLearnTechniquesAsTheyGrow::
     .string "POKéMON learn new techniques as\n"
     .string "they grow.\p"
@@ -11,4 +14,4 @@ PewterCity_House2_Text_MonsEasierCatchIfStatused::
     .string "Those are all effective.\p"
     .string "But catching POKéMON is never\n"
     .string "a sure thing!$"
-
+#endif

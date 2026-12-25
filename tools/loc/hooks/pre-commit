@@ -1,0 +1,15 @@
+#!/bin/sh
+# Vietnamese-localization guardrail. Blocks a commit that breaks VI text/fonts.
+# Install once:  ln -sf ../../tools/loc/hooks/pre-commit .git/hooks/pre-commit
+#
+# Only runs when the commit touches localization assets, so it's free otherwise.
+# Bypass in an emergency with:  git commit --no-verify
+
+changed=$(git diff --cached --name-only)
+echo "$changed" | grep -qE '(_vi\.h|\.vi\.inc|items_vi\.json|vietnamese_.*\.png|vi_widths_.*\.tsv|strings_vi|event_scripts\.s|scripts/(repel|field_moves|cable_club)\.inc|tools/loc/)' || exit 0
+
+echo "[pre-commit] verifying Vietnamese localization…"
+python3 tools/loc/verify_vi.py || {
+    echo "[pre-commit] VI checks failed — fix the above or commit with --no-verify."
+    exit 1
+}

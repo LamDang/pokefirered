@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/MtMoon_1F/text.vi.inc"
+#else
 MtMoon_1F_Text_MarcosIntro::
     .string "WHOA!\n"
     .string "You shocked me!\l"
@@ -90,3 +93,4 @@ MtMoon_1F_Text_BrockHelpsExcavateFossils::
     .string "under MT. MOON.\p"
     .string "Sometimes, BROCK of PEWTER GYM\n"
     .string "lends me a hand.$"
+#endif

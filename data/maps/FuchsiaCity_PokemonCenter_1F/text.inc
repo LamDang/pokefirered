@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FuchsiaCity_PokemonCenter_1F/text.vi.inc"
+#else
 FuchsiaCity_PokemonCenter_1F_Text_CantBecomeGoodTrainerWithOneMon::
     .string "You can't become a good TRAINER\n"
     .string "with just one strong POKéMON.\p"
@@ -15,4 +18,4 @@ FuchsiaCity_PokemonCenter_1F_Text_VisitSafariZoneForPokedex::
     .string "visit the SAFARI ZONE.\p"
     .string "All sorts of rare POKéMON breed\n"
     .string "there.$"
-
+#endif

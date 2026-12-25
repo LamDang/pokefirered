@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PokemonTower_4F/text.vi.inc"
+#else
 PokemonTower_4F_Text_PaulaIntro::
     .string "Ghost! No!\n"
     .string "Kwaaah!$"
@@ -30,4 +33,4 @@ PokemonTower_4F_Text_JodyDefeat::
 PokemonTower_4F_Text_JodyPostBattle::
     .string "May the departed POKéMON rest in\n"
     .string "peace…$"
-
+#endif

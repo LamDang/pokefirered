@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/ThreeIsland_DunsparceTunnel/text.vi.inc"
+#else
 ThreeIsland_DunsparceTunnel_Text_ProspectingForGold::
     .string "Hey, there!\n"
     .string "How's it going?\p"
@@ -24,4 +27,4 @@ ThreeIsland_DunsparceTunnel_Text_ThatsANugget::
 ThreeIsland_DunsparceTunnel_Text_WhoopsBagCrammedFull::
     .string "Whoops, your BAG is crammed full!\n"
     .string "I'll give this to you later.$"
-
+#endif

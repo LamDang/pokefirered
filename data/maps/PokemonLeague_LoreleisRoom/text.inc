@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PokemonLeague_LoreleisRoom/text.vi.inc"
+#else
 PokemonLeague_LoreleisRoom_Text_Intro::
     .string "Welcome to the POKéMON LEAGUE.\p"
     .string "I am LORELEI of the ELITE FOUR.\p"
@@ -30,4 +33,4 @@ PokemonLeague_LoreleisRoom_Text_PostBattle::
     .string "Go on ahead.\p"
     .string "You only got a taste of the\n"
     .string "POKéMON LEAGUE's power.$"
-
+#endif

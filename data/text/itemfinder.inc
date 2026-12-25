@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/text/itemfinder.vi.inc"
+#else
 @ Unused
 Text_ItemfinderResponding::
 	.string "おッ！　ダウジングマシンが\n"
@@ -8,3 +11,4 @@ Text_ItemfinderResponding::
 Text_DugUpItemFromGround::
 	.string "{PLAYER} dug up one {STR_VAR_2}\n"
 	.string "from deep in the ground.$"
+#endif

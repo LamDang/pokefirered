@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/RocketHideout_B3F/text.vi.inc"
+#else
 RocketHideout_B3F_Text_Grunt1Intro::
     .string "Stop meddling in TEAM ROCKET's\n"
     .string "affairs or else!$"
@@ -23,4 +26,4 @@ RocketHideout_B3F_Text_Grunt2PostBattle::
     .string "Go ahead and go!\p"
     .string "But you can't run the elevator\n"
     .string "without the LIFT KEY.$"
-
+#endif

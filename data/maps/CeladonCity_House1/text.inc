@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/CeladonCity_House1/text.vi.inc"
+#else
 CeladonCity_House1_Text_SlotsReelInTheDough::
     .string "Hehehe!\p"
     .string "The slots just reel in the dough,\n"
@@ -18,3 +21,4 @@ CeladonCity_House1_Text_DontTouchGameCornerPoster::
 @ In English RB, this is westernized as "It's a sculpture of DIGLETT.", and is removed altogether in FRLG
 Text_ItsABuddhistAltar::
     .string "ぶつだん　だ‥$"
+#endif

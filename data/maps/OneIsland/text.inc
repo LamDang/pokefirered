@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/OneIsland/text.vi.inc"
+#else
 OneIsland_Text_BillLetsGoSeeCelio::
     .string "BILL: Here we are!\n"
     .string "This is ONE ISLAND.\p"
@@ -59,4 +62,4 @@ OneIsland_Text_ReturnToCinnabar::
 OneIsland_Text_IsntWarmClimateHereGreat::
     .string "Hi, sight-seeing, are you?\n"
     .string "Isn't the warm climate here great?$"
-
+#endif

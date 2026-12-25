@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/text/help_system.vi.inc"
+#else
 Help_Text_WhatShouldIDo::
 	.string "What should I do in this situation?$"
 
@@ -1878,4 +1881,4 @@ Help_Text_TypeMatchupOwnPokemonBug::
 	.string "Effect of foe's move on own POKéMON:\p"
 	.string "   {CIRCLE_DOT}: FIRE, FLYING, ROCK\p"
 	.string "   {TRIANGLE}: GRASS, FIGHTING, GROUND$"
-
+#endif

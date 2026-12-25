@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/MtMoon_B2F/text.vi.inc"
+#else
 MtMoon_B2F_Text_MiguelIntro::
     .string "Hey, stop!\p"
     .string "I found these fossils!\n"
@@ -81,4 +84,4 @@ MtMoon_B2F_Text_ObtainedHelixFossil::
 
 MtMoon_B2F_Text_ObtainedDomeFossil::
     .string "Obtained the DOME FOSSIL!$"
-
+#endif

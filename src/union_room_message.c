@@ -4,6 +4,10 @@
 #include "mystery_gift_client.h"
 #include "constants/union_room.h"
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#include "union_room_message_vi.h"
+#else
+
 ALIGNED(4) const u8 gText_UR_EmptyString[] = _("");
 ALIGNED(4) const u8 gText_UR_Colon[] = _(":");
 ALIGNED(4) const u8 gText_UR_ID[] = _("{ID}");
@@ -574,3 +578,5 @@ const struct MysteryGiftServerCmd gServerScript_ClientCanceledCard[] = {
     {SVR_RECV, MG_LINKID_READY_END},
     {SVR_RETURN, SVR_MSG_CLIENT_CANCELED}
 };
+
+#endif

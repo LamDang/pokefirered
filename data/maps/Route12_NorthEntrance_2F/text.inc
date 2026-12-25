@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route12_NorthEntrance_2F/text.vi.inc"
+#else
 @ Male and female text identical, differ (presumably) in JP
 Route12_NorthEntrance_2F_Text_TakeTMDontNeedAnymoreMale::
     .string "My POKéMON's ashes are stored in\n"
@@ -33,4 +36,4 @@ Route12_NorthEntrance_2F_Text_ItsPokemonTower::
     .string "Let's see what the binoculars have\n"
     .string "to show…\p"
     .string "It's POKéMON TOWER!$"
-
+#endif

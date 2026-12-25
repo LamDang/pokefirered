@@ -21,6 +21,10 @@
 #include "constants/trainers.h"
 #include "constants/weather.h"
 
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+#include "battle_message_vi.h"
+#else
+
 struct BattleWindowText
 {
     u8 fillValue;
@@ -1520,6 +1524,7 @@ static const u16 sGrammarMoveUsedTable[] =
     MOVE_NONE
 };
 
+#endif
 void BufferStringBattle(u16 stringId)
 {
     s32 i;
@@ -1804,6 +1809,60 @@ static const u8 *TryGetStatusString(u8 *src)
     return NULL;
 }
 
+#ifdef NAMES_FR
+// English trainer name (as in gTrainers) and the name to print instead.
+static const u8 sTrainerDisplayNames[][2][12] =
+{
+    {_("BROCK"), _("PIERRE")},
+    {_("MISTY"), _("ONDINE")},
+    {_("LT. SURGE"), _("MAJOR BOB")},
+    {_("BLAINE"), _("AUGUSTE")},
+    {_("SABRINA"), _("MORGANE")},
+    {_("LORELEI"), _("OLGA")},
+    {_("BRUNO"), _("ALDO")},
+    {_("LANCE"), _("PETER")},
+    {_("GIDEON"), _("GÉDÉON")},
+    {_("SELPHY"), _("THEMIS")},
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    {_("PROF. OAK"), _("GS. CHEN")},
+    {_("GRUNT"), _("LÍNH")},
+    {_("ADMIN"), _("CÁN BỘ")},
+    {_("GOON"), _("CÔN ĐỒ")},
+#endif
+};
+
+const u8 *GetTrainerDisplayName(u16 trainerId)
+{
+    u32 i;
+
+    for (i = 0; i < NELEMS(sTrainerDisplayNames); i++)
+    {
+        if (StringCompare(gTrainers[trainerId].trainerName, sTrainerDisplayNames[i][0]) == 0)
+            return sTrainerDisplayNames[i][1];
+    }
+    return gTrainers[trainerId].trainerName;
+}
+#endif
+
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+// Vietnamese puts the qualifier after the name: "RATTATA hoang dã", "RATTATA đối thủ".
+#define HANDLE_NICKNAME_STRING_CASE(battlerId, monIndex)                \
+    if (GetBattlerSide(battlerId) != B_SIDE_PLAYER)                     \
+    {                                                                   \
+        GetMonData(&gEnemyParty[monIndex], MON_DATA_NICKNAME, text);    \
+        StringGet_Nickname(text);                                       \
+        if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)                     \
+            StringAppend(text, sText_FoePkmnPrefix);                    \
+        else                                                            \
+            StringAppend(text, sText_WildPkmnPrefix);                   \
+    }                                                                   \
+    else                                                                \
+    {                                                                   \
+        GetMonData(&gPlayerParty[monIndex], MON_DATA_NICKNAME, text);   \
+        StringGet_Nickname(text);                                       \
+    }                                                                   \
+    toCpy = text;
+#else
 #define HANDLE_NICKNAME_STRING_CASE(battlerId, monIndex)                \
     if (GetBattlerSide(battlerId) != B_SIDE_PLAYER)                     \
     {                                                                   \
@@ -1825,6 +1884,7 @@ static const u8 *TryGetStatusString(u8 *src)
     }                                                                   \
     StringGet_Nickname(text);                                           \
     toCpy = text;
+#endif
 
 u32 BattleStringExpandPlaceholders(const u8 *src, u8 *dst)
 {
@@ -1985,8 +2045,13 @@ u32 BattleStringExpandPlaceholders(const u8 *src, u8 *dst)
                             if ((gBattleStruct->multiplayerId != 0 && (gPotentialItemEffectBattler & BIT_SIDE))
                                 || (gBattleStruct->multiplayerId == 0 && !(gPotentialItemEffectBattler & BIT_SIDE)))
                             {
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+                                StringCopy(text, sText_BerryPrefix);
+                                StringAppend(text, gEnigmaBerries[gPotentialItemEffectBattler].name);
+#else
                                 StringCopy(text, gEnigmaBerries[gPotentialItemEffectBattler].name);
                                 StringAppend(text, sText_BerrySuffix);
+#endif
                                 toCpy = text;
                             }
                             else
@@ -1998,8 +2063,13 @@ u32 BattleStringExpandPlaceholders(const u8 *src, u8 *dst)
                         {
                             if (gLinkPlayers[gBattleStruct->multiplayerId].id == gPotentialItemEffectBattler)
                             {
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+                                StringCopy(text, sText_BerryPrefix);
+                                StringAppend(text, gEnigmaBerries[gPotentialItemEffectBattler].name);
+#else
                                 StringCopy(text, gEnigmaBerries[gPotentialItemEffectBattler].name);
                                 StringAppend(text, sText_BerrySuffix);
+#endif
                                 toCpy = text;
                             }
                             else
@@ -2044,6 +2114,10 @@ u32 BattleStringExpandPlaceholders(const u8 *src, u8 *dst)
                     toCpy = gTrainerClassNames[GetTrainerTowerOpponentClass()];
                 else if (gBattleTypeFlags & BATTLE_TYPE_EREADER_TRAINER)
                     toCpy = gTrainerClassNames[GetEreaderTrainerClassId()];
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+                else if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_TEAM_ROCKET)
+                    toCpy = GetTrainerDisplayName(gTrainerBattleOpponent_A); // rank first: "LÍNH TEAM ROCKET"
+#endif
                 else
                     toCpy = gTrainerClassNames[gTrainers[gTrainerBattleOpponent_A].trainerClass];
                 break;
@@ -2079,8 +2153,12 @@ u32 BattleStringExpandPlaceholders(const u8 *src, u8 *dst)
                      || gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_RIVAL_LATE
                      || gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_CHAMPION)
                         toCpy = GetExpandedPlaceholder(PLACEHOLDER_ID_RIVAL);
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+                    else if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_TEAM_ROCKET)
+                        toCpy = gTrainerClassNames[TRAINER_CLASS_TEAM_ROCKET]; // swapped, see B_TXT_TRAINER1_CLASS
+#endif
                     else
-                        toCpy = gTrainers[gTrainerBattleOpponent_A].trainerName;
+                        toCpy = GetTrainerDisplayName(gTrainerBattleOpponent_A);
                 }
                 break;
             case B_TXT_LINK_PLAYER_NAME: // link player name
@@ -2252,15 +2330,28 @@ static void ExpandBattleTextBuffPlaceholders(const u8 *src, u8 *dst)
             }
             else
             {
+#if GAME_LANGUAGE != LANGUAGE_VIETNAMESE
                 if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
                     StringAppend(dst, sText_FoePkmnPrefix);
                 else
                     StringAppend(dst, sText_WildPkmnPrefix);
+#endif
 
                 GetMonData(&gEnemyParty[src[srcId + 2]], MON_DATA_NICKNAME, text);
             }
             StringGet_Nickname(text);
             StringAppend(dst, text);
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+            // Qualifier after the name, see HANDLE_NICKNAME_STRING_CASE. Appended to
+            // dst because text only has room for the nickname here.
+            if (GetBattlerSide(src[srcId + 1]) != B_SIDE_PLAYER)
+            {
+                if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
+                    StringAppend(dst, sText_FoePkmnPrefix);
+                else
+                    StringAppend(dst, sText_WildPkmnPrefix);
+            }
+#endif
             srcId += 3;
             break;
         case B_BUFF_STAT: // stats
@@ -2295,8 +2386,13 @@ static void ExpandBattleTextBuffPlaceholders(const u8 *src, u8 *dst)
                 {
                     if (gLinkPlayers[gBattleStruct->multiplayerId].id == gPotentialItemEffectBattler)
                     {
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+                        StringCopy(dst, sText_BerryPrefix);
+                        StringAppend(dst, gEnigmaBerries[gPotentialItemEffectBattler].name);
+#else
                         StringCopy(dst, gEnigmaBerries[gPotentialItemEffectBattler].name);
                         StringAppend(dst, sText_BerrySuffix);
+#endif
                     }
                     else
                     {
@@ -2398,6 +2494,15 @@ static void ChooseTypeOfMoveUsedString(u8 *dst)
     }
 }
 
+// The battle move-select widgets (move names, PP, type) use the small font,
+// which has no Vietnamese glyphs (its 8px-wide format can't hold the 16px VI
+// glyphs). For VI, render them with the normal-family font that does. Note: VI
+// names are wider than the narrow English small font, so the longest move names
+// can still clip the 64px name box — readable but not pixel-perfect.
+// The VI small font now carries Vietnamese glyphs (graphics/fonts/vietnamese_small),
+// so the move-select widgets use FONT_SMALL in every language again.
+#define MOVE_INFO_FONT FONT_SMALL
+
 static const struct BattleWindowText sTextOnWindowsInfo_Normal[] = {
     [B_WIN_MSG] = {
         .fillValue = PIXEL_FILL(0xf),
@@ -2437,7 +2542,7 @@ static const struct BattleWindowText sTextOnWindowsInfo_Normal[] = {
     },
     [B_WIN_MOVE_NAME_1] = {
         .fillValue = PIXEL_FILL(0xe),
-        .fontId = FONT_SMALL,
+        .fontId = MOVE_INFO_FONT,
         .x = 0,
         .y = 1,
         .letterSpacing = 0,
@@ -2449,7 +2554,7 @@ static const struct BattleWindowText sTextOnWindowsInfo_Normal[] = {
     },
     [B_WIN_MOVE_NAME_2] = {
         .fillValue = PIXEL_FILL(0xe),
-        .fontId = FONT_SMALL,
+        .fontId = MOVE_INFO_FONT,
         .x = 0,
         .y = 1,
         .letterSpacing = 0,
@@ -2461,7 +2566,7 @@ static const struct BattleWindowText sTextOnWindowsInfo_Normal[] = {
     },
     [B_WIN_MOVE_NAME_3] = {
         .fillValue = PIXEL_FILL(0xe),
-        .fontId = FONT_SMALL,
+        .fontId = MOVE_INFO_FONT,
         .x = 0,
         .y = 1,
         .letterSpacing = 0,
@@ -2473,7 +2578,7 @@ static const struct BattleWindowText sTextOnWindowsInfo_Normal[] = {
     },
     [B_WIN_MOVE_NAME_4] = {
         .fillValue = PIXEL_FILL(0xe),
-        .fontId = FONT_SMALL,
+        .fontId = MOVE_INFO_FONT,
         .x = 0,
         .y = 1,
         .letterSpacing = 0,
@@ -2485,7 +2590,7 @@ static const struct BattleWindowText sTextOnWindowsInfo_Normal[] = {
     },
     [B_WIN_PP] = {
         .fillValue = PIXEL_FILL(0xe),
-        .fontId = FONT_SMALL,
+        .fontId = MOVE_INFO_FONT,
         .x = 0,
         .y = 2,
         .letterSpacing = 0,
@@ -2497,7 +2602,7 @@ static const struct BattleWindowText sTextOnWindowsInfo_Normal[] = {
     },
     [B_WIN_MOVE_TYPE] = {
         .fillValue = PIXEL_FILL(0xe),
-        .fontId = FONT_SMALL,
+        .fontId = MOVE_INFO_FONT,
         .x = 0,
         .y = 2,
         .letterSpacing = 0,

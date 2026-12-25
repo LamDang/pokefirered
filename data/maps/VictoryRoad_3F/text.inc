@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/VictoryRoad_3F/text.vi.inc"
+#else
 Text_DoubleEdgeTeach::
     .string "You should be proud of yourself,\n"
     .string "having battled your way through\l"
@@ -97,4 +100,4 @@ VictoryRoad_3F_Text_TyraPostBattle::
 VictoryRoad_3F_Text_TyraNotEnoughMons::
     .string "TYRA: You can't battle with us if\n"
     .string "you have only one POKéMON.$"
-
+#endif

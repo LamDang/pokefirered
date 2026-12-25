@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/LavenderTown/text.vi.inc"
+#else
 LavenderTown_Text_DoYouBelieveInGhosts::
     .string "Do you believe in ghosts?$"
 
@@ -37,4 +40,4 @@ LavenderTown_Text_VolunteerPokemonHouse::
 LavenderTown_Text_PokemonTowerSign::
     .string "POKéMON TOWER\n"
     .string "Becalm the Spirits of POKéMON$"
-
+#endif

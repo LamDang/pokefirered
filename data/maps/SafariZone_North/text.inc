@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SafariZone_North/text.vi.inc"
+#else
 SafariZone_North_Text_RestHouse::
     .string "REST HOUSE$"
 
@@ -18,4 +21,4 @@ SafariZone_North_Text_WinFreeHMFindSecretHouse::
     .string "TRAINER TIPS\p"
     .string "Win a free HM for finding the\n"
     .string "SECRET HOUSE.$"
-
+#endif

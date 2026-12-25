@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PokemonTower_7F/text.vi.inc"
+#else
 PokemonTower_7F_Text_Grunt1Intro::
     .string "What do you want?\n"
     .string "Why are you here?$"
@@ -47,4 +50,4 @@ PokemonTower_7F_Text_MrFujiThankYouFollowMe::
     .string "concern.\p"
     .string "Follow me to my home, POKéMON\n"
     .string "HOUSE, at the foot of this tower.$"
-
+#endif

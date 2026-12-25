@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route19/text.vi.inc"
+#else
 Route19_Text_RichardIntro::
     .string "I have to exercise and warm up\n"
     .string "before going out for a swim.$"
@@ -152,3 +155,4 @@ Route19_Text_LucNotEnoughMons::
     .string "LUC: I don't want to if I can't\n"
     .string "battle you with my big sis.\p"
     .string "Don't you have two POKéMON?$"
+#endif

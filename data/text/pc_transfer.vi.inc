@@ -1,0 +1,37 @@
+Text_MonSentToBoxInSomeonesPC::
+    .string "{STR_VAR_2} đã được chuyển tới\n"
+    .string "PC của AI ĐÓ.\p"
+    .string "Nó được cất vào “{STR_VAR_1}”.$"
+
+Text_MonSentToBoxInBillsPC::
+    .string "{STR_VAR_2} đã được chuyển tới\n"
+    .string "PC của LÉO.\p"
+    .string "Nó được cất vào “{STR_VAR_1}”.$"
+
+Text_MonSentToBoxSomeonesBoxFull::
+    .string "“{STR_VAR_3}” trên PC của AI ĐÓ\n"
+    .string "đã đầy.\p"
+    .string "{STR_VAR_2} đã được chuyển tới\n"
+    .string "“{STR_VAR_1}”.$"
+
+Text_MonSentToBoxBillsBoxFull::
+    .string "“{STR_VAR_3}” trên PC của LÉO\n"
+    .string "đã đầy.\p"
+    .string "{STR_VAR_2} đã được chuyển tới\n"
+    .string "“{STR_VAR_1}”.$"
+
+Text_PlayerObtainedTheMon::
+    .string "{PLAYER} đã nhận được\n"
+    .string "{STR_VAR_1}!$"
+
+@ Unused. Translated below
+@ You cannot carry any more Pokemon, so {STR_VAR_2} was sent to PC Box {STR_VAR_1}!
+Text_MonSentToBoxInPC::
+    .string "Đội của bạn đã đầy POKéMON\n"
+    .string "nên {STR_VAR_2} được chuyển vào\l"
+    .string "HỘP “{STR_VAR_1}” của PC!$"
+
+Text_NoMoreRoomForPokemon::
+    .string "Không còn chỗ cho POKéMON!\p"
+    .string "Các HỘP POKéMON đã đầy và\n"
+    .string "không thể nhận thêm nữa!$"

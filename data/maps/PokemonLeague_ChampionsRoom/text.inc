@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PokemonLeague_ChampionsRoom/text.vi.inc"
+#else
 PokemonLeague_ChampionsRoom_Text_Intro::
     .string "{RIVAL}: Hey, {PLAYER}!\p"
     .string "I was looking forward to seeing\n"
@@ -98,4 +101,4 @@ PokemonLeague_ChampionsRoom_Text_OakPlayerComeWithMe::
     .string "POKéMON is marvelous.\p"
     .string "{PLAYER}!\n"
     .string "Come with me!$"
-
+#endif

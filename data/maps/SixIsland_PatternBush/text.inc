@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SixIsland_PatternBush/text.vi.inc"
+#else
 SixIsland_PatternBush_Text_BethanyIntro::
     .string "I'm curious, how do you raise your\n"
     .string "POKéMON?$"
@@ -153,4 +156,4 @@ SixIsland_PatternBush_Text_LaytonPostBattle::
     .string "BUSH where grass won't grow.\p"
     .string "What could be the cause of such\n"
     .string "a phenomenon?$"
-
+#endif

@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PewterCity_House1/text.vi.inc"
+#else
 PewterCity_House1_Text_Nidoran::
     .string "NIDORAN♂: Bowbow!$"
 
@@ -12,4 +15,4 @@ PewterCity_House1_Text_TradeMonsAreFinicky::
     .string "It grows fast, but it may ignore an\n"
     .string "unskilled TRAINER in battle.\p"
     .string "If only we had some BADGES…$"
-
+#endif

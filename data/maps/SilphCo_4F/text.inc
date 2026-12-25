@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SilphCo_4F/text.vi.inc"
+#else
 SilphCo_4F_Text_CantYouSeeImHiding::
     .string "Sssh!\n"
     .string "Can't you see I'm hiding?$"
@@ -42,4 +45,4 @@ SilphCo_4F_Text_Grunt2PostBattle::
 SilphCo_4F_Text_FloorSign::
     .string "SILPH CO. HEAD OFFICE\n"
     .string "4F$"
-
+#endif

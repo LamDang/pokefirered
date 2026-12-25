@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SaffronCity_CopycatsHouse_2F/text.vi.inc"
+#else
 SaffronCity_CopycatsHouse_2F_Text_MimickingFavoriteHobbyMale::
     .string "{PLAYER}: Hi!\n"
     .string "Do you like POKéMON?\p"
@@ -100,3 +103,4 @@ SaffronCity_CopycatsHouse_2F_Text_MySecrets::
 
 SaffronCity_CopycatsHouse_2F_Text_HuhCantSee::
     .string "？　みえないぞ‥$"
+#endif

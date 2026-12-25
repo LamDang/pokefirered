@@ -388,7 +388,12 @@ static void InitFlyMap(void);
 static void FreeFlyMap(u8);
 static void SetFlyWarpDestination(u16);
 
+#ifdef NAMES_FR
+// Place names shown in French (PROPER_NAMES=FR), independent of game language.
+#include "data/region_map/region_map_entry_strings_fr.h"
+#else
 #include "data/region_map/region_map_entry_strings.h"
+#endif
 
 static const u16 sTopBar_Pal[] = INCBIN_U16("graphics/region_map/top_bar.gbapal"); // Palette for the top bar and dynamic text color
 static const u16 sMapCursor_Pal[] = INCBIN_U16("graphics/region_map/cursor.gbapal");

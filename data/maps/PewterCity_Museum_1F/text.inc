@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PewterCity_Museum_1F/text.vi.inc"
+#else
 PewterCity_Museum_1F_Text_Its50YForChildsTicket::
     .string "Yes, yes.\n"
     .string "It's ¥50 for a child's ticket.\p"
@@ -84,4 +87,4 @@ PewterCity_Museum_1F_Text_AerodactylFossil::
 PewterCity_Museum_1F_Text_KabutopsFossil::
     .string "KABUTOPS Fossil\n"
     .string "A primitive and rare POKéMON.$"
-
+#endif

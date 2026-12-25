@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/Route3/text.vi.inc"
+#else
 Route3_Text_TunnelFromCeruleanTiring::
     .string "Whew… I better take a rest…\n"
     .string "Groan…\p"
@@ -101,4 +104,4 @@ Route3_Text_RobinPostBattle::
 Route3_Text_RouteSign::
     .string "ROUTE 3\n"
     .string "MT. MOON AHEAD$"
-
+#endif

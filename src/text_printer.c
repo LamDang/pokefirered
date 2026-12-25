@@ -83,6 +83,32 @@ bool16 AddTextPrinter(struct TextPrinterTemplate *textSubPrinter, u8 speed, void
         sTempTextPrinter.subUnion.fields[i] = 0;
 
     sTempTextPrinter.printerTemplate = *textSubPrinter;
+#if GAME_LANGUAGE == LANGUAGE_VIETNAMESE
+    // Vietnamese glyphs are 16px tall (vs 14px for the native Latin font). Many
+    // window/printer templates were laid out for 14px and clip the bottom line
+    // at 16px. For the VI dialogue fonts, reclaim the 2px of growth: collapse
+    // the inter-line gap (pitch -> exactly the 16px glyph height) and trim the
+    // top margin by 2 (this keeps capital tops aligned, since VI caps begin ~2px
+    // lower inside their taller cell). Other fonts (SMALL, BRAILLE…) are left
+    // alone. 3+ line windows may still need per-window tweaks.
+    switch (sTempTextPrinter.printerTemplate.fontId)
+    {
+    case FONT_NORMAL:
+    case FONT_NORMAL_COPY_1:
+    case FONT_NORMAL_COPY_2:
+    case FONT_MALE:
+    case FONT_FEMALE:
+    {
+        u8 trim = (sTempTextPrinter.printerTemplate.y < 2) ? sTempTextPrinter.printerTemplate.y : 2;
+        sTempTextPrinter.printerTemplate.y -= trim;
+        sTempTextPrinter.printerTemplate.currentY -= trim;
+        // A caller can still ask for a tighter pitch with a negative spacing.
+        if (sTempTextPrinter.printerTemplate.lineSpacing < 0x80)
+            sTempTextPrinter.printerTemplate.lineSpacing = 0;
+        break;
+    }
+    }
+#endif
     sTempTextPrinter.callback = callback;
     sTempTextPrinter.minLetterSpacing = 0;
     sTempTextPrinter.japanese = 0;

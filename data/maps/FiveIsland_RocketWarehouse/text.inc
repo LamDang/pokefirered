@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FiveIsland_RocketWarehouse/text.vi.inc"
+#else
 FiveIsland_RocketWarehouse_Text_ManyMonsLockedInPen::
     .string "There are many POKéMON locked\n"
     .string "away in the pen…$"
@@ -134,4 +137,4 @@ FiveIsland_RocketWarehouse_Text_GiovannisKidHasRedHair::
     .string "GIOVANNI's kid has red hair.\p"
     .string "You don't have any reasons for\n"
     .string "bugging me. Leave me alone!$"
-
+#endif

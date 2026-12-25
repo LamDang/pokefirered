@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/ViridianCity_PokemonCenter_1F/text.vi.inc"
+#else
 ViridianCity_PokemonCenter_1F_Text_FeelFreeToUsePC::
     .string "Please feel free to use that PC in\n"
     .string "the corner.\p"
@@ -15,4 +18,4 @@ ViridianCity_PokemonCenter_1F_Text_PokeCentersHealMons::
     .string "hurt, or fainted POKéMON.\p"
     .string "They make all POKéMON completely\n"
     .string "healthy.$"
-
+#endif

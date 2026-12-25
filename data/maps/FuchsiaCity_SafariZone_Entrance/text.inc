@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/FuchsiaCity_SafariZone_Entrance/text.vi.inc"
+#else
 FuchsiaCity_SafariZone_Entrance_Text_WelcomeToSafariZone::
     .string "Welcome to the SAFARI ZONE!$"
 
@@ -70,4 +73,4 @@ FuchsiaCity_SafariZone_Entrance_Text_ExplainSafariZone::
 
 FuchsiaCity_SafariZone_Entrance_Text_SorryYoureARegularHere::
     .string "Sorry, you're a regular here!$"
-
+#endif

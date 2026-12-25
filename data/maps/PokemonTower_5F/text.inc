@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PokemonTower_5F/text.vi.inc"
+#else
 PokemonTower_5F_Text_RestHereInPurifiedSpace::
     .string "Come, child!\n"
     .string "I have purified this space.\l"
@@ -48,4 +51,4 @@ PokemonTower_5F_Text_PurifiedZoneMonsFullyHealed::
     .string "zone.\p"
     .string "{PLAYER}'s POKéMON were fully\n"
     .string "healed.$"
-
+#endif

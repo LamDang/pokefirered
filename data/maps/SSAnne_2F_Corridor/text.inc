@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/SSAnne_2F_Corridor/text.vi.inc"
+#else
 SSAnne_2F_Corridor_Text_ThisShipIsLuxuryLiner::
     .string "This ship, she is a luxury liner for\n"
     .string "TRAINERS of the world!\p"
@@ -34,4 +37,4 @@ SSAnne_2F_Corridor_Text_RivalPostBattle::
     .string "Yup, it'll be handy.\p"
     .string "You should go see him, too.\n"
     .string "Smell ya!$"
-
+#endif

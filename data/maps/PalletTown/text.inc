@@ -1,3 +1,6 @@
+#ifdef VIETNAMESE
+#include "data/maps/PalletTown/text.vi.inc"
+#else
 PalletTown_Text_OakDontGoOut::
     .string "OAK: Hey! Wait!\n"
     .string "Don't go out!$"
@@ -64,4 +67,4 @@ PalletTown_Text_OakYouEnjoyingTraveling::
     .string "exotic locales.\p"
     .string "Good for you, good for you.\n"
     .string "Hohoho.$"
-
+#endif

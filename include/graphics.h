@@ -4532,6 +4532,7 @@ extern const u16 gNamingScreenPageSwapButton_Gfx[];
 extern const u16 gNamingScreenPageSwapUpper_Gfx[];
 extern const u16 gNamingScreenPageSwapLower_Gfx[];
 extern const u16 gNamingScreenPageSwapOthers_Gfx[];
+extern const u16 gNamingScreenPageSwapAccents_Gfx[];
 extern const u16 gNamingScreenCursor_Gfx[];
 extern const u16 gNamingScreenCursorSquished_Gfx[];
 extern const u16 gNamingScreenCursorFilled_Gfx[];
